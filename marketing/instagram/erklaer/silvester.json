@@ -1,0 +1,147 @@
+{
+ "thema": "Silvesterläufe",
+ "seed": 26,
+ "quellen": [
+  "https://endurance-events.de/events.html"
+ ],
+ "_quellen": {
+  "zahl": "events.json am 29.11.2026: 133 sichtbare Veranstaltungen am 31.12.2026 (128 mit „Silvester“ im Namen) in DE/AT/CH/Südtirol"
+ },
+ "cover": {
+  "titel": [
+   "ÜBER 130",
+   "SILVESTER-",
+   "LÄUFE"
+  ],
+  "hervor": 0,
+  "farbe": "coral",
+  "figur": "jubeln",
+  "deko": "schnee"
+ },
+ "caption": [
+  "Silvester auf dem Sofa oder auf der Laufstrecke? 🎆",
+  "Läufst du an Silvester? 👇",
+  "#silvesterlauf #laufen #winterlauf #runnersofinstagram #laufevents"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "winter",
+   "symbol": "31.12.",
+   "zeile": "SOFA ODER STRECKE?",
+   "text": "Silvester auf dem Sofa? Oder lieber auf der Laufstrecke?",
+   "teile": [
+    [
+     0.0,
+     1.61,
+     4
+    ],
+    [
+     1.86,
+     3.61,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 130,
+   "vor": "ÜBER ",
+   "oben": "LÄUFE AM 31. DEZEMBER",
+   "einheit": "IN DE · AT · CH · SÜDTIROL",
+   "zeile": "ALLE AUF ENDURANCE-EVENTS.DE",
+   "g": 72,
+   "text": "Allein am einunddreißigsten Dezember gibt es über hundertdreißig Läufe. In Deutschland, Österreich, der Schweiz und Südtirol.",
+   "teile": [
+    [
+     3.85,
+     6.44,
+     9
+    ],
+    [
+     6.59,
+     8.4,
+     2
+    ],
+    [
+     8.64,
+     9.45,
+     1
+    ],
+    [
+     9.6,
+     12.05,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "nudeln",
+   "titel": "DAS PERFEKTE WINTERZIEL",
+   "titel_g": 96,
+   "blasen": [
+    "erst laufen,",
+    "dann schlemmen!"
+   ],
+   "blasen_g": 64,
+   "text": "Ein Silvesterlauf ist das perfekte Ziel für den Winter. Und danach schmeckt das Essen doppelt so gut.",
+   "teile": [
+    [
+     12.29,
+     16.22,
+     9
+    ],
+    [
+     16.44,
+     18.19,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "LÄUFST DU AN SILVESTER?",
+   "g": 96,
+   "blase": "ENDURANCE-EVENTS.DE",
+   "blase_g": 80,
+   "text": "Alle Silvesterläufe findest du auf endurance-events.de. Läufst du an Silvester? Ab in die Kommentare!",
+   "teile": [
+    [
+     18.36,
+     22.96,
+     6
+    ],
+    [
+     23.2,
+     24.39,
+     4
+    ],
+    [
+     24.64,
+     25.71,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0.0,
+   3.73
+  ],
+  [
+   3.73,
+   12.17
+  ],
+  [
+   12.17,
+   18.27
+  ],
+  [
+   18.27,
+   26.14
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – silvester.mp3 neben dieser Datei"
+}

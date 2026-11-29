@@ -60,6 +60,36 @@
    "thema": "dawg",
    "ab": "2026-11-29",
    "_note": "Bestes Reel – Sonntag, 29.11., 18 Uhr (vom Nutzer am 28.11.2026 so entschieden)"
+  },
+  {
+   "id": "muskelkater",
+   "format": "erklaer",
+   "thema": "muskelkater",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "eisbad",
+   "format": "erklaer",
+   "thema": "eisbad",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "langerlauf",
+   "format": "erklaer",
+   "thema": "langerlauf",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "gels",
+   "format": "erklaer",
+   "thema": "gels",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "silvester",
+   "format": "erklaer",
+   "thema": "silvester",
+   "ab": "2026-11-30"
   }
  ]
 }

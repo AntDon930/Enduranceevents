@@ -1,0 +1,182 @@
+{
+ "thema": "Die 10-Prozent-Regel beim langen Lauf",
+ "seed": 24,
+ "quellen": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110/"
+ ],
+ "cover": {
+  "titel": [
+   "LANGER LAUF:",
+   "MAX. +10 %"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Dein längster Lauf entscheidet, wie weit du als Nächstes gehen solltest. 📏",
+  "Wie lang war dein längster Lauf diesen Monat? 👇",
+  "#langerlauf #marathontraining #halbmarathon #laufen #lauftraining"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "kalender",
+   "von": 30,
+   "symbol": "30",
+   "zeile": "DEIN LÄNGSTER LAUF?",
+   "text": "Wie lang war dein längster Lauf in den letzten dreißig Tagen? Merk dir die Zahl.",
+   "teile": [
+    [
+     0.0,
+     3.29,
+     11
+    ],
+    [
+     3.5,
+     4.35,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 10,
+   "vor": "+",
+   "nach": " %",
+   "oben": "LÄNGER ALS DEIN LÄNGSTER LAUF",
+   "einheit": "UND DAS RISIKO STEIGT",
+   "zeile": "STUDIE MIT ÜBER 5.000 LÄUFERN",
+   "g": 72,
+   "text": "Eine Studie mit über fünftausend Läufern zeigt: Wird ein einzelner Lauf mehr als zehn Prozent länger, steigt das Verletzungsrisiko deutlich.",
+   "teile": [
+    [
+     4.55,
+     10.74,
+     20
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "VERLETZUNGSRISIKO",
+   "balken": [
+    [
+     "BIS +10 %",
+     100,
+     "normal",
+     "blau"
+    ],
+    [
+     "+10–30 %",
+     164,
+     "+64 %",
+     "coral"
+    ],
+    [
+     "ÜBER +100 %",
+     228,
+     "+128 %",
+     "coral"
+    ]
+   ],
+   "zeile": "Frandsen et al. 2025, BJSM",
+   "g": 56,
+   "text": "Bei zehn bis dreißig Prozent mehr: vierundsechzig Prozent höheres Risiko. Bei mehr als doppelter Länge: mehr als doppelt so hoch.",
+   "teile": [
+    [
+     10.9,
+     15.31,
+     6
+    ],
+    [
+     15.57,
+     17.99,
+     4
+    ],
+    [
+     18.21,
+     19.76,
+     5
+    ],
+    [
+     20.02,
+     21.45,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "zeigen",
+   "titel": "DEINE REGEL",
+   "blasen": [
+    "längster Lauf: 15 km",
+    "nächster: max. 16,5 km"
+   ],
+   "blasen_g": 52,
+   "text": "Also: Längster Lauf fünfzehn Kilometer? Dann der nächste höchstens sechzehneinhalb.",
+   "teile": [
+    [
+     21.68,
+     22.01,
+     1
+    ],
+    [
+     22.27,
+     24.29,
+     4
+    ],
+    [
+     24.55,
+     26.99,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN LÄNGSTER LAUF?",
+   "g": 100,
+   "blase": "AB IN DIE KOMMENTARE!",
+   "blase_g": 72,
+   "text": "Wie lang war dein längster Lauf diesen Monat? Ab in die Kommentare!",
+   "teile": [
+    [
+     27.15,
+     29.44,
+     8
+    ],
+    [
+     29.65,
+     30.72,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0.0,
+   4.45
+  ],
+  [
+   4.45,
+   10.82
+  ],
+  [
+   10.82,
+   21.56
+  ],
+  [
+   21.56,
+   27.07
+  ],
+  [
+   27.07,
+   31.16
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – langerlauf.mp3 neben dieser Datei"
+}

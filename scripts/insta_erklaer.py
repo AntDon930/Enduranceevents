@@ -654,7 +654,9 @@ def sz_zahl(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     else:
         s = fmt.format(wert).replace(".", ",")
     s = p.get("vor", "") + s + p.get("nach", "")
-    g = min(430, 1750 / max(1, len(s)) * 1.75)
+    # Größe am Endwert ausrichten (fest während des Hochzählens), passt immer in 980 px
+    voll = p.get("vor", "") + (fmt.format(ziel).replace(".", ",") if fmt not in ("min", "tausend") else s) + p.get("nach", "")
+    g = min(430, 1750 / max(1, len(s)) * 1.75, 430 * 980 / max(1, schrift(430).getlength(voll) + 40))
     pop(d, B / 2, 560, p.get("oben", ""), 84, t - 0.1, fill=CREME, kontur=None)
     puls = 1 + 0.03 * math.sin(t * 6) * (anteil >= 1)
     d.text((B / 2, 860), s, font=schrift(g * puls), fill=CORAL, anchor="mm", stroke_width=10, stroke_fill=MIDNIGHT)
