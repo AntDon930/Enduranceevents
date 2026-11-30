@@ -14107,17 +14107,17 @@
  },
  {
   "id": "frankfurt-portobello-running-club",
-  "name": "PB Running Club Frankfurt (Portobello Runners)",
+  "name": "Portabellos (PB Running Club Frankfurt)",
   "stadt": "Frankfurt am Main",
-  "treffpunkt": "Sa: vor dem Literaturhaus Frankfurt, Schöne Aussicht 2; Mi: vor der Rezeption Hotel Avani Frankfurt City, Vilbeler Straße 2",
+  "treffpunkt": "Sa 10 km: vor dem Literaturhaus Frankfurt, Schöne Aussicht 2; Sa 5 km: Aussichtsplattform am Blauen Kran (Offenbacher Hafen); Mi: vor der Rezeption Hotel Avani Frankfurt City, Vilbeler Straße 2",
   "lat": 50.10939,
   "lon": 8.6931,
   "termine": [
    {
     "rhythmus": "woechentlich",
-    "wochentag": 6,
-    "uhrzeit": "11:00",
-    "bezeichnung": "Weekend Run ab Literaturhaus (10 km); 5-km-Gruppe 11:30 ab Blauer Kran Offenbach",
+    "wochentag": 3,
+    "uhrzeit": "19:00",
+    "bezeichnung": "After-Work Run ab Hotel Avani, Vilbeler Straße 2",
     "distanz_km": [
      5,
      10
@@ -14125,12 +14125,22 @@
    },
    {
     "rhythmus": "woechentlich",
-    "wochentag": 3,
-    "uhrzeit": "19:00",
-    "bezeichnung": "After-Work Run ab Hotel Avani, Vilbeler Straße 2",
+    "wochentag": 6,
+    "uhrzeit": "11:00",
+    "bezeichnung": "Wochenend-Run 10 km ab Literaturhaus",
     "distanz_km": [
-     7,
-     7
+     10,
+     10
+    ]
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "11:30",
+    "bezeichnung": "Wochenend-Run 5 km ab Blauer Kran (Aussichtsplattform)",
+    "distanz_km": [
+     5,
+     5
     ]
    }
   ],
@@ -14140,25 +14150,38 @@
    "betrag_eur": null,
    "text": null
   },
-  "anmeldung": "nein",
-  "anmeldung_ueber": "WhatsApp-Gruppe für aktuelle Infos",
-  "webseite": "https://www.meetup.com/de-de/running-club-frankfurt/",
-  "instagram": "https://www.instagram.com/portobello.runners/",
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "kostenlose Registrierung auf portabellos.club (Treffzeiten und WhatsApp-Gruppe) oder Meetup",
+  "webseite": "https://portabellos.club/",
+  "instagram": "https://www.instagram.com/portabellos.club/",
   "sprachen": [
    "de",
    "en"
   ],
-  "beschreibung_de": "Kostenlose Gruppenläufe: samstags rund 10 km am Main ab dem Literaturhaus, mittwochs After-Work-Run ab dem Hotel Avani, danach oft gemeinsames Essen.",
-  "beschreibung_en": "Free group runs: about 10 km along the Main from the Literaturhaus on Saturdays, an after-work run from Hotel Avani on Wednesdays, often followed by food together.",
+  "beschreibung_de": "Kostenlose Gruppenläufe am Mainufer in lockerem Tempo (10 km in etwa einer Stunde): mittwochs After-Work-Run ab dem Hotel Avani, samstags 10 km ab dem Literaturhaus, die 5-km-Gruppe steigt eine halbe Stunde später am Blauen Kran ein. Danach gemeinsames Dehnen und meist Burger beim Post-Run-Hangout (selbst bezahlt).",
+  "beschreibung_en": "Free group runs along the Main at an easy pace (10 km in about an hour): after-work run from Hotel Avani on Wednesdays, 10 km from the Literaturhaus on Saturdays, with the 5 km group joining half an hour later at the Blauer Kran. Afterwards stretching together and usually burgers at the post-run hangout (pay your own).",
   "quelle": [
-   "https://running.life/de/termine/pb-running-club-frankfurt/2026-07-25",
-   "https://meetup.com/frankfurt-runners-club",
-   "https://socialrunclubs.de/frankfurt-am-main/portobello-running-club-frankfurt/",
-   "https://www.meetup.com/de-de/running-club-frankfurt/"
+   "https://portabellos.club/running-club-frankfurt/",
+   "https://www.meetup.com/running-club-frankfurt/events/",
+   "https://socialrunclubs.de/frankfurt-am-main/portobello-running-club-frankfurt/"
   ],
   "land": "Deutschland",
   "art": "Laufen",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-11-30",
+  "distanz_km": [
+   5,
+   10
+  ],
+  "pace": {
+   "von": "6:00",
+   "bis": "6:00"
+  },
+  "strava": "https://www.strava.com/clubs/portabellos",
+  "merkmale": [
+   "anfaengerfreundlich",
+   "mehrere_gruppen"
+  ],
+  "zuletzt_aktiv": "2026-11-28"
  },
  {
   "id": "frankfurt-bad-habits-run-club",
