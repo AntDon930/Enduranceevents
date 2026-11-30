@@ -30860,12 +30860,21 @@
   "beschreibung_de": "Lockerer Frauenlauf am Dienstagmorgen an der Isar: 5 km im Plaudertempo, danach gemeinsamer Kaffee.",
   "beschreibung_en": "Easy women's run on Tuesday mornings by the Isar: 5 km at chatty pace, coffee together afterwards.",
   "land": "Deutschland",
-  "geprueft": "2026-11-20",
+  "geprueft": "2026-11-30",
   "zuletzt_aktiv": "2026-11-20",
   "quelle": [
    "https://www.strava.com/clubs/1531019",
-   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers"
-  ]
+   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers",
+   "https://pink-girls-club.myshopify.com/ (Häufige Fragen: Community Runs kostenlos, Zusage im Strava-Club; Bildschirmfoto des Betreibers vom 30.11.2026)"
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "Zusage im Strava-Club",
+  "webseite": "https://pink-girls-club.myshopify.com/"
  },
  {
   "id": "innsbruck-pink-girls-club",
@@ -30897,12 +30906,21 @@
   ],
   "beschreibung_de": "Lockerer Frauenlauf am Mittwochmorgen ab dem Innsbrucker Marktplatz, im Plaudertempo, danach gemeinsamer Kaffee.",
   "beschreibung_en": "Easy women's run on Wednesday mornings from Innsbruck's Marktplatz at chatty pace, coffee together afterwards.",
-  "geprueft": "2026-11-20",
+  "geprueft": "2026-11-30",
   "zuletzt_aktiv": "2026-11-20",
   "quelle": [
    "https://www.strava.com/clubs/1531019",
-   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers"
-  ]
+   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers",
+   "https://pink-girls-club.myshopify.com/ (Häufige Fragen: Community Runs kostenlos, Zusage im Strava-Club; Bildschirmfoto des Betreibers vom 30.11.2026)"
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "Zusage im Strava-Club",
+  "webseite": "https://pink-girls-club.myshopify.com/"
  },
  {
   "id": "frankfurt-rightnow-run-club",
