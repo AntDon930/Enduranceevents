@@ -1,5 +1,22 @@
 [
  {
+  "slug": "erster-10-km-lauf",
+  "titel": "Dein erster 10-km-Lauf: Vom Einsteiger zur ersten Startnummer",
+  "titel_en": "From first steps to start line: your first 10K",
+  "teaser": "Wann du bereit bist, warum langsam das richtige Tempo ist, wie du ohne Verletzung steigerst – und ein Acht-Wochen-Plan bis zur ersten Startnummer.",
+  "teaser_en": "When you're ready, why slow is the right pace, how to build up without getting hurt – and an eight-week plan to your first race bib.",
+  "datum": "2026-11-30",
+  "sportart": "Laufen",
+  "kategorie": "Training",
+  "lesezeit_min": 6,
+  "bild": "bilder/blog/erster-10-km-lauf.webp",
+  "bild_klein": "bilder/blog/erster-10-km-lauf-480.webp",
+  "bild_alt": "Läuferfeld von hinten auf der Reichsbrücke in Wien, im Hintergrund eine Kirche mit spitzen Türmen",
+  "bild_alt_en": "Runners seen from behind on Vienna's Reichsbrücke, a church with pointed spires in the background",
+  "bild_nachweis": "Vienna City Marathon 2015, Reichsbrücke. Foto: C.Stadler/Bwag, <a href=\"https://commons.wikimedia.org/wiki/File:Vienna_City_Marathon_2015_-_Reichsbr%C3%BCcke_(1).JPG\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>",
+  "bild_nachweis_en": "Vienna City Marathon 2015, Reichsbrücke. Photo: C.Stadler/Bwag, <a href=\"https://commons.wikimedia.org/wiki/File:Vienna_City_Marathon_2015_-_Reichsbr%C3%BCcke_(1).JPG\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>"
+ },
+ {
   "slug": "zone-2-training",
   "titel": "Zone-2-Training: Warum langsam trainieren dich schneller macht",
   "titel_en": "Zone 2 training: slow is smooth, and smooth is fast",
