@@ -10,8 +10,8 @@ DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Rosengartenlauf
 LOCATION:Rosengarten\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 50 km\nhttps://rosengartenla
- uf.de/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 50 km\nhttps://rosengartenlau
+ f.de/
 TRANSP:TRANSPARENT
 URL:https://rosengartenlauf.de/
 END:VEVENT

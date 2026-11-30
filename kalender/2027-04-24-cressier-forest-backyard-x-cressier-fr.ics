@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-cressier-forest-backyard-x-cressier-fr@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Cressier Forest Backyard
+LOCATION:Cressier (FR)\, Schweiz
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://de
+ fichrono.ch/pages/informations.php?IdRace=166
+TRANSP:TRANSPARENT
+URL:https://defichrono.ch/pages/informations.php?IdRace=166
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-wukensee-triathlon-x-biesenthal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Wukensee-Triathlon
+LOCATION:Biesenthal\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://bernauer-lauff
+ reunde.de/
+TRANSP:TRANSPARENT
+URL:https://bernauer-lauffreunde.de/
+END:VEVENT
+END:VCALENDAR

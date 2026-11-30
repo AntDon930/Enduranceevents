@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-marienberg-backyard-challenge-x-brandenburg-an-der-havel@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Marienberg Backyard Challenge
+LOCATION:Brandenburg an der Havel\, Deutschland
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://vf
+ l-brandenburg.de/veranstaltungen/marienberg-backyard-challenge-2027
+TRANSP:TRANSPARENT
+URL:https://vfl-brandenburg.de/veranstaltungen/marienberg-backyard-challen
+ ge-2027
+END:VEVENT
+END:VCALENDAR

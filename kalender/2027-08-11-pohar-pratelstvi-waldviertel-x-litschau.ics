@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-11-pohar-pratelstvi-waldviertel-x-litschau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270814
+SUMMARY:Pohár přátelství - Waldviertel
+LOCATION:Litschau\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://oris.ceskyorienta
+ k.cz/Zavod?id=10451
+TRANSP:TRANSPARENT
+URL:https://oris.ceskyorientak.cz/Zavod?id=10451
+END:VEVENT
+END:VCALENDAR

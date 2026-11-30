@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-horst-niewrzol-cup-2-17-2km-rhede@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Horst-Niewrzol-Cup #2 – Einzelzeitfahren 17.2 km
+LOCATION:Rhede\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Zeitfahren\nLänge: 17.2 km\nhttps://horst-
+ niewrzol-cup.de
+TRANSP:TRANSPARENT
+URL:https://horst-niewrzol-cup.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-19-spreehafeninsel-marathon-42-2km-hamburg-freihafen@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:19. Spreehafeninsel Marathon
+LOCATION:Hamburg-Freihafen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://my.raceresu
+ lt.com/431782
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/431782
+END:VEVENT
+END:VCALENDAR

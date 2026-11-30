@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-cyclocross-deutsche-meisterschaft-hobby-0-5h-baiersbronn@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cyclocross Deutsche Meisterschaft Hobby – Hobbyrennen 3.2 km
+LOCATION:Baiersbronn\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Cyclecross\nLänge: 30 min\nhttps://www.cro
+ ss-baiersbronn.de/cyclocross-dm-hobbyrennen/
+TRANSP:TRANSPARENT
+URL:https://www.cross-baiersbronn.de/cyclocross-dm-hobbyrennen/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-bosch-e-mtb-schnitzeljagd-20km-bad-goisern@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Bosch (e)MTB-Schnitzeljagd
+LOCATION:Bad Goisern\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 20 km\nhttps://www.sa
+ lzkammergut-trophy.at/emtb-schnitzeljagd-pid2126
+TRANSP:TRANSPARENT
+URL:https://www.salzkammergut-trophy.at/emtb-schnitzeljagd-pid2126
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-odenwald-heights-bikepacking-tour-500km-mannheim@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Odenwald Heights - Bikepacking-Tour – Bikepacking 500 km
+LOCATION:Mannheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 500 km\nhttps://www.odenwal
+ d-heights.de
+TRANSP:TRANSPARENT
+URL:https://www.odenwald-heights.de
+END:VEVENT
+END:VCALENDAR

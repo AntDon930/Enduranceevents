@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-eifellauf-pronsfeld-15km-lunebach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Eifellauf Pronsfeld
+LOCATION:Lünebach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 15 km\nhttps://eifellauf-de.
+ jimdoweb.com/eifell%C3%A4ufe/die-einzelne-l%C3%A4ufe/pronsfeld/
+TRANSP:TRANSPARENT
+URL:https://eifellauf-de.jimdoweb.com/eifell%C3%A4ufe/die-einzelne-l%C3%A4
+ ufe/pronsfeld/
+END:VEVENT
+END:VCALENDAR

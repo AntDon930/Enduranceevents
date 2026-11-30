@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-46-flora-westfalica-marathon-42-2km-rheda-wiedenbruck@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:46. Flora Westfalica Marathon
+LOCATION:Rheda-Wiedenbrück\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.maratho
+ nsammlerberndneumann.com/marathonveranstaltungen/flora-westfalica
+TRANSP:TRANSPARENT
+URL:https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/fl
+ ora-westfalica
+END:VEVENT
+END:VCALENDAR
