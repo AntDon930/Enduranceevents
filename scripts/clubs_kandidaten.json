@@ -462,8 +462,9 @@
   "art": "Laufen",
   "strava": "https://www.strava.com/clubs/310665",
   "letzter_beleg": null,
-  "grund": "Strava-Clubseite: offener vereinsübergreifender Lauftreff dienstags 18:30 an der TSG 05 Bamberg (Galgenfuhr 30), Mitläufer willkommen – aktueller Beleg fehlt",
-  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
+  "grund": "Strava-Clubseite: offener vereinsübergreifender Lauftreff dienstags 18:30 an der TSG 05 Bamberg (Galgenfuhr 30), Mitläufer willkommen – aktueller Beleg fehlt; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)",
+  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "ig:laufenbathrooms",
@@ -2526,16 +2527,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "ig:ukrainianrunningclub_frankfurt",
-  "name": "Ukrainian Running Club Frankfurt",
-  "stadt": "Frankfurt am Main",
-  "art": "Laufen",
-  "instagram": "https://www.instagram.com/ukrainianrunningclub_frankfurt/",
-  "letzter_beleg": null,
-  "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "ig:bravacyclingclub",
   "name": "Brava Cycling Club",
   "stadt": "Freiburg im Breisgau",
@@ -2778,8 +2769,9 @@
   "instagram": "https://www.instagram.com/cozysports.cc/",
   "strava": "https://www.strava.com/clubs/cozysports",
   "letzter_beleg": null,
-  "grund": "Nur Strava/Instagram (Lauf und Rad), kein Treff/Termin auffindbar",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "grund": "Nur Strava/Instagram (Lauf und Rad), kein Treff/Termin auffindbar; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "strava:1356197",
@@ -2859,8 +2851,9 @@
   "art": "Laufen",
   "strava": "https://www.strava.com/clubs/1877253",
   "letzter_beleg": null,
-  "grund": "Nur Strava-Club (403), weder Treff noch Termin auffindbar",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "grund": "Nur Strava-Club (403), weder Treff noch Termin auffindbar; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "ig:holypace_hh",
@@ -2991,17 +2984,6 @@
   "instagram": "https://www.instagram.com/runtogether.hamburg/",
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:1983285",
-  "name": "SLOW CIRCLE RUN CLUB",
-  "stadt": "Hamburg",
-  "art": "Laufen",
-  "instagram": "https://www.instagram.com/slowcircleclub/",
-  "strava": "https://www.strava.com/clubs/1983285",
-  "letzter_beleg": null,
-  "grund": "Slow-Running-Club (Pace 8–10), aber Treff/Termin nur auf Instagram/Strava (gesperrt), kein datierter Beleg",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
@@ -3171,8 +3153,8 @@
   "stadt": "Klagenfurt",
   "art": "Laufen",
   "letzter_beleg": "2026-10-31",
-  "geprueft": "2026-11-09",
-  "grund": "War Club mit Einzelterminen; alle sind vorbei, ein neuer Termin war am 09.11.2026 nicht nachprüfbar (Strava-Zugang nicht autorisiert, Instagram-Daten noch nicht da). Wieder anlegen, sobald ein neuer Treff angekündigt ist.",
+  "geprueft": "2026-11-30",
+  "grund": "War Club mit Einzelterminen; alle sind vorbei, ein neuer Termin war am 09.11.2026 nicht nachprüfbar (Strava-Zugang nicht autorisiert, Instagram-Daten noch nicht da). Wieder anlegen, sobald ein neuer Treff angekündigt ist.; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/oats.runclub/",
   "strava": "https://www.strava.com/clubs/1259010"
@@ -3185,8 +3167,9 @@
   "webseite": "http://www.lg-kuchl.at/",
   "strava": "https://www.strava.com/clubs/laufgemeinschaft-kuchl-116149",
   "letzter_beleg": "2025-10-04",
-  "grund": "Vereinsseite nennt keinen Lauftreff; jüngster Beleg Bürgerauseelauf 04.10.2025",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "grund": "Vereinsseite nennt keinen Lauftreff; jüngster Beleg Bürgerauseelauf 04.10.2025; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "ig:leichtathletik_su_kufstein",
@@ -4496,16 +4479,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:ptownrunclub",
-  "name": "P-Town Run Club",
-  "stadt": "Passau",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/ptownrunclub",
-  "letzter_beleg": null,
-  "grund": "Strava-Clubseite nennt „jeden Montag 19:00 Uhr“, Treffpunkt nicht genannt; Termine nach Beitritt prüfen",
-  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
- },
- {
   "schluessel": "club:rostock-unirunclub",
   "name": "UniRunClub (Hochschulsport Uni Rostock)",
   "stadt": "Rostock",
@@ -4516,16 +4489,6 @@
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/hochschulsportrostock/",
   "webseite": "https://hochschulsport.uni-rostock.de/angebote/aktueller_zeitraum/_UniRunClub.html"
- },
- {
-  "schluessel": "strava:1927940",
-  "name": "COWO Run Club",
-  "stadt": "Saarbrücken",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/1927940",
-  "letzter_beleg": null,
-  "grund": "Community Runs in Saarbrücken; laut Laufkalender-Aggregator alle zwei Wochen sonntags 11:00 ab Mainzer Str. 96, 5–10 km – nicht an eigener Quelle belegt, Termine erst nach Beitritt auf Strava sichtbar",
-  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
   "schluessel": "ig:bloom.running.club",
@@ -4696,8 +4659,9 @@
   "art": "Laufen",
   "strava": "https://www.strava.com/clubs/1464058",
   "letzter_beleg": null,
-  "grund": "Kostenloser Community Run ab JONNY M. Königstraße 32 laut rausgegangen.de-Suchsnippets (Termin „19. Juli“, Jahr unklar); rausgegangen 403, jonny-m.de nennt keinen Run Club",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "grund": "Kostenloser Community Run ab JONNY M. Königstraße 32 laut rausgegangen.de-Suchsnippets (Termin „19. Juli“, Jahr unklar); rausgegangen 403, jonny-m.de nennt keinen Run Club; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "ig:milez.runningclub",
@@ -4798,16 +4762,6 @@
   "strava": "https://www.strava.com/clubs/2078868",
   "letzter_beleg": null,
   "grund": "Regelmäßige Community Runs in Weinheim laut Strava; nur Strava-Club; Strava antwortet 403, kein datierter Beleg auffindbar; Treffpunkt/Uhrzeit unbekannt",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:2364062",
-  "name": "Backyard Run Club Vienna by Superhy",
-  "stadt": "Wien",
-  "art": "Laufen",
-  "letzter_beleg": null,
-  "grund": "Strava-Beschreibung: Backyard-Format ab Superhy Recovery Space, Hütteldorfer Str. 46, 1150 Wien; Strava 403, kein Wochentag/Uhrzeit, kein datierter Beleg",
-  "strava": "https://www.strava.com/clubs/2364062",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
@@ -5078,16 +5032,6 @@
   "webseite": "https://www.grouprides.cc/rides/casual-miles-by-casual-cadence-2026-10-24-fycp1lrtbh"
  },
  {
-  "schluessel": "strava:laufstil-running-club-232997",
-  "name": "LAUFSTIL Running Club / Absolute Run Crew",
-  "stadt": "Würzburg",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/laufstil-running-club-232997",
-  "letzter_beleg": null,
-  "grund": "Strava-Clubseite: wöchentlicher Community Run mittwochs 18:30; Treffpunkt nicht genannt, nach Beitritt prüfen",
-  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
- },
- {
   "schluessel": "club:zollikofen-road-bike-bern-social-ride",
   "name": "Road Bike Bern – Social Ride",
   "stadt": "Zollikofen",
@@ -5293,17 +5237,6 @@
   "instagram": "https://www.instagram.com/frechdax_laufen/",
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:cporunningclub",
-  "name": "CPO Running Club",
-  "stadt": "unbekannt",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/cporunningclub",
-  "instagram": "https://www.instagram.com/cporunningclub/",
-  "letzter_beleg": null,
-  "grund": "Ort unklar (Suchstadt Aarau); nur Strava-Club; Strava antwortet 403, kein datierter Beleg auffindbar",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {

@@ -2705,6 +2705,12 @@
     "rhythmus": "woechentlich",
     "wochentag": 5,
     "uhrzeit": "17:30"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-06",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Nikolaus Run ab Café August, Brennerstraße 29: 6 km in 6:00 min/km"
    }
   ],
   "instagram": "https://www.instagram.com/kesselrun_club/",
@@ -2714,9 +2720,11 @@
   "quelle": [
    "https://socialrunclubs.de/stuttgart/kesselrunclub/",
    "https://www.run-clubs.eu/clubs/kesselrunclub-stuttgart",
-   "https://www.strava.com/clubs/1383094"
+   "https://www.strava.com/clubs/1383094",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "stuttgart-pace-pastry-crew",
@@ -2731,7 +2739,7 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 7,
-    "uhrzeit": "10:00"
+    "uhrzeit": "10:30"
    }
   ],
   "distanz_km": [
@@ -2747,9 +2755,11 @@
   "beschreibung_en": "Sunday social run from Café Bona through Rosensteinpark, followed by coffee and croissants.",
   "quelle": [
    "https://socialrunclubs.de/stuttgart/pace-pastry-crew/",
-   "https://www.strava.com/clubs/2193840"
+   "https://www.strava.com/clubs/2193840",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "stuttgart-runs-n-rolls",
@@ -2841,13 +2851,15 @@
   "quelle": [
    "https://socialrunclubs.de/stuttgart/tuesday-athletic/",
    "https://www.stuttgarter-zeitung.de/inhalt.stuttgarter-laufgemeinschaften-hier-findest-du-running-clubs-in-stuttgart.9ad7fc95-3210-405b-9cb9-e87034e16ed9.html",
-   "https://www.strava.com/clubs/tuesdayathletic"
+   "https://www.strava.com/clubs/tuesdayathletic",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-19",
+  "geprueft": "2026-11-30",
   "stufen": [
    "anfaenger",
    "fortgeschritten"
-  ]
+  ],
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "stuttgart-sporting-run-club",
@@ -2862,7 +2874,8 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 6,
-    "uhrzeit": "09:45"
+    "uhrzeit": "10:00",
+    "bezeichnung": "Treff 9:45, 7 km in 5:45 min/km"
    }
   ],
   "instagram": "https://www.instagram.com/sporting.run.club/",
@@ -2871,11 +2884,10 @@
   "beschreibung_en": "Saturday run in Stuttgart-Weilimdorf from the Löwen Records Run and Cycling shop.",
   "quelle": [
    "https://socialrunclubs.de/stuttgart/sporting-run-club/",
-   "https://www.strava.com/clubs/2378239"
+   "https://www.strava.com/clubs/2378239",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
-  "pruefung_offen": true,
-  "pruefung_grund": "Strava-Club (1 Mitglied) kündigt nur den ERSTEN Lauf an: Sa 17.10.2026, Treffen 9:45, Start 10:00 ab Loewen Records, Löwenmarkt, 7 km in 5:45er Pace, kostenlos; ob wöchentlich weiter, unbelegt",
+  "geprueft": "2026-11-30",
   "distanz_km": [
    7,
    7
@@ -2888,7 +2900,8 @@
    "gratis": true,
    "betrag_eur": null,
    "text": null
-  }
+  },
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "stuttgart-laufzeitstr",
@@ -23965,7 +23978,7 @@
   ],
   "geprueft": "2026-10-20",
   "pruefung_offen": true,
-  "pruefung_grund": "Termin und Treffpunkt nur über socialrunclubs.de (Eintrag vom 2025-09-14) belegt; Instagram/Strava des Clubs nicht lesbar – Aktualität prüfen; dritte Recherche 20.10.2026 (Websuche, Linktree, Eventbrite, Urban Sports Club) fand keine eigene Quelle; Instagram/Strava aus der Sandbox gesperrt"
+  "pruefung_grund": "Termin und Treffpunkt nur über socialrunclubs.de (Eintrag vom 2025-09-14) belegt; Instagram/Strava des Clubs nicht lesbar – Aktualität prüfen; dritte Recherche 20.10.2026 (Websuche, Linktree, Eventbrite, Urban Sports Club) fand keine eigene Quelle; Instagram/Strava aus der Sandbox gesperrt; Strava-Club (Dachclub) am 30.11.2026 gelesen: Termine für Frankfurt, Hamburg, Berlin u. a., KEINER für München"
  },
  {
   "id": "koeln-frontrunners-cologne",
@@ -24156,12 +24169,12 @@
   "stadt": "Hamburg",
   "land": "Deutschland",
   "treffpunkt": "Planten un Blomen",
-  "lat": 53.56196,
-  "lon": 9.98133,
+  "lat": 53.56227,
+  "lon": 9.98162,
   "termine": [
    {
     "rhythmus": "woechentlich",
-    "wochentag": 7,
+    "wochentag": 6,
     "uhrzeit": "10:00"
    }
   ],
@@ -24169,14 +24182,15 @@
   "merkmale": [
    "kaffee"
   ],
-  "beschreibung_de": "Sonntagslauf der ukrainischen Laufcommunity in Planten un Blomen, danach Kaffee.",
-  "beschreibung_en": "Sunday run of the Ukrainian running community in Planten un Blomen, followed by coffee.",
+  "beschreibung_de": "Samstagslauf der ukrainischen Laufcommunity in Planten un Blomen, danach Kaffee; alle sind willkommen.",
+  "beschreibung_en": "Saturday run of the Ukrainian running community in Planten un Blomen, followed by coffee; everyone welcome.",
   "quelle": [
-   "https://socialrunclubs.de/hamburg/ukrainian-running-club-hamburg/"
+   "https://socialrunclubs.de/hamburg/ukrainian-running-club-hamburg/",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
-  "pruefung_offen": true,
-  "pruefung_grund": "Termin und Treffpunkt nur über socialrunclubs.de (Eintrag vom 2025-10-09) belegt; Instagram/Strava des Clubs nicht lesbar – Aktualität prüfen; genauer Treffpunkt im Park fehlt; Runde 4 (20.10.2026): Websuche ohne Treffer"
+  "geprueft": "2026-11-30",
+  "strava": "https://www.strava.com/clubs/ukrainianrunningclub",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "berlin-1-fc-schneckenrennen",
@@ -24378,26 +24392,28 @@
   "art": "Laufen",
   "stadt": "Berlin",
   "land": "Deutschland",
-  "treffpunkt": "Tiergarten",
-  "lat": 52.51411,
-  "lon": 13.3368,
+  "treffpunkt": "S-Bahnhof Treptower Park",
+  "lat": 52.49369,
+  "lon": 13.46235,
   "termine": [
    {
     "rhythmus": "woechentlich",
     "wochentag": 7,
-    "uhrzeit": "09:00"
+    "uhrzeit": "09:15",
+    "bezeichnung": "3 oder 5 km, danach Kaffee"
    }
   ],
   "instagram": "https://www.instagram.com/ukrainian_running_club_berlin/",
   "merkmale": [],
-  "beschreibung_de": "Offener Sonntagslauf der ukrainischen Laufcommunity im Tiergarten; alle sind willkommen.",
-  "beschreibung_en": "Open Sunday run of the Ukrainian running community in Tiergarten; all runners welcome.",
+  "beschreibung_de": "Lockerer Sonntagslauf der ukrainischen Laufcommunity ab dem S-Bahnhof Treptower Park, 3 oder 5 km, danach Kaffee; alle sind willkommen.",
+  "beschreibung_en": "Easy Sunday run of the Ukrainian running community from Treptower Park S-Bahn station, 3 or 5 km, coffee afterwards; everyone welcome.",
   "quelle": [
-   "https://socialrunclubs.de/berlin/ukranian-running-club-berlin/"
+   "https://socialrunclubs.de/berlin/ukranian-running-club-berlin/",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
-  "pruefung_offen": true,
-  "pruefung_grund": "So 9:00 Tiergarten nur Sammelseite (02/2026); der verlinkte Strava-Club 1295135 ist der Dachclub mit Sitz in Amsterdam (Berlin nicht genannt) – Link entfernt; Websuche 20.10.2026 ohne Berliner Quelle; genauer Treffpunkt fehlt"
+  "geprueft": "2026-11-30",
+  "strava": "https://www.strava.com/clubs/ukrainianrunningclub",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "berlin-wemoa-run-club",
@@ -31241,5 +31257,276 @@
   ],
   "geprueft": "2026-11-30",
   "zuletzt_aktiv": "2026-11-30"
+ },
+ {
+  "id": "passau-p-town-run-club",
+  "name": "P-Town Run Club",
+  "art": "Laufen",
+  "stadt": "Passau",
+  "land": "Deutschland",
+  "treffpunkt": "gegenüber vom Studio12, Gottfried-Schäffer-Straße 16",
+  "lat": 48.57298,
+  "lon": 13.46302,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 1,
+    "uhrzeit": "19:00",
+    "bezeichnung": "Monday Social Run in vier Pace-Gruppen (5:30–8:00 min/km), 6–9 km Innrunde"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "06:30",
+    "bezeichnung": "Early Bird Run, 7 km Innrunde in 6:00 min/km, Warm-up ab 06:20"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "19:00",
+    "bezeichnung": "Girls Run (nur Frauen), 7 km in 6:30 oder 7:30 min/km"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/ptownrunclub",
+  "beschreibung_de": "Run Club in Passau: montags der große Social Run in vier Tempogruppen rund um den Inn, mittwochs früh der Early Bird Run, donnerstags ein Lauf nur für Frauen. Im Dunkeln helle Kleidung oder Stirnlampe mitbringen.",
+  "beschreibung_en": "Run club in Passau: the big Monday social run in four pace groups along the Inn, an early bird run on Wednesday mornings and a women-only run on Thursdays. Bring bright clothing or a headlamp in the dark.",
+  "quelle": [
+   "https://www.strava.com/clubs/ptownrunclub",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "distanz_km": [
+   6,
+   9
+  ],
+  "pace": {
+   "von": "5:30",
+   "bis": "8:00"
+  },
+  "merkmale": [
+   "mehrere_gruppen"
+  ]
+ },
+ {
+  "id": "wuerzburg-absolute-run-crew",
+  "name": "ABSOLUTE RUN CREW Würzburg – Community Run",
+  "art": "Laufen",
+  "stadt": "Würzburg",
+  "land": "Deutschland",
+  "treffpunkt": "RUN BASE Absolute Run Laufstil, Ludwigkai",
+  "lat": 49.789,
+  "lon": 9.93075,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "18:30",
+    "bezeichnung": "drei Tempogruppen (5:00 / 5:30 / 6:00 min/km) über Löwenbrücke und Adenauerbrücke"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/laufstil-running-club-232997",
+  "beschreibung_de": "Wöchentlicher Community Run des Laufladens am Mittwochabend: in drei Tempogruppen am Main entlang über die Löwenbrücke zur Adenauerbrücke und zurück.",
+  "beschreibung_en": "Weekly Wednesday evening community run from the running shop: three pace groups along the Main via Löwenbrücke to Adenauerbrücke and back.",
+  "quelle": [
+   "https://www.strava.com/clubs/laufstil-running-club-232997",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "pace": {
+   "von": "5:00",
+   "bis": "6:00"
+  },
+  "merkmale": [
+   "mehrere_gruppen"
+  ]
+ },
+ {
+  "id": "fuerth-cpo-running-club",
+  "name": "CPO Running Club – Saturday Social Run",
+  "art": "Laufen",
+  "stadt": "Fürth",
+  "land": "Deutschland",
+  "treffpunkt": "kaffeesurium, Blumenstraße 3",
+  "lat": 49.47459,
+  "lon": 10.98819,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:00",
+    "bezeichnung": "Treff 9:50, 6 km in 6:15–6:30 min/km, danach Kaffee"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/cporunningclub",
+  "beschreibung_de": "Social Run am Samstagmorgen ab dem kaffeesurium in Fürth: 6 km im lockeren Tempo, danach gemeinsamer Kaffee.",
+  "beschreibung_en": "Saturday morning social run from kaffeesurium in Fürth: 6 km at an easy pace, coffee afterwards.",
+  "quelle": [
+   "https://www.strava.com/clubs/cporunningclub",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "distanz_km": [
+   6
+  ],
+  "pace": {
+   "von": "6:15",
+   "bis": "6:30"
+  },
+  "merkmale": [
+   "kaffee"
+  ]
+ },
+ {
+  "id": "saarbruecken-cowo-run-club",
+  "name": "COWO Run Club",
+  "art": "Laufen",
+  "stadt": "Saarbrücken",
+  "land": "Deutschland",
+  "treffpunkt": "Mainzer Straße 96",
+  "lat": 49.22988,
+  "lon": 7.00809,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-03",
+    "uhrzeit": "19:00",
+    "bezeichnung": "COWO Midweek Run: 5 km in 6:30 oder 10 km in 5:30 min/km, danach Get-together"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/1927940",
+  "beschreibung_de": "Community Runs des COWO Run Club ab der Mainzer Straße: meist eine lockere 5-km- und eine schnellere 10-km-Gruppe, danach kurzes Beisammensein. Die Termine werden einzeln angekündigt.",
+  "beschreibung_en": "Community runs by COWO Run Club from Mainzer Straße: usually an easy 5 km and a faster 10 km group, with a short get-together afterwards. Dates are announced individually.",
+  "quelle": [
+   "https://www.strava.com/clubs/1927940",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "distanz_km": [
+   5,
+   10
+  ],
+  "pace": {
+   "von": "5:30",
+   "bis": "6:30"
+  },
+  "merkmale": [
+   "mehrere_gruppen"
+  ]
+ },
+ {
+  "id": "hamburg-slow-circle-run-club",
+  "name": "SLOW CIRCLE RUN CLUB",
+  "art": "Laufen",
+  "stadt": "Hamburg",
+  "land": "Deutschland",
+  "treffpunkt": "Kjeks am Stadtpark",
+  "lat": 53.58837,
+  "lon": 10.01197,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-06",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Nikolaus Run: 5 km im Stadtpark in 8–9 min/km"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/1983285",
+  "beschreibung_de": "Hamburgs Slow Running Club: 5 km durch den Stadtpark im ganz ruhigen Tempo von 8–9 min/km, Anfänger ausdrücklich willkommen. Die Termine werden einzeln angekündigt.",
+  "beschreibung_en": "Hamburg's slow running club: 5 km through the Stadtpark at a very easy 8–9 min/km, beginners explicitly welcome. Dates are announced individually.",
+  "quelle": [
+   "https://www.strava.com/clubs/1983285",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "distanz_km": [
+   5
+  ],
+  "pace": {
+   "von": "8:00",
+   "bis": "9:00"
+  },
+  "merkmale": [
+   "anfaengerfreundlich"
+  ]
+ },
+ {
+  "id": "wien-backyard-run-club",
+  "name": "Backyard Run Club Vienna by Superhy",
+  "art": "Laufen",
+  "stadt": "Wien",
+  "land": "Österreich",
+  "treffpunkt": "Superhy Recovery Space, Hütteldorfer Straße 46, 1150 Wien",
+  "lat": 48.19883,
+  "lon": 16.32471,
+  "termine": [
+   {
+    "rhythmus": "monatlich",
+    "nter": 1,
+    "wochentag": 6,
+    "uhrzeit": "22:00",
+    "bezeichnung": "Backyard Ultra Night Simulation: jede volle Stunde 6,706 km, Ein- und Ausstieg zu jeder Stunde"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/2364062",
+  "beschreibung_de": "Backyard-Format zum Mitmachen: Jede volle Stunde wird eine Runde von 6,706 km gelaufen, man kann zu jeder Stunde ein- oder aussteigen; die meisten laufen 6:15–6:30 min/km. Einmal im Monat als Nachtlauf ab Samstag 22 Uhr.",
+  "beschreibung_en": "Backyard format to join: one 6.706 km loop every hour on the hour, join or drop out at any hour; most run 6:15–6:30 min/km. Once a month as a night run from Saturday 10 pm.",
+  "quelle": [
+   "https://www.strava.com/clubs/2364062",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "distanz_km": [
+   6.7
+  ],
+  "pace": {
+   "von": "6:15",
+   "bis": "6:30"
+  },
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava nennt die monatliche Night Simulation (1. Samstag 22:00); ob die Teilnahme kostenlos ist und ob der Sonntagslauf 06:00 regelmäßig stattfindet, ist nicht belegt"
+ },
+ {
+  "id": "frankfurt-ukrainian-running-club",
+  "name": "Ukrainian Running Club Frankfurt",
+  "art": "Laufen",
+  "stadt": "Frankfurt am Main",
+  "land": "Deutschland",
+  "treffpunkt": "Theatertunnel (Willy-Brandt-Platz)",
+  "lat": 50.10837,
+  "lon": 8.67299,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "19:00",
+    "bezeichnung": "5 km, 10 km oder Intervalle (4–6 × 1000 m)"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:00",
+    "bezeichnung": "5 oder 10 km"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/ukrainianrunningclub",
+  "beschreibung_de": "Läufe der ukrainischen Laufcommunity in Frankfurt: mittwochs abends und samstags vormittags ab dem Theatertunnel, alle sind willkommen.",
+  "beschreibung_en": "Runs of the Ukrainian running community in Frankfurt: Wednesday evenings and Saturday mornings from the Theatertunnel, everyone welcome.",
+  "quelle": [
+   "https://www.strava.com/clubs/ukrainianrunningclub",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
+  "distanz_km": [
+   5,
+   10
+  ],
+  "instagram": "https://www.instagram.com/ukrainianrunningclub_frankfurt/"
  }
 ]
