@@ -1338,6 +1338,15 @@ SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
 
+def _sprechgewicht(w: str) -> float:
+    """Sprechdauer eines Worts grob nach Silben (Vokalgruppen) statt nach Buchstaben –
+    „Pasta-Party“ hat 4 Silben, nicht 11 Zeichen (30.11.2026: Untertitel hinkten am Anfang)."""
+    import re as _re
+    silben = len(_re.findall(r"[aeiouäöüyAEIOUÄÖÜY]+", w))
+    pause = 0.6 if w[-1:] in ".?!:," else 0.0
+    return max(1, silben) + 0.4 + pause
+
+
 def wortzeiten(szenen: list[dict]) -> list[tuple[str, float, float, int]]:
     """(Wort, von, bis, Gruppe) – die Zeit je Wort nach seiner Länge verteilt.
 
@@ -1355,10 +1364,10 @@ def wortzeiten(szenen: list[dict]) -> list[tuple[str, float, float, int]]:
         for von, bis, n in teile:
             stueck = woerter[i:i + n]
             i += n
-            gesamt = sum(len(w) + 1 for w in stueck)
+            gesamt = sum(_sprechgewicht(w) for w in stueck)
             t = von
             for w in stueck:
-                dt = (bis - von) * (len(w) + 1) / gesamt
+                dt = (bis - von) * _sprechgewicht(w) / gesamt
                 if zeile + len(w) > 17 and zeile:
                     gruppe, zeile = gruppe + 1, 0
                 aus.append((w, t, t + dt, gruppe))
