@@ -7539,6 +7539,20 @@ Verweise auf alte Nummern stehen in Klammern.
     zweite Konto später gewünscht: Abo umziehen statt zweites Abo, neues
     Konto tritt zuerst den Clubs MIT Strava-Terminen bei, dann Connector
     umstellen und beide Club-Listen vergleichen.
+17. **Strava-Clubs ohne Mitglieder – alle drei Monate nachsehen** (vom Nutzer
+    am 30.11.2026: „Die mit 0 Mitgliedern können wir mal alle vernachlässigen.
+    Da können wir alle 3 Monate mal schauen ob sich da was tut.“). Diese
+    Strava-Clubs haben 0 Mitglieder und kommen bis dahin NICHT in die
+    Beitrittslisten: HOAM Sports Club / 0711 Runners (Stuttgart), DAV
+    Trailrunning Sektion Schwaben (Stuttgart), Hannover Runners, Run Beat
+    München, Feinripp Live Sessions (Frankfurt), The Run Club Zurich (TRCZ);
+    dazu schon früher gemeldet Lippe Park Move und Runner's High Collective 954.
+    Ebenfalls nicht in die Listen: SST Running Club Bozen (dort posten nur
+    Mitglieder ihre Läufe) und hamburg running e.V. (Leichtathletikverein,
+    kein Run Club auf Strava). **Nächster Blick: ab 01.03.2027**
+    (dann vierteljährlich): je Club die Mitgliederzahl auf Strava; wer
+    Mitglieder und Termine hat, kommt wieder in die Liste. monnem moves
+    (Mannheim) ist angefragt und wartet auf Annahme.
 
 (Erledigt und im Archiv: Besucherstatistik freischalten (35),
 Datenschutzerklärung erneut lesen (34), `update-events.yml` auf `main`
