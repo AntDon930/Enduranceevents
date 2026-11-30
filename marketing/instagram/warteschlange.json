@@ -49,10 +49,16 @@
    "ab": "2026-11-30"
   },
   {
+   "id": "hoehenmeter",
+   "format": "erklaer",
+   "thema": "hoehenmeter",
+   "ab": "2026-12-01"
+  },
+  {
    "id": "schlaf",
    "format": "erklaer",
    "thema": "schlaf",
-   "ab": "2026-12-01"
+   "ab": "2026-12-02"
   },
   {
    "id": "dawg",

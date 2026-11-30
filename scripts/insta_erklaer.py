@@ -1329,11 +1329,118 @@ def sz_fahrplan(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+
+# --- Höhenmeter (30.11.2026): Berg mit Läufer, Energiekurve nach Minetti 2002 ---
+
+def minetti(i: float) -> float:
+    """Energiekosten des Laufens in J/kg/m bei Steigung i (0.1 = 10 %), Minetti et al. 2002."""
+    return 155.4 * i ** 5 - 30.4 * i ** 4 - 43.3 * i ** 3 + 46.3 * i ** 2 + 19.5 * i + 3.6
+
+
+def sz_berg(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Der Läufer kämpft sich einen Hang hinauf. Optional eine Tempo-Anzeige, die von
+    `pace_von` auf `pace_bis` (Sekunden je km) läuft, und ein Schild mit der Steigung."""
+    p = p or {}
+    img = Image.new("RGBA", (B, H), HIMMEL + (255,))
+    d = ImageDraw.Draw(img)
+    for x0, y0, r in ((200, 330, 150), (820, 250, 180)):
+        x = (x0 - t * 14) % 1400 - 150
+        for dx, dr in ((0, 0), (r * 0.7, -30), (-r * 0.7, -40)):
+            d.ellipse([x + dx - r - dr, y0 - (r + dr) * 0.55, x + dx + r + dr, y0 + (r + dr) * 0.55], fill=CREME)
+    # Hang: von links unten nach rechts oben (überhöht gezeichnet)
+    x1, y1, x2, y2 = -40, 1500, B + 40, 900
+    d.polygon([(x1, y1), (x2, y2), (x2, H), (x1, H)], fill=HUEGEL_2)
+    d.line([(x1, y1), (x2, y2)], fill=MIDNIGHT, width=14)
+    winkel = math.degrees(math.atan2(y1 - y2, x2 - x1))
+    # Höhenlinien im Hang
+    for k in range(1, 5):
+        yy = k * 130
+        d.line([(x1, y1 + yy), (x2, y2 + yy)], fill=HUEGEL_1, width=6)
+    f = t / max(0.1, dauer)
+    lx = 200 + 330 * weich(f)
+    ly = y1 + (y2 - y1) * (lx - x1) / (x2 - x1)
+    fig = lauf(t, tempo=p.get("tempo", 1.3), hoehe=440, mund="angestrengt").rotate(winkel, resample=Image.BICUBIC,
+                                                                                 expand=True)
+    img.alpha_composite(fig, (int(lx - fig.width / 2), int(ly - fig.height * 0.83)))
+    d = ImageDraw.Draw(img)
+    # Schild mit der Steigung oben am Hang
+    schild = p.get("schild", "")
+    if schild:
+        sx = 900
+        sy = y1 + (y2 - y1) * (sx - x1) / (x2 - x1)
+        d.rectangle([sx - 7, sy - 210, sx + 7, sy], fill=MIDNIGHT)
+        d.polygon([(sx - 110, sy - 150), (sx, sy - 330), (sx + 110, sy - 150)], fill=CREME, outline=CORAL)
+        d.line([(sx - 110, sy - 150), (sx, sy - 330), (sx + 110, sy - 150), (sx - 110, sy - 150)], fill=CORAL, width=14)
+        d.text((sx, sy - 205), schild, font=schrift(60), fill=MIDNIGHT, anchor="mm")
+    pop(d, B / 2, 500, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
+    if p.get("pace_bis"):
+        von, bis = float(p.get("pace_von", 300)), float(p["pace_bis"])
+        a = weich((t - p.get("pace_bei", dauer * 0.3)) / max(0.5, dauer * 0.35))
+        wert = von + (bis - von) * a
+        d.rounded_rectangle([110, 600, 600, 810], radius=40, fill=MIDNIGHT, outline=CORAL, width=8)
+        d.text((355, 648), "TEMPO PRO KM", font=schrift(46), fill=SOFT_BLUE, anchor="mm")
+        d.text((355, 735), f"{int(wert // 60)}:{int(wert % 60):02d}", font=schrift(130),
+               fill=CORAL if a > 0.05 else CREME, anchor="mm")
+    pop(d, B / 2, 1660, p.get("zeile", ""), p.get("g", 84), t - dauer * 0.5, fill=CREME)
+    return img
+
+
+def sz_kurve(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Energie je Kilometer über der Steigung (−40 % bis +30 %), nach Minetti 2002:
+    die Kurve zeichnet sich von rechts (bergauf) nach links (bergab), das Minimum bei −20 % leuchtet."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 470, p.get("titel", "ENERGIE PRO KILOMETER"), p.get("titel_g", 92), t - 0.05, fill=CORAL)
+    links, rechts, oben, unten = 110, 980, 620, 1330
+    i0, i1, c1 = -0.40, 0.30, minetti(0.30)
+    X = lambda i: links + (i - i0) / (i1 - i0) * (rechts - links)
+    Y = lambda c: unten - c / c1 * (unten - oben)
+    d.line([(links, unten), (rechts, unten)], fill=CREME, width=8)
+    d.line([(X(0), unten + 14), (X(0), oben)], fill=(60, 96, 120), width=5)
+    d.text((X(0), unten + 56), "FLACH", font=schrift(46), fill=CREME, anchor="mm")
+    d.text((X(-0.26), unten + 56), "BERGAB", font=schrift(46), fill=SOFT_BLUE, anchor="mm")
+    d.text((X(0.18), unten + 56), "BERGAUF", font=schrift(46), fill=SOFT_BLUE, anchor="mm")
+    # Kurve: erst von flach nach rechts, dann nach links
+    a = weich(t / max(0.5, dauer * 0.3))
+    b = weich((t - p.get("bergab_bei", dauer * 0.25)) / max(0.5, dauer * 0.3))
+    pts = [(X(i / 200), Y(minetti(i / 200))) for i in range(int(i0 * 200), int(i1 * 200) + 1)]
+    null = -int(i0 * 200)
+    rechts_pts = pts[null:null + max(2, int((len(pts) - null) * a))]
+    d.line(rechts_pts, fill=CORAL, width=14, joint="curve")
+    if b > 0:
+        links_pts = pts[max(0, null - int(null * b)):null + 1]
+        if len(links_pts) > 1:
+            d.line(links_pts, fill=GRUEN, width=14, joint="curve")
+    d.ellipse([X(0) - 18, Y(minetti(0)) - 18, X(0) + 18, Y(minetti(0)) + 18], fill=CREME, outline=MIDNIGHT, width=5)
+    if a > 0.6:
+        x10, y10 = X(0.10), Y(minetti(0.10))
+        d.ellipse([x10 - 16, y10 - 16, x10 + 16, y10 + 16], fill=CORAL, outline=CREME, width=5)
+        d.text((x10 + 40, y10 + 10), "+10 %", font=schrift(64), fill=CORAL, anchor="lm")
+        d.text((x10 + 40, y10 + 64), "2/3 mehr", font=schrift(44), fill=CREME, anchor="lm")
+    tm = t - p.get("minimum_bei", dauer * 0.5)
+    if tm > 0:
+        k = federn(tm / 0.35)
+        xm, ym = X(-0.20), Y(minetti(-0.20))
+        r = 26 * k * (1 + 0.15 * math.sin(t * 7))
+        d.ellipse([xm - r - 6, ym - r - 6, xm + r + 6, ym + r + 6], fill=MIDNIGHT)
+        d.ellipse([xm - r, ym - r, xm + r, ym + r], fill=GELB)
+        d.text((xm, ym - 90 * k), "−20 %", font=schrift(84 * k), fill=GELB, anchor="mm")
+        d.text((xm, ym - 160 * k), "AM SPARSAMSTEN", font=schrift(44 * k), fill=CREME, anchor="mm")
+    ts = t - p.get("steil_bei", dauer * 0.7)
+    if ts > 0:
+        xs, ys = X(-0.36), Y(minetti(-0.36))
+        pop(d, xs + 30, ys + 80, "BREMSEN!", 60, ts, fill=CORAL, kontur=None)
+    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 72), t - dauer * 0.75, fill=CREME, kontur=None)
+    pop(d, B / 2, 1570, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------

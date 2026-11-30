@@ -1,0 +1,205 @@
+{
+ "thema": "Was kosten Höhenmeter wirklich?",
+ "seed": 27,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/12183501/",
+  "https://doi.org/10.1080/02640410600874906",
+  "https://itra.run/FAQ/ItraScore"
+ ],
+ "_quellen": {
+  "minetti": "Minetti AE et al. (2002), J Appl Physiol 93:1039–1046: 10 Läufer auf dem Laufband, Steigungen −45 % bis +45 %; flach 3,40 J/kg/m, Minimum 1,73 J/kg/m bei −20 %, bei −45 % wieder 3,92. Ausgleichskurve Cr(i) = 155,4i^5 − 30,4i^4 − 43,3i^3 + 46,3i^2 + 19,5i + 3,6 → bei +10 % 5,97 J/kg/m = +66 % gegenüber flach (3,6) → aus 5:00/km werden bei gleicher Leistung ca. 8:18.",
+  "scarf": "Scarf P (2007), J Sports Sci 25:719–726: Berglauf-Rekorde stützen Naismiths Regel – 1 m Anstieg ≈ 8 m Strecke (Männer), ≈ 10 m (Frauen).",
+  "itra": "ITRA: km-effort = Kilometer + Höhenmeter/100."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTEN",
+   "HÖHENMETER",
+   "WIRKLICH?"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Was kosten dich Höhenmeter wirklich? ⛰️",
+  "Wie viele Höhenmeter hatte dein härtestes Rennen? 👇",
+  "#höhenmeter #trailrunning #berglauf #laufen #lauftraining"
+ ],
+ "szenen": [
+  {
+   "bild": "berg",
+   "titel": "WAS KOSTEN HÖHENMETER?",
+   "titel_g": 92,
+   "schild": "10 %",
+   "text": "Wie viel kosten dich Höhenmeter wirklich?",
+   "teile": [
+    [
+     0,
+     2.34,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "ENERGIE PRO KILOMETER",
+   "oben_g": 88,
+   "balken": [
+    [
+     "FLACH",
+     100,
+     "100 %",
+     "blau"
+    ],
+    [
+     "10 % STEIGUNG",
+     166,
+     "+66 %",
+     "coral"
+    ]
+   ],
+   "zeile": "Minetti et al. 2002, Laufband-Studie",
+   "g": 52,
+   "text": "Forscher haben Läufer aufs Laufband gestellt. Bei zehn Prozent Steigung brauchst du pro Kilometer rund zwei Drittel mehr Energie.",
+   "teile": [
+    [
+     2.49,
+     4.85,
+     6
+    ],
+    [
+     5.04,
+     10.09,
+     13
+    ]
+   ]
+  },
+  {
+   "bild": "berg",
+   "titel": "GLEICHE ANSTRENGUNG",
+   "titel_g": 100,
+   "schild": "10 %",
+   "pace_von": 300,
+   "pace_bis": 500,
+   "zeile": "AUS 5:00 WIRD 8:20",
+   "text": "Aus fünf Minuten pro Kilometer werden bei gleicher Anstrengung rund acht zwanzig.",
+   "teile": [
+    [
+     10.31,
+     14.17,
+     12
+    ]
+   ],
+   "pace_bei": 1.5
+  },
+  {
+   "bild": "kurve",
+   "titel": "ENERGIE PRO KILOMETER",
+   "zeile": "ZU STEIL BERGAB KOSTET WIEDER KRAFT",
+   "g": 60,
+   "klein": "nach Minetti et al. 2002",
+   "text": "Und bergab? Da sparst du Energie. Aber nur bis etwa zwanzig Prozent Gefälle. Wird es steiler, musst du bremsen. Und das kostet wieder Kraft.",
+   "teile": [
+    [
+     14.32,
+     15.07,
+     2
+    ],
+    [
+     15.33,
+     17.18,
+     4
+    ],
+    [
+     17.45,
+     19.89,
+     7
+    ],
+    [
+     20.12,
+     21.98,
+     6
+    ],
+    [
+     22.2,
+     23.89,
+     5
+    ]
+   ],
+   "bergab_bei": 1.0,
+   "minimum_bei": 4.2,
+   "steil_bei": 6.6
+  },
+  {
+   "bild": "zahl",
+   "zahl": 100,
+   "nach": " HM",
+   "oben": "FAUSTFORMEL IM TRAILRUNNING",
+   "einheit": "= 1 KILOMETER EXTRA",
+   "zeile": "SO RECHNET DER TRAIL-VERBAND ITRA",
+   "g": 64,
+   "text": "Die Faustformel im Trailrunning: Hundert Höhenmeter zählen wie ein Kilometer extra.",
+   "teile": [
+    [
+     24.03,
+     25.81,
+     4
+    ],
+    [
+     26.05,
+     29.09,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN HÄRTESTES RENNEN?",
+   "g": 96,
+   "blase": "WIE VIELE HÖHENMETER?",
+   "blase_g": 72,
+   "text": "Wie viele Höhenmeter hatte dein härtestes Rennen? Ab in die Kommentare!",
+   "teile": [
+    [
+     29.29,
+     31.74,
+     7
+    ],
+    [
+     31.94,
+     33.04,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   2.42
+  ],
+  [
+   2.42,
+   10.2
+  ],
+  [
+   10.2,
+   14.25
+  ],
+  [
+   14.25,
+   23.96
+  ],
+  [
+   23.96,
+   29.19
+  ],
+  [
+   29.19,
+   33.7
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – hoehenmeter.mp3 neben dieser Datei"
+}
