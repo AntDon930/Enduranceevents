@@ -1247,11 +1247,90 @@ def sz_dawghook(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+
+# --- Fahrplan (30.11.2026): Zeitstrahl bis zum Start mit gezeichnetem Essen ---
+
+HONIG, BROT, BANANE_G = (236, 168, 48), (214, 160, 98), (250, 214, 74)
+
+
+def _essen(d: ImageDraw.ImageDraw, art: str, cx: float, cy: float, k: float = 1.0) -> None:
+    """Kleines Essens-Symbol (ca. 120 px breit): teller, pasta, brot, banane, baer, gel."""
+    r = 58 * k
+    if art in ("pasta", "teller", "brot"):
+        d.ellipse([cx - r, cy - r * 0.62, cx + r, cy + r * 0.62], fill=CREME, outline=MIDNIGHT, width=6)
+    if art == "pasta":
+        for i in range(7):
+            x0 = cx - 34 * k + (i % 4) * 22 * k
+            y0 = cy - 14 * k + (i // 4) * 18 * k
+            d.arc([x0 - 12 * k, y0 - 9 * k, x0 + 12 * k, y0 + 9 * k], 0, 300, fill=BANANE_G, width=int(7 * k))
+    elif art == "teller":
+        for i, (dx, dy) in enumerate(((-22, -6), (4, 4), (24, -8), (-6, 14))):
+            d.ellipse([cx + dx * k - 13 * k, cy + dy * k - 9 * k, cx + dx * k + 13 * k, cy + dy * k + 9 * k],
+                      fill=(BROT, BANANE_G, CORAL, GRUEN)[i])
+    elif art == "brot":
+        d.rounded_rectangle([cx - 36 * k, cy - 26 * k, cx + 36 * k, cy + 18 * k], radius=int(16 * k), fill=BROT,
+                            outline=MIDNIGHT, width=5)
+        for dx in (-18, 0, 18):
+            d.ellipse([cx + dx * k - 9 * k, cy - 12 * k, cx + dx * k + 9 * k, cy + 4 * k], fill=(250, 238, 190),
+                      outline=MIDNIGHT, width=3)
+        d.polygon([(cx + 24 * k, cy - 26 * k), (cx + 32 * k, cy - 6 * k), (cx + 16 * k, cy - 6 * k)], fill=HONIG)
+    elif art == "banane":
+        d.arc([cx - 60 * k, cy - 70 * k, cx + 50 * k, cy + 30 * k], 25, 155, fill=MIDNIGHT, width=int(30 * k))
+        d.arc([cx - 56 * k, cy - 66 * k, cx + 46 * k, cy + 26 * k], 28, 152, fill=BANANE_G, width=int(20 * k))
+        d.ellipse([cx + 34 * k, cy - 18 * k, cx + 46 * k, cy - 6 * k], fill=MIDNIGHT)
+    elif art == "baer":
+        for i, (dx, farbe) in enumerate(((-36, CORAL), (0, GRUEN), (36, GELB))):
+            x, y = cx + dx * k, cy + (6 if i % 2 else -4) * k
+            d.ellipse([x - 15 * k, y - 4 * k, x + 15 * k, y + 30 * k], fill=farbe, outline=MIDNIGHT, width=3)
+            d.ellipse([x - 12 * k, y - 26 * k, x + 12 * k, y - 2 * k], fill=farbe, outline=MIDNIGHT, width=3)
+            for ox in (-9, 9):
+                d.ellipse([x + ox * k - 5 * k, y - 30 * k, x + ox * k + 5 * k, y - 20 * k], fill=farbe,
+                          outline=MIDNIGHT, width=2)
+    elif art == "gel":
+        d.polygon([(cx - 26 * k, cy - 40 * k), (cx + 26 * k, cy - 40 * k), (cx + 30 * k, cy + 36 * k),
+                   (cx - 30 * k, cy + 36 * k)], fill=SOFT_BLUE, outline=MIDNIGHT)
+        d.rectangle([cx - 10 * k, cy - 52 * k, cx + 10 * k, cy - 40 * k], fill=MIDNIGHT)
+        d.text((cx, cy), "GEL", font=schrift(30 * k), fill=MIDNIGHT, anchor="mm")
+
+
+def sz_fahrplan(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Zeitstrahl von oben nach unten: [[Zeit, Essen, Symbol], …], jede Station poppt bei `bei` auf,
+    die gerade gesprochene ist hervorgehoben."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 470, p.get("titel", "DEIN FAHRPLAN"), p.get("titel_g", 104), t - 0.05, fill=CORAL)
+    stationen = p.get("stationen", [])
+    n = max(1, len(stationen))
+    bei = _zeitpunkte(p, n, dauer, 0.05, 0.85)
+    oben, unten = 600, 1560
+    schritt = (unten - oben) / n
+    lx = 200
+    jetzt = max([i for i, b in enumerate(bei) if t >= b] or [-1])
+    if jetzt >= 0:
+        ende = oben + schritt * (jetzt + 0.5)
+        d.line([(lx, oben + schritt * 0.5), (lx, ende)], fill=CORAL, width=10)
+    for i, (zeit, essen, art) in enumerate(stationen):
+        tt = t - bei[i]
+        if tt <= 0:
+            continue
+        k = federn(tt / 0.3)
+        y = oben + schritt * (i + 0.5)
+        aktiv = i == jetzt
+        r = (30 if aktiv else 22) * k
+        d.ellipse([lx - r - 6, y - r - 6, lx + r + 6, y + r + 6], fill=MIDNIGHT)
+        d.ellipse([lx - r, y - r, lx + r, y + r], fill=CORAL if aktiv else SOFT_BLUE)
+        d.text((lx + 70, y - 30), zeit, font=schrift(54 * k), fill=CORAL if aktiv else SOFT_BLUE, anchor="lm")
+        d.text((lx + 70, y + 28), essen, font=schrift(62 * k), fill=CREME, anchor="lm")
+        _essen(d, art, 950, y, 1.3 * k * (1.12 if aktiv else 1.0))
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
