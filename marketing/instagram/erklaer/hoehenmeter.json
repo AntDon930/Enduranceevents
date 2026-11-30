@@ -23,29 +23,41 @@
   "mund": "angestrengt"
  },
  "caption": [
-  "Was kosten dich Höhenmeter wirklich? ⛰️",
+  "Diese Steigung sieht harmlos aus – und kostet dich über 3 Minuten pro Kilometer ⛰️",
   "Wie viele Höhenmeter hatte dein härtestes Rennen? 👇",
   "#höhenmeter #trailrunning #berglauf #laufen #lauftraining"
  ],
  "szenen": [
   {
    "bild": "berg",
-   "titel": "WAS KOSTEN HÖHENMETER?",
-   "titel_g": 92,
+   "titel": "SIEHT HARMLOS AUS …",
+   "titel_g": 104,
    "schild": "10 %",
-   "text": "Wie viel kosten dich Höhenmeter wirklich?",
+   "text": "Diese Steigung sieht harmlos aus. Sie kostet dich über drei Minuten. Pro Kilometer!",
+   "zeile": "+3:20 PRO KILOMETER",
+   "g": 96,
    "teile": [
     [
      0,
-     2.34,
+     2.1,
+     5
+    ],
+    [
+     2.3,
+     4.57,
      6
+    ],
+    [
+     4.8,
+     6.18,
+     2
     ]
    ]
   },
   {
    "bild": "balken",
-   "oben": "ENERGIE PRO KILOMETER",
-   "oben_g": 88,
+   "oben": "10 % BERGAUF",
+   "oben_g": 104,
    "balken": [
     [
      "FLACH",
@@ -60,19 +72,19 @@
      "coral"
     ]
    ],
-   "zeile": "Minetti et al. 2002, Laufband-Studie",
-   "g": 52,
-   "text": "Forscher haben Läufer aufs Laufband gestellt. Bei zehn Prozent Steigung brauchst du pro Kilometer rund zwei Drittel mehr Energie.",
+   "zeile": "ENERGIE PRO KILOMETER · Minetti et al. 2002",
+   "g": 46,
+   "text": "Zehn Prozent bergauf heißt: zwei Drittel mehr Energie.",
    "teile": [
     [
-     2.49,
-     4.85,
-     6
+     6.41,
+     8.06,
+     4
     ],
     [
-     5.04,
-     10.09,
-     13
+     8.18,
+     9.97,
+     4
     ]
    ]
   },
@@ -84,15 +96,15 @@
    "pace_von": 300,
    "pace_bis": 500,
    "zeile": "AUS 5:00 WIRD 8:20",
-   "text": "Aus fünf Minuten pro Kilometer werden bei gleicher Anstrengung rund acht zwanzig.",
+   "text": "Aus deinem Fünfer-Schnitt wird bei gleicher Anstrengung acht zwanzig.",
+   "pace_bei": 0.8,
    "teile": [
     [
-     10.31,
-     14.17,
-     12
+     10.21,
+     13.37,
+     9
     ]
-   ],
-   "pace_bei": 1.5
+   ]
   },
   {
    "bild": "kurve",
@@ -100,56 +112,51 @@
    "zeile": "ZU STEIL BERGAB KOSTET WIEDER KRAFT",
    "g": 60,
    "klein": "nach Minetti et al. 2002",
-   "text": "Und bergab? Da sparst du Energie. Aber nur bis etwa zwanzig Prozent Gefälle. Wird es steiler, musst du bremsen. Und das kostet wieder Kraft.",
+   "text": "Und bergab? Holst du nur einen Teil zurück. Ab etwa zwanzig Prozent Gefälle musst du sogar bremsen. Und das kostet wieder Kraft.",
+   "bergab_bei": 0.5,
+   "minimum_bei": 4.2,
+   "steil_bei": 6.0,
    "teile": [
     [
-     14.32,
-     15.07,
+     13.47,
+     14.85,
      2
     ],
     [
-     15.33,
-     17.18,
-     4
-    ],
-    [
-     17.45,
-     19.89,
-     7
-    ],
-    [
-     20.12,
-     21.98,
+     15.05,
+     16.49,
      6
     ],
     [
-     22.2,
-     23.89,
+     16.71,
+     19.89,
+     9
+    ],
+    [
+     20.15,
+     21.8,
      5
     ]
-   ],
-   "bergab_bei": 1.0,
-   "minimum_bei": 4.2,
-   "steil_bei": 6.6
+   ]
   },
   {
    "bild": "zahl",
    "zahl": 100,
    "nach": " HM",
-   "oben": "FAUSTFORMEL IM TRAILRUNNING",
+   "oben": "SO RECHNEN TRAILLÄUFER",
    "einheit": "= 1 KILOMETER EXTRA",
-   "zeile": "SO RECHNET DER TRAIL-VERBAND ITRA",
+   "zeile": "KM-EFFORT DES TRAIL-VERBANDS ITRA",
    "g": 64,
-   "text": "Die Faustformel im Trailrunning: Hundert Höhenmeter zählen wie ein Kilometer extra.",
+   "text": "Deshalb rechnen Trailläufer so: Hundert Höhenmeter zählen wie ein Kilometer extra.",
    "teile": [
     [
-     24.03,
-     25.81,
+     21.97,
+     23.65,
      4
     ],
     [
-     26.05,
-     29.09,
+     23.88,
+     26.83,
      7
     ]
    ]
@@ -163,43 +170,43 @@
    "text": "Wie viele Höhenmeter hatte dein härtestes Rennen? Ab in die Kommentare!",
    "teile": [
     [
-     29.29,
-     31.74,
+     27.09,
+     29.52,
      7
     ],
     [
-     31.94,
-     33.04,
+     29.73,
+     30.8,
      4
     ]
    ]
   }
  ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – hoehenmeter.mp3 neben dieser Datei",
  "zeiten": [
   [
    0,
-   2.42
+   6.3
   ],
   [
-   2.42,
-   10.2
+   6.3,
+   10.09
   ],
   [
-   10.2,
-   14.25
+   10.09,
+   13.42
   ],
   [
-   14.25,
-   23.96
+   13.42,
+   21.88
   ],
   [
-   23.96,
-   29.19
+   21.88,
+   26.96
   ],
   [
-   29.19,
-   33.7
+   26.96,
+   31.5
   ]
- ],
- "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – hoehenmeter.mp3 neben dieser Datei"
+ ]
 }
