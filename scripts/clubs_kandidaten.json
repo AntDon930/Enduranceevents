@@ -456,6 +456,16 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:310665",
+  "name": "Dienstagslauftreff Bamberg",
+  "stadt": "Bamberg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/310665",
+  "letzter_beleg": null,
+  "grund": "Strava-Clubseite: offener vereinsübergreifender Lauftreff dienstags 18:30 an der TSG 05 Bamberg (Galgenfuhr 30), Mitläufer willkommen – aktueller Beleg fehlt",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
+ },
+ {
   "schluessel": "ig:laufenbathrooms",
   "name": "LAUFEN Bathrooms",
   "stadt": "Basel",
@@ -1493,6 +1503,16 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:dorunclub-511211",
+  "name": "DoRunClub",
+  "stadt": "Bern",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/dorunclub-511211",
+  "letzter_beleg": null,
+  "grund": "Freundes- und Hobbyläufergruppe, sammelt Spenden für Bildungsprojekte; Treff nach Beitritt prüfen",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
+ },
+ {
   "schluessel": "strava:biel-bienne",
   "name": "BielBienne – Swimmers, Bikers, Runners and Triathletes",
   "stadt": "Biel",
@@ -2208,7 +2228,18 @@
   "instagram": "https://www.instagram.com/tamil.runclub/",
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "strava": "https://www.strava.com/clubs/tamilrunclub"
+ },
+ {
+  "schluessel": "strava:dsmrunclub",
+  "name": "DSM Run Club",
+  "stadt": "Dortmund",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/dsmrunclub",
+  "letzter_beleg": null,
+  "grund": "Strava-Club mit ca. 280 Mitgliedern; Termine/Treffpunkt nach Beitritt prüfen",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
   "schluessel": "ig:elbrunnersdresden",
@@ -2698,6 +2729,16 @@
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/werungrz/",
   "webseite": "https://www.runningraz.at/"
+ },
+ {
+  "schluessel": "strava:1296762",
+  "name": "Running Gooses",
+  "stadt": "Göttingen",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1296762",
+  "letzter_beleg": null,
+  "grund": "Strava-Club „running community for Göttingen“; Termine/Treffpunkt nach Beitritt prüfen",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
   "schluessel": "ig:adfc_hamburg",
@@ -4589,6 +4630,16 @@
   "webseite": "https://www.trail.community/"
  },
  {
+  "schluessel": "strava:916130",
+  "name": "Laufgruppe Ostschweiz",
+  "stadt": "St. Gallen",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/916130",
+  "letzter_beleg": null,
+  "grund": "Strava-Community für die Ostschweiz; ob es einen festen Treff gibt, nach Beitritt prüfen",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
+ },
+ {
   "schluessel": "ig:badcanrun",
   "name": "Bad Can Run",
   "stadt": "Stuttgart",
@@ -5025,6 +5076,16 @@
   "grund": "War Club mit Einzelterminen; alle sind vorbei, ein neuer Termin war am 09.11.2026 nicht nachprüfbar (Strava-Zugang nicht autorisiert, Instagram-Daten noch nicht da). Wieder anlegen, sobald ein neuer Treff angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "webseite": "https://www.grouprides.cc/rides/casual-miles-by-casual-cadence-2026-10-24-fycp1lrtbh"
+ },
+ {
+  "schluessel": "strava:laufstil-running-club-232997",
+  "name": "LAUFSTIL Running Club / Absolute Run Crew",
+  "stadt": "Würzburg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/laufstil-running-club-232997",
+  "letzter_beleg": null,
+  "grund": "Strava-Clubseite: wöchentlicher Community Run mittwochs 18:30; Treffpunkt nicht genannt, nach Beitritt prüfen",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
   "schluessel": "club:zollikofen-road-bike-bern-social-ride",

@@ -1935,7 +1935,8 @@
   "geprueft": "2026-10-20",
   "merkmale": [
    "no_drop"
-  ]
+  ],
+  "strava": "https://www.strava.com/clubs/269559"
  },
  {
   "id": "dresden-lauf-dich-raus",
@@ -8558,7 +8559,8 @@
   "pruefung_offen": true,
   "pruefung_grund": "Eigene Seite we-trst.com (Abruf 20.10.2026): Sonntag 11:00, jeden zweiten Sonntag im Wechsel mit St. Gallen, ab Wild Bowls, Bleicherweg 50, gratis, ohne Anmeldung; WELCHE Sonntage (ab-Datum 2026-10-25) nur im WhatsApp-Kanal/Instagram – Takt prüfen",
   "land": "Schweiz",
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-10-20",
+  "strava": "https://www.strava.com/clubs/wetrst"
  },
  {
   "id": "zuerich-on-run-club",
@@ -9145,7 +9147,8 @@
   "pruefung_offen": true,
   "pruefung_grund": "Seite der Stadt St. Gallen: „immer Freitags um 19.00 Uhr“ im AZSG, „im Winterhalbjahr“ – genaue Saisondaten (hier Okt.–März geschätzt) und Aktualität der Seite unbelegt",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/431408"
  },
  {
   "id": "st-gallen-trail-maniacs",
@@ -9434,7 +9437,8 @@
   "pruefung_offen": true,
   "pruefung_grund": "Widerspruch beim Treffpunkt: eigene Seite dnhlausanne.ch (Beiträge bis 2024) nennt Di 18:50 ab Bar Le XIIIe Siècle (Juni–Aug. Buvette Côté Lac); runningcrews.com (Plan vor ~5 Monaten aktualisiert) nennt Mo und Di 18:50 ab Blackbird Diner, Mi und Do 18:50 Stade Coubertin – aktuellen Treffpunkt der Dienstagsrunde auf Instagram klären",
   "land": "Schweiz",
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-10-20",
+  "strava": "https://www.strava.com/clubs/166939"
  },
  {
   "id": "lausanne-run-club",
