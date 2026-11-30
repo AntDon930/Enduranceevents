@@ -8750,7 +8750,8 @@
   "saison": {
    "von": "02-05",
    "bis": "12-11"
-  }
+  },
+  "strava": "https://www.strava.com/clubs/1234317"
  },
  {
   "id": "luzern-werun",

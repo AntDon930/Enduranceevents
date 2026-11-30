@@ -3133,7 +3133,8 @@
   "geprueft": "2026-11-09",
   "grund": "War Club mit Einzelterminen; alle sind vorbei, ein neuer Termin war am 09.11.2026 nicht nachprüfbar (Strava-Zugang nicht autorisiert, Instagram-Daten noch nicht da). Wieder anlegen, sobald ein neuer Treff angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
-  "instagram": "https://www.instagram.com/oats.runclub/"
+  "instagram": "https://www.instagram.com/oats.runclub/",
+  "strava": "https://www.strava.com/clubs/1259010"
  },
  {
   "schluessel": "strava:laufgemeinschaft-kuchl-116149",
@@ -4454,6 +4455,16 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:ptownrunclub",
+  "name": "P-Town Run Club",
+  "stadt": "Passau",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/ptownrunclub",
+  "letzter_beleg": null,
+  "grund": "Strava-Clubseite nennt „jeden Montag 19:00 Uhr“, Treffpunkt nicht genannt; Termine nach Beitritt prüfen",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
+ },
+ {
   "schluessel": "club:rostock-unirunclub",
   "name": "UniRunClub (Hochschulsport Uni Rostock)",
   "stadt": "Rostock",
@@ -4464,6 +4475,16 @@
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/hochschulsportrostock/",
   "webseite": "https://hochschulsport.uni-rostock.de/angebote/aktueller_zeitraum/_UniRunClub.html"
+ },
+ {
+  "schluessel": "strava:1927940",
+  "name": "COWO Run Club",
+  "stadt": "Saarbrücken",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1927940",
+  "letzter_beleg": null,
+  "grund": "Community Runs in Saarbrücken; laut Laufkalender-Aggregator alle zwei Wochen sonntags 11:00 ab Mainzer Str. 96, 5–10 km – nicht an eigener Quelle belegt, Termine erst nach Beitritt auf Strava sichtbar",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
   "schluessel": "ig:bloom.running.club",
