@@ -375,16 +375,21 @@
     return km[0] === km[1] || km[1] == null ? `${f(km[0])} km` : `${f(km[0])}–${f(km[1])} km`;
   }
 
+  // Regel des Nutzers (30.11.2026): Solange nirgendwo ein Preis steht, ist
+  // ein Club kostenlos. Nicht kostenlos ist nur, wer einen Betrag, einen
+  // Kostentext oder ausdrücklich gratis: false trägt.
+  function istGratis(club) {
+    const k = club.kosten;
+    if (!k || k.gratis) return true;
+    return k.gratis == null && k.betrag_eur == null && !k.text;
+  }
+
   function formatKosten(club, lang) {
     const k = club.kosten || {};
-    if (k.gratis) return tx(lang, 'kostenlos') + (k.text ? ` (${k.text})` : '');
+    if (istGratis(club)) return tx(lang, 'kostenlos') + (k.text ? ` (${k.text})` : '');
     if (k.text) return k.text;
     if (k.betrag_eur != null) return tx(lang, 'kostet', EF ? EF.formatNumber(k.betrag_eur, lang) : k.betrag_eur);
     return '–';
-  }
-
-  function istGratis(club) {
-    return !!(club.kosten && club.kosten.gratis);
   }
 
   // "Jeden Dienstag, 19:00 Uhr" / "Alle 2 Wochen samstags, 09:00 Uhr" /
