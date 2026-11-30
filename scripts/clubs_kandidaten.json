@@ -2842,16 +2842,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:hamburg",
-  "name": "Laufen in Hamburg",
-  "stadt": "Hamburg",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/hamburg",
-  "letzter_beleg": null,
-  "grund": "Strava-Club (Suchstadt Linz, tatsächlich Hamburg) mit „Upcoming Club Event“; Termine/Treffpunkt nur angemeldet sichtbar; kein Duplikat von hamburg running e.V.",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "ig:matesandmiles",
   "name": "MATES & MILES Run Club",
   "stadt": "Hamburg",
@@ -4553,7 +4543,7 @@
   "art": "Laufen",
   "strava": "https://www.strava.com/clubs/789360",
   "letzter_beleg": null,
-  "grund": "Strava-Club der Sightrunning-Anbieter (Sportsbrothers); ob es einen offenen, kostenlosen Treff gibt (statt gebuchter Touren), unklar; Strava 403",
+  "grund": "Strava-Club der Sightrunning-Anbieter (Sportsbrothers); ob es einen offenen, kostenlosen Treff gibt (statt gebuchter Touren), unklar; Strava 403; Strava-Club hat 0 Mitglieder (Nutzer, 30.11.2026) – ab 01.03.2027 erneut prüfen (To-do 17)",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {

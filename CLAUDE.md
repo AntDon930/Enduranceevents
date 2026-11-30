@@ -7545,11 +7545,11 @@ Verweise auf alte Nummern stehen in Klammern.
     Strava-Clubs haben 0 Mitglieder und kommen bis dahin NICHT in die
     Beitrittslisten: HOAM Sports Club / 0711 Runners (Stuttgart), DAV
     Trailrunning Sektion Schwaben (Stuttgart), Hannover Runners, Run Beat
-    München, Feinripp Live Sessions (Frankfurt), The Run Club Zurich (TRCZ);
+    München, Feinripp Live Sessions (Frankfurt), The Run Club Zurich (TRCZ), Sightrunning Salzburg;
     dazu schon früher gemeldet Lippe Park Move und Runner's High Collective 954.
     Ebenfalls nicht in die Listen: SST Running Club Bozen (dort posten nur
     Mitglieder ihre Läufe) und hamburg running e.V. (Leichtathletikverein,
-    kein Run Club auf Strava). **Nächster Blick: ab 01.03.2027**
+    kein Run Club auf Strava); „Laufen in Hamburg“ ist eine offene Strava-Gruppe, in die jeder schreibt – kein Run Club, als Kandidat gestrichen). **Nächster Blick: ab 01.03.2027**
     (dann vierteljährlich): je Club die Mitgliederzahl auf Strava; wer
     Mitglieder und Termine hat, kommt wieder in die Liste. monnem moves
     (Mannheim) ist angefragt und wartet auf Annahme.
