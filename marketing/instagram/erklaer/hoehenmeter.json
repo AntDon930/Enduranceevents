@@ -23,34 +23,24 @@
   "mund": "angestrengt"
  },
  "caption": [
-  "Diese Steigung sieht harmlos aus – und kostet dich über 3 Minuten pro Kilometer ⛰️",
+  "Was kosten dich Höhenmeter wirklich? ⛰️",
   "Wie viele Höhenmeter hatte dein härtestes Rennen? 👇",
   "#höhenmeter #trailrunning #berglauf #laufen #lauftraining"
  ],
  "szenen": [
   {
    "bild": "berg",
-   "titel": "SIEHT HARMLOS AUS …",
-   "titel_g": 104,
+   "titel": "WAS KOSTEN HÖHENMETER?",
+   "titel_g": 92,
    "schild": "10 %",
-   "text": "Diese Steigung sieht harmlos aus. Sie kostet dich über drei Minuten. Pro Kilometer!",
-   "zeile": "+3:20 PRO KILOMETER",
+   "text": "Wie viel kosten dich Höhenmeter wirklich?",
+   "zeile": "",
    "g": 96,
    "teile": [
     [
      0,
-     2.1,
-     5
-    ],
-    [
-     2.3,
-     4.57,
+     2.34,
      6
-    ],
-    [
-     4.8,
-     6.18,
-     2
     ]
    ]
   },
@@ -77,13 +67,13 @@
    "text": "Zehn Prozent bergauf heißt: zwei Drittel mehr Energie.",
    "teile": [
     [
-     6.41,
-     8.06,
+     2.55,
+     4.2,
      4
     ],
     [
-     8.18,
-     9.97,
+     4.32,
+     6.11,
      4
     ]
    ]
@@ -100,8 +90,8 @@
    "pace_bei": 0.8,
    "teile": [
     [
-     10.21,
-     13.37,
+     6.35,
+     9.51,
      9
     ]
    ]
@@ -118,23 +108,23 @@
    "steil_bei": 6.0,
    "teile": [
     [
-     13.47,
-     14.85,
+     9.61,
+     10.99,
      2
     ],
     [
-     15.05,
-     16.49,
+     11.19,
+     12.63,
      6
     ],
     [
-     16.71,
-     19.89,
+     12.85,
+     16.03,
      9
     ],
     [
-     20.15,
-     21.8,
+     16.29,
+     17.94,
      5
     ]
    ]
@@ -150,16 +140,17 @@
    "text": "Deshalb rechnen Trailläufer so: Hundert Höhenmeter zählen wie ein Kilometer extra.",
    "teile": [
     [
-     21.97,
-     23.65,
+     18.11,
+     19.79,
      4
     ],
     [
-     23.88,
-     26.83,
+     20.02,
+     22.97,
      7
     ]
-   ]
+   ],
+   "zaehlen": 0.7
   },
   {
    "bild": "schluss",
@@ -170,13 +161,13 @@
    "text": "Wie viele Höhenmeter hatte dein härtestes Rennen? Ab in die Kommentare!",
    "teile": [
     [
-     27.09,
-     29.52,
+     23.23,
+     25.66,
      7
     ],
     [
-     29.73,
-     30.8,
+     25.87,
+     26.94,
      4
     ]
    ]
@@ -186,27 +177,27 @@
  "zeiten": [
   [
    0,
-   6.3
+   2.46
   ],
   [
-   6.3,
-   10.09
+   2.46,
+   6.23
   ],
   [
-   10.09,
-   13.42
+   6.23,
+   9.56
   ],
   [
-   13.42,
-   21.88
+   9.56,
+   18.02
   ],
   [
-   21.88,
-   26.96
+   18.02,
+   23.1
   ],
   [
-   26.96,
-   31.5
+   23.1,
+   27.64
   ]
  ]
 }

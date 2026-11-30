@@ -647,7 +647,7 @@ def sz_zahl(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     img = nacht().copy()
     d = ImageDraw.Draw(img)
     ziel = float(p.get("zahl", 0))
-    anteil = weich((t - 0.2) / max(0.6, dauer * 0.45))
+    anteil = weich((t - 0.2) / (p["zaehlen"] if p.get("zaehlen") else max(0.6, dauer * 0.45)))
     wert = ziel * anteil
     fmt = p.get("format", "{:.0f}")
     if fmt == "min":
