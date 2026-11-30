@@ -2985,12 +2985,6 @@
     "wochentag": 4,
     "uhrzeit": "17:30",
     "bezeichnung": "Track Thursday im Carl-Kaufmann-Stadion: Einlaufen, Mobility, Intervalle im eigenen Tempo"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-29",
-    "uhrzeit": "09:00",
-    "bezeichnung": "Long Run 15 km (5:45–6:00 min/km) ab der Europahalle"
    }
   ],
   "instagram": "https://www.instagram.com/stark_running/",
@@ -6489,7 +6483,8 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 1,
-    "uhrzeit": "18:00"
+    "uhrzeit": "18:00",
+    "bezeichnung": "Espresso Ausfahrt in zwei Leistungsgruppen ab dem Shop"
    }
   ],
   "rad_typ": "Rennrad",
@@ -6500,12 +6495,13 @@
   "beschreibung_de": "Wöchentliche Rennradausfahrt ab dem Radgeschäft Road Relations in moderatem Tempo.",
   "beschreibung_en": "Weekly road ride from the Road Relations bike shop at a moderate pace.",
   "quelle": [
-   "https://rundedrehen.de/grouprides/wien"
+   "https://rundedrehen.de/grouprides/wien",
+   "https://www.strava.com/clubs/roadrelations",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Mo 26.10.2026 18:00 „Espresso Ausfahrt“, Margaretenstrasse 59, „Moderat“; roadrelations.at antwortet 503; alte Strava-Beschreibung (2022) nennt Samstag 14:00; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
   "land": "Österreich",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "wien-puppyton-wednesday-ride",
@@ -6519,7 +6515,7 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 3,
-    "uhrzeit": "16:30"
+    "uhrzeit": "17:30"
    }
   ],
   "rad_typ": "Rennrad",
@@ -6533,9 +6529,14 @@
    "https://rundedrehen.de/grouprides/wien"
   ],
   "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Mi 21.10. und 28.10.2026, je 16:30, Steinitzsteg; Radtyp, Tempo und Veranstalter nicht beschrieben; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
+  "pruefung_grund": "Strava (30.11.2026) kündigt die Mittwochsausfahrt ab 31.03.2027 um 17:30 an („Wednesday 2027 coming soon“), Ort nur „Wien“ – Treffpunkt Steinitzsteg 2027 bestätigen",
   "land": "Österreich",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-11-30",
+  "pause": {
+   "bis": "2027-03-31",
+   "hinweis_de": "Winterpause – laut Strava geht es am 31. März 2027 wieder los",
+   "hinweis_en": "Winter break – according to Strava, rides restart on 31 March 2027"
+  }
  },
  {
   "id": "wien-early-birds-cycling-sunday",
@@ -6820,44 +6821,6 @@
    "betrag_eur": null,
    "text": null
   }
- },
- {
-  "id": "salzburg-trail-community",
-  "name": "Trail Community Salzburg – Community Run",
-  "art": "Laufen",
-  "stadt": "Salzburg",
-  "treffpunkt": "Wechselnd je Termin (Kalender auf trail.community), z. B. Hundewiese bei Schloss Aigen, Schwarzenbergpromenade 37",
-  "lat": 47.78605,
-  "lon": 13.08815,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-26",
-    "uhrzeit": "18:00",
-    "bezeichnung": "Community Run – Hundewiese bei Schloss Aigen, Schwarzenbergpromenade 37"
-   }
-  ],
-  "dauer_min": 90,
-  "anmeldung": "empfohlen",
-  "anmeldung_ueber": "„Teilnehmen“ im Kalender auf trail.community",
-  "webseite": "https://www.trail.community/",
-  "sprachen": [
-   "de"
-  ],
-  "merkmale": [
-   "anfaengerfreundlich",
-   "no_drop"
-  ],
-  "beschreibung_de": "Community-Run der Trail Community Salzburg für alle Niveaus, 18:00–19:30, Treffpunkt wechselt je Termin.",
-  "beschreibung_en": "Trail Community Salzburg community run for all levels, 6–7:30 pm, meeting point changes per date.",
-  "quelle": [
-   "https://www.trail.community/run-with-us",
-   "https://www.trail.community/calendar",
-   "https://www.trail.community/event-details/community-run-hundewiese-bei-schloss-aigen-autumn-edition-4",
-   "https://www.trail.community/event-details/community-run-hellbrunn-7"
-  ],
-  "land": "Österreich",
-  "geprueft": "2026-10-19"
  },
  {
   "id": "salzburg-radteam-montagsrunde",
@@ -8378,12 +8341,6 @@
     "rhythmus": "woechentlich",
     "wochentag": 2,
     "uhrzeit": "06:15"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-26",
-    "uhrzeit": "06:15",
-    "bezeichnung": "Track Thursday: gemeinsamer Lauf zur Bahn Sihlhölzli, dort Intervalle"
    }
   ],
   "distanz_km": [
@@ -8919,6 +8876,12 @@
     "rhythmus": "woechentlich",
     "wochentag": 2,
     "uhrzeit": "19:00"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-03",
+    "uhrzeit": "18:30",
+    "bezeichnung": "December Special gemeinsam mit weiteren Basler Run Clubs"
    }
   ],
   "distanz_km": [
@@ -8947,13 +8910,15 @@
    "https://www.run-clubs.eu/blog/run-clubs-basel",
    "https://socialrunbasel.ch/",
    "https://www.strava.com/clubs/socialrunbasel",
-   "https://www.run-clubs.eu/clubs/social-run-basel"
+   "https://www.run-clubs.eu/clubs/social-run-basel",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
   "pruefung_grund": "Eigener Strava-Club: wöchentlich in der Saison („Weekly runs are back“ 14.04.2025), letzter Beitrag 28.10.2025; run-clubs.eu: Instagram zuletzt vor ~1 Jahr aktiv – 2026 keine Spur, Saisonbetrieb (Winterpause) unklar",
   "land": "Schweiz",
-  "geprueft": "2026-10-20",
-  "strava": "https://www.strava.com/clubs/socialrunbasel"
+  "geprueft": "2026-11-30",
+  "strava": "https://www.strava.com/clubs/socialrunbasel",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "bern-socialrun",
@@ -9741,12 +9706,6 @@
   "termine": [
    {
     "rhythmus": "einmalig",
-    "datum": "2026-11-28",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Gravel-Ausfahrt, Abfahrt 10:15"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-05",
     "uhrzeit": "10:00",
     "bezeichnung": "SamstagMorgenAusfahrt (Strasse), Abfahrt 10:15"
@@ -9818,7 +9777,8 @@
   "beschreibung_en": "Very early Tuesday and Friday ride from the OBST&GEMÜSE bike café in Kleinbasel.",
   "quelle": [
    "https://rundedrehen.de/grouprides/basel",
-   "https://www.strava.com/clubs/8561"
+   "https://www.strava.com/clubs/8561",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
   "pruefung_grund": "Strava-Club OBST UND GEMÜSE (1.960 Mitglieder, aktiv 10/2026) bestätigt „regelmässige Rides“ mit Anmeldung auf der Clubseite, nennt die Firestarter-Zeiten (Di/Fr 05:15) aber nicht im Text; nur rundedrehen.de zeigt sie",
@@ -9826,7 +9786,8 @@
    "kaffee"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "bern-tactac-womens-ride",
@@ -14354,12 +14315,6 @@
     "uhrzeit": "10:15",
     "ab": "2026-10-31",
     "bezeichnung": "Saturday Legends Run, 7 km am Main (~6:00 min/km), ab Kunstverein Familie Montez, danach Kaffee und Kuchen"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-29",
-    "uhrzeit": "10:15",
-    "bezeichnung": "Legends Advent Run ab dem Kunstverein Familie Montez"
    }
   ],
   "pace": {
@@ -19380,12 +19335,6 @@
     "wochentag": 6,
     "uhrzeit": "10:00",
     "bezeichnung": "Social Road Ride"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-26",
-    "uhrzeit": "19:00",
-    "bezeichnung": "Night Ride, ca. 58 km Straße, Schnitt über 31 km/h, nur für Erfahrene (Licht, Klickpedale, Helm Pflicht)"
    }
   ],
   "strava": "https://www.strava.com/clubs/1149891",
@@ -19784,8 +19733,8 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 7,
-    "uhrzeit": "18:00",
-    "bezeichnung": "SUN Run",
+    "uhrzeit": "16:00",
+    "bezeichnung": "SUN Run ab der Stadtkirche (Kirchplatz), ca. 7,5 km",
     "distanz_km": [
      7.5,
      8.5
@@ -19805,9 +19754,10 @@
   "quelle": [
    "https://www.instagram.com/runclubparadise/",
    "https://linktr.ee/runclubparadise",
-   "https://www.strava.com/clubs/1526060"
+   "https://www.strava.com/clubs/1526060",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-11-30",
   "pruefung_offen": true,
   "pruefung_grund": "Strava-Club nennt Do 18:30 (Espresso ab 18:00, 5 km, 7:00) und So 18:00 (7,5–8,5 km, 6:30) – der Sonntag war vorher mit 10:00 eingetragen; genauer Treffpunkt („unsere Location“, Paradise Factory?) nicht genannt, Paradiespark nur angenommen",
   "distanz_km": [
@@ -19823,7 +19773,8 @@
   "pace": {
    "von": "6:30",
    "bis": "7:00"
-  }
+  },
+  "zuletzt_aktiv": "2026-11-30"
  },
  {
   "id": "berlin-slow-runners-run-club",
@@ -20578,12 +20529,6 @@
      5,
      5
     ]
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-29",
-    "uhrzeit": "10:00",
-    "bezeichnung": "5K Social Run, Treffpunkt Landesmuseum"
    }
   ],
   "distanz_km": [
@@ -30190,6 +30135,12 @@
     "wochentag": 7,
     "uhrzeit": "17:30",
     "bezeichnung": "10K Brückenlauf (statt des Shakeout Runs), Start 18:00"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-06",
+    "uhrzeit": "15:00",
+    "bezeichnung": "Nikolaus Run: Bag Drop ab 15:00, Start 15:30, 10 km (5:30–6:00 min/km) oder 7 km"
    }
   ],
   "distanz_km": [
@@ -30205,10 +30156,10 @@
   "beschreibung_en": "Sunday community run from a bar on Jülicher Straße: meet and bag drop at 5:30 pm, start at 6 pm over 5 km; on the first Sunday of the month 10 km across the bridges.",
   "quelle": [
    "https://www.strava.com/clubs/2233427",
-   "Strava-Club-Termine, abgerufen am 09.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-09",
-  "zuletzt_aktiv": "2026-11-09",
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30",
   "ausfaelle": [
    "2026-11-22"
   ]
@@ -30397,12 +30348,6 @@
   "termine": [
    {
     "rhythmus": "einmalig",
-    "datum": "2026-11-29",
-    "uhrzeit": "11:00",
-    "bezeichnung": "Advents-Graveln: 60 km Social Ride ab dem Trek Store Heerstraße 37a – die Samstagstouren pausieren, im Advent wird sonntags gefahren"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-06",
     "uhrzeit": "11:00",
     "bezeichnung": "Advents-Graveln #2 (Nikolaus-Ausfahrt), 55 km Social Ride ab Heerstraße 37a"
@@ -30570,12 +30515,6 @@
   "lat": 52.26478,
   "lon": 10.5495,
   "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-27",
-    "uhrzeit": "06:25",
-    "bezeichnung": "sweet EARLY BIRD ride, Abfahrt 6:30"
-   },
    {
     "rhythmus": "einmalig",
     "datum": "2026-12-04",
@@ -31194,5 +31133,108 @@
   "zuletzt_aktiv": "2026-11-23",
   "pruefung_offen": true,
   "pruefung_grund": "Strava nennt nur „Bernadotteallee, 30163 Hannover“ ohne genauen Treffpunkt an der Straße und ohne Beschreibung"
+ },
+ {
+  "id": "aarau-runclub5000",
+  "name": "runclub5000 – Weekly Social Run",
+  "art": "Laufen",
+  "stadt": "Aarau",
+  "land": "Schweiz",
+  "treffpunkt": "Markthalle Aarau",
+  "lat": 47.39297,
+  "lon": 8.04355,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "18:30",
+    "bezeichnung": "6–8 km, je nach Teilnehmerzahl Gruppen mit 5:30 und 6:30 min/km"
+   }
+  ],
+  "distanz_km": [
+   6,
+   8
+  ],
+  "pace": {
+   "von": "5:30",
+   "bis": "6:30"
+  },
+  "merkmale": [
+   "mehrere_gruppen"
+  ],
+  "strava": "https://www.strava.com/clubs/runclub5000",
+  "instagram": "https://www.instagram.com/runclub5000/",
+  "beschreibung_de": "Wöchentlicher Social Run am Dienstagabend ab der Markthalle Aarau, jede Pace ist willkommen.",
+  "beschreibung_en": "Weekly Tuesday evening social run from the Markthalle in Aarau, every pace welcome.",
+  "quelle": [
+   "https://www.strava.com/clubs/runclub5000",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
+ },
+ {
+  "id": "hamburg-carroux-cycling-club",
+  "name": "Carroux Cycling Club – Sunday Gravel Ride",
+  "art": "Fahrrad",
+  "stadt": "Hamburg",
+  "land": "Deutschland",
+  "treffpunkt": "SEALS Bike Store, Blankeneser Bahnhofstraße 4 (Blankenese)",
+  "lat": 53.55905,
+  "lon": 9.81127,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "11:30",
+    "bezeichnung": "Gravel-Runde ca. 45 km mit Guide, vorher Kaffee im Carroux Café"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "merkmale": [
+   "kaffee"
+  ],
+  "strava": "https://www.strava.com/clubs/carrouxcycling",
+  "webseite": "https://carroux.de/",
+  "beschreibung_de": "Entspannte Sonntags-Gravelrunde des Carroux Cycling Club mit dem SEALS Bike Store in Blankenese, rund 45 km mit Guide.",
+  "beschreibung_en": "Relaxed Sunday gravel ride by Carroux Cycling Club with the SEALS Bike Store in Blankenese, about 45 km with a guide.",
+  "quelle": [
+   "https://www.strava.com/clubs/carrouxcycling",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
+ },
+ {
+  "id": "bielefeld-cycling-bats",
+  "name": "Cycling Bats x Active – Lauf",
+  "art": "Laufen",
+  "stadt": "Bielefeld",
+  "land": "Deutschland",
+  "treffpunkt": "Niederwall 6 (Active)",
+  "lat": 52.02193,
+  "lon": 8.5336,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-11-30",
+    "uhrzeit": "18:45",
+    "bezeichnung": "Lauf mit Active, drei Tempogruppen (5:30–7:00 min/km), Licht mitbringen"
+   }
+  ],
+  "pace": {
+   "von": "5:30",
+   "bis": "7:00"
+  },
+  "instagram": "https://www.instagram.com/cycling_bats/",
+  "strava": "https://www.strava.com/clubs/1098712",
+  "beschreibung_de": "Die Cycling Bats laufen ab und zu gemeinsam mit dem Laufgeschäft Active – in drei Tempogruppen durch Bielefeld.",
+  "beschreibung_en": "The Cycling Bats occasionally run together with the Active running shop – in three pace groups through Bielefeld.",
+  "quelle": [
+   "https://www.strava.com/clubs/1098712",
+   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-11-30",
+  "zuletzt_aktiv": "2026-11-30"
  }
 ]

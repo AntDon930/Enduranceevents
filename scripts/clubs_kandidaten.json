@@ -216,17 +216,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:runclub5000",
-  "name": "runclub5000",
-  "stadt": "Aarau",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/runclub5000",
-  "instagram": "https://www.instagram.com/runclub5000/",
-  "letzter_beleg": null,
-  "grund": "Laut Strava dienstags Social Run in Aarau; Domain runclub5000.ch steht zum Verkauf – evtl. eingestellt, nur Strava-Club; Strava antwortet 403, kein datierter Beleg auffindbar",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "ig:runcoontastica",
   "name": "Runcoontastica",
   "stadt": "Aarau",
@@ -1655,18 +1644,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "club:bielefeld-cycling-bats",
-  "name": "Cycling Bats x Active – Lauf",
-  "stadt": "Bielefeld",
-  "art": "Laufen",
-  "letzter_beleg": "2026-11-19",
-  "geprueft": "2026-11-26",
-  "grund": "Nach dem Lauf mit Active am 23.11.2026 kein neuer Treff auf Strava (nur Fahrten zu Rund um Köln und zur Tour de France 2027). Wieder anlegen, sobald ein neuer Treff angekündigt ist.",
-  "hinweis": "aus clubs.json übernommen am 26.11.2026",
-  "strava": "https://www.strava.com/clubs/1098712",
-  "instagram": "https://www.instagram.com/cycling_bats/"
- },
- {
   "schluessel": "ig:europeancyclingindustries",
   "name": "europeancyclingindustries · Brussels · Instagram photos and videos",
   "stadt": "Bocholt",
@@ -2750,17 +2727,6 @@
   "instagram": "https://www.instagram.com/brakeless_cycling/",
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:carrouxcycling",
-  "name": "Carroux Cycling Club",
-  "stadt": "Hamburg",
-  "art": "Fahrrad",
-  "strava": "https://www.strava.com/clubs/carrouxcycling",
-  "webseite": "https://carroux.de/",
-  "letzter_beleg": null,
-  "grund": "Laut Strava-Text Sa 14:30 (Sommer, Rennrad) bzw. So 11:30 (Winter) mit Seals Bike Store Blankenese; carroux.de nennt keine Termine, Strava 403, kein datierter Beleg",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
@@ -4599,6 +4565,17 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "club:salzburg-trail-community",
+  "name": "Trail Community Salzburg – Community Run",
+  "stadt": "Salzburg",
+  "art": "Laufen",
+  "letzter_beleg": null,
+  "geprueft": "2026-11-30",
+  "grund": "War Club mit Einzelterminen (Kalender auf trail.community, wechselnde Treffpunkte); nach dem letzten Termin kein neuer angekündigt. Wieder anlegen, sobald einer steht.",
+  "hinweis": "aus clubs.json übernommen am 30.11.2026",
+  "webseite": "https://www.trail.community/"
  },
  {
   "schluessel": "ig:badcanrun",
