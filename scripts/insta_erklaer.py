@@ -49,6 +49,9 @@ GRUEN = (70, 170, 130)
 GELB = (250, 196, 84)
 ZEICHEN_JE_S = 16.5     # geschätztes Sprechtempo ohne Stimme
 PAUSE_S = 0.35
+# Untertitel einen Hauch vor dem Ton (30.11.2026, vom Nutzer: „Der Untertitel hinkt hinterher“):
+# das Auge liest das Wort, bevor das Ohr es fertig gehört hat
+UNTERTITEL_VORLAUF = 0.2
 
 
 # --- Helfer ---------------------------------------------------------------
@@ -1410,7 +1413,7 @@ def plane(spec: dict) -> list[dict]:
 def bild_bei(szenen: list[dict], woerter, t: float) -> Image.Image:
     s = next((x for x in szenen if x["von"] <= t < x["bis"]), szenen[-1])
     img = SZENEN[s["bild"]](t - s["von"], s["bis"] - s["von"], s)
-    untertitel(img, woerter, t)
+    untertitel(img, woerter, t + UNTERTITEL_VORLAUF)
     return img
 
 
