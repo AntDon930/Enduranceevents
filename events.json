@@ -41,7 +41,7 @@
     "datum_ende": "2026-12-02",
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/433496/",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
     "inoffiziell": true
   },
   {
@@ -56,7 +56,7 @@
     "datum_ende": "2026-12-02",
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/433496/",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
     "inoffiziell": true
   },
   {
@@ -842,7 +842,8 @@
     "datum_ende": "2026-12-05",
     "laenge_km": 30.0,
     "wettbewerb": "30 km",
-    "veranstalter_url": "https://my.raceresult.com/433609/"
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -856,7 +857,8 @@
     "datum_ende": "2026-12-05",
     "laenge_km": 45.3,
     "wettbewerb": "45 km",
-    "veranstalter_url": "https://my.raceresult.com/433609/"
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
+    "inoffiziell": true
   },
   {
     "land": "Schweiz",
@@ -915,8 +917,7 @@
     "datum_ende": "2026-12-05",
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/433264/",
-    "pruefung_offen": true,
+    "veranstalter_url": "https://www.100marathonclub.ch/",
     "inoffiziell": true
   },
   {
@@ -1757,19 +1758,6 @@
     "veranstalter_url": "http://www.wintercross.de",
     "lat": 50.0063466,
     "lon": 9.1745197
-  },
-  {
-    "land": "Deutschland",
-    "name": "44. Nikolaus-Lauf in Ochsenfurt",
-    "standort": "Ochsenfurt",
-    "lat": 49.6643552,
-    "lon": 10.0647551,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-06",
-    "datum_ende": "2026-12-06",
-    "laenge_km": 7.5,
-    "veranstalter_url": "https://www.tvochsenfurt-leichtathletik.de"
   },
   {
     "land": "Deutschland",
@@ -2680,8 +2668,7 @@
     "datum_ende": "2026-12-06",
     "laenge_km": 7.5,
     "wettbewerb": "Hauptlauf, 7,5 km , 5 Runden.",
-    "veranstalter_url": "https://my.raceresult.com/375206/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.tvochsenfurt-leichtathletik.de"
   },
   {
     "land": "Deutschland",
@@ -2724,7 +2711,7 @@
     "datum_start": "2026-12-06",
     "datum_ende": "2026-12-06",
     "laenge_km": 9.6,
-    "veranstalter_url": "http://www.sv-enge-sande.de",
+    "veranstalter_url": "https://sv-enge-sande.de",
     "wettbewerb": "10 km"
   },
   {
@@ -2739,7 +2726,7 @@
     "datum_ende": "2026-12-06",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/420973/"
+    "veranstalter_url": "https://sv-enge-sande.de"
   },
   {
     "land": "Schweiz",
@@ -3852,8 +3839,7 @@
     "datum_ende": "2026-12-12",
     "laenge_km": 58.0,
     "wettbewerb": "58 km",
-    "veranstalter_url": "https://my.raceresult.com/427396/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://laufenamwengeberg.com/die-schnadeweg-herausforderung/"
   },
   {
     "land": "Deutschland",
@@ -7035,8 +7021,7 @@
     "datum_ende": "2026-12-27",
     "laenge_km": 6.0,
     "wettbewerb": "6 km",
-    "veranstalter_url": "https://my.raceresult.com/429319/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sv-enge-sande.de"
   },
   {
     "land": "Deutschland",
@@ -7050,8 +7035,7 @@
     "datum_ende": "2026-12-27",
     "laenge_km": 9.0,
     "wettbewerb": "9 km",
-    "veranstalter_url": "https://my.raceresult.com/429319/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sv-enge-sande.de"
   },
   {
     "land": "Deutschland",
@@ -7097,8 +7081,7 @@
     "datum_ende": "2026-12-27",
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
-    "veranstalter_url": "https://mittelland-marathon.ch/",
-    "instagram": "mittelland_marathon"
+    "veranstalter_url": "https://mittelland-marathon.ch"
   },
   {
     "land": "Schweiz",
@@ -7112,8 +7095,7 @@
     "datum_ende": "2026-12-27",
     "laenge_km": 7.0,
     "wettbewerb": "7.04 km",
-    "veranstalter_url": "https://my.raceresult.com/416482/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://mittelland-marathon.ch"
   },
   {
     "land": "Schweiz",
@@ -7127,8 +7109,7 @@
     "datum_ende": "2026-12-27",
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/416482/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://mittelland-marathon.ch"
   },
   {
     "land": "Schweiz",
@@ -7142,8 +7123,7 @@
     "datum_ende": "2026-12-27",
     "laenge_km": 63.3,
     "wettbewerb": "63.3 km",
-    "veranstalter_url": "https://my.raceresult.com/416482/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://mittelland-marathon.ch"
   },
   {
     "land": "Deutschland",
@@ -8420,7 +8400,7 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "veranstalter_url": "http://www.silvesterlaufkrems.at",
+    "veranstalter_url": "https://www.kremstriathlon.at/2290/silvesterlauf/25767/stadtlauf-krems",
     "laenge_km": 10.0
   },
   {
@@ -8435,8 +8415,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/431354/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.kremstriathlon.at/2290/silvesterlauf/25767/stadtlauf-krems"
   },
   {
     "land": "Deutschland",
@@ -9812,8 +9791,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 7.1,
     "wettbewerb": "Pokallauf 7,1 km",
-    "veranstalter_url": "https://my.raceresult.com/425813/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.lv-altstadt98.de"
   },
   {
     "land": "Deutschland",
@@ -28286,19 +28264,6 @@
     "veranstalter_url": "https://bienwald-marathon.de/",
     "pruefung_offen": true,
     "instagram": "bienwald_marathon_kandel"
-  },
-  {
-    "land": "Deutschland",
-    "name": "53. Königsforst-Marathon Bensberg",
-    "standort": "Bensberg",
-    "lat": 51.2323776,
-    "lon": 9.3541143,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-03-14",
-    "datum_ende": "2027-03-14",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://koenigsforst-marathon.de"
   },
   {
     "land": "Deutschland",
@@ -65288,8 +65253,7 @@
     "datum_ende": "2027-05-22",
     "laenge_km": 5.0,
     "wettbewerb": "5 km Jedermannlauf und Walking (ab 16 Jahre)",
-    "veranstalter_url": "https://my.raceresult.com/429401/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.svholzfeld.de"
   },
   {
     "land": "Deutschland",
@@ -65303,8 +65267,7 @@
     "datum_ende": "2027-05-22",
     "laenge_km": 10.0,
     "wettbewerb": "10 km Hauptlauf und Walking (ab 18 Jahre)",
-    "veranstalter_url": "https://my.raceresult.com/429401/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.svholzfeld.de"
   },
   {
     "land": "Deutschland",
@@ -67950,7 +67913,7 @@
     "art2": "Straße",
     "datum_start": "2027-05-23",
     "datum_ende": "2027-05-23",
-    "veranstalter_url": "https://my.raceresult.com/406470/",
+    "veranstalter_url": "https://www.stiftung-schloss-dyck.de",
     "pruefung_offen": true
   },
   {
@@ -69216,7 +69179,7 @@
     "datum_ende": "2027-05-27",
     "laenge_km": 45.2,
     "wettbewerb": "Ultra",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
     "pruefung_offen": true,
     "inoffiziell": true
   },
@@ -69232,7 +69195,7 @@
     "datum_ende": "2027-05-27",
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
     "pruefung_offen": true,
     "inoffiziell": true
   },
@@ -69248,7 +69211,7 @@
     "datum_ende": "2027-05-27",
     "laenge_km": 45.0,
     "wettbewerb": "45 km",
-    "veranstalter_url": "https://my.raceresult.com/432026/",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
     "pruefung_offen": true,
     "inoffiziell": true
   },
@@ -72422,8 +72385,7 @@
     "datum_ende": "2027-05-30",
     "laenge_km": 5.0,
     "wettbewerb": "Tine-Flugplatzlauf 5 km (Rundkurs, bestenlistenfähig)",
-    "veranstalter_url": "https://my.raceresult.com/434997/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.acnf.de/Veranstaltungen/Lauf-veranstaltungen/"
   },
   {
     "land": "Deutschland",
@@ -73602,8 +73564,7 @@
     "art2": "Straße",
     "datum_start": "2027-06-04",
     "datum_ende": "2027-06-04",
-    "veranstalter_url": "https://my.raceresult.com/432037/",
-    "pruefung_offen": true,
+    "veranstalter_url": "https://sv-teutonia-stapelmoor.de/",
     "laenge_km": 6.0
   },
   {
@@ -73618,8 +73579,7 @@
     "datum_ende": "2027-06-04",
     "laenge_km": 10.0,
     "wettbewerb": "10 km Lauf",
-    "veranstalter_url": "https://my.raceresult.com/432037/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://sv-teutonia-stapelmoor.de/"
   },
   {
     "land": "Deutschland",
@@ -73633,8 +73593,7 @@
     "datum_ende": "2027-06-04",
     "laenge_km": 21.0,
     "wettbewerb": "21 km Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/432037/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://sv-teutonia-stapelmoor.de/"
   },
   {
     "land": "Deutschland",
@@ -73648,8 +73607,7 @@
     "datum_ende": "2027-06-04",
     "laenge_km": 5.0,
     "wettbewerb": "Hauptlauf",
-    "veranstalter_url": "https://my.raceresult.com/436485/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.svsteinach.de/lauf/"
   },
   {
     "land": "Deutschland",
@@ -73663,8 +73621,7 @@
     "datum_ende": "2027-06-04",
     "laenge_km": 10.0,
     "wettbewerb": "Hauptlauf",
-    "veranstalter_url": "https://my.raceresult.com/436485/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.svsteinach.de/lauf/"
   },
   {
     "land": "Deutschland",
@@ -75052,7 +75009,7 @@
     "datum_start": "2027-06-05",
     "datum_ende": "2027-06-05",
     "laenge_km": 41.0,
-    "veranstalter_url": "http://www.mjenmt.de"
+    "veranstalter_url": "https://www.mjenmt.de"
   },
   {
     "land": "Deutschland",
@@ -75066,8 +75023,7 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/427520/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mjenmt.de"
   },
   {
     "land": "Deutschland",
@@ -75081,8 +75037,7 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://my.raceresult.com/427520/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mjenmt.de"
   },
   {
     "land": "Deutschland",
@@ -75096,8 +75051,7 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/427520/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mjenmt.de"
   },
   {
     "land": "Deutschland",
@@ -77001,10 +76955,9 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://www.europamarathon.de/",
+    "veranstalter_url": "https://www.europamarathon.de",
     "datum_vorlaeufig": true,
-    "pruefung_offen": true,
-    "instagram": "europamarathon"
+    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -77018,10 +76971,9 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
-    "veranstalter_url": "https://www.europamarathon.de/",
+    "veranstalter_url": "https://www.europamarathon.de",
     "datum_vorlaeufig": true,
-    "pruefung_offen": true,
-    "instagram": "europamarathon"
+    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -77036,7 +76988,7 @@
     "laenge_km": 10.0,
     "wettbewerb": "10 km Lauf und 10 km Walker",
     "datum_vorlaeufig": true,
-    "veranstalter_url": "https://my.raceresult.com/419509/",
+    "veranstalter_url": "https://www.europamarathon.de",
     "pruefung_offen": true
   },
   {
@@ -77052,7 +77004,7 @@
     "laenge_km": 5.6,
     "wettbewerb": "5,6 km Lauf und 5 km Walker",
     "datum_vorlaeufig": true,
-    "veranstalter_url": "https://my.raceresult.com/419509/",
+    "veranstalter_url": "https://www.europamarathon.de",
     "pruefung_offen": true
   },
   {
@@ -77347,7 +77299,7 @@
     "datum_start": "2027-06-06",
     "datum_ende": "2027-06-06",
     "laenge_km": 21.1,
-    "veranstalter_url": "https://www.mainauenlauf.de/de/anmeldung/"
+    "veranstalter_url": "https://www.mainauenlauf.de"
   },
   {
     "land": "Deutschland",
@@ -77361,8 +77313,7 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 5.0,
     "wettbewerb": "PlusDocs-Hobbylauf (5 km)",
-    "veranstalter_url": "https://my.raceresult.com/431873/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mainauenlauf.de"
   },
   {
     "land": "Deutschland",
@@ -77376,8 +77327,7 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 10.0,
     "wettbewerb": "CEP-Mainauenlauf (10 km)",
-    "veranstalter_url": "https://my.raceresult.com/431873/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mainauenlauf.de"
   },
   {
     "land": "Deutschland",
@@ -77391,8 +77341,7 @@
     "datum_ende": "2027-06-06",
     "laenge_km": 15.0,
     "wettbewerb": "15 km",
-    "veranstalter_url": "https://my.raceresult.com/431873/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mainauenlauf.de"
   },
   {
     "land": "Deutschland",
@@ -77664,7 +77613,7 @@
     "art2": "Swimrun",
     "datum_start": "2027-06-06",
     "datum_ende": "2027-06-06",
-    "veranstalter_url": "https://my.raceresult.com/424804/",
+    "veranstalter_url": "http://www.quarterman-germany.de/",
     "pruefung_offen": true
   },
   {
@@ -78495,7 +78444,7 @@
     "art2": "Straße",
     "datum_start": "2027-06-10",
     "datum_ende": "2027-06-10",
-    "veranstalter_url": "https://my.raceresult.com/433863/",
+    "veranstalter_url": "https://aok-firmenlauf-dortmund.de",
     "pruefung_offen": true
   },
   {
@@ -79577,8 +79526,7 @@
     "datum_ende": "2027-06-12",
     "laenge_km": null,
     "dauer_h": 24.0,
-    "veranstalter_url": "https://my.raceresult.com/434045/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://24h-lauf-reichenau.de/"
   },
   {
     "land": "Deutschland",
@@ -80331,7 +80279,7 @@
     "art2": "Straße",
     "datum_start": "2027-06-12",
     "datum_ende": "2027-06-19",
-    "veranstalter_url": "https://my.raceresult.com/425668/",
+    "veranstalter_url": "https://www.nordseelauf.de",
     "pruefung_offen": true,
     "laenge_km": 10.0
   },
@@ -82650,8 +82598,7 @@
     "datum_ende": "2027-06-13",
     "laenge_km": 5.9,
     "wettbewerb": "Spaziergänger und Wanderer - 5,90 Kilometer",
-    "veranstalter_url": "https://my.raceresult.com/429047/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.vfbreichenbach.de/Breitensport/Integrationslauf"
   },
   {
     "land": "Deutschland",
@@ -82665,8 +82612,7 @@
     "datum_ende": "2027-06-13",
     "laenge_km": 8.6,
     "wettbewerb": "Integrationslauf - 8,60 Kilometer",
-    "veranstalter_url": "https://my.raceresult.com/429047/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.vfbreichenbach.de/Breitensport/Integrationslauf"
   },
   {
     "land": "Österreich",
@@ -84145,8 +84091,7 @@
     "datum_start": "2027-06-18",
     "datum_ende": "2027-06-18",
     "laenge_km": 10.0,
-    "veranstalter_url": "http://abendlauf.com/",
-    "instagram": "hamminkelnerabendlauf"
+    "veranstalter_url": "https://www.abendlauf.com"
   },
   {
     "land": "Deutschland",
@@ -84160,7 +84105,7 @@
     "datum_ende": "2027-06-18",
     "laenge_km": 42.2,
     "wettbewerb": "421,95 m Bambini-Mini-Marathon, Medaille für alle",
-    "veranstalter_url": "https://my.raceresult.com/429260/",
+    "veranstalter_url": "https://www.abendlauf.com",
     "pruefung_offen": true
   },
   {
@@ -84175,8 +84120,7 @@
     "datum_ende": "2027-06-18",
     "laenge_km": 5.0,
     "wettbewerb": "5 km Max Bögl Lauf, Gesamtwertung und Altersklassen",
-    "veranstalter_url": "https://abendlauf-hamminkeln-202-m0tus9z.gamma.site/",
-    "instagram": "hamminkelnerabendlauf"
+    "veranstalter_url": "https://www.abendlauf.com"
   },
   {
     "land": "Deutschland",
@@ -84577,7 +84521,7 @@
     "art2": "Straße",
     "datum_start": "2027-06-18",
     "datum_ende": "2027-06-18",
-    "veranstalter_url": "https://my.raceresult.com/414539/",
+    "veranstalter_url": "http://www.sonnwendlauf-seelbach.de",
     "pruefung_offen": true
   },
   {
@@ -86526,7 +86470,7 @@
     "art2": "Straße",
     "datum_start": "2027-06-19",
     "datum_ende": "2027-06-19",
-    "veranstalter_url": "https://my.raceresult.com/433805/",
+    "veranstalter_url": "https://stpeterau.sportunion.at",
     "pruefung_offen": true
   },
   {
@@ -87115,13 +87059,12 @@
     "lat": 47.040063,
     "lon": 14.6872293,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2027-06-20",
     "datum_ende": "2027-06-20",
     "laenge_km": 8.0,
     "wettbewerb": "8 km",
-    "veranstalter_url": "https://www.zirbitzlauf.at/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.zirbitzlauf.at/"
   },
   {
     "land": "Deutschland",
@@ -91097,7 +91040,7 @@
     "art2": "Straße",
     "datum_start": "2027-06-26",
     "datum_ende": "2027-06-26",
-    "veranstalter_url": "https://my.raceresult.com/432590/",
+    "veranstalter_url": "https://www.kingoftheloop.de",
     "pruefung_offen": true
   },
   {
@@ -91895,8 +91838,7 @@
     "datum_ende": "2027-06-26",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/435028/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.gocklerlauf.de"
   },
   {
     "land": "Deutschland",
@@ -91910,8 +91852,7 @@
     "datum_ende": "2027-06-26",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://my.raceresult.com/435028/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.gocklerlauf.de"
   },
   {
     "land": "Österreich",
@@ -94063,7 +94004,7 @@
     "datum_ende": "2027-07-03",
     "laenge_km": 176.0,
     "wettbewerb": "176 km",
-    "veranstalter_url": "https://my.raceresult.com/421379/",
+    "veranstalter_url": "https://www.terra-raetica-trails.com/",
     "pruefung_offen": true
   },
   {
@@ -94208,7 +94149,7 @@
     "art2": "Straße",
     "datum_start": "2027-07-01",
     "datum_ende": "2027-07-01",
-    "veranstalter_url": "https://my.raceresult.com/433864/",
+    "veranstalter_url": "https://aok-firmenlauf-bochum.de",
     "pruefung_offen": true
   },
   {
@@ -94697,7 +94638,7 @@
     "art2": "Straße",
     "datum_start": "2027-07-02",
     "datum_ende": "2027-07-02",
-    "veranstalter_url": "https://my.raceresult.com/435502/",
+    "veranstalter_url": "http://herzkreislauf-salzburg.at/",
     "pruefung_offen": true
   },
   {
@@ -98533,8 +98474,7 @@
     "datum_ende": "2027-07-11",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/427244/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://survivor-ev.de/"
   },
   {
     "land": "Deutschland",
@@ -100327,21 +100267,6 @@
     "laenge_km": 10.0,
     "wettbewerb": "Laufen",
     "veranstalter_url": "https://bayronman.com/wuggi-triathlon-ausschreibung/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Großweiler Moosrunde",
-    "standort": "Großweil",
-    "lat": 47.676,
-    "lon": 11.301,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2027-07-10",
-    "datum_ende": "2027-07-10",
-    "laenge_km": 12.4,
-    "wettbewerb": "12,4 km",
-    "veranstalter_url": "https://endurance-events.de/",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -102469,7 +102394,7 @@
     "art2": "Straße",
     "datum_start": "2027-07-17",
     "datum_ende": "2027-07-17",
-    "veranstalter_url": "https://my.raceresult.com/414669/",
+    "veranstalter_url": "https://www.mtv-hohenkirchen.de",
     "pruefung_offen": true
   },
   {
@@ -113238,6 +113163,21 @@
     "instagram": "xletixcom"
   },
   {
+    "land": "Deutschland",
+    "name": "Großweiler Moosrunde",
+    "standort": "Großweil",
+    "lat": 47.676,
+    "lon": 11.301,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-08-14",
+    "datum_ende": "2027-08-14",
+    "laenge_km": 12.4,
+    "wettbewerb": "12,4 km",
+    "veranstalter_url": "https://endurance-events.de/",
+    "pruefung_offen": true
+  },
+  {
     "land": "Österreich",
     "name": "25. Sickinger Rundlauf",
     "standort": "Schörfling a. A.",
@@ -114423,6 +114363,20 @@
     "veranstalter_url": "https://www.koralmtrailrunningclub.at/"
   },
   {
+    "land": "Schweiz",
+    "name": "Matterhorn Ultraks",
+    "standort": "Zermatt",
+    "lat": 46.0207,
+    "lon": 7.7491,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-08-20",
+    "datum_ende": "2027-08-20",
+    "laenge_km": 26.0,
+    "wettbewerb": "Extreme 26 km (3066 hm)",
+    "veranstalter_url": "https://www.matterhorn-ultraks.ch/"
+  },
+  {
     "land": "Österreich",
     "name": "Neustadtler Nightrun",
     "standort": "Neustadtl an der Donau",
@@ -115350,6 +115304,34 @@
     "wettbewerb": "55 km",
     "veranstalter_url": "https://mammutmarsch.de/events/mammutmarsch-bremen",
     "instagram": "mammutmarsch"
+  },
+  {
+    "land": "Schweiz",
+    "name": "Matterhorn Ultraks",
+    "standort": "Zermatt",
+    "lat": 46.0207,
+    "lon": 7.7491,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-08-21",
+    "datum_ende": "2027-08-21",
+    "laenge_km": 49.0,
+    "wettbewerb": "Sky 49 km (3600 hm)",
+    "veranstalter_url": "https://www.matterhorn-ultraks.ch/"
+  },
+  {
+    "land": "Schweiz",
+    "name": "Matterhorn Ultraks",
+    "standort": "Zermatt",
+    "lat": 46.0207,
+    "lon": 7.7491,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-08-21",
+    "datum_ende": "2027-08-21",
+    "laenge_km": 32.0,
+    "wettbewerb": "Mountain 32 km (2000 hm)",
+    "veranstalter_url": "https://www.matterhorn-ultraks.ch/"
   },
   {
     "land": "Deutschland",
@@ -116533,6 +116515,20 @@
     "veranstalter_url": "https://www.808project.de/lst-super-sunday",
     "datum_vorlaeufig": true,
     "pruefung_offen": true
+  },
+  {
+    "land": "Schweiz",
+    "name": "Matterhorn Ultraks",
+    "standort": "Zermatt",
+    "lat": 46.0207,
+    "lon": 7.7491,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-08-22",
+    "datum_ende": "2027-08-22",
+    "laenge_km": 20.0,
+    "wettbewerb": "Active 20 km (1083 hm)",
+    "veranstalter_url": "https://www.matterhorn-ultraks.ch/"
   },
   {
     "land": "Schweiz",
@@ -126595,6 +126591,20 @@
     "laenge_km": 21.2,
     "wettbewerb": "Sprintdistanz 21.2 km",
     "veranstalter_url": "http://www.ltf-theeltal.de"
+  },
+  {
+    "land": "Italien (Südtirol)",
+    "name": "Südtirol Drei Zinnen Alpine Run",
+    "standort": "Sexten",
+    "lat": 46.7019,
+    "lon": 12.3497,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-09-11",
+    "datum_ende": "2027-09-11",
+    "laenge_km": 17.9,
+    "wettbewerb": "Berglauf 17,9 km (1.354 hm)",
+    "veranstalter_url": "https://www.dreizinnenlauf.com/"
   },
   {
     "land": "Deutschland",
@@ -139029,6 +139039,20 @@
     "wettbewerb": "4,8 km 5 km Lauf, ab 10 Jahren",
     "veranstalter_url": "https://harz-gebirgslauf.de/harz-gebirgslauf.html",
     "instagram": "harzgebirgslauf_wernigerode"
+  },
+  {
+    "land": "Italien (Südtirol)",
+    "name": "Kalterer See Triathlon",
+    "standort": "Kaltern",
+    "lat": 46.413,
+    "lon": 11.246,
+    "art1": "Triathlon",
+    "art2": "Straße",
+    "datum_start": "2027-10-09",
+    "datum_ende": "2027-10-09",
+    "laenge_km": 51.5,
+    "wettbewerb": "Olympisch 51,5 km (1,5 km Schwimmen / 40 km Rad / 10 km Laufen)",
+    "veranstalter_url": "https://www.kalterersee-triathlon.com/"
   },
   {
     "land": "Österreich",

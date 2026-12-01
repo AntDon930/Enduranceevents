@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:44. Int. Raiffeisenbank Silvesterlauf Krems
 LOCATION:Krems an der Donau\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.silvesterl
- aufkrems.at
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.kremstria
+ thlon.at/2290/silvesterlauf/25767/stadtlauf-krems
 TRANSP:TRANSPARENT
-URL:http://www.silvesterlaufkrems.at
+URL:https://www.kremstriathlon.at/2290/silvesterlauf/25767/stadtlauf-krems
 END:VEVENT
 END:VCALENDAR

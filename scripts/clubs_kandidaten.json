@@ -316,6 +316,40 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "web:6amclubgermany-augsburg",
+  "name": "6AM Club Germany",
+  "stadt": "Augsburg",
+  "art": "Laufen",
+  "instagram": "https://www.instagram.com/6amclubgermany/",
+  "webseite": "https://mymindisracing.com/org/74057982-f493-4e31-90e5-90ec2a87fbd6",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Laut mymindisracing.com freitags 06:00 ab Ladehofstraße 9, 86150 Augsburg, 8 km in 5:30–6:00 min/km, rund 60 Läufer – der Eintrag ist undatiert, kein Beleg aus den letzten Monaten.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "web:augsburg-ggggravelride",
+  "name": "GGGGravelRide Augsburg",
+  "stadt": "Augsburg",
+  "art": "Fahrrad",
+  "webseite": "https://www.grouprides.cc/rides/ggggravelride-3-nikolaus-ride-2026-12-06",
+  "letzter_beleg": "2026-12-01",
+  "geprueft": "2026-12-01",
+  "grund": "Gravel-Ride-Reihe in Augsburg, #3 als Nikolaus-Ride am 06.12.2026 bei grouprides.cc angekündigt; unregelmäßige Einzeltermine, Treffpunkt nicht gelesen.",
+  "hinweis": "grouprides.cc, 01.12.2026"
+ },
+ {
+  "schluessel": "web:loipersdorf-lauftreff-thermenresort",
+  "name": "Lauftreff Thermenresort Loipersdorf",
+  "stadt": "Bad Loipersdorf",
+  "art": "Laufen",
+  "webseite": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Veranstaltungen/Lauftreff-Thermenresort-Loipersdorf_ed_29873394",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Laut Suchtreffer kostenlos und offen für alle, montags, mittwochs und freitags; Seite nicht abrufbar (HTTP 503), Uhrzeit und Treffpunkt nicht gelesen.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "ig:bikingwithbaddies",
   "name": "BikingwithBaddies",
   "stadt": "Bad Pyrmont",
@@ -1463,6 +1497,28 @@
   "instagram": "https://www.instagram.com/pawsandpace.run/"
  },
  {
+  "schluessel": "web:berlin-seehunde-orankesee",
+  "name": "Berliner Seehunde (Winterbaden Orankesee)",
+  "stadt": "Berlin",
+  "art": "Schwimmen",
+  "webseite": "https://www.berlin.de/special/sport-und-fitness/wassersport/7289159-5433666-eisbaden.html",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Laut berlin.de baden rund 130 Mitglieder von Mitte September bis Ende April sonntags 10:00 im Freibad Orankesee; Mitgliedergruppe – ob Gäste mitbaden dürfen, ist offen, kein datierter Beleg.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "web:berlin-triathlon-training-meetup",
+  "name": "Triathlon Training Berlin (Meetup)",
+  "stadt": "Berlin",
+  "art": "Schwimmen",
+  "webseite": "https://www.meetup.com/triathlon-training-berlin/",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Meetup-Gruppe mit Freiwasser-Einheit am Schlachtensee für Geübte (eine Stunde am Stück); Wochentag, Uhrzeit und aktuelle Termine nicht gelesen.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "ig:saneclub",
   "name": "Community Club in Bern, Biel, (Basel), Thun & Zurich",
   "stadt": "Bern",
@@ -1843,6 +1899,17 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "web:bochum-kaffee-kraenzchen-gravel",
+  "name": "Kaffee Kränzchen Gravel Ride",
+  "stadt": "Bochum",
+  "art": "Fahrrad",
+  "webseite": "https://www.grouprides.cc/rides/kaffee-kranzchen-gravel-ride-2026-12-13",
+  "letzter_beleg": "2026-12-01",
+  "geprueft": "2026-12-01",
+  "grund": "Gravel-Ride am 13.12.2026 in Bochum bei grouprides.cc (privat organisiert); bisher nur ein Termin, Treffpunkt nicht gelesen.",
+  "hinweis": "grouprides.cc, 01.12.2026"
  },
  {
   "schluessel": "ig:bz_trailrunclub",
@@ -2406,6 +2473,29 @@
   "webseite": "https://www.meetup.com/the-coterie-dusseldorf/"
  },
  {
+  "schluessel": "web:duesseldorf-ccd-ccdonnerstag",
+  "name": "CCD Cycling Club Düsseldorf – CCDonnerstag",
+  "stadt": "Düsseldorf",
+  "art": "Fahrrad",
+  "webseite": "https://www.cyclingclub-duesseldorf.de/",
+  "strava": "https://www.strava.com/clubs/2214",
+  "letzter_beleg": "2026-12-01",
+  "geprueft": "2026-12-01",
+  "grund": "CCDonnerstag (donnerstags 18:00 ab Cecilienallee 82, 60 km, 28–30 km/h) ist erst ab 04.02.2027 angekündigt; Gästeregel offen – im Februar als Club anlegen",
+  "hinweis": "Monatssuche 12/2026, https://www.grouprides.cc/rides/ccdonnerstag-2027-02-04"
+ },
+ {
+  "schluessel": "web:parkrun-elsenzufer",
+  "name": "Elsenzufer parkrun",
+  "stadt": "Eppingen",
+  "art": "Laufen",
+  "webseite": "https://www.parkrun.com.de/elsenzufer/",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Neu in der offiziellen parkrun-Liste (Koordinaten 49.139229, 8.918972 – an der Elsenz, vermutlich Eppingen; Stadt nicht belegt), Standortseite nicht abrufbar (HTTP 405), kein Starttermin gefunden.",
+  "hinweis": "parkrun events.json, 01.12.2026"
+ },
+ {
   "schluessel": "ig:beyond.runclub",
   "name": "beyond run club",
   "stadt": "Essen",
@@ -2434,6 +2524,17 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "web:parkrun-mondscheinwiese",
+  "name": "Mondscheinwiese parkrun",
+  "stadt": "Essen",
+  "art": "Laufen",
+  "webseite": "https://www.parkrun.com.de/mondscheinwiese/",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Neu in der offiziellen parkrun-Liste (images.parkrun.com/events.json, Koordinaten 51.417712, 7.016968 – Essen-Stadtwald), aber Standortseite nicht abrufbar (HTTP 405) und per Websuche kein Starttermin zu finden; Uhrzeit (bei parkrun üblich Sa 09:00) und erster Lauf nicht gelesen.",
+  "hinweis": "parkrun events.json, 01.12.2026"
  },
  {
   "schluessel": "ig:slowpace.society",
@@ -2597,6 +2698,17 @@
   "grund": "Collective Run Freiburg #11 am 24.11.2026 war der letzte Termin; am 29.11. nur ein Gear-Test im Münstertal. Der Collective Run findet am letzten Dienstag im Monat statt (Startort wechselt) – wieder anlegen, sobald der nächste angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 26.11.2026",
   "strava": "https://www.strava.com/clubs/1228075"
+ },
+ {
+  "schluessel": "web:genf-hash-house-harriers",
+  "name": "Geneva Hash House Harriers",
+  "stadt": "Genf",
+  "art": "Laufen",
+  "webseite": "https://www.meetup.com/geneva-hash-house-harriers/",
+  "letzter_beleg": "2026-11-25",
+  "geprueft": "2026-12-01",
+  "grund": "5 CHF je Lauf, Treffpunkt wechselt und ist nur für Meetup-Mitglieder sichtbar",
+  "hinweis": "Monatssuche 12/2026"
  },
  {
   "schluessel": "ig:2runningclub",
@@ -3148,6 +3260,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "web:innsbruck-women-bird-frauenlauf",
+  "name": "Women Bird Frauenlauf",
+  "stadt": "Innsbruck",
+  "art": "Laufen",
+  "webseite": "https://www.innsbruck.info/blog/de/sport-natur/gemeinsam-laeufts-besser-lauftreffs-in-und-um-innsbruck/",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Laut Blog von Innsbruck Tourismus dienstags, kostenlos, ganzjährig, ohne Anmeldung, nur Frauen; der Blog war nicht abrufbar (HTTP 403), Uhrzeit und Treffpunkt nicht gelesen.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "club:klagenfurt-oats-run-club",
   "name": "oats. Run Club",
   "stadt": "Klagenfurt",
@@ -3417,6 +3540,28 @@
   "hinweis": "aus clubs.json übernommen am 26.11.2026",
   "strava": "https://www.strava.com/clubs/260630",
   "webseite": "https://www.sportscheck.com/"
+ },
+ {
+  "schluessel": "web:lausanne-esn-running-club",
+  "name": "ESN Lausanne Running Club",
+  "stadt": "Lausanne",
+  "art": "Laufen",
+  "webseite": "https://epfl.esn.ch/node/2338",
+  "letzter_beleg": "2025-11-01",
+  "geprueft": "2026-12-01",
+  "grund": "Social Runs dienstags 18:30, Anmeldung per Formular/Telegram (epfl.esn.ch); Beleg vom November 2025, Treffpunkt nicht gelesen, vermutlich nur für Studierende.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "web:lausanne-gin-running",
+  "name": "Gin & Running",
+  "stadt": "Lausanne",
+  "art": "Laufen",
+  "webseite": "https://runningcrews.com/crews/gin-running",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Monatlicher 5-km-Social-Run durch die Stadt mit Abschluss in der Bar Le Comptoir (runningcrews.com); Seite nicht abrufbar (HTTP 429), Tag und Uhrzeit nicht gelesen.",
+  "hinweis": "Websuche 01.12.2026"
  },
  {
   "schluessel": "ig:thirdplacerunningclub",
@@ -3692,6 +3837,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "web:leoben-lauftreff-fuer-alle",
+  "name": "Vital Pass – Lauftreff für alle (Leoben)",
+  "stadt": "Leoben",
+  "art": "Laufen",
+  "webseite": "https://www.steiermark.com/de/Erzberg-Leoben/Events/Vital-Pass-Erwachsene-Lauftreff-fuer-alle_ed_92111471",
+  "letzter_beleg": "2026-10-14",
+  "geprueft": "2026-12-01",
+  "grund": "Laut Suchtreffer von steiermark.com mittwochs 18:00 ab Eishalle Leoben, Termine bis November 2026; die Seite selbst war nicht abrufbar (HTTP 503), Kosten/Vital-Pass-Bedingung und Saisonende nicht gelesen.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "ig:she.runs.society",
   "name": "all girls running club Linz",
   "stadt": "Linz",
@@ -3775,6 +3931,28 @@
   "geprueft": "2026-11-23"
  },
  {
+  "schluessel": "web:linz-eybl-lauftreff",
+  "name": "Intersport eybl Linz Lauftreff (mit ASK Nettingsdorf)",
+  "stadt": "Linz",
+  "art": "Laufen",
+  "webseite": "https://www.hdsports.org/training/9874-lauftreffs-in-oesterreich",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Laut hdsports.org donnerstags 18:30 mit Laufinstruktoren; undatierter Verzeichniseintrag, Treffpunkt nicht gelesen.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "web:linz-guglwald-bewegt",
+  "name": "Guglwald bewegt – Lauftreff zum Linz Marathon",
+  "stadt": "Linz",
+  "art": "Laufen",
+  "webseite": "https://www.linzmarathon.at/en/events/details/event.guglwald-moves-running-meeting-3",
+  "letzter_beleg": "2026-03-20",
+  "geprueft": "2026-12-01",
+  "grund": "Vier Einzeltermine von Januar bis März 2026 an wechselnden Orten (17:30, Anmeldung über guglwaldbewegt.at), alle vorbei; für die Vorbereitung 2027 noch nichts angekündigt.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "meetup:allenamento-in-compagnia",
   "name": "Allenamento in compagnia",
   "stadt": "Lugano",
@@ -3815,6 +3993,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "web:wittenberg-kies-und-kehle",
+  "name": "kies&kehle Gravel",
+  "stadt": "Lutherstadt Wittenberg",
+  "art": "Fahrrad",
+  "webseite": "https://www.grouprides.cc/rides/kiesandkehle-eisbeinexpress-2026-12-13",
+  "letzter_beleg": "2026-12-01",
+  "geprueft": "2026-12-01",
+  "grund": "Gravel-Gruppe mit zwei angekündigten Rides bei grouprides.cc (Eisbeinexpress 13.12.2026, Jingle Trails); Einzeltermine, Treffpunkt nicht gelesen.",
+  "hinweis": "grouprides.cc, 01.12.2026"
+ },
+ {
   "schluessel": "ig:lulusrunclub",
   "name": "LuLu's Run Club",
   "stadt": "Luzern",
@@ -3834,16 +4023,6 @@
   "webseite": "https://www.sportnatter.com/bregenzerwald-cycling-club",
   "letzter_beleg": null,
   "grund": "Webseite nennt 'Weekly rides' (MTB, Gravel, Rennrad), aber ohne Wochentag, Uhrzeit, Treffpunkt oder Datum; Strava 403",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "ig:1860running",
-  "name": "1860 Community Run",
-  "stadt": "München",
-  "art": "Laufen",
-  "instagram": "https://www.instagram.com/1860running/",
-  "letzter_beleg": null,
-  "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
@@ -4397,6 +4576,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "web:neumuenster-adfc-rennradtouren",
+  "name": "ADFC Neumünster – Rennradtouren am Montag",
+  "stadt": "Neumünster",
+  "art": "Fahrrad",
+  "webseite": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stoverseegen-24537-neumuenster",
+  "letzter_beleg": "2026-08-24",
+  "geprueft": "2026-12-01",
+  "grund": "Laut Stadtradeln-Flyer und hamburg-tourism.de montags 10:00 ab Stoverseegen 3, 60–90 km, mindestens 24 km/h, Termine Mai bis 24.08.2026; die Terminseiten waren nicht abrufbar (HTTP 404), Angaben nur aus Suchtreffern – Saisontreff, 2027 neu prüfen (Koordinaten Stoverseegen 3: 54.09953, 9.96838).",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "strava:lemoncyclingclub",
   "name": "Lemon Cycling Club",
   "stadt": "Neuss",
@@ -4603,6 +4793,39 @@
   "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
+  "schluessel": "web:st-gilgen-winterschwimmen-wolfgangsee",
+  "name": "Winterschwimmen am Wolfgangsee (Sabine Zöchling)",
+  "stadt": "St. Gilgen",
+  "art": "Schwimmen",
+  "webseite": "https://www.salzburgerland.com/de/magazin/winterschwimmen-am-wolfgangsee",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Laut salzburgerland.com jeden Sonntag von November bis März ab ca. 08:30, Treffpunkt Brunnwind, Mondseestraße 12, 5340 St. Gilgen (47.76898, 13.36803), kostenlos gegen freiwillige Spende; der Artikel ist undatiert (Bildpfad Oktober 2021) – kein aktueller Beleg für den Winter 2026/27.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "web:staufenberg-cycle-cafe-team-groupride",
+  "name": "Cycle Cafe Team Staufenberg – GroupRide",
+  "stadt": "Staufenberg",
+  "art": "Fahrrad",
+  "webseite": "https://www.cycle-cafe.eu",
+  "letzter_beleg": "2026-04-07",
+  "geprueft": "2026-12-01",
+  "grund": "Saison-Treff (dienstags 18:00), Beleg 07.04.2026; im Winter nur nach Absprache",
+  "hinweis": "Monatssuche 12/2026"
+ },
+ {
+  "schluessel": "web:steyr-hrinkow-bikeakademie",
+  "name": "Hrinkow BikeAkademie – Mittwoch-Ausfahrt und Ladies-Rennradausfahrt",
+  "stadt": "Steyr",
+  "art": "Fahrrad",
+  "webseite": "https://www.oberoesterreich.at/oesterreich-veranstaltung/detail/430289935/bikeakademie-mittwoch-ausfahrt.html",
+  "letzter_beleg": "2026-08-05",
+  "geprueft": "2026-12-01",
+  "grund": "Laut Suchtreffer von oberoesterreich.at wöchentliche Rennradausfahrt mittwochs 17:00 (Termin 05.08.2026) und eine wöchentliche Ladies-Ausfahrt ab Haratzmüllerstraße 74, Steyr; die Veranstaltungsseiten sind inzwischen gelöscht (HTTP 410) – Saison 2027, Kosten und Gästeregel offen.",
+  "hinweis": "Websuche 01.12.2026"
+ },
+ {
   "schluessel": "ig:badcanrun",
   "name": "Bad Can Run",
   "stadt": "Stuttgart",
@@ -4755,6 +4978,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "web:wachenheim-palz-pacers",
+  "name": "Palz Pacers",
+  "stadt": "Wachenheim an der Weinstraße",
+  "art": "Fahrrad",
+  "webseite": "https://www.grouprides.cc/rides/2026.12.05-4-palz-pacers.-twin-valleys-cruise-(frankenstein-elmstein)-2026-12-05",
+  "letzter_beleg": "2026-12-01",
+  "geprueft": "2026-12-01",
+  "grund": "Ausfahrt #4 („Twin Valleys Cruise“) am 05.12.2026 bei grouprides.cc; nummerierte Einzeltermine, Rhythmus und Treffpunkt nicht gelesen.",
+  "hinweis": "grouprides.cc, 01.12.2026"
+ },
+ {
   "schluessel": "strava:2078868",
   "name": "The Running Club",
   "stadt": "Weinheim",
@@ -4763,6 +4997,17 @@
   "letzter_beleg": null,
   "grund": "Regelmäßige Community Runs in Weinheim laut Strava; nur Strava-Club; Strava antwortet 403, kein datierter Beleg auffindbar; Treffpunkt/Uhrzeit unbekannt",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "web:weinheim-kurpfalz-cycling-club",
+  "name": "Kurpfalz Cycling Club (kurpfalz.cc)",
+  "stadt": "Weinheim",
+  "art": "Fahrrad",
+  "webseite": "https://www.grouprides.cc/rides/kurpfalz.cc-nikolausride-2026-12-06",
+  "letzter_beleg": "2026-12-01",
+  "geprueft": "2026-12-01",
+  "grund": "Sieben angekündigte Einzelausfahrten bei grouprides.cc (Nikolausride 06.12.2026, Jahresabschluss-, Neujahrs-, Kreppel-Ride …), kein fester Wochentag; Treffpunkte nicht gelesen.",
+  "hinweis": "grouprides.cc, 01.12.2026"
  },
  {
   "schluessel": "ig:wearebikeclub",
@@ -5019,6 +5264,28 @@
   "hinweis": "aus clubs.json übernommen am 19.11.2026",
   "instagram": "https://www.instagram.com/socialrunclub.vienna/",
   "webseite": "https://socialrunclub.at"
+ },
+ {
+  "schluessel": "web:parkrun-auerwelsbachpark",
+  "name": "Auer-Welsbach-Park parkrun",
+  "stadt": "Wien",
+  "art": "Laufen",
+  "webseite": "https://www.parkrun.co.at/auerwelsbachpark/",
+  "letzter_beleg": null,
+  "geprueft": "2026-12-01",
+  "grund": "Neu in der offiziellen parkrun-Liste (Koordinaten 48.189546, 16.319424 – Auer-Welsbach-Park, Wien), Standortseite nicht abrufbar (HTTP 405), kein Starttermin gefunden.",
+  "hinweis": "parkrun events.json, 01.12.2026"
+ },
+ {
+  "schluessel": "web:winterthur-cozy-pacers",
+  "name": "The Cozy Pacers",
+  "stadt": "Winterthur",
+  "art": "Laufen",
+  "webseite": "https://www.iamexpat.ch/lifestyle/events-festivals-switzerland/grand-prix-winterthur",
+  "letzter_beleg": "2025-05-25",
+  "geprueft": "2026-12-01",
+  "grund": "Laufcommunity in Winterthur, 2025 mit Vorbereitungsläufen zum Grand Prix Winterthur erwähnt (iamexpat.ch); kein aktueller Treff mit Tag, Uhrzeit und Ort gefunden.",
+  "hinweis": "Websuche 01.12.2026"
  },
  {
   "schluessel": "club:wuerzburg-casual-miles",

@@ -11,8 +11,8 @@ DTEND;VALUE=DATE:20270607
 SUMMARY:Mainauenlauf Bayreuth
 LOCATION:Bayreuth\, Deutschland
 DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.mainaue
- nlauf.de/de/anmeldung/
+ nlauf.de
 TRANSP:TRANSPARENT
-URL:https://www.mainauenlauf.de/de/anmeldung/
+URL:https://www.mainauenlauf.de
 END:VEVENT
 END:VCALENDAR

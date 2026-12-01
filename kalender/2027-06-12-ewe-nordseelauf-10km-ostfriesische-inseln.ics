@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270620
 SUMMARY:EWE Nordseelauf
 LOCATION:Ostfriesische Inseln\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/425668/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.nordseela
+ uf.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/425668/
+URL:https://www.nordseelauf.de
 END:VEVENT
 END:VCALENDAR

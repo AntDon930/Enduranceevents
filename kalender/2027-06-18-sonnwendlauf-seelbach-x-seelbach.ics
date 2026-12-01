@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Sonnwendlauf Seelbach
 LOCATION:Seelbach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /414539/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.sonnwendlauf-s
+ eelbach.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/414539/
+URL:http://www.sonnwendlauf-seelbach.de
 END:VEVENT
 END:VCALENDAR

@@ -6696,7 +6696,7 @@ wartet die Entwicklung, nicht der Wochenablauf.
   wir nach neuen scraper Seiten alle 3 Monate schauen, das würde ich aber
   gerne jeden Monat machen. Das wir eine große Suche nach neuen Clubs und
   neuen Events die wir noch gar nicht auf dem Schirm haben jeden
-  Monatsanfang machen.“ Vier Teile (zuletzt: –):
+  Monatsanfang machen.“ Vier Teile (zuletzt: 01.12.2026, Bericht `scripts/monatssuche/2026-12.md`):
   - **A – Neue Quellen, INTENSIV** (bis zum 12.11.2026 quartalsweise; Wunsch
     des Nutzers: „Das neue Quellen suchen soll dann schon sehr intensive
     sein“): je Sportart (Rad und Schwimmen zuerst, dann Triathlon, Lauf)

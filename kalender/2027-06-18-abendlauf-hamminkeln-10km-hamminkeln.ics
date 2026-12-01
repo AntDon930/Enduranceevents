@@ -10,8 +10,9 @@ DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Abendlauf Hamminkeln
 LOCATION:Hamminkeln\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://abendlauf.com/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.abendlauf
+ .com
 TRANSP:TRANSPARENT
-URL:http://abendlauf.com/
+URL:https://www.abendlauf.com
 END:VEVENT
 END:VCALENDAR

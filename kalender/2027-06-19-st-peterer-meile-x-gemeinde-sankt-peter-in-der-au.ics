@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:St. Peterer Meile
 LOCATION:Gemeinde Sankt Peter in der Au\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /433805/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://stpeterau.sportun
+ ion.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433805/
+URL:https://stpeterau.sportunion.at
 END:VEVENT
 END:VCALENDAR
