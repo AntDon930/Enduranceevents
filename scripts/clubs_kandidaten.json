@@ -3414,17 +3414,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:1263882",
-  "name": "Mühlen Freibier Cycling Club (MFCC)",
-  "stadt": "Köln",
-  "art": "Fahrrad",
-  "webseite": "https://muehlenkoelsch.de/friends-family/muehlen-freibier-cycling-club/",
-  "strava": "https://www.strava.com/clubs/1263882",
-  "letzter_beleg": null,
-  "grund": "Webseite nennt „Mühlen Mittwoch“-Afterwork-Rides (gerade/ungerade Wochen) und Wochenend-Rides, aber ohne Uhrzeit/Treffpunkt/Jahr; Termine hinter Einwilligungs-Block",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "strava:ndoclub",
   "name": "ndoclub",
   "stadt": "Köln",
@@ -4369,17 +4358,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:paniaguacyclingclub",
-  "name": "Paniagua Cycling Club",
-  "stadt": "München",
-  "art": "Fahrrad",
-  "strava": "https://www.strava.com/clubs/paniaguacyclingclub",
-  "instagram": "https://www.instagram.com/paniaguacyclingclub/",
-  "letzter_beleg": null,
-  "grund": "Nur Strava/Instagram, beide gesperrt; Websuche ohne Münchner Treffer",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "ig:radfahrenmagazin",
   "name": "Radfahren",
   "stadt": "München",
@@ -4953,17 +4931,6 @@
   "strava": "https://www.strava.com/clubs/Stuttgart-bewegt-sich",
   "letzter_beleg": null,
   "grund": "Laut Strava kostenlose geführte Rennradausfahrten; Strava 403, Websuche ohne Treffer, keine Termine",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:stuttgartbikenight",
-  "name": "Stuttgart Bike Night",
-  "stadt": "Stuttgart",
-  "art": "Fahrrad",
-  "webseite": "https://stuttgartbikenight.de/",
-  "strava": "https://www.strava.com/clubs/stuttgartbikenight",
-  "letzter_beleg": "2026-05-27",
-  "grund": "stuttgartbikenight.de: donnerstags 19 Uhr, Flora & Fauna, ohne Anmeldung, Party-Pace; jüngster datierter Beitrag 27.05.2026 („8 Bike Nights on the road“) – Saison/Aktivität ab Juli nicht belegt",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {

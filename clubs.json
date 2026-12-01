@@ -31979,9 +31979,9 @@
   "art": "Fahrrad",
   "stadt": "Berlin",
   "land": "Deutschland",
-  "treffpunkt": "Open Gravel Berlin – Treffpunkt, Wilhelm-Kuhr-Straße 9, 13187 Berlin (Pankow)",
-  "lat": 52.56945,
-  "lon": 13.39728,
+  "treffpunkt": "Wilhelm-Kuhr-Straße 64, 13187 Berlin (Pankow)",
+  "lat": 52.5677,
+  "lon": 13.39101,
   "termine": [
    {
     "rhythmus": "woechentlich",
@@ -32009,7 +32009,8 @@
   "beschreibung_en": "Relaxed gravel ride every Wednesday from Pankow: 40–45 km at an average below 20 km/h, no-drop, short breaks, finishing at a Späti; helmet mandatory, lights after dark.",
   "quelle": [
    "https://www.grouprides.cc/rides/open-gravel-berlin-ride-23-2026-12-02",
-   "https://www.strava.com/clubs/2211864"
+   "https://www.strava.com/clubs/2211864",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
   ],
   "geprueft": "2026-12-01",
   "zuletzt_aktiv": "2026-12-01"
@@ -32056,5 +32057,106 @@
   "geprueft": "2026-12-01",
   "zuletzt_aktiv": "2026-12-01",
   "webseite": "https://www.grouprides.cc/rides/gravel.eichsfeld-x-gravel-sunday-2026-12-13"
+ },
+ {
+  "id": "stuttgart-bike-night",
+  "name": "Stuttgart Bike Night",
+  "art": "Fahrrad",
+  "stadt": "Stuttgart",
+  "land": "Deutschland",
+  "treffpunkt": "Am Schwanenplatz 10",
+  "lat": 48.7968,
+  "lon": 9.20505,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "19:00"
+   }
+  ],
+  "anmeldung": "nein",
+  "webseite": "https://stuttgartbikenight.de/",
+  "strava": "https://www.strava.com/clubs/stuttgartbikenight",
+  "beschreibung_de": "Jeden Donnerstagabend gemeinsame Runde im Critical-Mass-Stil durch die Stuttgarter Innenstadt, im Party-Tempo; danach Bier oder Limo.",
+  "beschreibung_en": "Every Thursday evening a critical-mass-style group ride through downtown Stuttgart at party pace; drinks afterwards.",
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "quelle": [
+   "https://www.strava.com/clubs/stuttgartbikenight",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
+  "id": "koeln-muehlen-freibier-cycling-club",
+  "name": "Mühlen Freibier Cycling Club (MFCC)",
+  "art": "Fahrrad",
+  "stadt": "Köln",
+  "land": "Deutschland",
+  "treffpunkt": "Rathenauplatz",
+  "lat": 50.93052,
+  "lon": 6.93689,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-06",
+    "uhrzeit": "14:00",
+    "bezeichnung": "Nikolaus Ride: Kaffee ab 14:00, Abfahrt 14:30, ca. 55 km, Kostüme willkommen"
+   }
+  ],
+  "webseite": "https://muehlenkoelsch.de/friends-family/muehlen-freibier-cycling-club/",
+  "strava": "https://www.strava.com/clubs/1263882",
+  "distanz_km": [
+   55,
+   55
+  ],
+  "beschreibung_de": "Kölner Cycling Club rund um Mühlen Kölsch: gemeinsame Ausfahrten und Specials wie der Nikolaus Ride. Die Termine werden einzeln angekündigt.",
+  "beschreibung_en": "Cologne cycling club around Mühlen Kölsch: group rides and specials such as the Nikolaus Ride. Dates are announced individually.",
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "quelle": [
+   "https://www.strava.com/clubs/1263882",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
+  "id": "muenchen-paniagua-laeuft",
+  "name": "Paniagua Cycling Club – LÆUFT (Run & Coffee)",
+  "art": "Laufen",
+  "stadt": "München",
+  "land": "Deutschland",
+  "treffpunkt": "PACEA, Ickstattstraße 21",
+  "lat": 48.12766,
+  "lon": 11.57362,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "06:50",
+    "bezeichnung": "Treff 6:50, Start 7:00: 10,5 km in 5:30–5:45 oder 8 km in 6:00–6:30 min/km, danach Kaffee"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/paniaguacyclingclub",
+  "instagram": "https://www.instagram.com/paniaguacyclingclub/",
+  "distanz_km": [
+   8,
+   10.5
+  ],
+  "pace": {
+   "von": "5:30",
+   "bis": "6:30"
+  },
+  "merkmale": [
+   "mehrere_gruppen",
+   "kaffee",
+   "gepaeck"
+  ],
+  "beschreibung_de": "Im Herbst und Winter läuft der Münchner Radclub statt zu fahren: dienstags früh zwei Tempogruppen ab dem PACEA, danach Kaffee und Gebäck. Taschen können dort bleiben.",
+  "beschreibung_en": "In autumn and winter the Munich cycling club runs instead of rides: two pace groups early on Tuesdays from PACEA, coffee and pastries afterwards. Bag drop available.",
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "quelle": [
+   "https://www.strava.com/clubs/paniaguacyclingclub",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ]
  }
 ]
