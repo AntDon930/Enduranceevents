@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-pankower-fruhlingslauf-12-5km-gleimviertel@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Pankower Frühlingslauf
+LOCATION:Gleimviertel\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12.5 km\nhttps://www.ksv-90.
+ de/KSV90-Laeufe/43-Pankower-GESOBAU-Fruehlingslauf-am-10-04-2027/
+TRANSP:TRANSPARENT
+URL:https://www.ksv-90.de/KSV90-Laeufe/43-Pankower-GESOBAU-Fruehlingslauf-
+ am-10-04-2027/
+END:VEVENT
+END:VCALENDAR

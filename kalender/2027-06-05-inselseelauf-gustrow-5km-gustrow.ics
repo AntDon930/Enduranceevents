@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-inselseelauf-gustrow-5km-gustrow@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Inselseelauf Güstrow – 5 km Volkslauf\, Wertung U14\, U16\, U18
+LOCATION:Güstrow\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://trifun.de/even
+ ts/inselseelauf
+TRANSP:TRANSPARENT
+URL:https://trifun.de/events/inselseelauf
+END:VEVENT
+END:VCALENDAR

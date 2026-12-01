@@ -1436,11 +1436,142 @@ def sz_kurve(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+# --- Wind (01.12.2026): Gegenwind, Rückenwind, Windschatten ---
+
+def sz_wind(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Der Läufer im Wind: Striche ziehen von vorn (`richtung` "gegen") oder von hinten
+    ("rueck") durchs Bild, je stärker (`staerke` 1–3), desto mehr und schneller, und er
+    lehnt sich hinein. `schatten`: ein zweiter Läufer läuft einen Meter davor, dahinter
+    ist es windstill. `box`: bis zu zwei Zeilen [[Name, Wert], …], die nacheinander aufspringen."""
+    p = p or {}
+    img = Image.new("RGBA", (B, H), HIMMEL + (255,))
+    d = ImageDraw.Draw(img)
+    gegen = p.get("richtung", "gegen") != "rueck"
+    staerke = float(p.get("staerke", 2))
+    if p.get("staerke_bis"):
+        staerke += (float(p["staerke_bis"]) - staerke) * weich((t - p.get("staerke_bei", dauer * 0.3)) / 0.8)
+    boden = 1420
+    d.rectangle([0, boden, B, H], fill=HUEGEL_2)
+    d.line([(0, boden), (B, boden)], fill=MIDNIGHT, width=14)
+    for i in range(8):                                  # Bodenmarken laufen nach hinten weg
+        x = (i * 190 - t * 420) % (B + 190) - 95
+        d.line([(x, boden + 70), (x + 80, boden + 70)], fill=HUEGEL_1, width=8)
+    schatten = bool(p.get("schatten"))
+    mx = B / 2 - (150 if schatten else 40)
+    vx = mx + 330                                       # der Vordermann
+    rng = random.Random(11)
+    for _ in range(int(14 + 16 * staerke)):
+        x0, y, v, l = rng.uniform(0, B + 300), rng.uniform(640, boden - 40), rng.uniform(700, 1100), rng.uniform(90, 220)
+        v *= 0.6 + 0.4 * staerke
+        x = (x0 - t * v) % (B + 300) - 150 if gegen else (x0 + t * v) % (B + 300) - 150
+        if schatten and boden - 520 < y and mx - 260 < x < vx + 60:
+            continue                                    # im Windschatten ist Ruhe
+        d.line([(x, y), (x + l, y)], fill=WEISS, width=6)
+    neigung = (-5 * staerke if gegen else -2) if not schatten else -2
+    fig = lauf(t, tempo=p.get("tempo", 1.3), hoehe=520,
+               mund=p.get("mund", "angestrengt" if gegen and not schatten else "laecheln"))
+    fig = fig.rotate(neigung, resample=Image.BICUBIC, expand=True)
+    if schatten:
+        vorn = lauf(t + 0.21, tempo=p.get("tempo", 1.3), hoehe=520, mund="angestrengt").rotate(
+            -9, resample=Image.BICUBIC, expand=True)
+        img.alpha_composite(vorn, (int(vx - vorn.width / 2), int(boden - vorn.height * 0.97)))
+    img.alpha_composite(fig, (int(mx - fig.width / 2), int(boden - fig.height * 0.97)))
+    d = ImageDraw.Draw(img)
+    if schatten:
+        ty = boden + 96
+        tt = t - p.get("meter_bei", dauer * 0.35)
+        if tt > 0:
+            d.line([(mx, ty), (vx, ty)], fill=CREME, width=8)
+            for x in (mx, vx):
+                d.line([(x, ty - 22), (x, ty + 22)], fill=CREME, width=8)
+            pop(d, (mx + vx) / 2, ty + 58, "1 METER", 60, tt, fill=CREME, kontur=None)
+    pop(d, B / 2, 500, p.get("titel", ""), p.get("titel_g", 100), t - 0.05, fill=CORAL)
+    box = p.get("box") or []
+    for i, (name, wert) in enumerate(box[:2]):
+        tb = t - _zeitpunkte({"bei": p.get("box_bei")}, len(box), dauer, 0.25, 0.6)[i]
+        if tb <= 0:
+            continue
+        k = federn(min(1.0, tb / 0.3))
+        cx, cy = (300, 760) if i == 0 else (780, 760)
+        bw, bh = 400 * k, 200 * k
+        d.rounded_rectangle([cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2], radius=40, fill=MIDNIGHT,
+                            outline=CORAL if i else SOFT_BLUE, width=8)
+        d.text((cx, cy - 48 * k), name, font=schrift(46 * k), fill=SOFT_BLUE, anchor="mm")
+        d.text((cx, cy + 34 * k), wert, font=schrift(118 * k), fill=CORAL if i else CREME, anchor="mm")
+    pop(d, B / 2, 1680, p.get("zeile", ""), p.get("g", 72), t - p.get("zeile_bei", dauer * 0.45), fill=CREME)
+    pop(d, B / 2, 1770, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
+# --- Temperatur (01.12.2026): Tempo über der Lufttemperatur, El Helou et al. 2012 ---
+
+def sz_temp(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Tempo über der Temperatur (−5 bis 30 °C) als umgekehrtes U, grünes Band = Optimum.
+    `gross`: nur eine große Gradzahl, die von `marke_von` nach `marke_bis` läuft (Hook).
+    Sonst: Kurve (`kurve_bei`), Band `band` [von, bis] (`band_bei`), Marke auf der Kurve."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 470, p.get("titel", ""), p.get("titel_g", 92), t - 0.05, fill=CORAL)
+    von, bis = p.get("marke_von"), p.get("marke_bis")
+    grad = None
+    if von is not None:
+        a = weich((t - p.get("marke_bei", 0.3)) / max(0.4, p.get("marke_dauer", dauer * 0.6)))
+        grad = von + ((bis if bis is not None else von) - von) * a
+    if p.get("gross"):
+        # Thermometer links, große Zahl rechts
+        x, oben, unten = 250, 640, 1300
+        d.rounded_rectangle([x - 46, oben - 30, x + 46, unten], radius=46, fill=(0, 22, 36), outline=CREME, width=8)
+        d.ellipse([x - 96, unten - 60, x + 96, unten + 132], fill=(0, 22, 36), outline=CREME, width=8)
+        anteil = (grad + 5) / 35
+        farbe = CORAL if grad > 15 else (GRUEN if grad >= 4 else SOFT_BLUE)
+        d.ellipse([x - 74, unten - 38, x + 74, unten + 110], fill=farbe)
+        d.rounded_rectangle([x - 24, unten - (unten - oben) * anteil, x + 24, unten + 20], radius=24, fill=farbe)
+        for g in range(0, 31, 10):
+            y = unten - (unten - oben) * (g + 5) / 35
+            d.line([(x + 60, y), (x + 100, y)], fill=CREME, width=6)
+            d.text((x + 118, y), str(g), font=schrift(46), fill=SOFT_BLUE, anchor="lm")
+        d.text((690, 900), f"{grad:.0f}°", font=schrift(360), fill=farbe, anchor="mm", stroke_width=10, stroke_fill=MIDNIGHT)
+        pop(d, 690, 1140, "?", 200, t - p.get("frage_bei", dauer * 0.55), fill=CREME, kontur=None)
+    else:
+        links, rechts, oben, unten = 120, 970, 640, 1300
+        g0, g1, opt = -5.0, 30.0, 7.0
+        X = lambda g: links + (g - g0) / (g1 - g0) * (rechts - links)
+        Y = lambda g: oben + 60 + ((g - opt) / 23.0) ** 2 * (unten - oben - 120)
+        band = p.get("band")
+        tb = t - p.get("band_bei", dauer * 0.35)
+        if band and tb > 0:
+            k = weich(tb / 0.5)
+            d.rectangle([X(band[0]), unten - (unten - oben) * k, X(band[1]), unten], fill=(24, 84, 76))
+            if k > 0.9:
+                d.text(((X(band[0]) + X(band[1])) / 2, oben - 44), f"{band[0]}–{band[1]} °C", font=schrift(72), fill=GRUEN, anchor="mm")
+        d.line([(links, unten), (rechts, unten)], fill=CREME, width=8)
+        for g in range(0, 31, 10):
+            d.line([(X(g), unten), (X(g), unten + 18)], fill=CREME, width=6)
+            d.text((X(g), unten + 58), f"{g}°", font=schrift(50), fill=SOFT_BLUE, anchor="mm")
+        d.text((links - 10, oben - 10), "SCHNELL", font=schrift(40), fill=SOFT_BLUE, anchor="lm")
+        d.text((links - 10, unten - 34), "LANGSAM", font=schrift(40), fill=SOFT_BLUE, anchor="lm")
+        a = weich((t - p.get("kurve_bei", 0.2)) / max(0.5, p.get("kurve_dauer", dauer * 0.35)))
+        pts = [(X(g0 + i * (g1 - g0) / 140), Y(g0 + i * (g1 - g0) / 140)) for i in range(141)]
+        teil = pts[:max(2, int(len(pts) * a))]
+        d.line(teil, fill=CORAL, width=14, joint="curve")
+        if grad is not None and t > p.get("marke_bei", 0.3) - 0.05:
+            xm, ym = X(grad), Y(grad)
+            r = 26 * (1 + 0.12 * math.sin(t * 7))
+            farbe = GELB
+            d.ellipse([xm - r - 6, ym - r - 6, xm + r + 6, ym + r + 6], fill=MIDNIGHT)
+            d.ellipse([xm - r, ym - r, xm + r, ym + r], fill=farbe)
+            d.text((xm, ym + 84), f"{grad:.0f} °C", font=schrift(72), fill=farbe, anchor="mm", stroke_width=6, stroke_fill=MIDNIGHT)
+    pop(d, B / 2, 1470, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
+    pop(d, B / 2, 1560, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------

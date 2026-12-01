@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-adventlauf-gross-enzersdorf-5km-gross-enzersdorf@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Adventlauf - Groß-Enzersdorf
+LOCATION:Groß-Enzersdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://grossenzersdor
+ f.sportunion.at/wp-content/uploads/Terminuebersicht-Laufserie-2027.docx
+TRANSP:TRANSPARENT
+URL:https://grossenzersdorf.sportunion.at/wp-content/uploads/Terminuebersi
+ cht-Laufserie-2027.docx
+END:VEVENT
+END:VCALENDAR

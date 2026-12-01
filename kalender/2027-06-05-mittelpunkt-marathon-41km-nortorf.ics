@@ -10,8 +10,8 @@ DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Mittelpunkt Marathon
 LOCATION:Nortorf\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 41 km\nhttp://www.mjenmt.de
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 41 km\nhttps://www.mjenmt.de
 TRANSP:TRANSPARENT
-URL:http://www.mjenmt.de
+URL:https://www.mjenmt.de
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-freetrail-der-waldlauf-4h-paderborn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Freetrail der Waldlauf – 4 hr
+LOCATION:Paderborn\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 4 h\nhttps://freetrail-der-wa
+ ldlauf.de/
+TRANSP:TRANSPARENT
+URL:https://freetrail-der-waldlauf.de/
+END:VEVENT
+END:VCALENDAR

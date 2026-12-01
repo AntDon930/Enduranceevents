@@ -11,11 +11,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Naheland-Lauf Bad Kreuznach – 5 km Straßenlauf
 LOCATION:Bad Kreuznach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ladv.de/aussch
- reibung/detail/49532/35.-Naheland-Lauf-%28ehemals-Seppel-Kiefer-Ged%C3%A4
- chtni-Bad-Kreuznach.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://lauffreunde-na
+ heland.de/naheland-lauf
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/49532/35.-Naheland-Lauf-%28ehemal
- s-Seppel-Kiefer-Ged%C3%A4chtni-Bad-Kreuznach.htm
+URL:https://lauffreunde-naheland.de/naheland-lauf
 END:VEVENT
 END:VCALENDAR

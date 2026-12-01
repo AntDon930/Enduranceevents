@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-neuhauser-strassenlauf-6km-adelsdorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Neuhauser Straßenlauf
+LOCATION:Adelsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://tsvneuhaus.de/
+ strassenlauf/
+TRANSP:TRANSPARENT
+URL:https://tsvneuhaus.de/strassenlauf/
+END:VEVENT
+END:VCALENDAR

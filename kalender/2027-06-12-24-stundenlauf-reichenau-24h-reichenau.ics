@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:24 Stundenlauf Reichenau
 LOCATION:Reichenau\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 24 h\nhttps://my.raceresult.
- com/434045/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 24 h\nhttps://24h-lauf-reich
+ enau.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434045/
+URL:https://24h-lauf-reichenau.de/
 END:VEVENT
 END:VCALENDAR

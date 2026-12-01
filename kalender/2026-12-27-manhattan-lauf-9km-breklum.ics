@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Manhattan-Lauf
 LOCATION:Breklum\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9 km\nhttps://my.raceresult.
- com/429319/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9 km\nhttps://www.sv-enge-sa
+ nde.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/429319/
+URL:https://www.sv-enge-sande.de
 END:VEVENT
 END:VCALENDAR

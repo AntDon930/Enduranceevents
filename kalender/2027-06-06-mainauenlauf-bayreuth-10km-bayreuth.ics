@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Mainauenlauf Bayreuth – CEP-Mainauenlauf (10 km)
 LOCATION:Bayreuth\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/431873/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.mainauenl
+ auf.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/431873/
+URL:https://www.mainauenlauf.de
 END:VEVENT
 END:VCALENDAR

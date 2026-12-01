@@ -4030,6 +4030,12 @@ in `clubs.js`):
 }
 ```
 
+**Ohne Preis ist ein Club kostenlos** (vom Nutzer am 30.11.2026: „solange wir
+nirgendwo einen Preis finden dann sind alle Clubs kostenlos“): Fehlt `kosten`
+(oder steht dort weder Betrag noch Text noch `gratis: false`), zeigt die Seite
+„Kostenlos“, und der Filter „Nur kostenlos“ nimmt den Club mit
+(`istGratis()` in `clubs.js`). Wer einen Preis findet, trägt ihn ein.
+
 **Nur lebendige Clubs** (vom Nutzer am 26.10.2026: „Ich will nicht schlechte
 Clubs drinnen haben die seit 2 Jahren inaktiv sind … eher auf Qualität gehen“):
 Ein neuer Club kommt nur hinein, wenn ein Beleg aus den letzten Monaten zeigt,

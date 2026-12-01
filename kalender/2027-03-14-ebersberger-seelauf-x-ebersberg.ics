@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ebersberger Seelauf
 LOCATION:Ebersberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://ladv.de/ausschrei
- bung/detail/49535/17.-Ebersberger-Seelauf-Ebersberg.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.ebersberger-s
+ eelauf.de/
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/49535/17.-Ebersberger-Seelauf-Ebe
- rsberg.htm
+URL:https://www.ebersberger-seelauf.de/
 END:VEVENT
 END:VCALENDAR

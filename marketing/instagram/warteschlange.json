@@ -46,13 +46,15 @@
    "id": "carboloading",
    "format": "erklaer",
    "thema": "carboloading",
-   "ab": "2026-11-30"
+   "ab": "2026-11-30",
+   "gepostet": "2026-11-30"
   },
   {
    "id": "hoehenmeter",
    "format": "erklaer",
    "thema": "hoehenmeter",
-   "ab": "2026-12-01"
+   "ab": "2026-12-01",
+   "gepostet": "2026-12-01"
   },
   {
    "id": "schlaf",
@@ -65,7 +67,8 @@
    "format": "erklaer",
    "thema": "dawg",
    "ab": "2026-11-29",
-   "_note": "Bestes Reel – Sonntag, 29.11., 18 Uhr (vom Nutzer am 28.11.2026 so entschieden)"
+   "_note": "Bestes Reel – Sonntag, 29.11., 18 Uhr (vom Nutzer am 28.11.2026 so entschieden)",
+   "gepostet": "2026-11-29"
   },
   {
    "id": "muskelkater",

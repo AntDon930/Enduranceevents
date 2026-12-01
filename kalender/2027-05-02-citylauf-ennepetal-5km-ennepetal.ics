@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-citylauf-ennepetal-5km-ennepetal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Citylauf Ennepetal – 5 km Einzel- und Firmenlauf
+LOCATION:Ennepetal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://gewonnenzeit.d
+ e/citylauf-ennepetal/v2/
+TRANSP:TRANSPARENT
+URL:https://gewonnenzeit.de/citylauf-ennepetal/v2/
+END:VEVENT
+END:VCALENDAR

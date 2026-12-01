@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-barockstadt-fulda-triathlon-swim-run-25-5km-fulda@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Barockstadt Fulda Triathlon & Swim&Run – Sprintdistanz 25.5 km
+LOCATION:Fulda\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 25.5 km\nhttps://www.wff
+ .de/
+TRANSP:TRANSPARENT
+URL:https://www.wff.de/
+END:VEVENT
+END:VCALENDAR

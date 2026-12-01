@@ -11,10 +11,9 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Obertrubacher Crosslauf
 LOCATION:Obertrubach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8.4 km\nhttps://ladv.de/aussc
- hreibung/detail/48852/Obertrubacher-Crosslauf-Obertrubach.htm
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8.4 km\nhttps://spvgg-obertru
+ bach.de/1-crosslauf-2/
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/48852/Obertrubacher-Crosslauf-Obe
- rtrubach.htm
+URL:https://spvgg-obertrubach.de/1-crosslauf-2/
 END:VEVENT
 END:VCALENDAR

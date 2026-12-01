@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-neroman-cross-triathlon-25-5km-wiesbaden@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Neroman Cross-Triathlon – Neroman Cross-Triathlon / Swim & Bike
+LOCATION:Wiesbaden\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Cross\nLänge: 25.5 km\nhttps://www.lcoly
+ mpia.de/index.php/events-menue/neroman/programm
+TRANSP:TRANSPARENT
+URL:https://www.lcolympia.de/index.php/events-menue/neroman/programm
+END:VEVENT
+END:VCALENDAR

@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Hohenberger Gschwendt Berglauf
 LOCATION:Hohenberg\, Österreich
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://my.raceresult.com/
- 434798/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttp://www.traisentaler-be
+ rglaufcup.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434798/
+URL:http://www.traisentaler-berglaufcup.at
 END:VEVENT
 END:VCALENDAR

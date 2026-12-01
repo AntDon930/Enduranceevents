@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-internationaler-zwettler-raml-gastro-7-bruckenla-x-zwettl-a
+ n-der-rodl@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Internationaler Zwettler Raml-Gastro 7-Brückenlauf
+LOCATION:Zwettl an der Rodl\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.7-brueckenlauf
+ .at
+TRANSP:TRANSPARENT
+URL:http://www.7-brueckenlauf.at
+END:VEVENT
+END:VCALENDAR

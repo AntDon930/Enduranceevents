@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Quarterman Germany Triathlon
 LOCATION:Bruchköbel\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: -\nhttps://my.raceresult
- .com/424804/
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: -\nhttp://www.quarterman
+ -germany.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/424804/
+URL:http://www.quarterman-germany.de/
 END:VEVENT
 END:VCALENDAR

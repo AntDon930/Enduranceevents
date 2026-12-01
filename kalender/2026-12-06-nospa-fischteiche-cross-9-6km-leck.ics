@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Nospa Fischteiche Cross
 LOCATION:Leck\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9.6 km\nhttp://www.sv-enge-sa
- nde.de
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9.6 km\nhttps://sv-enge-sande
+ .de
 TRANSP:TRANSPARENT
-URL:http://www.sv-enge-sande.de
+URL:https://sv-enge-sande.de
 END:VEVENT
 END:VCALENDAR

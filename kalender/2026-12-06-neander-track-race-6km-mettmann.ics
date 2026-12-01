@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-06-neander-track-race-6km-mettmann@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Neander//Track//Race
+LOCATION:Mettmann\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.me-sport.d
+ e/de/me-sport-plus/neandertrackrace/
+TRANSP:TRANSPARENT
+URL:https://www.me-sport.de/de/me-sport-plus/neandertrackrace/
+END:VEVENT
+END:VCALENDAR

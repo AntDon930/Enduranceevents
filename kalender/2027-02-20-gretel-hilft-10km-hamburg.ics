@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Gretel Hilft!
 LOCATION:Hamburg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/431838/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.gretel-be
+ rgmann-schule.de/index.php?id=5&uid=840
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/431838/
+URL:https://www.gretel-bergmann-schule.de/index.php?id=5&uid=840
 END:VEVENT
 END:VCALENDAR

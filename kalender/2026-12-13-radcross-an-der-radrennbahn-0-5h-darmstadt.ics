@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-radcross-an-der-radrennbahn-0-5h-darmstadt@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Radcross an der Radrennbahn – Cyclocross
+LOCATION:Darmstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Cyclecross\nLänge: 30 min\nhttps://www.vc1
+ 899darmstadt.de/crossrennen
+TRANSP:TRANSPARENT
+URL:https://www.vc1899darmstadt.de/crossrennen
+END:VEVENT
+END:VCALENDAR

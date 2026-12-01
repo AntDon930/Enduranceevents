@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-ampermarathon-14km-olching@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Ampermarathon
+LOCATION:Olching\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 14 km\nhttps://www.schwaigfe
+ ld.de/gemeinsam-aktiv-nachbarschaft/ampermarathon/ampermarathon-2027
+TRANSP:TRANSPARENT
+URL:https://www.schwaigfeld.de/gemeinsam-aktiv-nachbarschaft/ampermarathon
+ /ampermarathon-2027
+END:VEVENT
+END:VCALENDAR

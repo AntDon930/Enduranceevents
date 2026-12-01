@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Firmenlauf Dortmund
 LOCATION:Dortmund\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /433863/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://aok-firmenlauf-do
+ rtmund.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433863/
+URL:https://aok-firmenlauf-dortmund.de
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-rur-marathon-runde-um-rutersheim-42-2km-rutersheim@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:RuR-Marathon "Runde um Rutersheim"
+LOCATION:Rutersheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://100marathon
+ 42.de/blog/eigene-laeufe/rur
+TRANSP:TRANSPARENT
+URL:https://100marathon42.de/blog/eigene-laeufe/rur
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-self-transcendence-2-mile-race-heidelberg-x-heidelberg@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Self-Transcendence 2 Mile Race - Heidelberg
+LOCATION:Heidelberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://de.srichinmoyrace
+ s.org/self-transcendence-2-mile-race/
+TRANSP:TRANSPARENT
+URL:https://de.srichinmoyraces.org/self-transcendence-2-mile-race/
+END:VEVENT
+END:VCALENDAR

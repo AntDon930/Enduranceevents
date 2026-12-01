@@ -29323,7 +29323,6 @@
   "land": "Deutschland",
   "webseite": "https://www.cyclingclub-duesseldorf.de/",
   "instagram": "https://www.instagram.com/cyclingclubduesseldorf/",
-  "strava": "https://www.strava.com/clubs/2214",
   "sprachen": [
    "de"
   ],
@@ -29368,7 +29367,6 @@
   "land": "Deutschland",
   "webseite": "https://www.cyclingclub-duesseldorf.de/",
   "instagram": "https://www.instagram.com/cyclingclubduesseldorf/",
-  "strava": "https://www.strava.com/clubs/2214",
   "sprachen": [
    "de"
   ],
@@ -30860,12 +30858,21 @@
   "beschreibung_de": "Lockerer Frauenlauf am Dienstagmorgen an der Isar: 5 km im Plaudertempo, danach gemeinsamer Kaffee.",
   "beschreibung_en": "Easy women's run on Tuesday mornings by the Isar: 5 km at chatty pace, coffee together afterwards.",
   "land": "Deutschland",
-  "geprueft": "2026-11-20",
+  "geprueft": "2026-11-30",
   "zuletzt_aktiv": "2026-11-20",
   "quelle": [
    "https://www.strava.com/clubs/1531019",
-   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers"
-  ]
+   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers",
+   "https://pink-girls-club.myshopify.com/ (Häufige Fragen: Community Runs kostenlos, Zusage im Strava-Club; Bildschirmfoto des Betreibers vom 30.11.2026)"
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "Zusage im Strava-Club",
+  "webseite": "https://pink-girls-club.myshopify.com/"
  },
  {
   "id": "innsbruck-pink-girls-club",
@@ -30897,12 +30904,21 @@
   ],
   "beschreibung_de": "Lockerer Frauenlauf am Mittwochmorgen ab dem Innsbrucker Marktplatz, im Plaudertempo, danach gemeinsamer Kaffee.",
   "beschreibung_en": "Easy women's run on Wednesday mornings from Innsbruck's Marktplatz at chatty pace, coffee together afterwards.",
-  "geprueft": "2026-11-20",
+  "geprueft": "2026-11-30",
   "zuletzt_aktiv": "2026-11-20",
   "quelle": [
    "https://www.strava.com/clubs/1531019",
-   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers"
-  ]
+   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers",
+   "https://pink-girls-club.myshopify.com/ (Häufige Fragen: Community Runs kostenlos, Zusage im Strava-Club; Bildschirmfoto des Betreibers vom 30.11.2026)"
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "Zusage im Strava-Club",
+  "webseite": "https://pink-girls-club.myshopify.com/"
  },
  {
   "id": "frankfurt-rightnow-run-club",
@@ -31551,5 +31567,596 @@
    10
   ],
   "instagram": "https://www.instagram.com/ukrainianrunningclub_frankfurt/"
+ },
+ {
+  "id": "heppenheim-bike-innovations-sonntagsrunde",
+  "name": "bike-innovations Sonntagsrunde (Gravel)",
+  "art": "Fahrrad",
+  "stadt": "Heppenheim",
+  "land": "Deutschland",
+  "treffpunkt": "bike-innovations, Kalterer Straße 4B, 64646 Heppenheim",
+  "lat": 49.64203,
+  "lon": 8.63342,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "09:30",
+    "bezeichnung": "Sonntagsrunde Gravel (Advanced), Treffen 09:15; im Dezember als Adventsgravel"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   60,
+   60
+  ],
+  "pace": {
+   "von": 24,
+   "bis": 24
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "stufen": [
+   "fortgeschritten"
+  ],
+  "merkmale": [
+   "no_drop"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Wöchentlicher Rhythmus aus 19 angekündigten Sonntagsterminen (06.12.2026 bis 2027) bei grouprides.cc abgeleitet, auf der Seite nicht wörtlich genannt; Uhrzeit von der Seite des 13.12. (Abfahrt 09:30).",
+  "beschreibung_de": "Gravel-Sonntagsrunde des Radladens bike-innovations für Fortgeschrittene: rund 60 km bei etwa 24 km/h, bei einer Panne wartet die Gruppe, danach Getränke im Laden.",
+  "beschreibung_en": "Sunday gravel ride of the bike-innovations shop for advanced riders: about 60 km at roughly 24 km/h, the group waits in case of a flat, drinks at the shop afterwards.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/bike-innovations-sonntagsrunde-(gravel-advanced)-xx.xx.xxxx-2026-12-13"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/bike-innovations-sonntagsrunde-(gravel-advanced)-xx.xx.xxxx-2026-12-13"
+ },
+ {
+  "id": "heppenheim-bike-innovations-feierabendrunde",
+  "name": "bike-innovations Feierabendrunde (Gravel)",
+  "art": "Fahrrad",
+  "stadt": "Heppenheim",
+  "land": "Deutschland",
+  "treffpunkt": "bike-innovations, Kalterer Straße 4B, 64646 Heppenheim",
+  "lat": 49.64203,
+  "lon": 8.63342,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "17:30",
+    "bezeichnung": "Feierabendrunde Gravel (Advanced), Treffen 17:15, Licht Pflicht"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   46,
+   46
+  ],
+  "pace": {
+   "von": 28,
+   "bis": 28
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "stufen": [
+   "fortgeschritten"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Wöchentlicher Rhythmus aus sieben angekündigten Donnerstagsterminen (03.12.2026 bis 28.01.2027) abgeleitet, auf der Seite nicht wörtlich genannt.",
+  "beschreibung_de": "Donnerstags-Feierabendrunde ab dem Radladen bike-innovations: rund 46 km Gravel bei etwa 28 km/h für Fortgeschrittene, Licht vorn und hinten ist Pflicht, danach Getränke im Laden.",
+  "beschreibung_en": "Thursday after-work gravel ride from the bike-innovations shop: about 46 km at roughly 28 km/h for advanced riders, front and rear lights mandatory, drinks at the shop afterwards.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/bike-innovations-feierabendrunde-(gravel)-05.02.2026-2026-12-03"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/bike-innovations-feierabendrunde-(gravel)-05.02.2026-2026-12-03"
+ },
+ {
+  "id": "muenchen-trek-schotterstag",
+  "name": "SCHOTTERSTAG – Thursday After Work Gravel Ride (Trek München Nord)",
+  "art": "Fahrrad",
+  "stadt": "München",
+  "land": "Deutschland",
+  "treffpunkt": "Trek Bicycle München Nord, Mies-van-der-Rohe-Straße 6, 80807 München",
+  "lat": 48.17636,
+  "lon": 11.5925,
+  "termine": [
+   {
+    "rhythmus": "monatlich",
+    "nter": 2,
+    "wochentag": 4,
+    "uhrzeit": "17:45",
+    "bezeichnung": "Treffen 17:30"
+   },
+   {
+    "rhythmus": "monatlich",
+    "nter": 4,
+    "wochentag": 4,
+    "uhrzeit": "17:45",
+    "bezeichnung": "Treffen 17:30"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   40,
+   40
+  ],
+  "pace": {
+   "von": 22,
+   "bis": 22
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "webseite": "https://www.trekbikes.com/de/de_DE/stores/germany/",
+  "merkmale": [
+   "no_drop",
+   "anfaengerfreundlich"
+  ],
+  "beschreibung_de": "In der Wintersaison 2026/27 jeden 2. und 4. Donnerstag: rund 40 km Social-Gravelrunde (auch MTB) bei etwa 22 km/h ab dem Trek-Laden München Nord, kein Drop-Ride; Helm und Licht sind Pflicht.",
+  "beschreibung_en": "Every 2nd and 4th Thursday in the 2026/27 winter season: a social gravel ride (MTB welcome) of about 40 km at roughly 22 km/h from the Trek store Munich North, no-drop; helmet and lights mandatory.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/schotterstag-thursday-after-work-gravel-ride-2026-12-10"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01"
+ },
+ {
+  "id": "aachen-rose-oecher-party-pacer",
+  "name": "Öcher Party Pacer (ROSE Bikes Aachen)",
+  "art": "Fahrrad",
+  "stadt": "Aachen",
+  "land": "Deutschland",
+  "treffpunkt": "Neumarkt 3, 52066 Aachen (Kaffee bei Max von Berlekamps)",
+  "lat": 50.76861,
+  "lon": 6.107,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:30",
+    "bezeichnung": "Treffen 10:00 zum Kaffee, Roll-out 10:30"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   40,
+   60
+  ],
+  "pace": {
+   "von": 26,
+   "bis": 26
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "merkmale": [
+   "kaffee"
+  ],
+  "beschreibung_de": "Jeden Samstagvormittag entspannte Rennradrunde von ROSE Bikes in Aachen: 40–60 km bei rund 26 km/h, je nach Gruppe; Treffen um 10 Uhr zum Kaffee am Neumarkt, gefahren wird auch im Winter.",
+  "beschreibung_en": "Relaxed road ride by ROSE Bikes in Aachen every Saturday morning: 40–60 km at around 26 km/h depending on the group; meet at 10 am for coffee at Neumarkt, rides continue through winter.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/ocher-party-pacer-2026-12-05"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/ocher-party-pacer-2026-12-05"
+ },
+ {
+  "id": "braunschweig-rose-winterabend-gravel",
+  "name": "WINTERABEND-Gravel (ROSE Bikes Braunschweig)",
+  "art": "Fahrrad",
+  "stadt": "Braunschweig",
+  "land": "Deutschland",
+  "treffpunkt": "Monkey Island, Wendenmaschstraße 20, 38114 Braunschweig",
+  "lat": 52.27438,
+  "lon": 10.52261,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-02",
+    "uhrzeit": "17:00"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-09",
+    "uhrzeit": "17:00"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-16",
+    "uhrzeit": "17:00"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   35,
+   35
+  ],
+  "pace": {
+   "von": 22,
+   "bis": 22
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "merkmale": [
+   "anfaengerfreundlich"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Nur für die Mittwoche im Dezember 2026 angekündigt (drei Termine bei grouprides.cc); ob es im Januar weitergeht, ist offen.",
+  "beschreibung_de": "Kurze Nacht-Gravelrunde jeden Mittwoch im Dezember: rund 35 km flach bei etwa 22 km/h auf breiten Schotterwegen; gutes Licht ist Pflicht.",
+  "beschreibung_en": "Short night gravel ride every Wednesday in December: about 35 km, flat, at roughly 22 km/h on wide gravel paths; good lights are a must.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/winterabend-gravel-2026-12-02"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/winterabend-gravel-2026-12-02"
+ },
+ {
+  "id": "wuerzburg-saturday-bakery-ride",
+  "name": "Saturday Bakery Ride Würzburg",
+  "art": "Fahrrad",
+  "stadt": "Würzburg",
+  "land": "Deutschland",
+  "treffpunkt": "Jahndenkmal am Sanderring, 97070 Würzburg",
+  "lat": 49.7859,
+  "lon": 9.9323,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:00"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   60,
+   60
+  ],
+  "pace": {
+   "von": 25,
+   "bis": 27
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "merkmale": [
+   "no_drop",
+   "kaffee",
+   "anfaengerfreundlich"
+  ],
+  "beschreibung_de": "Entspannter Community-Ride für Rennradfahrer jeden Samstag: rund 60 km mit 25–27 km/h durchs fränkische Weinland und das Maintal zu einer Bäckerei, No-Drop; Gravelräder mit genug Reifendruck sind willkommen.",
+  "beschreibung_en": "Relaxed community road ride every Saturday: about 60 km at 25–27 km/h through Franconian wine country and the Main valley to a bakery stop, no-drop; gravel bikes with firm tyres welcome.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/saturday-bakery-ride-2026-12-05"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/saturday-bakery-ride-2026-12-05"
+ },
+ {
+  "id": "frechen-mtb-gravel-viktoria-loevenich",
+  "name": "MTB & Gravel-Training Viktoria Lövenich",
+  "art": "Fahrrad",
+  "stadt": "Frechen",
+  "land": "Deutschland",
+  "treffpunkt": "Aachener Straße / Ecke Hamblock-Mühlen-Straße, 50226 Frechen-Königsdorf",
+  "lat": 50.9385,
+  "lon": 6.7735,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:00",
+    "bezeichnung": "Oktober bis März"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   50,
+   75
+  ],
+  "pace": {
+   "von": 25,
+   "bis": 25
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "merkmale": [
+   "mehrere_gruppen"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Vereinstraining (Viktoria Lövenich): ob Gäste ohne Mitgliedschaft mitfahren dürfen, steht nicht auf der Seite; Koordinaten nur ungefähr (Königsdorf, Aachener Straße) – die Kreuzung war nicht zu geokodieren; am 19.12.2026 ist kein Termin eingetragen.",
+  "beschreibung_de": "MTB- und Gravel-Touren von Oktober bis März, samstags um 10 Uhr ab Königsdorf: 50–75 km je nach Untergrund bei rund 25 km/h, Strecken und Gruppen werden vor Ort eingeteilt.",
+  "beschreibung_en": "MTB and gravel rides from October to March, Saturdays at 10 am from Königsdorf: 50–75 km depending on conditions at around 25 km/h; routes and groups are arranged on site.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/mtbandgravel-training-viktoria-lovenich-2026-12-05"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/mtbandgravel-training-viktoria-lovenich-2026-12-05"
+ },
+ {
+  "id": "bremerhaven-havenbike-sundayride",
+  "name": "havenBike SundayRide",
+  "art": "Fahrrad",
+  "stadt": "Bremerhaven",
+  "land": "Deutschland",
+  "treffpunkt": "havenBike, Schiffdorfer Chaussee 192, 27574 Bremerhaven",
+  "lat": 53.52962,
+  "lon": 8.62799,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-20",
+    "uhrzeit": "11:00",
+    "bezeichnung": "SundayRide #2 – Apeler See mit Drangstedter Wald, 53 km"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   53,
+   53
+  ],
+  "pace": {
+   "von": 20,
+   "bis": 20
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "merkmale": [
+   "mehrere_gruppen",
+   "anfaengerfreundlich"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Rhythmus unklar: gelesen ist nur der Termin am 20.12.2026 (11:00); die Sitemap von grouprides.cc führt weitere SundayRides (Jan./Feb. 2027) mit widersprüchlichen Daten in der Adresse – vermutlich monatlich, nicht belegt.",
+  "beschreibung_de": "Entspannte Gravelrunde des Radladens havenBike über festen Untergrund (S0, flach), rund 53 km bei etwa 20 km/h in zwei Gruppen (Cappuccino und Kette rechts) – kein Wettkampf.",
+  "beschreibung_en": "Relaxed hardpack gravel ride by the havenBike shop (S0, flat), about 53 km at roughly 20 km/h in two groups (cappuccino and fast) – not a race.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/havenbike-sundayride-2-apeler-see-mit-drangstedter-wald-2026-12-18"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/havenbike-sundayride-2-apeler-see-mit-drangstedter-wald-2026-12-18"
+ },
+ {
+  "id": "muenchen-1860-running-mittwoch",
+  "name": "1860 Running – Easy Run & Einsteigerlauf am Mittwoch",
+  "art": "Laufen",
+  "stadt": "München",
+  "land": "Deutschland",
+  "treffpunkt": "Marie-Therese Gasthaus, Pettenkoferstraße 48, 80336 München",
+  "lat": 48.13537,
+  "lon": 11.55359,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "18:30",
+    "bezeichnung": "Easy Run (6–7 km, 6:00–6:30 min/km) und parallel Einsteigerlauf",
+    "distanz_km": [
+     6,
+     7
+    ]
+   }
+  ],
+  "distanz_km": [
+   6,
+   7
+  ],
+  "pace": {
+   "von": "6:00",
+   "bis": "6:30"
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "instagram": "https://www.instagram.com/1860running/",
+  "merkmale": [
+   "mehrere_gruppen",
+   "anfaengerfreundlich"
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": "Vereinsangebot; Nichtmitglieder zum Probetraining – Beitrag bei dauerhafter Teilnahme nicht gelesen"
+  },
+  "pruefung_offen": true,
+  "pruefung_grund": "Verein: Nichtmitglieder sind nur zum Probetraining eingeladen, Mitgliedsbeitrag unbekannt; Treffpunkte und Zeiten der anderen Wocheneinheiten (Di, Do, Fr, Sa/So) nicht gelesen. Ersetzt den Kandidaten ig:1860running.",
+  "beschreibung_de": "Mittwochs zwei parallel startende Laufgruppen von 1860 Running: Easy Run über 6–7 km in 6:00–6:30 min/km und ein Einsteigerlauf; Nichtmitglieder können zum Probetraining kommen. Weitere Einheiten (Intervalle dienstags, Westkurve Run donnerstags, Early Bird freitags, Community Run 12 km am Wochenende) stehen bei grouprides.cc.",
+  "beschreibung_en": "Two parallel running groups by 1860 Running on Wednesdays: an easy run of 6–7 km at 6:00–6:30 min/km and a beginners' run; non-members can join for a trial session. Further sessions (Tuesday intervals, Thursday Westkurve run, Friday early bird, weekend 12 km community run) are listed on grouprides.cc.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/28or10-easy-run-mittwoch-1860-running-2026-12-02",
+   "https://www.grouprides.cc/sitemap-events-upcoming.xml"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01"
+ },
+ {
+  "id": "berlin-open-gravel-berlin",
+  "name": "Open Gravel Berlin – Mittwochsride",
+  "art": "Fahrrad",
+  "stadt": "Berlin",
+  "land": "Deutschland",
+  "treffpunkt": "Wilhelm-Kuhr-Straße 64, 13187 Berlin (Pankow)",
+  "lat": 52.5677,
+  "lon": 13.39101,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "18:30"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   40,
+   45
+  ],
+  "pace": {
+   "von": 18,
+   "bis": 20
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "strava": "https://www.strava.com/clubs/2211864",
+  "merkmale": [
+   "no_drop",
+   "anfaengerfreundlich"
+  ],
+  "beschreibung_de": "Entspannter Gravel-Ride jeden Mittwoch ab Pankow: 40–45 km mit einem Schnitt unter 20 km/h, No-Drop, kurze Pausen, Abschluss am Späti; Helm ist Pflicht, im Dunkeln Licht.",
+  "beschreibung_en": "Relaxed gravel ride every Wednesday from Pankow: 40–45 km at an average below 20 km/h, no-drop, short breaks, finishing at a Späti; helmet mandatory, lights after dark.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/open-gravel-berlin-ride-23-2026-12-02",
+   "https://www.strava.com/clubs/2211864",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01"
+ },
+ {
+  "id": "leinefelde-gravel-eichsfeld-sunday-ride",
+  "name": "GRAVEL.Eichsfeld Sunday Ride",
+  "art": "Fahrrad",
+  "stadt": "Leinefelde-Worbis",
+  "land": "Deutschland",
+  "treffpunkt": "Bäckerei Helbing, Ernemannstraße 12, 37327 Leinefelde-Worbis (OT Leinefelde)",
+  "lat": 51.3908,
+  "lon": 10.34356,
+  "termine": [
+   {
+    "rhythmus": "monatlich",
+    "nter": 2,
+    "wochentag": 7,
+    "uhrzeit": "09:30",
+    "bezeichnung": "November bis März, Treffen 09:15"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   40,
+   60
+  ],
+  "pace": {
+   "von": 20,
+   "bis": 20
+  },
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "merkmale": [
+   "no_drop",
+   "kaffee",
+   "anfaengerfreundlich"
+  ],
+  "beschreibung_de": "Monatlicher Gravel-Ride im Eichsfeld, von November bis März immer am 2. Sonntag: 40–60 km als Social Ride mit Sammeln nach Anstiegen; Gravel, E-Gravel, MTB und ATB willkommen, Heißgetränk und Frühstück am Treffpunkt möglich.",
+  "beschreibung_en": "Monthly gravel ride in the Eichsfeld region, on the 2nd Sunday from November to March: 40–60 km as a social ride regrouping after climbs; gravel, e-gravel, MTB and ATB welcome, hot drinks and breakfast available at the meeting point.",
+  "quelle": [
+   "https://www.grouprides.cc/rides/gravel.eichsfeld-x-gravel-sunday-2026-12-13"
+  ],
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "webseite": "https://www.grouprides.cc/rides/gravel.eichsfeld-x-gravel-sunday-2026-12-13"
+ },
+ {
+  "id": "stuttgart-bike-night",
+  "name": "Stuttgart Bike Night",
+  "art": "Fahrrad",
+  "stadt": "Stuttgart",
+  "land": "Deutschland",
+  "treffpunkt": "Am Schwanenplatz 10",
+  "lat": 48.7968,
+  "lon": 9.20505,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "19:00"
+   }
+  ],
+  "anmeldung": "nein",
+  "webseite": "https://stuttgartbikenight.de/",
+  "strava": "https://www.strava.com/clubs/stuttgartbikenight",
+  "beschreibung_de": "Jeden Donnerstagabend gemeinsame Runde im Critical-Mass-Stil durch die Stuttgarter Innenstadt, im Party-Tempo; danach Bier oder Limo.",
+  "beschreibung_en": "Every Thursday evening a critical-mass-style group ride through downtown Stuttgart at party pace; drinks afterwards.",
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "quelle": [
+   "https://www.strava.com/clubs/stuttgartbikenight",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
+  "id": "koeln-muehlen-freibier-cycling-club",
+  "name": "Mühlen Freibier Cycling Club (MFCC)",
+  "art": "Fahrrad",
+  "stadt": "Köln",
+  "land": "Deutschland",
+  "treffpunkt": "Rathenauplatz",
+  "lat": 50.93052,
+  "lon": 6.93689,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-06",
+    "uhrzeit": "14:00",
+    "bezeichnung": "Nikolaus Ride: Kaffee ab 14:00, Abfahrt 14:30, ca. 55 km, Kostüme willkommen"
+   }
+  ],
+  "webseite": "https://muehlenkoelsch.de/friends-family/muehlen-freibier-cycling-club/",
+  "strava": "https://www.strava.com/clubs/1263882",
+  "distanz_km": [
+   55,
+   55
+  ],
+  "beschreibung_de": "Kölner Cycling Club rund um Mühlen Kölsch: gemeinsame Ausfahrten und Specials wie der Nikolaus Ride. Die Termine werden einzeln angekündigt.",
+  "beschreibung_en": "Cologne cycling club around Mühlen Kölsch: group rides and specials such as the Nikolaus Ride. Dates are announced individually.",
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "quelle": [
+   "https://www.strava.com/clubs/1263882",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
+  "id": "muenchen-paniagua-laeuft",
+  "name": "Paniagua Cycling Club – LÆUFT (Run & Coffee)",
+  "art": "Laufen",
+  "stadt": "München",
+  "land": "Deutschland",
+  "treffpunkt": "PACEA, Ickstattstraße 21",
+  "lat": 48.12766,
+  "lon": 11.57362,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "06:50",
+    "bezeichnung": "Treff 6:50, Start 7:00: 10,5 km in 5:30–5:45 oder 8 km in 6:00–6:30 min/km, danach Kaffee"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/paniaguacyclingclub",
+  "instagram": "https://www.instagram.com/paniaguacyclingclub/",
+  "distanz_km": [
+   8,
+   10.5
+  ],
+  "pace": {
+   "von": "5:30",
+   "bis": "6:30"
+  },
+  "merkmale": [
+   "mehrere_gruppen",
+   "kaffee",
+   "gepaeck"
+  ],
+  "beschreibung_de": "Im Herbst und Winter läuft der Münchner Radclub statt zu fahren: dienstags früh zwei Tempogruppen ab dem PACEA, danach Kaffee und Gebäck. Taschen können dort bleiben.",
+  "beschreibung_en": "In autumn and winter the Munich cycling club runs instead of rides: two pace groups early on Tuesdays from PACEA, coffee and pastries afterwards. Bag drop available.",
+  "geprueft": "2026-12-01",
+  "zuletzt_aktiv": "2026-12-01",
+  "quelle": [
+   "https://www.strava.com/clubs/paniaguacyclingclub",
+   "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
+  ]
  }
 ]

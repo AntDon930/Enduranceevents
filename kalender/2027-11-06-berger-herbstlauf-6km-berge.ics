@@ -10,9 +10,10 @@ DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:Berger Herbstlauf – 6 km Jedermannlauf
 LOCATION:Berge\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.laufen-os.
- de/wettkaempfe/berger-herbstlauf-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.tus-berge.
+ de/lauftreff/berger-adventslauf-2/berger-adventslauf-2025/
 TRANSP:TRANSPARENT
-URL:https://www.laufen-os.de/wettkaempfe/berger-herbstlauf-2027
+URL:https://www.tus-berge.de/lauftreff/berger-adventslauf-2/berger-advents
+ lauf-2025/
 END:VEVENT
 END:VCALENDAR

@@ -7933,11 +7933,11 @@
     "notiz": "Seite abgerufen, nennt den Lauf (nikolaus)."
   },
   "Nikolaus Waldlauf - Weißenbrunn|2026-12-05": {
-    "am": "2026-09-19",
+    "am": "2026-12-01",
     "ergebnis": "link_ok",
-    "quelle": "xn--leichtathletik-weienbrunn-dbc.de",
-    "alt": "https://xn--leichtathletik-weienbrunn-dbc.de/",
-    "notiz": "Seite abgerufen, nennt den Lauf (nikolaus)."
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/404723/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Nikolaus-Lauf Senftenberg|2026-12-05": {
     "am": "2026-10-05",
@@ -8479,11 +8479,11 @@
     "notiz": "Websuche nannte https://www.triathlonchemnitz.de/veranstaltungen/silvesterlauf/, Seite nennt den Lauf nicht erkennbar (Status 403) - baer-service.de bleibt."
   },
   "Emsauen Rheine Ultramarathon|2026-12-31": {
-    "am": "2026-09-19",
-    "ergebnis": "link_ok",
-    "quelle": "ultra-uwe-unterwegs.de",
-    "alt": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "notiz": "Seite abgerufen, nennt den Lauf (emsauen)."
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/414235/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://ultra-uwe-unterwegs.de/) - my.raceresult.com bleibt."
   },
   "Erfurter Silvesterlauf|2026-12-31": {
     "am": "2026-09-19",
@@ -9067,11 +9067,11 @@
     "notiz": "Seite abgerufen, nennt den Lauf (monschau, datum)."
   },
   "Prellsteinrennen|2027-01-31": {
-    "am": "2026-09-19",
-    "ergebnis": "link_ok",
-    "quelle": "prellsteinrennen.de",
-    "alt": "https://prellsteinrennen.de/",
-    "notiz": "Seite abgerufen, nennt den Lauf (prellsteinrennen)."
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/424989/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Bühlauer Winterlauf Serie|2027-02-06": {
     "am": "2026-09-19",
@@ -10524,11 +10524,11 @@
     "notiz": "Seite abgerufen, nennt den Lauf (rhein)."
   },
   "Rund um Marialinden|2027-05-02": {
-    "am": "2026-09-19",
-    "ergebnis": "link_ok",
-    "quelle": "quaelixfaktor.de",
-    "alt": "https://quaelixfaktor.de/marialinden",
-    "notiz": "Seite abgerufen, nennt den Lauf (marialinden)."
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/399971/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Schweriner Sachsenhausen-Gedenklauf|2027-05-02": {
     "am": "2026-09-19",
@@ -11651,11 +11651,11 @@
     "notiz": "Seite abgerufen, nennt den Lauf (datum)."
   },
   "Europamarathon|2027-06-06": {
-    "am": "2026-09-19",
-    "ergebnis": "link_ok",
-    "quelle": "www.europamarathon.de",
-    "alt": "https://www.europamarathon.de/",
-    "notiz": "Seite abgerufen, nennt den Lauf (europamarathon)."
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "europamarathon.de",
+    "alt": "https://my.raceresult.com/419509/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.europamarathon.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:europamarathon, datum). Linkprüfung 2026-12-01."
   },
   "Harzgeröder Klippenlauf|2027-06-06": {
     "am": "2026-09-19",
@@ -13338,11 +13338,11 @@
     "notiz": "Seite abgerufen, nennt den Lauf (blankeneser)."
   },
   "Burgwald - Märchen - Marathon|2027-08-29": {
-    "am": "2026-09-19",
-    "ergebnis": "link_ok",
-    "quelle": "bmm-rauschenberg.de",
-    "alt": "https://bmm-rauschenberg.de/",
-    "notiz": "Seite abgerufen, nennt den Lauf (burgwald)."
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/422588/registration",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "CrossDeLuxe Freital|2027-08-29": {
     "am": "2026-09-19",
@@ -14927,11 +14927,11 @@
     "notiz": "Websuche nannte http://www.tsv-gluecksburg.de/, Seite nennt den Lauf nicht erkennbar (Status 200) - my.raceresult.com bleibt."
   },
   "Bremer Bergmarathon|2026-12-05": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/373210/",
-    "notiz": "Websuche: Bremer Marathon-Serie (Helmut Rosieka / Olaf Häsler), nur raceresult und Laufberichte, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Olaf Häsler) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Crosslauf am Rodelberg|2026-12-05": {
     "am": "2026-09-19",
@@ -15011,11 +15011,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://leichtathletik.susoberaden.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (barbara). Linkprüfung 2026-10-05."
   },
   "Johannesbad Nikolauslauf|2026-12-06": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
-    "quelle": "ladv.de",
-    "alt": "https://ladv.de/ausschreibung/detail/48938/2.-Johannesbad-Nikolauslauf-Orscholz.htm",
-    "notiz": "Websuche: Ausrichter Athletic Perl (Markus Krempchen), Anmeldung über meisterchip.de, keine Veranstalterseite; Johannesbad-Klinik ist der Namensgeber | erneut geprüft 2026-10-05: Portalseite ohne Link auf eine Seite, die den Lauf nennt - Portallink bleibt."
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427868/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Klausdorfer Nikolauslauf|2026-12-06": {
     "am": "2026-09-19",
@@ -15046,11 +15046,11 @@
     "notiz": "Veranstalterseite statt ladv.de: https://www.meinatsv.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (ahrensburger). Linkprüfung 2026-09-19."
   },
   "Nospa Fischteiche Cross|2026-12-06": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
-    "quelle": "my.raceresult.com",
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "sv-enge-sande.de",
     "alt": "https://my.raceresult.com/420973/",
-    "notiz": "Websuche: Veranstalter SV Enge-Sande, die Vereinsseite (www.sv-enge-sande.de, an der 9,6-km-Zeile hinterlegt) nennt den Cross nicht auf der Startseite; keine eigene Seite des Laufs - raceresult bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: SV Enge-Sande Enger Straße 13c 25917 Enge-Sande) - Portallink bleibt."
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://sv-enge-sande.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (fischteiche). Linkprüfung 2026-12-01."
   },
   "Sport-Tahedl-Nikolauslauf - Regensburg|2026-12-06": {
     "am": "2026-09-19",
@@ -15123,11 +15123,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.ucsr-lev.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (christmas, datum). Linkprüfung 2026-09-19."
   },
   "Cross im Grund|2026-12-19": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/383400/",
-    "notiz": "Websuche: Veranstalter OCR-Squad Erfurt (13 km mit ~30 Hindernissen), nur raceresult und soziale Netze als Adresse - raceresult bleibt. Kategorie auf Hindernis gesetzt (Override) | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Heimat Salemannesbrunnen e.V. Herrenstraße 2 99090 Erfurt Telefon: +49 162 2624620 Mail: hv.salemannesbrunnen@gmail.com Ansprechpartner Sascha Elsäßer Mail: ocrsquaderfurt@gmail.com) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "43. Country Cross|2026-12-20": {
     "am": "2026-09-20",
@@ -15137,18 +15137,18 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.tussyke.de/Veranstaltung/crosslauf-42-country-cross/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (country). Linkprüfung 2026-09-20."
   },
   "Essener Rhein-Herne-Kanal Marathon|2026-12-20": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/395941/",
-    "notiz": "Websuche: privat organisiert von Michael Scheele (TUSEM Essen LA); die Seite tusem-leichtathletik.de/…/2-rhk-marathon.html liefert nur eine leere Hülle (4 KB, nennt den Lauf nicht) - raceresult bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Michael Scheele) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://www.tusem-leichtathletik.de/index.php/2-rhk-marathon) - my.raceresult.com bleibt."
   },
   "SOBVL|2026-12-20": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/365996/",
-    "notiz": "Websuche: SOBVL (Südost Berliner Vielläufer) sind Trainingsläufe in kleiner Runde, nur raceresult - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Südost Berliner Vielläufer) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Warendorfer Weihnachtslauf|2026-12-20": {
     "am": "2026-09-19",
@@ -15158,18 +15158,18 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://laufschule-tatje.de/weihnachtslauf/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (warendorfer). Linkprüfung 2026-09-19."
   },
   "Wir wollen doch nur laufen (Marathon-Serie)|2026-12-23": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/410899/",
-    "notiz": "Websuche: private Wuhlheide-Marathons von Jana und Micha Bieler, nur raceresult - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Jana Bieler) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Northeimer Heiligabend Marathon|2026-12-24": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/419707/",
-    "notiz": "Websuche: privat von Michael Kiene organisiert; michaelkiene.de (raceresult-Kontaktseite) nennt die Läufe nicht - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Laufen in Northeim Michael Kiene Nordring 8 37154 Northeim) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Wassermühlen-Ultra Rulle|2026-12-24": {
     "am": "2026-09-21",
@@ -15201,11 +15201,11 @@
     "notiz": "Veranstalterseite statt raceresult: Uwe Laigs eigene Terminseite ‚Uwes Laufangebote' nennt den Lauf als ‚1. Megalithgrab Sloopsteene Ultramarathon' (andere Schreibweise, deshalb kein Regel-Treffer). Linkprüfung 2026-09-21."
   },
   "Speck weg Serie Brockenläufe|2026-12-27": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/414030/",
-    "notiz": "Websuche: Speck-weg-Serie von Sigrid Eichner (Volkspark Prenzlauer Berg), nur raceresult und 100MC - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Sigrid Eichner Tel. 030 42 33 802) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Dörenther Klippen UltraTrail|2026-12-28": {
     "am": "2026-09-21",
@@ -15313,18 +15313,18 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.friedberger-silvesterlauf.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (host:friedberger, datum). Linkprüfung 2026-09-19."
   },
   "Fun & Erlebnis Marathons|2026-12-31": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/378406/",
-    "notiz": "Websuche: ‚Fun & Erlebnis Marathons' (Christian Hottas, Hamburg-Volksdorf) sind Zählmarathons des 100 Marathon Club ohne eigene Seite; die raceresult-Kontaktseite nennt teichwiesen.myblog.de (abgeschaltet) - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg Fon 01575 12 99 585) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Greifswalder Silvesterlauf|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/407623/",
-    "notiz": "Websuche nannte https://www.hsguni-greifswald.de/veranstaltungen/2784179/2025/12/31/48.-greifswalder-wgg-silvesterlauf.html, Seite nennt den Lauf nicht erkennbar (Status 404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: HSG UNI Greifswald Abt. Triathlon Karl-Liebknecht-Ring 2 17491 Greifswald Telefon: 03834-510030) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://www.citylauf-greifswald.de/) - my.raceresult.com bleibt."
   },
   "Häcker Silvesterlauf Rödinghausen|2026-12-31": {
     "am": "2026-09-20",
@@ -15334,11 +15334,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.cvjm-roedinghausen-silvesterlauf.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (host:roedinghausen). Linkprüfung 2026-09-20."
   },
   "Insel-Apotheke CUP|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/407796/",
-    "notiz": "Websuche nannte https://poelersv.de/, Seite nennt den Lauf nicht erkennbar (Status 200) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Poeler Sportverein 1923 e.V.) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.poelersv.de) - my.raceresult.com bleibt."
   },
   "Oberrodenbacher Silvesterlauf|2026-12-31": {
     "am": "2026-10-05",
@@ -15355,11 +15355,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://ssv-rhade.de/outdoor/laufen/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (rhader). Linkprüfung 2026-09-19."
   },
   "Silvester-Ultramarathon Breuna|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/422344/",
-    "notiz": "Websuche: nur raceresult und Laufkalender, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Melanie Ruppenthal) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Silvesterlauf Amberg|2026-12-31": {
     "am": "2026-09-19",
@@ -15397,11 +15397,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.xn--tus-mrschied-8ib.de/index.php/laufen/silvesterlauf/463-moerschieder-silvesterlauf - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (host:morschied, host:morschied). Linkprüfung 2026-09-20."
   },
   "Silvesterlauf Stadtlohn|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/421745/",
-    "notiz": "Websuche nannte http://www.sus-laufabteilung.de/, Seite nennt den Lauf nicht erkennbar (Status 200) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: SuS Stadtlohn 19/20 e.V. Laufabteilung Losberg 4 - 48703 Stadtlohn) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Silvesterlauf der LG Kaufungen|2026-12-31": {
     "am": "2026-09-19",
@@ -15425,11 +15425,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.crossdog.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (spessart). Linkprüfung 2026-09-19."
   },
   "Sylvester Marathon Bremen|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/410134/",
-    "notiz": "Websuche: Bremer Marathon-Serie (Helmut Rosieka / Olaf Häsler), nur raceresult und Laufberichte, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Olaf Häsler) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Sylvesterlauf Pfalzdorf|2026-12-31": {
     "am": "2026-09-20",
@@ -15446,11 +15446,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.silvesterlauf.nrw/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (danzturm). Linkprüfung 2026-09-20."
   },
   "Wir wollen doch nur laufen (Marathon-Serie)|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/410853/",
-    "notiz": "Websuche: private Wuhlheide-Marathons von Jana und Micha Bieler, nur raceresult - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Jana Bieler) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Lengericher UltraTrail|2027-01-01": {
     "am": "2026-09-21",
@@ -15460,11 +15460,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (lengericher). Linkprüfung 2026-09-21."
   },
   "Northeimer Neujahrsmarathon|2027-01-01": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/419711/",
-    "notiz": "Websuche: privat von Michael Kiene organisiert; michaelkiene.de (raceresult-Kontaktseite) nennt die Läufe nicht - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Laufen in Northeim Michael Kiene Nordring 8 37154 Northeim) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Die Ha(a)rd Winter|2027-01-02": {
     "am": "2026-09-19",
@@ -15495,11 +15495,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (eversburger). Linkprüfung 2026-09-21."
   },
   "Dreikönigslauf Sperrfechter Freizeitpark|2027-01-06": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/420604/",
-    "notiz": "Websuche: nur raceresult (Kontaktseite mit Platzhaltern) und Kalender; der Freizeitpark ist der Ort, nicht erkennbar der Veranstalter - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Camping am Hirschfeldsee - Sperrfechter Freizeitpark Hirschfeld 3 74229 Oedheim) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Winterlaufserie Eckernförde|2027-01-10": {
     "am": "2026-10-05",
@@ -15516,11 +15516,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.spiridon-haltern.de/Lauf%20/108_de_Ausschreibung.html - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (halterner). Linkprüfung 2026-09-20."
   },
   "Fun & Erlebnis Marathons - Schneverdingen|2027-01-17": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/379965/",
-    "notiz": "Websuche: ‚Fun & Erlebnis Marathons' (Christian Hottas, Hamburg-Volksdorf) sind Zählmarathons des 100 Marathon Club ohne eigene Seite; die raceresult-Kontaktseite nennt teichwiesen.myblog.de (abgeschaltet) - raceresult bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Nürnberger Winterlaufserie|2027-01-17": {
     "am": "2026-09-20",
@@ -15537,11 +15537,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.tsg-alten-buseck.com/winterlauf - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (host:alten, datum). Linkprüfung 2026-09-20."
   },
   "Leinetal-Ultra Winter Edition|2027-01-23": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/420165/",
-    "notiz": "Websuche: privat von Michael Kiene organisiert; michaelkiene.de (raceresult-Kontaktseite) nennt die Läufe nicht - raceresult bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Michael Kiene Nordring 8 37154 Northeim) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Insellauf Königswinter|2027-01-24": {
     "am": "2026-09-20",
@@ -15551,18 +15551,18 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: http://www.insellauf.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (host:insellauf, datum). Linkprüfung 2026-09-20."
   },
   "Vier Türme Hamme Ultra|2027-02-02": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/409915/",
-    "notiz": "Websuche: Bremer Marathon-Serie (Helmut Rosieka / Olaf Häsler), nur raceresult und Laufberichte, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Olaf Häsler) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Tunnelweg-Teufelskanzel-Trailmarathon|2027-02-06": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/405895/",
-    "notiz": "Websuche: privat von Gerno Semmelroth (Kleinalmerode) organisiert, raceresult-Kontaktseite ohne Website - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite nicht ladbar (429) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Do It Fast - Winter Edition|2027-02-07": {
     "am": "2026-09-20",
@@ -15572,11 +15572,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://doitfast.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (winter). Linkprüfung 2026-09-20."
   },
   "Haferberg - Hasenmühle UltraTrail|2027-02-07": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/405937/",
-    "notiz": "Websuche: privat von Gerno Semmelroth (Kleinalmerode) organisiert, raceresult-Kontaktseite ohne Website - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite nicht ladbar (429) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Nürnberger Winterlaufserie|2027-02-07": {
     "am": "2026-09-20",
@@ -15586,11 +15586,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://runningconcepts.de/nuernberger-winterlaufserie - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (nurnberger, datum). Linkprüfung 2026-09-20."
   },
   "Rosenmontags Marathon|2027-02-08": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/369959",
-    "notiz": "Websuche: Bremer Marathon-Serie (Helmut Rosieka / Olaf Häsler), nur raceresult und Laufberichte, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Olaf Häsler und die Nordbremer Prinzengarde) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Obertrubacher Crosslauf|2027-02-20": {
     "am": "2026-10-05",
@@ -15614,11 +15614,11 @@
     "notiz": "Veranstalterseite statt sas-online.net: https://winterlaufserie.net - auf der sas-online.net-Seite verlinkt, Zielseite nennt den Lauf (datum). Linkprüfung 2026-09-19."
   },
   "Treßsee Marathon|2027-02-21": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/386628",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: SV Freie Waldorfschule Flensburg e.V. Norderlück 5, 24988 Oeversee) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "HaWei by night|2027-02-26": {
     "am": "2026-09-19",
@@ -15628,11 +15628,11 @@
     "notiz": "Veranstalterseite statt ladv.de: https://www.lsg-weiher.de/hawei-by-night - auf der ladv.de-Seite verlinkt, Zielseite nennt den Lauf (hawei, datum). Linkprüfung 2026-09-19."
   },
   "7. Meißner Marathon Doppeldecker - Tag 1|2027-02-27": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/405788",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Gerno Semmelroth Rösebach 14 37217 Kleinalmerode +491722076741) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Ultralauf HaWei50|2027-02-27": {
     "am": "2026-09-19",
@@ -15642,18 +15642,18 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.lsg-weiher.de/hawei50 - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (hawei, datum). Linkprüfung 2026-09-19."
   },
   "8. Meißner Marathon Doppeldecker - Tag 2|2027-02-28": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/405788",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Gerno Semmelroth Rösebach 14 37217 Kleinalmerode +491722076741) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Bremer Bergmarathon|2027-02-28": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/382681/",
-    "notiz": "Websuche: Bremer Marathon-Serie (Helmut Rosieka / Olaf Häsler), nur raceresult und Laufberichte, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Olaf Häsler) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "KäseKross|2027-02-28": {
     "am": "2026-09-19",
@@ -15691,11 +15691,11 @@
     "notiz": "Veranstalterseite statt laufen-os.de: https://www.ibbenbuerener-klippenlauf.de - auf der laufen-os.de-Seite verlinkt, Zielseite nennt den Lauf (ibbenburener). Linkprüfung 2026-09-19."
   },
   "Frau Holle Märchenland Ultra|2027-03-21": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/422662/",
-    "notiz": "Websuche: Benefiz-Ultra von Marcel Löber (Hessisch Lichtenau), raceresult-Kontaktseite ohne Website - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Marcel Löber 37235 Hessisch Lichtenau) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Kieler Hochbrückenlauf|2027-03-21": {
     "am": "2026-09-20",
@@ -15719,11 +15719,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://junut.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (host:junut). Linkprüfung 2026-09-20."
   },
   "Fun & Erlebnis Marathons|2027-04-09": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/400258/",
-    "notiz": "Websuche: ‚Fun & Erlebnis Marathons' (Christian Hottas, Hamburg-Volksdorf) sind Zählmarathons des 100 Marathon Club ohne eigene Seite; die raceresult-Kontaktseite nennt teichwiesen.myblog.de (abgeschaltet) - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg Fon 01575 12 99 585) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Gesmolder Bifurkationslauf|2027-04-10": {
     "am": "2026-09-19",
@@ -15824,11 +15824,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (dyckerhoff). Linkprüfung 2026-09-21."
   },
   "Waldreiterlauf|2027-05-02": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/419664/",
-    "notiz": "Websuche nannte https://www.sv-grosshansdorf.de/sparten/leichtathletik, Seite nennt den Lauf nicht erkennbar (Status 200) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Sportverein Großhansdorf von 1942 e.V. Kortenkamp 6a 22927 Großhansdorf) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Neuenkirchener Abendlauf|2027-05-07": {
     "am": "2026-09-21",
@@ -15859,11 +15859,11 @@
     "notiz": "Veranstalterseite statt sportstiming.dk: https://binzer-bucht.de/baltic-x-coast-run/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (baltic). Linkprüfung 2026-09-19."
   },
   "Niedermeiserer Dorflauf|2027-05-08": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/422872/",
-    "notiz": "Websuche: Veranstalter TSV 1864 Niedermeiser ohne Website (raceresult-Kontaktseite ohne URL; stadt-liebenau.de ist die Stadt) - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: TSV 1864 Niedermeiser e.V.) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Ultratrail Oerlinghausen|2027-05-08": {
     "am": "2026-09-21",
@@ -15880,11 +15880,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.sport-im-geiseltal.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (weinathlon). Linkprüfung 2026-10-05."
   },
   "Backyard Ultra Lüneburg|2027-05-15": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/409511/",
-    "notiz": "Websuche: Veranstalter MW Sport-Events UG, Ausschreibung nur als PDF auf raceresult, keine eigene Seite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: MW Sport-Events UG haftungsbeschränkt Böhmsholzer Weg 23 21394 Kirchgellersen) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Bruch Ultra Kettenkamp|2027-05-15": {
     "am": "2026-10-05",
@@ -15936,11 +15936,11 @@
     "notiz": "Veranstalterseite statt laufen-os.de: http://nacht-von-hasbergen.de/ - auf der laufen-os.de-Seite verlinkt, Zielseite nennt den Lauf (host:nacht). Linkprüfung 2026-09-19."
   },
   "Rund um Schloß Holte|2027-05-29": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/403275/",
-    "notiz": "Websuche: private Ultra-Serie (Osnabrücker Land), nicht auf ‚Uwes Laufangebote' gelistet, nur raceresult - raceresult bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Ulrich Schilder Schloss Holte-Stukenbrock 05207 9554930) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://holter-wald-ultra.de) - my.raceresult.com bleibt."
   },
   "10k Hamburg|2027-05-30": {
     "am": "2026-09-20",
@@ -16196,11 +16196,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (edition). Linkprüfung 2026-09-21."
   },
   "Mühlenweg Ultra|2027-08-28": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/364127/",
-    "notiz": "Websuche: private Ultra-Serie (Osnabrücker Land), nicht auf ‚Uwes Laufangebote' gelistet, nur raceresult - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Gerd Junker Brunings Kamp 8b 49134 Wallenhorst) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Eilenriederennen Hannover|2027-08-29": {
     "am": "2026-09-20",
@@ -16308,11 +16308,11 @@
     "notiz": "Veranstalterseite statt datasport.de: https://longevity-health-club.de/running-festival-mannheim - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (datum). Linkprüfung 2026-09-21."
   },
   "Bremer Bergmarathon|2027-12-05": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/382692/",
-    "notiz": "Websuche: Bremer Marathon-Serie (Helmut Rosieka / Olaf Häsler), nur raceresult und Laufberichte, keine Veranstalterseite - raceresult bleibt | erneut geprüft 2026-10-05: Kontaktseite nicht ladbar (429) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Friedberger Silvesterlauf|2027-12-31": {
     "am": "2026-09-19",
@@ -16735,25 +16735,25 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.tvo-leichtathletik.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (nachtwachterlauf). Linkprüfung 2026-09-22."
   },
   "Fun & Erlebnis Marathons|2026-12-16": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/424305/",
-    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt."
   },
   "Rheine Kloster/Schloss Bentlage Marathon|2026-12-19": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/423444/",
-    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Dr. Volkmar Henke Rheine ___________________________________________ Mail und Ergebnisse an:) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Rund um Fehmarn Ultra|2026-12-31": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/423242/",
-    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Jörg Mönkemann Rohrteichstr. 63 33602 Bielefeld 0176 21763599) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Gäu-Marathon|2027-01-09": {
     "am": "2026-10-05",
@@ -16784,11 +16784,11 @@
     "notiz": "Veranstalterseite statt datasport.com: https://www.inferno-muerren.ch/ - auf der datasport.com-Seite verlinkt, Zielseite nennt den Lauf (host:inferno). Linkprüfung 2026-09-22."
   },
   "Elbwasserwerk Kaltehofe Marathon|2027-01-24": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/423983/",
-    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Steiralauf in Bad Mitterndorf|2027-01-29": {
     "am": "2026-09-22",
@@ -16798,11 +16798,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.steiralauf.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:steiralauf). Linkprüfung 2026-09-22."
   },
   "39 Meilen Teuto Challenge|2027-02-21": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/422571/",
-    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Detlev Brönstrup 49479 Ibbenbüren) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Gommerlauf|2027-02-27": {
     "am": "2026-09-22",
@@ -16812,11 +16812,11 @@
     "notiz": "Veranstalterseite statt datasport.com: https://www.goms.ch/gommerlauf/uebersicht - auf der datasport.com-Seite verlinkt, Zielseite nennt den Lauf (gommerlauf). Linkprüfung 2026-09-22."
   },
   "3 Mountains Marathon|2027-03-06": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/414836/",
-    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: René Leuenberger und Lauflust-Events) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Stadtwerke-Lauf Flensburg|2027-03-14": {
     "am": "2026-09-22",
@@ -16840,18 +16840,18 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.lurs.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (maissauer). Linkprüfung 2026-09-22."
   },
   "Charity-Triathlon Risk Man|2027-05-08": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/399301/",
-    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.hoteljakob.at) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Windschatten e.V. Mühlstraße 14e D-82064 Strasslach mit freundlicher Unterstützung von Hotel Jakob Dorfplatz 3 A-5330 Fuschl am See Tel: +43 6226 8228) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Clarholzer Volkslauf|2027-05-08": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/419717/",
-    "notiz": "Websuche nannte https://www.volldampf-clarholz.de/, Seite nennt den Lauf nicht erkennbar (Status 403) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: T.S.V Victoria Clarholz // LG Volldampf Clarholz Propsteihof 15 33442 Herzebrock-Clarholz Christian Rickel +49 (0) 171 5320064) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Pfingstlauf Wohlen|2027-05-16": {
     "am": "2026-09-22",
@@ -16917,25 +16917,25 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.aarauer-altstadtlauf.ch/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (ort:aarau, host:aarauer). Linkprüfung 2026-09-22."
   },
   "Neuenbürger Schloss-Park-Run|2027-06-26": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/419659/",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Frank Götze & Tanja Höschele) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Stanserhorn Berglauf|2027-07-04": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/410071/",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: OK Stanserhorn Vertical Run Peter Achermann 041 610 12 18) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://scstans.ch/berglauf) - my.raceresult.com bleibt."
   },
   "Meßkircher Stadtlauf|2027-07-10": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/424286/",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: TV Meßkirch, Abteilung Leichtathletik Joachim Bach Meßkircher Straße 27 88605 Meßkirch) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.messkirch-bewegt-sich.de/stadtlauf) - my.raceresult.com bleibt."
   },
   "StrongAthlon|2027-08-14": {
     "am": "2026-10-05",
@@ -16980,11 +16980,11 @@
     "notiz": "Veranstalterseite statt my.raceresult.com: https://www.union-altenberg.at/radln-und-renna - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (radln, datum). Linkprüfung 2026-10-05."
   },
   "Valkyrie Trailrun|2027-09-18": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/418569/",
-    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite nicht ladbar (429) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Leithamarathon|2027-09-26": {
     "am": "2026-10-05",
@@ -17687,11 +17687,11 @@
     "notiz": "Veranstalterseite statt laufen-os.de: http://www.s4acw.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), von Hand belegt: Sportler 4 a childrens world e.V. ist Veranstalter (laufen-os.de, Vereinsseite 2025); Seite derzeit Wartungsseite. Linkprüfung 2026-10-05."
   },
   "Fun & Erlebnis Marathons|2026-12-02": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/423151/",
-    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt."
   },
   "37. Hamelner Winterlaufserie|2026-12-05": {
     "am": "2026-09-30",
@@ -17729,11 +17729,11 @@
     "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://u.jimcdn.com/, https://assets.jimstatic.com/, https://image.jimcdn.com, https://fonts.jimstatic.com) - radsport-weser-ems.de bleibt."
   },
   "Fun & Erlebnis Marathons|2026-12-09": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/423152/",
-    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt."
   },
   "Ismaninger Winterlaufserie|2026-12-13": {
     "am": "2026-09-30",
@@ -17757,18 +17757,18 @@
     "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://u.jimcdn.com/, https://assets.jimstatic.com/, https://image.jimcdn.com, https://fonts.jimstatic.com) - radsport-weser-ems.de bleibt."
   },
   "Haddorfer Seen Marathon|2026-12-20": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/423451/",
-    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Dr. Volkmar Henke Rheine ___________________________________________ Mail und Ergebnisse an:) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Fun & Erlebnis Marathons|2026-12-23": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/424292/",
-    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt | erneut geprüft 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Fun & Erlebnis Marathons Christian Hottas Bauernvogtkoppel 4 22393 Hamburg) - Portallink bleibt."
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://teichwiesen.myblog.de) - my.raceresult.com bleibt."
   },
   "Bautzener Silvesterlauf|2026-12-31": {
     "am": "2026-09-30",
@@ -18121,11 +18121,11 @@
     "notiz": "Veranstalterseite statt laufen.de: https://www.brueckenlauf-duesseldorf.de/ - per Websuche gefunden (nicht auf der Portalseite verlinkt), Zielseite nennt den Lauf (ort:duesseldorf, host:brueckenlauf). Linkprüfung 2026-09-30."
   },
   "Rielingshäuser Steinbruch-Lauf|2027-06-12": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/421388/",
-    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt | erneut geprüft 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: HSG Marbach-Rieslingshausen) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "31. Kurt-Roth Lauf|2027-06-13": {
     "am": "2026-10-05",
@@ -19122,53 +19122,53 @@
     "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Johannes Drösemeier Petersstr. 21 33100 Paderborn) - Portallink bleibt."
   },
   "Kananoher FortyFive Ultramarathon|2026-12-20": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/425309/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Heiko von der Ahé Theanolte-Bähnisch-Weg 18) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Wir wollen doch nur laufen (Marathon-Serie)|2026-12-25": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/410855/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Jana Bieler) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Speck weg Serie Brockenläufe|2026-12-29": {
-    "am": "2026-10-05",
-    "ergebnis": "unklar",
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/414032/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Sigrid Eichner Tel. 030 42 33 802) - Portallink bleibt."
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
   },
   "Silvesterlauf - Radstadt|2026-12-31": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/410069/",
-    "notiz": "Linkprüfung 2026-10-05: raceresult-Kontaktseite ohne brauchbare Organizer-URL (Veranstalter laut Kontaktseite: Christoph Wenzel Wolf-Dietrich-Gasse 6 5550 Radstadt 06764768169) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Metallhenge Lauf|2027-01-02": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/318774/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Olaf Häsler) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Tor zur Welt Lauf Irslingen|2027-03-07": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/425743/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Freiwillige Feuerwehr Dietingen-Irslingen) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Wismarer Firmenlauf|2027-05-05": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/425758/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite: Organizer-URL leer oder Platzhalter (Veranstalter laut Kontaktseite: Sport-Event MK Am Silbernen Hang 7d 19063 Schwerin-Mueß) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   },
   "Rostocker Firmenlauf|2027-06-16": {
     "am": "2026-10-05",
@@ -19185,11 +19185,11 @@
     "notiz": "Linkprüfung 2026-10-05: Kontaktseite nicht ladbar (429) - Portallink bleibt."
   },
   "Friedberger Triathlon|2027-09-18": {
-    "am": "2026-10-05",
+    "am": "2026-12-01",
     "ergebnis": "unklar",
     "quelle": "my.raceresult.com",
     "alt": "https://my.raceresult.com/419312/",
-    "notiz": "Linkprüfung 2026-10-05: Kontaktseite nicht ladbar (429) - Portallink bleibt."
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
   },
   "Kapuziner Kessellauf|2027-09-18": {
     "am": "2026-10-05",
@@ -19460,5 +19460,1685 @@
     "alt": "https://www.omniumromand.com",
     "neu": "https://www.cyclophilesedunois.ch/orc-sion/",
     "notiz": "Linkprüfung 2026-11-10: Cyclophile Sédunois: „manche finale de l’Omnium Romand Cyclocross 2026 le dimanche 6 décembre 2026 au Centre Sportif des Glareys à Bramois“."
+  },
+  "Haus Vortlage Marathon|2026-12-02": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "ultra-uwe-unterwegs.de",
+    "alt": "https://my.raceresult.com/433496/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (vortlage). Linkprüfung 2026-12-01."
+  },
+  "Eversburger Gewässer Ultramarathon|2026-12-05": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "ultra-uwe-unterwegs.de",
+    "alt": "https://my.raceresult.com/433609/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (eversburger). Linkprüfung 2026-12-01."
+  },
+  "Green Suppenlauf Marathon|2026-12-05": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "100marathonclub.ch",
+    "alt": "https://my.raceresult.com/433264/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.100marathonclub.ch/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (green, datum). Linkprüfung 2026-12-01."
+  },
+  "Nikolauslauf in Ochsenfurt|2026-12-06": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "tvochsenfurt-leichtathletik.de",
+    "alt": "https://my.raceresult.com/375206/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.tvochsenfurt-leichtathletik.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:ochsenfurt). Linkprüfung 2026-12-01."
+  },
+  "Rund um den Haugnisberg|2026-12-06": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431185/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.djk-ochtendung.de) - my.raceresult.com bleibt."
+  },
+  "Marathon durch den Hollager Bombentrichter|2026-12-09": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436876/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Hemmelmarklauf KSM|2026-12-10": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/390694/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Dirks-Advents-Crosslauf|2026-12-12": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431366/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://www.vfr-wilsche-neubokel.de/sparten/laufen/index.html) - my.raceresult.com bleibt."
+  },
+  "Schnadegang Rund um Ennepetal|2026-12-12": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "laufenamwengeberg.com",
+    "alt": "https://my.raceresult.com/427396/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://laufenamwengeberg.com/die-schnadeweg-herausforderung/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (schnadegang, datum). Linkprüfung 2026-12-01."
+  },
+  "Winterlauf Bühlerzell|2026-12-12": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/376000/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Bergpfad Trailmarathon Plus Hexenküche|2026-12-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435430/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://ultra-uwe-unterwegs.de/information/tecklenburger-bergpfad-hexenkueche/) - my.raceresult.com bleibt."
+  },
+  "Zwickauer Adventslauf|2026-12-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/423622/registration",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.vorwaerts-zwickau.de) - my.raceresult.com bleibt."
+  },
+  "Mendener Weihnachtstrail HM|2026-12-24": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/426915/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "19. Spreehafeninsel Marathon|2026-12-26": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431782",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://lost-places-marathons.myblog.de) - my.raceresult.com bleibt."
+  },
+  "Speckweglauf|2026-12-26": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430912/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "21. Speck-Weg Marathon-Serie im Volkspark Prenzlauer Berg|2026-12-27": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/groups/3832",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (keine externen Links) - my.raceresult.com bleibt."
+  },
+  "Manhattan-Lauf|2026-12-27": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "sv-enge-sande.de",
+    "alt": "https://my.raceresult.com/429319/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.sv-enge-sande.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (manhattan). Linkprüfung 2026-12-01."
+  },
+  "Megalithgrab Sloopsteene Ultramarathon|2026-12-27": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/412994/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Mittelland Marathon|2026-12-27": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "mittelland-marathon.ch",
+    "alt": "https://my.raceresult.com/416482/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://mittelland-marathon.ch - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:mittelland). Linkprüfung 2026-12-01."
+  },
+  "Dreiländer-Wintertriple|2026-12-28": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436899/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Speck weg Serie Brockenläufe|2026-12-28": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/414031/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Speck weg Serie Brockenläufe|2026-12-30": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/414033/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "44. Int. Raiffeisenbank Silvesterlauf Krems|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "kremstriathlon.at",
+    "alt": "https://my.raceresult.com/431354/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.kremstriathlon.at/2290/silvesterlauf/25767/stadtlauf-krems - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:krems). Linkprüfung 2026-12-01."
+  },
+  "Gütersloher Silvesterlauf|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/404588/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.post-sv-gt.de) - my.raceresult.com bleibt."
+  },
+  "Nordhäuser Silvesterlauf|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "lv-altstadt98.de",
+    "alt": "https://my.raceresult.com/425813/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.lv-altstadt98.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (nordhauser). Linkprüfung 2026-12-01."
+  },
+  "Silvesterlauf - Neubrandenburg|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/409880/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf - Wiesbaden-Nordenstadt|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436433/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf Aue|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/378886/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf Eichgraben|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435334/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf Gmünd|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433509/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf Schwaibach|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/428436/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf des TV 1887 Oberrodenbach|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/409357/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Silvesterlauf des VfL Wingst|2026-12-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/377802/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Halbmarathon Zurzach|2027-01-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432034/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Bergedorfer Crosslauf|2027-01-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/377786/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Swiss Marathonis Backyard Marathon|2027-01-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431256/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Dreikönigslauf - Dielheim|2027-01-06": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434583/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Hickis 60th Lauf/Walk|2027-01-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436970/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Hofgeismarer Stadtwaldultra|2027-01-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433977/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Neujahrslauf in Münchenbernsdorf|2027-01-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/389094/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Startschuss Run 12h|2027-01-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427730/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Wintertriathlon|2027-01-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431615/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Neujahrslauf in Münchenbernsdorf|2027-01-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/389094/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Oranienbaumer Silvesterlauf|2027-01-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427506/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "UltraTrail am Nassen Dreieck|2027-01-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437427/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Wörthersee Extrem Trail|2027-01-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433364/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Alb-Gold Winterlaufcup|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431181/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "HSV St.Michael Crosslauf|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433366/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Hufeisen#Aktiv - Jena|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433493/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Pohlheimer Limes-Winterlaufserie|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434771/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Straberger Cross Lauf|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432039/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Swiss Athletics Cross Cup Welschenrohr|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437736/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Swiss Backyard Ultra Run Club|2027-01-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436768/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Dinkelsbühler Stadtlauf|2027-01-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/381270/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Lüneburger Heide Winter Trail|2027-01-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/379965/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Schnadegang Rund um Halver|2027-01-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431920/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Winterlauf durch den Georgengarten|2027-01-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435072/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Pfäffikersee Community Ultra Run|2027-01-23": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431892/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Wintertrail Weißendorf|2027-01-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430171/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Winter-Waldlauf des TUSEM Essen|2027-01-30": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434615/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "12. Hamburger 100MC Elbtunnel-Marathon|2027-01-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/428636",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Deister Arschgeweih Marathon|2027-02-07": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427867/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "12. Rosenmontagsmarathon|2027-02-08": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/369959",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Gluex Revival|2027-02-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434692/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Leberblümchenweg Marathon|2027-02-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436950/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Rucksacklauf|2027-02-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430236/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Frühjahrslauf Bensheim|2027-02-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/414339/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "RuHAL - Rund um Halle|2027-02-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437737/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Gretel Hilft!|2027-02-20": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431838/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Wallernhäuser Wintercrosslauf|2027-02-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431818/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Bad Salzufler Stadtforst Ultra|2027-02-27": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433891/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Winterlaufserie Heringen (Werra)|2027-02-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437709/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Dietersdorfer Wald- und Wiesenlauf|2027-03-06": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434132/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Im Schatten der Hünenburg Ultra|2027-03-06": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427847/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Swim & Run TV 1848 Cobúrg|2027-03-06": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/413800/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Dürrwangener Lauf \"Zur Alten Kappel\"|2027-03-07": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430471/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Neckarufer Marathon|2027-03-07": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/423502/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Eisenberger Mühltallauf|2027-03-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434667/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Hemslingen Ultra|2027-03-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/426935/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Ultra im Hönnetal|2027-03-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431385/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Friedrichsgaber 6-Stunden-Lauf|2027-03-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432426/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Happy Run - Innsbruck|2027-03-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/393300/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Sonsbecker Frühjahrscrosslauf|2027-03-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429434/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Teuto Run and Fun Baukastenlauf|2027-03-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/428657/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Pitz Nordics|2027-03-19": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431361/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Holzer Frohnwald Trail|2027-03-20": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429675/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Neuenstadter Lindenlauf|2027-03-20": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436077/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Grüttlauf Lörrach|2027-03-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435600/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Northeim Tageslicht Ultra|2027-03-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/426776/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Obwaldner Schüler- und Volkscross|2027-03-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433986/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Peter auf'm Berge Ultramarathon|2027-03-26": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434627/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Fernsehturm Steinegge Ultra|2027-03-27": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434626/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Langenberg Cross-Duathlon|2027-03-27": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433995/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Freeden Ultramarathon|2027-03-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431617/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Hamburger Osterlauf|2027-03-29": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437675/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Holperdorper Berg Ultra Trail|2027-03-29": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431738/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Sylter Aprilscherzmarathon|2027-04-01": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437186/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "10. Leiblachlauf 2027|2027-04-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437401/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Herkules-Marathon|2027-04-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429798/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Last Rabbit Standing|2027-04-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429920/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "St. Veiter Straßenlauf|2027-04-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432884/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Wittenberger Erdbeerlauf|2027-04-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434764/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Apoldaer Moorentallauf|2027-04-04": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437079/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Herbrumer Lauftag|2027-04-04": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429696/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Ultramarathon auf Teutomarsch-Route|2027-04-04": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431549/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Dörpener Nordland-Lauf|2027-04-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/428334/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "VR-Halbmarathon Geislingen 2027|2027-04-11": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429624/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Dithmarscher Frühlingslauf|2027-04-15": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430984/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Mensch gegen Maschine - Steinbach|2027-04-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/413939/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Lauf \"Aktiv gegen Brustkrebs - Bochum läuft\"|2027-04-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430031/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Lifeletics Run|2027-04-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430804/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Sulzbacher Finsterklingenlauf|2027-04-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434274/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "50. Weißbacher Strassenlauf|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "http://my.raceresult.com",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (keine externen Links) - my.raceresult.com bleibt."
+  },
+  "Biberacher Straßenlauf|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434922/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Donnersberg Trail|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436137/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Eisenstadtlauf|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430918/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Herrieder Stadtlauf|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429051/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Lupsinger Lauf|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429905/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Schonacher Schanzenlauf|2027-04-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432722/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Hardy's Run Gauting|2027-04-25": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/423531/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Wolfsburg Run|2027-04-25": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/421651/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "X100 Rund um Münster Ultramarathon|2027-04-25": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432019/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "X-Trail Business Run|2027-04-29": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427295/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Lauffestival Bad Blumau|2027-05-01": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433564/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Reisberglauf|2027-05-01": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435817/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Spexarder Volkslauf|2027-05-01": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434657/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Laufclub Vitus - Sonnenlauf|2027-05-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433445/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Sindelfinger Werkstadt-Lauf|2027-05-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434788/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Stadtlauf Ennepetal|2027-05-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432869/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Wedeler Halbmarathon|2027-05-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/425648/registration",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Zwickauer Stadtlauf|2027-05-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435164/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "40. ENNI Brunnenlauf Sonsbeck|2027-05-05": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436026/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "WurzelWerk Backyard Ultra|2027-05-07": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/425008/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Greifswalder Citylauf|2027-05-08": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435058/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Maria Hilf-Lauf|2027-05-08": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/406635/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Warmbronner Waldmeisterlauf|2027-05-08": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435997/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "31. Stadtwerkelauf Niebüll|2027-05-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/424863/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Essener Rhein-Herne-Kanal Marathon|2027-05-09": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435935/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Firmenlauf Spaichingen|2027-05-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431519/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Firmenlauf Unna|2027-05-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433860/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Solidaritätslauf|2027-05-13": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437802/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Ortenauer Laufnacht|2027-05-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436188/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Thunersee Ultramarathon|2027-05-15": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436371/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Aindlinger Marktlauf|2027-05-16": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431634/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "39. Pfingstlauf des TSV Krofdorf-Gleiberg|2027-05-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434605/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Kleinicher Pfingstkronenlauf|2027-05-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/427753/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Ormonter Volkslauf|2027-05-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435039/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Sturm auf die Burg|2027-05-17": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434604/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
+  },
+  "Michelstädter Bienenmarkt Stadtlauf|2027-05-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433105/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.TSV-WG.de) - my.raceresult.com bleibt."
+  },
+  "Friedrichsgaber 12-Stunden-Nachtlauf|2027-05-22": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432502/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://svfriedrichsgabe.de/) - my.raceresult.com bleibt."
+  },
+  "Holzfelder Kulleslauf - Boppard|2027-05-22": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "svholzfeld.de",
+    "alt": "https://my.raceresult.com/429401/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.svholzfeld.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (holzfelder). Linkprüfung 2026-12-01."
+  },
+  "Saarbrücker Frauenlauf|2027-05-22": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436109/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://frauenlauf.saarbruecken.de/) - my.raceresult.com bleibt."
+  },
+  "Golser Weinbergmarathon|2027-05-23": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/424264/",
+    "notiz": "Kontaktseite nennt https://www.instagram.com/ult_gols/ - Portal/Anmeldung/soziales Netz - my.raceresult.com bleibt."
+  },
+  "Schloss Dyck Lauf|2027-05-23": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "stiftung-schloss-dyck.de",
+    "alt": "https://my.raceresult.com/406470/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.stiftung-schloss-dyck.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:schloss). Linkprüfung 2026-12-01."
+  },
+  "Vom See zum Schloss Ultramarathon|2027-05-27": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "ultra-uwe-unterwegs.de",
+    "alt": "https://my.raceresult.com/432026/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (schloss). Linkprüfung 2026-12-01."
+  },
+  "Edelsfelder Hahnenkammlauf|2027-05-29": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/404661/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.hahnenkammlauf.de) - my.raceresult.com bleibt."
+  },
+  "Osnabrücker Ringweg Ultramarathon|2027-05-30": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432029/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Tine-Flugplatzlauf|2027-05-30": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "acnf.de",
+    "alt": "https://my.raceresult.com/434997/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.acnf.de/Veranstaltungen/Lauf-veranstaltungen/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (flugplatzlauf). Linkprüfung 2026-12-01."
+  },
+  "Lucky Loops Backyard Ultra|2027-06-04": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435098/",
+    "notiz": "Kontaktseite nennt https://www.instagram.com/luckyloopsbackyard/ - Portal/Anmeldung/soziales Netz - my.raceresult.com bleibt."
+  },
+  "Run Fun Loop Stapelmoor|2027-06-04": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "sv-teutonia-stapelmoor.de",
+    "alt": "https://my.raceresult.com/432037/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://sv-teutonia-stapelmoor.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:stapelmoor). Linkprüfung 2026-12-01."
+  },
+  "Sommer-Abend-Lauf Steinach|2027-06-04": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "svsteinach.de",
+    "alt": "https://my.raceresult.com/436485/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: http://www.svsteinach.de/lauf/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:steinach). Linkprüfung 2026-12-01."
+  },
+  "Mittelpunkt Marathon|2027-06-05": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "mjenmt.de",
+    "alt": "https://my.raceresult.com/427520/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.mjenmt.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (mittelpunkt). Linkprüfung 2026-12-01."
+  },
+  "Mainauenlauf Bayreuth|2027-06-06": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "mainauenlauf.de",
+    "alt": "https://my.raceresult.com/431873/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.mainauenlauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:mainauenlauf). Linkprüfung 2026-12-01."
+  },
+  "Quarterman Germany Triathlon|2027-06-06": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "quarterman-germany.de",
+    "alt": "https://my.raceresult.com/424804/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: http://www.quarterman-germany.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:quarterman, datum). Linkprüfung 2026-12-01."
+  },
+  "Firmenlauf Dortmund|2027-06-10": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "aok-firmenlauf-dortmund.de",
+    "alt": "https://my.raceresult.com/433863/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://aok-firmenlauf-dortmund.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:dortmund). Linkprüfung 2026-12-01."
+  },
+  "Hallig-Dreeathlon Bike – Run – Swim – Run – Bike|2027-06-11": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/420460/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: http://www.sv-enge-sande.de/) - my.raceresult.com bleibt."
+  },
+  "Krackenlauf|2027-06-11": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437028/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.tvgrosslangheim.de) - my.raceresult.com bleibt."
+  },
+  "24 Stundenlauf Reichenau|2027-06-12": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "24h-lauf-reichenau.de",
+    "alt": "https://my.raceresult.com/434045/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://24h-lauf-reichenau.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:reichenau). Linkprüfung 2026-12-01."
+  },
+  "EWE Nordseelauf|2027-06-12": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "nordseelauf.de",
+    "alt": "https://my.raceresult.com/425668/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.nordseelauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:nordseelauf, datum). Linkprüfung 2026-12-01."
+  },
+  "Integrationslauf des VfB Reichenbach|2027-06-13": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "vfbreichenbach.de",
+    "alt": "https://my.raceresult.com/429047/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.vfbreichenbach.de/Breitensport/Integrationslauf - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:reichenbach). Linkprüfung 2026-12-01."
+  },
+  "Immelmannlauf|2027-06-16": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/426751/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "12. NOSPA After Work Triathlon Niebüll|2027-06-18": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436482/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Abendlauf Hamminkeln|2027-06-18": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "abendlauf.com",
+    "alt": "https://my.raceresult.com/429260/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.abendlauf.com - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (datum). Linkprüfung 2026-12-01."
+  },
+  "Sonnwendlauf Seelbach|2027-06-18": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "sonnwendlauf-seelbach.de",
+    "alt": "https://my.raceresult.com/414539/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: http://www.sonnwendlauf-seelbach.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:sonnwendlauf). Linkprüfung 2026-12-01."
+  },
+  "St. Peterer Meile|2027-06-19": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "stpeterau.sportunion.at",
+    "alt": "https://my.raceresult.com/433805/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://stpeterau.sportunion.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (meile). Linkprüfung 2026-12-01."
+  },
+  "10 Marathon in 10 Tagen Bad Blumau|2027-06-25": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434136/",
+    "notiz": "Kontaktseite nennt www.lauffestival/10in10.html - Portal/Anmeldung/soziales Netz - my.raceresult.com bleibt."
+  },
+  "10. 10 Marathon in 10 days|2027-06-25": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434136/home",
+    "notiz": "Kontaktseite nennt www.lauffestival/10in10.html - Portal/Anmeldung/soziales Netz - my.raceresult.com bleibt."
+  },
+  "Friedrichsgaber 24-Stunden Lauf|2027-06-26": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432503/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://svfriedrichsgabe.de/) - my.raceresult.com bleibt."
+  },
+  "King of the Loop|2027-06-26": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "kingoftheloop.de",
+    "alt": "https://my.raceresult.com/432590/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.kingoftheloop.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (datum). Linkprüfung 2026-12-01."
+  },
+  "Spielberger Gocklerlauf|2027-06-26": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "gocklerlauf.de",
+    "alt": "https://my.raceresult.com/435028/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.gocklerlauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:gocklerlauf). Linkprüfung 2026-12-01."
+  },
+  "Zarrentiner Triathlon|2027-06-27": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/428607/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Terra Raetica Trails|2027-06-29": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "terra-raetica-trails.com",
+    "alt": "https://my.raceresult.com/421379/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.terra-raetica-trails.com/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:terra). Linkprüfung 2026-12-01."
+  },
+  "Firmenlauf Bochum|2027-07-01": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "aok-firmenlauf-bochum.de",
+    "alt": "https://my.raceresult.com/433864/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://aok-firmenlauf-bochum.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:bochum). Linkprüfung 2026-12-01."
+  },
+  "Herzkreislauf Salzburg|2027-07-02": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "herzkreislauf-salzburg.at",
+    "alt": "https://my.raceresult.com/435502/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: http://herzkreislauf-salzburg.at/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:herzkreislauf). Linkprüfung 2026-12-01."
+  },
+  "Die Ha(a)rd Sommer|2027-07-09": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "survivor-ev.de",
+    "alt": "https://my.raceresult.com/427244/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://survivor-ev.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (sommer). Linkprüfung 2026-12-01."
+  },
+  "Beyond Peaks Charity Everesting Ochsenkopf|2027-07-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/436604/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.beyondpeaks-charity.de) - my.raceresult.com bleibt."
+  },
+  "Schlänger Pflasterlauf|2027-07-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/411135/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.volksbank-schlangen.de) - my.raceresult.com bleibt."
+  },
+  "Werse Marathon|2027-07-10": {
+    "am": "2026-12-01",
+    "ergebnis": "link_ok",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/419969/",
+    "notiz": "Kontaktseite: Organizer-URL leer oder Platzhalter - my.raceresult.com bleibt."
+  },
+  "Friesencross|2027-07-17": {
+    "am": "2026-12-01",
+    "ergebnis": "korrigiert",
+    "quelle": "mtv-hohenkirchen.de",
+    "alt": "https://my.raceresult.com/414669/",
+    "notiz": "Veranstalterseite statt my.raceresult.com: https://www.mtv-hohenkirchen.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (friesencross). Linkprüfung 2026-12-01."
+  },
+  "Gobertlauf Meinhard-Hitzelrode|2027-07-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434758/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://svhessischeschweiz.jimdo.com/) - my.raceresult.com bleibt."
+  },
+  "Marbacher Meile|2027-07-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431982/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.marbachermeile.org) - my.raceresult.com bleibt."
+  },
+  "Rock the Race - Würzburg|2027-07-24": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/426883/",
+    "notiz": "Keine verlinkte Seite nennt den Lauf (geprüft: https://www.rocktherace.de/) - my.raceresult.com bleibt."
+  },
+  "Lengericher UltraTrail|2027-07-25": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433158/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Schongau Triathlon|2027-08-01": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437460/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Backyard Ultra Cologne|2027-08-07": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434469/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Ahornweg Ultra|2027-08-14": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431125/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Klopeiner See Lauf|2027-08-15": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433446/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "SV02 Kerwelauf|2027-08-15": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/416941/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Buntekuhlauf|2027-08-20": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434638/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Neustadtler Nightrun|2027-08-20": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433810/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Backyard Community Run|2027-08-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432816/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Backyard Ultra Chur|2027-08-21": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435693/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Althofner Stadtlauf|2027-08-22": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433443/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Bienwald Backyard Ultra|2027-08-27": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437317/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Ahornweg Ultra|2027-08-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431125/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Internationaler Jever-Fun-Lauf|2027-08-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437693/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Marktlauf Ybbsitz|2027-08-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433812/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Menden Cross-Triathlon|2027-08-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429269/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Wixhäuser Kerblauf|2027-08-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430825/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Göttinger Stadtwerke Volkstriathlon|2027-08-29": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432728/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Firmenlauf Hamm|2027-09-02": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433865/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Fränkischer Backyard|2027-09-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434090/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "12+1 Ultrarun Munderfing|2027-09-04": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/430483/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Themenweglauf Hausmening|2027-09-04": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433813/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Aquarius-(Wo)Man|2027-09-05": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/421572/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Brunnenlauf Fürstenfeld|2027-09-05": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434939/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "OT Bremen Run|2027-09-05": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435371/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Pfänderlauf Bregenz|2027-09-05": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437485/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Bädlestriathlon|2027-09-11": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429372/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Motorman Run|2027-09-11": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435910/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Essener Rhein-Herne-Kanal Marathon|2027-09-12": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435937/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Herforder Highway Ultra|2027-09-12": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429321/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "25h Lauffestival Göttingen|2027-09-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432725/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Marktlauf Euratsfeld|2027-09-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433815/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Oldersumer Appel-Loop|2027-09-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/428145/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Ziegeleilauf|2027-09-18": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/426023/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Der LAC bewegt Wolfsberg|2027-09-19": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433441/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Reichenauer Insellauf|2027-09-19": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/434044/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Trailrun Brenken|2027-09-25": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433042/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Burgenpatt Ultramarathon|2027-10-03": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433578/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Borsteler Volkswaldlauf|2027-10-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432272/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Lauf & Walkingerlebnis Dellach im Gailtal|2027-10-10": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/437358/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Friedrichsgaber Backyard Ultra|2027-10-15": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432504/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Cyclo Cross Mittelkärnten|2027-10-23": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/419021/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Nellinger Kirbelauf|2027-10-23": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/432077/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "TEAG - Legend of Cross - Mühlberg|2027-10-30": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/420020/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Backyard Community Run|2027-10-31": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/433107/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Viadukt Ultramarathon|2027-11-01": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/435826/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Süderelbe Halbmarathon durch das Alte Land|2027-11-07": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/429948/",
+    "notiz": "Kontaktseite nicht ladbar (429) - my.raceresult.com bleibt."
+  },
+  "Adventlauf Tulln|2027-11-28": {
+    "am": "2026-12-01",
+    "ergebnis": "unklar",
+    "quelle": "my.raceresult.com",
+    "alt": "https://my.raceresult.com/431988/",
+    "notiz": "Kontaktseite nicht ladbar (404) - my.raceresult.com bleibt."
   }
 }
