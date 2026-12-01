@@ -1503,11 +1503,75 @@ def sz_wind(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+# --- Temperatur (01.12.2026): Tempo über der Lufttemperatur, El Helou et al. 2012 ---
+
+def sz_temp(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Tempo über der Temperatur (−5 bis 30 °C) als umgekehrtes U, grünes Band = Optimum.
+    `gross`: nur eine große Gradzahl, die von `marke_von` nach `marke_bis` läuft (Hook).
+    Sonst: Kurve (`kurve_bei`), Band `band` [von, bis] (`band_bei`), Marke auf der Kurve."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 470, p.get("titel", ""), p.get("titel_g", 92), t - 0.05, fill=CORAL)
+    von, bis = p.get("marke_von"), p.get("marke_bis")
+    grad = None
+    if von is not None:
+        a = weich((t - p.get("marke_bei", 0.3)) / max(0.4, p.get("marke_dauer", dauer * 0.6)))
+        grad = von + ((bis if bis is not None else von) - von) * a
+    if p.get("gross"):
+        # Thermometer links, große Zahl rechts
+        x, oben, unten = 250, 640, 1300
+        d.rounded_rectangle([x - 46, oben - 30, x + 46, unten], radius=46, fill=(0, 22, 36), outline=CREME, width=8)
+        d.ellipse([x - 96, unten - 60, x + 96, unten + 132], fill=(0, 22, 36), outline=CREME, width=8)
+        anteil = (grad + 5) / 35
+        farbe = CORAL if grad > 15 else (GRUEN if grad >= 4 else SOFT_BLUE)
+        d.ellipse([x - 74, unten - 38, x + 74, unten + 110], fill=farbe)
+        d.rounded_rectangle([x - 24, unten - (unten - oben) * anteil, x + 24, unten + 20], radius=24, fill=farbe)
+        for g in range(0, 31, 10):
+            y = unten - (unten - oben) * (g + 5) / 35
+            d.line([(x + 60, y), (x + 100, y)], fill=CREME, width=6)
+            d.text((x + 118, y), str(g), font=schrift(46), fill=SOFT_BLUE, anchor="lm")
+        d.text((690, 900), f"{grad:.0f}°", font=schrift(360), fill=farbe, anchor="mm", stroke_width=10, stroke_fill=MIDNIGHT)
+        pop(d, 690, 1140, "?", 200, t - p.get("frage_bei", dauer * 0.55), fill=CREME, kontur=None)
+    else:
+        links, rechts, oben, unten = 120, 970, 640, 1300
+        g0, g1, opt = -5.0, 30.0, 7.0
+        X = lambda g: links + (g - g0) / (g1 - g0) * (rechts - links)
+        Y = lambda g: oben + 60 + ((g - opt) / 23.0) ** 2 * (unten - oben - 120)
+        band = p.get("band")
+        tb = t - p.get("band_bei", dauer * 0.35)
+        if band and tb > 0:
+            k = weich(tb / 0.5)
+            d.rectangle([X(band[0]), unten - (unten - oben) * k, X(band[1]), unten], fill=(24, 84, 76))
+            if k > 0.9:
+                d.text(((X(band[0]) + X(band[1])) / 2, oben - 44), f"{band[0]}–{band[1]} °C", font=schrift(72), fill=GRUEN, anchor="mm")
+        d.line([(links, unten), (rechts, unten)], fill=CREME, width=8)
+        for g in range(0, 31, 10):
+            d.line([(X(g), unten), (X(g), unten + 18)], fill=CREME, width=6)
+            d.text((X(g), unten + 58), f"{g}°", font=schrift(50), fill=SOFT_BLUE, anchor="mm")
+        d.text((links - 10, oben - 10), "SCHNELL", font=schrift(40), fill=SOFT_BLUE, anchor="lm")
+        d.text((links - 10, unten - 34), "LANGSAM", font=schrift(40), fill=SOFT_BLUE, anchor="lm")
+        a = weich((t - p.get("kurve_bei", 0.2)) / max(0.5, p.get("kurve_dauer", dauer * 0.35)))
+        pts = [(X(g0 + i * (g1 - g0) / 140), Y(g0 + i * (g1 - g0) / 140)) for i in range(141)]
+        teil = pts[:max(2, int(len(pts) * a))]
+        d.line(teil, fill=CORAL, width=14, joint="curve")
+        if grad is not None and t > p.get("marke_bei", 0.3) - 0.05:
+            xm, ym = X(grad), Y(grad)
+            r = 26 * (1 + 0.12 * math.sin(t * 7))
+            farbe = GELB
+            d.ellipse([xm - r - 6, ym - r - 6, xm + r + 6, ym + r + 6], fill=MIDNIGHT)
+            d.ellipse([xm - r, ym - r, xm + r, ym + r], fill=farbe)
+            d.text((xm, ym + 84), f"{grad:.0f} °C", font=schrift(72), fill=farbe, anchor="mm", stroke_width=6, stroke_fill=MIDNIGHT)
+    pop(d, B / 2, 1470, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
+    pop(d, B / 2, 1560, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
