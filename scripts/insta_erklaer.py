@@ -1436,11 +1436,78 @@ def sz_kurve(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+# --- Wind (01.12.2026): Gegenwind, Rückenwind, Windschatten ---
+
+def sz_wind(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Der Läufer im Wind: Striche ziehen von vorn (`richtung` "gegen") oder von hinten
+    ("rueck") durchs Bild, je stärker (`staerke` 1–3), desto mehr und schneller, und er
+    lehnt sich hinein. `schatten`: ein zweiter Läufer läuft einen Meter davor, dahinter
+    ist es windstill. `box`: bis zu zwei Zeilen [[Name, Wert], …], die nacheinander aufspringen."""
+    p = p or {}
+    img = Image.new("RGBA", (B, H), HIMMEL + (255,))
+    d = ImageDraw.Draw(img)
+    gegen = p.get("richtung", "gegen") != "rueck"
+    staerke = float(p.get("staerke", 2))
+    if p.get("staerke_bis"):
+        staerke += (float(p["staerke_bis"]) - staerke) * weich((t - p.get("staerke_bei", dauer * 0.3)) / 0.8)
+    boden = 1420
+    d.rectangle([0, boden, B, H], fill=HUEGEL_2)
+    d.line([(0, boden), (B, boden)], fill=MIDNIGHT, width=14)
+    for i in range(8):                                  # Bodenmarken laufen nach hinten weg
+        x = (i * 190 - t * 420) % (B + 190) - 95
+        d.line([(x, boden + 70), (x + 80, boden + 70)], fill=HUEGEL_1, width=8)
+    schatten = bool(p.get("schatten"))
+    mx = B / 2 - (150 if schatten else 40)
+    vx = mx + 330                                       # der Vordermann
+    rng = random.Random(11)
+    for _ in range(int(14 + 16 * staerke)):
+        x0, y, v, l = rng.uniform(0, B + 300), rng.uniform(640, boden - 40), rng.uniform(700, 1100), rng.uniform(90, 220)
+        v *= 0.6 + 0.4 * staerke
+        x = (x0 - t * v) % (B + 300) - 150 if gegen else (x0 + t * v) % (B + 300) - 150
+        if schatten and boden - 520 < y and mx - 260 < x < vx + 60:
+            continue                                    # im Windschatten ist Ruhe
+        d.line([(x, y), (x + l, y)], fill=WEISS, width=6)
+    neigung = (-5 * staerke if gegen else -2) if not schatten else -2
+    fig = lauf(t, tempo=p.get("tempo", 1.3), hoehe=520,
+               mund=p.get("mund", "angestrengt" if gegen and not schatten else "laecheln"))
+    fig = fig.rotate(neigung, resample=Image.BICUBIC, expand=True)
+    if schatten:
+        vorn = lauf(t + 0.21, tempo=p.get("tempo", 1.3), hoehe=520, mund="angestrengt").rotate(
+            -9, resample=Image.BICUBIC, expand=True)
+        img.alpha_composite(vorn, (int(vx - vorn.width / 2), int(boden - vorn.height * 0.97)))
+    img.alpha_composite(fig, (int(mx - fig.width / 2), int(boden - fig.height * 0.97)))
+    d = ImageDraw.Draw(img)
+    if schatten:
+        ty = boden + 96
+        tt = t - p.get("meter_bei", dauer * 0.35)
+        if tt > 0:
+            d.line([(mx, ty), (vx, ty)], fill=CREME, width=8)
+            for x in (mx, vx):
+                d.line([(x, ty - 22), (x, ty + 22)], fill=CREME, width=8)
+            pop(d, (mx + vx) / 2, ty + 58, "1 METER", 60, tt, fill=CREME, kontur=None)
+    pop(d, B / 2, 500, p.get("titel", ""), p.get("titel_g", 100), t - 0.05, fill=CORAL)
+    box = p.get("box") or []
+    for i, (name, wert) in enumerate(box[:2]):
+        tb = t - _zeitpunkte({"bei": p.get("box_bei")}, len(box), dauer, 0.25, 0.6)[i]
+        if tb <= 0:
+            continue
+        k = federn(min(1.0, tb / 0.3))
+        cx, cy = (300, 760) if i == 0 else (780, 760)
+        bw, bh = 400 * k, 200 * k
+        d.rounded_rectangle([cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2], radius=40, fill=MIDNIGHT,
+                            outline=CORAL if i else SOFT_BLUE, width=8)
+        d.text((cx, cy - 48 * k), name, font=schrift(46 * k), fill=SOFT_BLUE, anchor="mm")
+        d.text((cx, cy + 34 * k), wert, font=schrift(118 * k), fill=CORAL if i else CREME, anchor="mm")
+    pop(d, B / 2, 1680, p.get("zeile", ""), p.get("g", 72), t - p.get("zeile_bei", dauer * 0.45), fill=CREME)
+    pop(d, B / 2, 1770, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
