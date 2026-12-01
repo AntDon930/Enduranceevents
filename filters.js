@@ -117,11 +117,12 @@
       'Charity': { de: 'Charity', en: 'Charity' },
       // Nicht offizieller Marathon (Zähllauf für den 100 Marathon Club) -
       // wie Charity ein Merkmal am Event (e.inoffiziell), kein Wert in
-      // art2; im Kategorie-Panel steht es als Filterwert (vom Nutzer am
-      // 25.11.2026: "eine Unterkategorie … "Nicht offizieller Marathon".
-      // Damit man das sieht."). Der Schlüssel ist kurz, weil er in geteilten
-      // Links steht.
-      'Inoffiziell': { de: 'Nicht offizieller Marathon', en: 'Unofficial marathon' },
+      // art2. Seit dem 01.12.2026 heißt er "FEM-Marathon (inoffiziell)"
+      // und steht als Kategorie in der Liste; GEFILTERT wird er im
+      // Länge-Panel unter "Marathon" (DISTANCE_CATEGORIES, Schlüssel
+      // 'fem'), nicht mehr im Kategorie-Panel. Der Wert bleibt hier, weil
+      // geteilte Links und Abos von vorher `art2=Inoffiziell` tragen.
+      'Inoffiziell': { de: 'FEM-Marathon (inoffiziell)', en: 'FEM marathon (unofficial)' },
       'Freiwasser': { de: 'Freiwasser', en: 'Open Water' },
       'Becken': { de: 'Becken', en: 'Pool' },
       'Zeitfahren': { de: 'Zeitfahren', en: 'Time Trial' },
@@ -188,6 +189,13 @@
       { key: '10k', test: km => km > 5 && km <= 10 },
       { key: 'half', test: km => Math.abs(km - 21.0975) <= 0.5 },
       { key: 'marathon', test: km => Math.abs(km - 42.195) <= 0.5 },
+      // Der FEM-Marathon (e.inoffiziell, Datenregel 26) - vom Nutzer am
+      // 01.12.2026: "als Filter Kategorie sollen sie unter Marathon
+      // geführt sein"; ein eigener Haken unter "Marathon", der ALLE
+      // inoffiziellen Läufe trifft, egal wie lang. Die übrigen
+      // Kategorien treffen sie nicht (siehe matchesDistanceCategory):
+      // Wer "Marathon" oder "Ultramarathon" wählt, will einen offiziellen.
+      { key: 'fem', inoffiziell: true, unter: 'marathon' },
       { key: 'ultra', test: km => km > 42.195 + 0.5 },
       // Zeitlich begrenzte Rennen haben keine Distanz, auf die sich ein
       // Test anwenden ließe - `zeit: true` trifft jedes Event mit
@@ -236,6 +244,7 @@
   const DISTANCE_CATEGORY_LABELS = {
     de: {
       '5k': '5 km', '10k': '10 km', 'half': 'Halbmarathon', 'marathon': 'Marathon', 'ultra': 'Ultramarathon',
+      'fem': 'FEM-Marathon (inoffiziell)',
       'r50': 'bis 50 km', 'r100': '50–100 km', 'r150': '100–150 km', 'r200': '150–200 km', 'rultra': '200+ km',
       's1': '1 km', 's2': '2 km', 's3': '3 km', 's5': '5 km', 's10': '10+ km (Marathonschwimmen)',
       // "70.3" ist der Markenname (Ironman 70.3) und bleibt mit Punkt;
@@ -246,6 +255,7 @@
     },
     en: {
       '5k': '5 km', '10k': '10 km', 'half': 'Half Marathon', 'marathon': 'Marathon', 'ultra': 'Ultramarathon',
+      'fem': 'FEM marathon (unofficial)',
       'r50': 'up to 50 km', 'r100': '50–100 km', 'r150': '100–150 km', 'r200': '150–200 km', 'rultra': '200+ km',
       's1': '1 km', 's2': '2 km', 's3': '3 km', 's5': '5 km', 's10': '10+ km (marathon swim)',
       'supersprint': 'Super sprint', 'sprint': 'Sprint', 'olympic': 'Olympic',
@@ -828,6 +838,13 @@
   // Samstag Hauptlauf) fallen damit ebenfalls zu einer Veranstaltung
   // zusammen - so ist es gemeint: ein Event, mehrere Termine.
   //
+  // Ein FEM-Marathon (e.inoffiziell, Datenregel 26) ist KEINE Serie, auch
+  // wenn er unter demselben Namen am selben Ort mehrmals im Quartal
+  // stattfindet: Vom Nutzer am 01.12.2026 – "Das ist nicht ein Event
+  // sondern eine Art Marathon. Da treffen sich einfach Leute im Wald und
+  // laufen einen Marathon". Jeder Termin ist deshalb eine eigene
+  // Veranstaltung (die Strecken DESSELBEN Tages bleiben zusammen).
+  //
   // Eine reine Anzeigeregel: events.json bleibt eine Zeile je Strecke
   // und Termin (Datenregel 1), `serie_start` lebt nur im Browser.
   // Derselbe Schlüssel steht als Python-Zwilling im Rauchtest
@@ -858,12 +875,14 @@
     reihe.forEach(e => {
       const n = serienName(e);
       const o = (e.standort || '').toLowerCase();
+      const inoffiziell = e.inoffiziell === true || (vorher && vorher.inoffiziell);
       if (!vorher || vorher.n !== n || vorher.o !== o
-          || tagNummer(e.datum_start) - tagNummer(vorher.d) > SERIE_MAX_LUECKE_TAGE) {
+          || tagNummer(e.datum_start) - tagNummer(vorher.d) > SERIE_MAX_LUECKE_TAGE
+          || (inoffiziell && e.datum_start !== vorher.d)) {
         start = e.datum_start;
       }
       e.serie_start = start;
-      vorher = { n, o, d: e.datum_start };
+      vorher = { n, o, d: e.datum_start, inoffiziell: e.inoffiziell === true };
     });
     return list;
   }
@@ -1039,6 +1058,13 @@
       if (e.art1 !== sport) continue;
       const cat = (DISTANCE_CATEGORIES[sport] || []).find(c => c.key === catKey);
       if (!cat) continue;
+      // FEM-Marathon: das Merkmal entscheidet, nicht die Länge - und die
+      // anderen Kategorien lassen ihn aus (Datenregel 26, 01.12.2026).
+      if (cat.inoffiziell) {
+        if (e.inoffiziell === true) return true;
+        continue;
+      }
+      if (e.inoffiziell === true) continue;
       // Zeitrennen: die Dauer entscheidet, nicht die (fehlende) Distanz.
       if (cat.zeit) {
         if (e.dauer_h != null) return true;
@@ -1077,7 +1103,7 @@
     if (e.charity) teile.push('Charity', 'Benefiz');
     // Ebenso der nicht offizielle Marathon: "inoffiziell", "100 Marathon
     // Club" oder "unofficial" finden ihn, auch wenn der Name es nicht sagt.
-    if (e.inoffiziell) teile.push('Inoffiziell', 'Nicht offizieller Marathon', 'Unofficial marathon', '100 Marathon Club');
+    if (e.inoffiziell) teile.push('Inoffiziell', 'FEM-Marathon', 'FEM marathon', 'Nicht offizieller Marathon', 'Unofficial marathon', '100 Marathon Club');
     ['land', 'art1', 'art2', 'standort'].forEach(feld => {
       const eintrag = VALUE_TRANSLATIONS[feld] && VALUE_TRANSLATIONS[feld][e[feld]];
       if (eintrag) teile.push(eintrag.de, eintrag.en);

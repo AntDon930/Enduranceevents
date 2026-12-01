@@ -1264,16 +1264,40 @@ laden Leaflet und Firebase (das Skript setzt es schon).
      nächste Ausgabe weiter** (`veranstalter_seiten.lerne_ausgabe`/
      `anwenden`) – sonst verlöre der Lauf sie mit dem Datum des
      Overrides. Stand 25.11.2026: 140 Zeilen in 74 Veranstaltungen.
-   - **Anzeige**: Schildchen „inoffiziell“ hinter der Kategorie in der
-     Tabelle (`inoffiziellMarke`, gestrichelt), Abzeichen „Nicht
-     offizieller Marathon“ in der Box mit der Erklärung SICHTBAR darunter
-     (ein `title` erscheint auf dem Handy nicht). **Filter**: Wert
-     `Inoffiziell` im Kategorie-Panel unter Laufen (`ART2_BY_ART1`,
-     `EF.matchesKategorie`, Übersetzung DE „Nicht offizieller Marathon“/EN
-     „Unofficial marathon“), die Suche findet „inoffiziell“ und „100
-     Marathon Club“. **Dieselbe Auflösung in `functions/index.js`**
-     (Abo-Filter, Suche, Mail-Abzeichen) – deployt am 28.11.2026.
-     `test_inoffiziell`.
+   - **Anzeige und Filter seit dem 01.12.2026: „FEM-Marathon
+     (inoffiziell)“** (vom Nutzer mit Bildschirmfoto: „Also die FEM sollen
+     schon einzeln gezeigt werden. Aber als Filter Kategorie sollen sie
+     unter Marathon geführt sein, bloß bei der Kategorie in der Liste
+     sollen sie als ‚FEM-Marathon (inoffiziell)‘ beschrieben sein. Das ist
+     nicht ein Event sondern eine Art Marathon. Da treffen sich einfach
+     Leute im Wald und laufen einen Marathon, aber das kann jeder
+     organisieren.“ – auf Nachfrage: eigener Haken unter „Marathon“, und
+     die Bezeichnung für ALLE inoffiziellen Läufe). Drei Teile:
+     (1) **Spalte Kategorie** zeigt „FEM-Marathon (inoffiziell)“ statt
+     „Straße“ (`kategorieText()`/`kategorieHtml()` in `events.html`, die
+     Erklärung im `title`; das Schildchen `inoffiziellMarke` ist weg);
+     `art2` bleibt Straße/Trail in den Daten, die Box zeigt weiter
+     „Laufen · Straße“ plus das Abzeichen „FEM-Marathon (inoffiziell)“ mit
+     der Erklärung SICHTBAR darunter (ein `title` erscheint auf dem Handy
+     nicht). (2) **Filter im Länge-Panel**: Laufen-Kategorie `fem`
+     (`DISTANCE_CATEGORIES`, `inoffiziell: true, unter: 'marathon'`),
+     eingerückt unter „Marathon“ (`label.unterpunkt`), trifft JEDEN
+     inoffiziellen Lauf egal wie lang; alle anderen Längen-Kategorien
+     (Marathon, Ultra, Halbmarathon, Zeitrennen …) lassen ihn aus
+     (`matchesDistanceCategory`) – wer „Marathon“ wählt, will einen
+     offiziellen. Im Kategorie-Panel steht `Inoffiziell` nicht mehr; der
+     Wert bleibt in `EF.matchesKategorie` und `VALUE_TRANSLATIONS` für
+     geteilte Links und Abos von vorher. Von/Bis-km filtert weiter nach
+     der Zahl. (3) **Keine Serie**: `markSerien()` und der Python-Zwilling
+     `serien_cluster()` fassen inoffizielle Zeilen nicht über mehrere
+     Termine zusammen – jeder Termin eine Veranstaltung, die Strecken
+     desselben Tages bleiben zusammen. Die Suche findet „inoffiziell“,
+     „FEM-Marathon“ und „100 Marathon Club“. **Dieselbe Auflösung in
+     `functions/index.js`** (Abo-Filter mit `FEM_CATEGORY_KEY`, Suche,
+     Mail-Abzeichen) – die Fassung vom 01.12.2026 wirkt erst mit dem
+     nächsten `firebase deploy --only functions` (bis dahin kennt ein Abo
+     den Haken nicht und zählt FEM-Läufe zu „Marathon“/„Ultra“).
+     `test_inoffiziell`, Rauchtest `pruefe_fem`.
 
 ### Die wichtigste Lektion
 
@@ -7553,6 +7577,14 @@ Verweise auf alte Nummern stehen in Klammern.
     (dann vierteljährlich): je Club die Mitgliederzahl auf Strava; wer
     Mitglieder und Termine hat, kommt wieder in die Liste. monnem moves
     (Mannheim) ist angefragt und wartet auf Annahme.
+18. **Functions erneut deployen** (eingetragen am 01.12.2026, nur der
+    Nutzer, Cloud Shell: `cd ~/Enduranceevents && git pull && firebase
+    deploy --only functions`). Bringt zwei Dinge: die Sicherheits-Patches
+    aus `functions/package-lock.json` (Quartalsroutine 28.11.2026,
+    body-parser u. a.) und den FEM-Haken im Abo-Filter (Datenregel 26,
+    Fassung vom 01.12.2026). Nicht eilig – bis dahin zählt ein Abo mit
+    „Marathon“ die FEM-Läufe mit, und die Mail nennt das Abzeichen noch
+    „Nicht offizieller Marathon“.
 
 (Erledigt und im Archiv: Besucherstatistik freischalten (35),
 Datenschutzerklärung erneut lesen (34), `update-events.yml` auf `main`

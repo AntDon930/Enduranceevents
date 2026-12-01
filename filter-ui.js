@@ -164,9 +164,10 @@
     // wollte die echte Kategorie zurück. Im Panel bleibt es als
     // Filterwert stehen, weil das Suchen danach sein ursprünglicher
     // Wunsch war; EF.matchesKategorie() löst den Sonderfall auf.
-    // "Inoffiziell" (nicht offizieller Marathon, seit dem 25.11.2026) ist
-    // derselbe Sonderfall: ein Merkmal (e.inoffiziell), nur beim Laufen.
-    'Laufen': ['Straße', 'Trail', 'Bahn', 'Hindernis', 'Backyard Ultra', 'Marsch', 'Charity', 'Inoffiziell'],
+    // Der FEM-Marathon (e.inoffiziell) stand vom 25.11. bis 01.12.2026
+    // hier als "Inoffiziell"; seitdem ist er ein Haken im Länge-Panel
+    // unter "Marathon" (Wunsch des Nutzers, DISTANCE_CATEGORIES 'fem').
+    'Laufen': ['Straße', 'Trail', 'Bahn', 'Hindernis', 'Backyard Ultra', 'Marsch', 'Charity'],
     'Schwimmen': ['Freiwasser', 'Becken', 'Charity'],
     'Fahrrad': ['Straße', 'Zeitfahren', 'Mountainbike', 'Gravel', 'Bahn', 'Cyclecross', 'Charity'],
     // Triathlon ist die Mehrsport-Schublade: Duathlon (Laufen-Rad-Laufen),
@@ -324,7 +325,6 @@
       // der Filterwert stillschweigend aus dem Panel, sobald ein
       // Datenlauf die letzte Zeile mit der alten Kategorie ersetzt hat.
       if (getEvents().some(e => e.charity)) roh.push('Charity');
-      if (getEvents().some(e => e.inoffiziell)) roh.push('Inoffiziell');
       const presentArt2 = uniqueSorted(alleWerte ? roh.concat(ALLE_ART2) : roh);
       if (state.art1.size === 0) return presentArt2;
       const allowed = new Set();
@@ -1081,11 +1081,16 @@
       // Treffer liefert, ist nur Ballast im Panel.
       const hatZeitrennen = getEvents().some(
         e => e.art1 === activeDistanceSportTab && e.dauer_h != null);
+      // Ebenso der FEM-Marathon (Datenregel 26): nur, wenn es ihn gibt.
+      // Er steht eingerückt unter "Marathon" (cat.unter).
+      const hatInoffiziell = alleWerte || getEvents().some(
+        e => e.art1 === activeDistanceSportTab && e.inoffiziell === true);
       (DISTANCE_CATEGORIES[activeDistanceSportTab] || [])
-        .filter(cat => !cat.zeit || hatZeitrennen)
+        .filter(cat => (!cat.zeit || hatZeitrennen) && (!cat.inoffiziell || hatInoffiziell))
         .forEach(cat => {
         const compositeKey = `${activeDistanceSportTab}:${cat.key}`;
         const label = document.createElement('label');
+        if (cat.unter) label.className = 'unterpunkt';
         const cb = document.createElement('input');
         cb.type = 'checkbox';
         cb.checked = state.distanceCategories.has(compositeKey);

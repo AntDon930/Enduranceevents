@@ -93,7 +93,7 @@
 <link rel="stylesheet" href="vendor/fonts/barlow.css">
 <link rel="stylesheet" href="site.css?v=49a6f457">
 <!-- Filterknöpfe und Filter-Panel: dieselbe Datei nutzt karte.html. -->
-<link rel="stylesheet" href="filter-ui.css?v=dc3455ca">
+<link rel="stylesheet" href="filter-ui.css?v=7cdb5594">
 <link rel="stylesheet" href="event-detail.css?v=168ad9dc">
 <style>
   /* Farben, Kopfzeile, Filterleiste, Werkzeugleiste und Fußzeile stehen
@@ -422,24 +422,6 @@
     color: var(--charity);
   }
   .charity-marke svg { flex-shrink: 0; }
-  /* Der nicht offizielle Marathon (seit dem 25.11.2026): ein kleines
-     Schildchen hinter der Kategorie, gestrichelt wie das Abzeichen der
-     Box. Es bricht nie in sich um; passt es nicht neben "Straße", steht
-     es in der zweiten Zeile der Zelle. */
-  .inoffiziell-marke {
-    display: inline-block;
-    margin-left: 5px;
-    padding: 0 6px;
-    border: 1px dashed var(--border-strong, var(--border));
-    border-radius: 999px;
-    font-size: 0.68rem;
-    font-weight: 600;
-    /* Flach genug, dass die Zeile bei 52 px bleibt, auch wenn das
-       Schildchen in die zweite Zeile der Zelle rutscht (1024 px). */
-    line-height: 1.2;
-    color: var(--text-muted);
-    white-space: nowrap;
-  }
   /* Der aufgeklappte Block ist durchgehend in EINEM Ton hinterlegt,
      auch die gewählte Strecke (so vom Nutzer entschieden, 19.09.2026);
      `active` bleibt an der Zeile für Tastatur und Rauchtest. */
@@ -1155,9 +1137,9 @@
 <!-- Filterzustand, Distanzkategorien und Filter-Chips: dieselbe Datei
      nutzt karte.html, damit Liste und Karte unter denselben Filtern
      dieselben Events zeigen. -->
-<script src="filters.js?v=f7f60679"></script>
-<script src="filter-ui.js?v=cd13eb98"></script>
-<script src="event-detail.js?v=b8d15953"></script>
+<script src="filters.js?v=060875c4"></script>
+<script src="filter-ui.js?v=61f1ffa4"></script>
+<script src="event-detail.js?v=9ea02ae1"></script>
 
 <script>
 (async function () {
@@ -2244,16 +2226,21 @@
       + ` title="${escapeHtml(t('charity_titel'))}">${EED.charityIcon(14)}</span>`;
   }
 
-  // Das Schildchen am nicht offiziellen Marathon (Zähllauf für den
-  // 100 Marathon Club) - vom Nutzer am 25.11.2026: "Damit man das sieht.
-  // Weil ziemlich sicher wollen mehr als 90% einen normalen Marathon
-  // laufen." Text statt Symbol: Für "nicht offiziell" gibt es kein
-  // Zeichen, das jeder ohne Erklärung liest. Die Erklärung steht im title
-  // und sichtbar in der Detail-Box.
-  function inoffiziellMarke(e) {
-    if (!e.inoffiziell) return '';
-    return `<span class="inoffiziell-marke" title="${escapeHtml(t('inoffiziell') + ': ' + t('inoffiziell_titel'))}">`
-      + `${escapeHtml(t('inoffiziell_kurz'))}</span>`;
+  // Die Kategorie einer Zeile. Der nicht offizielle Marathon (Zähllauf
+  // für den 100 Marathon Club, Datenregel 26) steht hier seit dem
+  // 01.12.2026 als "FEM-Marathon (inoffiziell)" statt "Straße" mit
+  // Schildchen - vom Nutzer: "bei der Kategorie in der Liste sollen sie als
+  // 'FEM-Marathon (inoffiziell)' beschrieben sein. Das ist nicht ein Event
+  // sondern eine Art Marathon." Die Erklärung steht im title und sichtbar
+  // in der Detail-Box; Straße/Trail bleibt in art2 (Filter, Box).
+  function kategorieText(e) {
+    if (e.inoffiziell) return tv('art2', 'Inoffiziell');
+    return e.art2 ? tv('art2', e.art2) : null;
+  }
+  function kategorieHtml(texte, inoffiziell) {
+    const text = texte.length ? escapeHtml(texte.join(' · ')) : '–';
+    if (!inoffiziell) return text;
+    return `<span title="${escapeHtml(t('inoffiziell_titel'))}">${text}</span>`;
   }
 
   // Unter dem Namen steht die Wettbewerbs-Bezeichnung, aber nur, wenn
@@ -2289,7 +2276,7 @@
       // in der Tabelle sagt der Spaltenkopf, was die Zahl ist.
       case 'entfernung': return td(`<div class="cell-clamp"><span class="kachel-label">${escapeHtml(t('col_entfernung'))}: </span>${escapeHtml(formatDistance(e))}</div>`);
       case 'art1': return td(`<div class="cell-clamp sport-cell ${EED.sportClass(e.art1)}">${EED.sportIcon(e.art1)}<span>${escapeHtml(tv('art1', e.art1))}</span></div>`);
-      case 'art2': return td(`<div class="cell-clamp">${e.art2 ? escapeHtml(tv('art2', e.art2)) : '–'}${charityMarke(e)}${inoffiziellMarke(e)}</div>`);
+      case 'art2': return td(`<div class="cell-clamp">${kategorieHtml([kategorieText(e)].filter(Boolean), e.inoffiziell)}${charityMarke(e)}</div>`);
       case 'laenge_km': return td(`<div class="cell-clamp${EED.triathlonFormat(e) ? ' format' : ''}">${EED.formatLengthHtml(e, currentLang)}</div>`);
       default: return td('');
     }
@@ -2368,7 +2355,7 @@
     const inoffiziell = g.rows.some(({ e: r }) => r.inoffiziell);
     const kategorien = [];
     g.rows.forEach(({ e: r }) => {
-      const k = r.art2 ? tv('art2', r.art2) : null;
+      const k = kategorieText(r);
       if (k && !kategorien.includes(k)) kategorien.push(k);
     });
     // Eine Serie (mehrere Termine, EED.istSerie) zeigt zugeklappt die
@@ -2394,8 +2381,8 @@
           // Aufgeklappt gehört in die Zeile nur die Kategorie der ersten
           // Strecke - die übrigen stehen in ihren eigenen Zeilen.
           if (offen) return cellHtml(col, e);
-          return `<td class="col-art2"><div class="cell-clamp">${kategorien.length ? escapeHtml(kategorien.join(' · ')) : '–'}`
-               + `${charityMarke({ charity })}${inoffiziellMarke({ inoffiziell })}</div></td>`;
+          return `<td class="col-art2"><div class="cell-clamp">${kategorieHtml(kategorien, inoffiziell)}`
+               + `${charityMarke({ charity })}</div></td>`;
         case 'laenge_km':
           if (offen) return cellHtml(col, e);
           return `<td class="col-laenge_km"><div class="cell-clamp${g.rows.every(r => r.e.art1 === 'Triathlon') ? ' format' : ''}">${EED.formatLengthSpanHtml(g.rows.map(r => r.e), currentLang)}</div></td>`;

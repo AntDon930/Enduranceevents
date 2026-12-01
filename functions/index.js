@@ -106,6 +106,9 @@ const DISTANCE_CATEGORIES = {
     "10k": (km) => km > 5 && km <= 10,
     half: (km) => Math.abs(km - 21.0975) <= 0.5,
     marathon: (km) => Math.abs(km - 42.195) <= 0.5,
+    // FEM-Marathon (event.inoffiziell, seit dem 01.12.2026): das Merkmal
+    // entscheidet, nicht die Länge - siehe FEM_CATEGORY_KEY unten.
+    fem: null,
     ultra: (km) => km > 42.195 + 0.5,
     // Zeitrennen (24-Stunden-Lauf, 6h, 12h): keine Distanz, die sich
     // testen ließe - hier entscheidet dauer_h, siehe ZEIT_CATEGORY_KEY
@@ -146,6 +149,10 @@ const DISTANCE_CATEGORIES = {
 // Kategorie-Schlüssel der Zeitrennen. Sie prüfen dauer_h statt laenge_km;
 // in DISTANCE_CATEGORIES steht dafür null statt einer Testfunktion.
 const ZEIT_CATEGORY_KEY = "zeit";
+// Der FEM-Marathon (Datenregel 26): ein Haken unter "Marathon", der jeden
+// inoffiziellen Lauf trifft; alle anderen Kategorien lassen ihn aus - wie
+// matchesDistanceCategory() in filters.js.
+const FEM_CATEGORY_KEY = "fem";
 
 // Triathlon-Format - eine KOPIE von triathlonFormat() in filters.js
 // (Label, Schwimm-Teilstrecke, Summe; Datenregel 21). Der Längen-Filter
@@ -222,6 +229,8 @@ function matchesDistanceCategories(event, keys) {
     if (event.art1 !== sport) return false;
     const sportCats = DISTANCE_CATEGORIES[sport] || {};
     if (!(category in sportCats)) return false;
+    if (category === FEM_CATEGORY_KEY) return event.inoffiziell === true;
+    if (event.inoffiziell === true) return false;
     if (category === ZEIT_CATEGORY_KEY) return event.dauer_h != null;
     // Triathlon: das angezeigte Format entscheidet (wie in filters.js).
     if (sport === "Triathlon") {
@@ -266,7 +275,7 @@ const SUCH_UEBERSETZUNGEN = {
     "Backcountry Ultra": ["Backyard Ultra", "Backyard Ultra"],
     "Backyard": ["Backyard Ultra", "Backyard Ultra"],
     "Charity": ["Charity", "Charity"],
-    "Inoffiziell": ["Nicht offizieller Marathon", "Unofficial marathon"],
+    "Inoffiziell": ["FEM-Marathon (inoffiziell)", "FEM marathon (unofficial)"],
     "Freiwasser": ["Freiwasser", "Open Water"],
     "Becken": ["Becken", "Pool"],
     "Zeitfahren": ["Zeitfahren", "Time Trial"],
@@ -303,7 +312,7 @@ function sucheHeuhaufen(event) {
   // nicht so heißt.
   if (event.charity) teile.push("Charity", "Benefiz");
   // Ebenso der nicht offizielle Marathon (event.inoffiziell, 25.11.2026).
-  if (event.inoffiziell) teile.push("Inoffiziell", "Nicht offizieller Marathon", "Unofficial marathon", "100 Marathon Club");
+  if (event.inoffiziell) teile.push("Inoffiziell", "FEM-Marathon", "FEM marathon", "Nicht offizieller Marathon", "Unofficial marathon", "100 Marathon Club");
   ["land", "art1", "art2", "standort"].forEach((feld) => {
     const werte = SUCH_UEBERSETZUNGEN[feld] && SUCH_UEBERSETZUNGEN[feld][event[feld]];
     if (werte) teile.push(werte[0], werte[1]);
@@ -627,7 +636,7 @@ function karteHtml(g) {
     (g.charity ? ` <span style="display:inline-block;background:#FDECEF;color:#A3123A;border-radius:999px;padding:3px 10px;` +
       `font-family:${SCHRIFT};font-size:12px;font-weight:bold;">&#9829; Charity</span>` : "") +
     (g.inoffiziell ? ` <span style="display:inline-block;background:#ffffff;color:${GRAU};border:1px dashed ${LINIE};border-radius:999px;padding:2px 10px;` +
-      `font-family:${SCHRIFT};font-size:12px;font-weight:bold;">Nicht offizieller Marathon</span>` : "");
+      `font-family:${SCHRIFT};font-size:12px;font-weight:bold;">FEM-Marathon (inoffiziell)</span>` : "");
   const strecken = g.laengen.length
     ? `<p style="margin:10px 0 0;font-family:${SCHRIFT};font-size:14px;color:${TINTE};">` +
       `<span style="color:${GRAU};">${g.laengen.length > 1 ? "Strecken" : "Strecke"}:</span> ` +

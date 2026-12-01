@@ -2542,6 +2542,61 @@ def pruefe_instagram(ctx, basis):
         seite.close()
 
 
+def pruefe_fem(ctx, basis):
+    """Der FEM-Marathon (Datenregel 26, seit dem 01.12.2026): In der Spalte
+    Kategorie steht "FEM-Marathon (inoffiziell)", gefiltert wird er im
+    Länge-Panel mit einem eigenen Haken unter "Marathon", "Marathon" allein
+    lässt ihn aus, und er wird nicht über mehrere Termine zu einer Serie
+    zusammengefasst."""
+    import datetime
+    import json
+    print("\nFEM-Marathon (Kategorie-Spalte, Länge-Haken, keine Serie, %d px)" % TABLET_BREITE)
+    heute = datetime.date.today().isoformat()
+    pfad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "events.json")
+    with open(pfad, encoding="utf-8") as f:
+        fem = [e for e in json.load(f) if e.get("inoffiziell") and not e.get("pruefung_offen")
+               and (e.get("datum_ende") or e.get("datum_start") or "") >= heute]
+    if not fem:
+        print("  (kein sichtbarer FEM-Marathon im Bestand - übersprungen)")
+        return
+    mehrtaegig = any(e.get("datum_ende") and e["datum_ende"] != e["datum_start"] for e in fem)
+    seite, probleme = seite_oeffnen(ctx, basis + "/events.html?kat=Laufen:fem", "tbody tr[data-idx]")
+    seite.set_viewport_size({"width": TABLET_BREITE, "height": 844})
+    seite.wait_for_timeout(600)
+    pruefe(not probleme, "lädt ohne Fehler (%s)" % (probleme[0] if probleme else "keine"))
+    info = seite.evaluate("""() => {
+        const z = [...document.querySelectorAll('tbody tr.group-row')];
+        return {n: z.length,
+                kat: z.map(r => ((r.querySelector('.col-art2') || {}).textContent || '').trim()),
+                datum: z.map(r => ((r.querySelector('.col-datum') || {}).textContent || '').trim())}; }""")
+    pruefe(info["n"] > 0 and all(k.startswith("FEM-Marathon (inoffiziell)") for k in info["kat"]),
+           "Haken 'FEM-Marathon': %d Veranstaltungen, Kategorie 'FEM-Marathon (inoffiziell)' (%s)"
+           % (info["n"], next((k for k in info["kat"] if not k.startswith("FEM")), "alle")))
+    if not mehrtaegig:
+        pruefe(not any("–" in d for d in info["datum"]),
+               "keine Serie: jede Zeile ein Termin (%s)" % next((d for d in info["datum"] if "–" in d), "keine Spanne"))
+    seite.locator('#filter-buttons .col-filter-btn[data-col="laenge_km"]').click()
+    seite.wait_for_timeout(400)
+    haken = seite.evaluate("""() => {
+        const labels = [...document.querySelectorAll('.distance-categories label')];
+        const i = labels.findIndex(l => l.classList.contains('unterpunkt'));
+        const l = labels[i];
+        return l ? {text: l.textContent.trim(), an: l.querySelector('input').checked,
+                    davor: labels[i - 1] ? labels[i - 1].textContent.trim() : '',
+                    einzug: l.getBoundingClientRect().left - labels[i - 1].getBoundingClientRect().left} : null; }""")
+    pruefe(bool(haken) and haken["text"] == "FEM-Marathon (inoffiziell)" and haken["an"]
+           and haken["davor"] == "Marathon" and haken["einzug"] > 10,
+           "Länge-Panel: Haken eingerückt unter 'Marathon', gesetzt (%s)" % haken)
+    seite.close()
+    seite, probleme = seite_oeffnen(ctx, basis + "/events.html?kat=Laufen:marathon&gruppiert=0", "tbody tr[data-idx]")
+    seite.wait_for_timeout(400)
+    kat = seite.evaluate("""() => [...document.querySelectorAll('tbody tr[data-idx] .col-art2')]
+        .map(td => td.textContent.trim())""")
+    pruefe(len(kat) > 0 and not any("FEM" in k for k in kat),
+           "Länge 'Marathon' allein: %d Zeilen, kein FEM-Marathon dabei" % len(kat))
+    seite.close()
+
+
 def pruefe_fenster(ctx, basis):
     """Die Tabelle zeichnet nur ein Fenster, filtert aber über alles.
 
@@ -3931,6 +3986,7 @@ def main() -> int:
                 pruefe_fenster(ctx, basis)
                 pruefe_teilen(ctx, basis)
                 pruefe_instagram(ctx, basis)
+                pruefe_fem(ctx, basis)
                 pruefe_fehlendes_event(ctx, basis)
                 pruefe_rechtsseiten(ctx, basis)
                 pruefe_statistik(ctx, basis)

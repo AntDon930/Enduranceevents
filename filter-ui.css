@@ -320,6 +320,10 @@
   padding-bottom: 10px;
   border-bottom: 1px solid var(--border);
 }
+/* Ein Unterpunkt (FEM-Marathon unter "Marathon", seit dem 01.12.2026). */
+.distance-categories label.unterpunkt {
+  margin-left: 24px;
+}
 
 /* Datum-Baum (Jahr > Monat > Tag) */
 .date-presets {

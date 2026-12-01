@@ -44,13 +44,15 @@
       detail_close: 'Schließen',
       charity: 'Charity',
       charity_titel: 'Charity-Event: Die Veranstaltung läuft für einen guten Zweck.',
-      // Nicht offizieller Marathon (e.inoffiziell, seit dem 25.11.2026):
-      // Abzeichen in der Box, kurzes Schildchen in der Tabelle, und die
-      // Erklärung steht in der Box SICHTBAR (ein title erscheint auf dem
-      // Handy nicht).
-      inoffiziell: 'Nicht offizieller Marathon',
-      inoffiziell_kurz: 'inoffiziell',
-      inoffiziell_titel: 'Kein offizieller Wettkampf: ein privater Lauf in kleiner Runde, oft zum Zählen für den 100 Marathon Club. Meist kostenlos oder gegen eine Spende – Bestzeiten sind nicht das Ziel.',
+      // Nicht offizieller Marathon (e.inoffiziell, seit dem 25.11.2026,
+      // seit dem 01.12.2026 "FEM-Marathon (inoffiziell)"): Abzeichen in
+      // der Box, Kategorie in der Tabelle, und die Erklärung steht in der
+      // Box SICHTBAR (ein title erscheint auf dem Handy nicht). Der Satz
+      // "organisieren kann so etwas jeder" kommt vom Nutzer: "Da treffen
+      // sich einfach Leute im Wald und laufen einen Marathon, aber das
+      // kann jeder organisieren."
+      inoffiziell: 'FEM-Marathon (inoffiziell)',
+      inoffiziell_titel: 'Kein offizieller Wettkampf: Läuferinnen und Läufer treffen sich privat, etwa im Wald, und laufen gemeinsam – organisieren kann so etwas jeder. Oft zum Zählen für den 100 Marathon Club, meist kostenlos oder gegen eine Spende; Bestzeiten sind nicht das Ziel.',
       // Die Fußnote zum Sternchen steht hier statt in beiden Seiten:
       // Liste und Karte zeigen denselben Text, und der Tooltip am
       // Sternchen selbst (formatEventRangeHtml) braucht ihn auch.
@@ -94,9 +96,8 @@
       detail_close: 'Close',
       charity: 'Charity',
       charity_titel: 'Charity event: this race runs for a good cause.',
-      inoffiziell: 'Unofficial marathon',
-      inoffiziell_kurz: 'unofficial',
-      inoffiziell_titel: 'Not an official race: a small private run, often held so runners can count it for a 100 Marathon Club. Usually free or for a donation – personal bests are not the point.',
+      inoffiziell: 'FEM marathon (unofficial)',
+      inoffiziell_titel: 'Not an official race: runners meet privately, in the woods for example, and run together – anyone can organise one. Often run to count for a 100 Marathon Club, usually free or for a donation; personal bests are not the point.',
       datum_vorlaeufig_kurz: 'Date to be confirmed – estimated from last year’s date',
       strecke_vorlaeufig_kurz: 'Distance to be confirmed – taken from the previous year',
       detail_strecke_vorlaeufig: 'Distances to be confirmed – taken from the previous year',

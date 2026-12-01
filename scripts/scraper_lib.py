@@ -2649,11 +2649,15 @@ def serien_cluster(events: list[dict]) -> list[list[dict]]:
     vorher = None
     for name, ort, datum, i in reihe:
         tag = date.fromisoformat(datum)
+        inoffiziell = events[i].get("inoffiziell") is True
+        # Ein FEM-Marathon (Datenregel 26) ist keine Serie: jeder Termin
+        # eine eigene Veranstaltung (vom Nutzer am 01.12.2026).
         if (vorher is None or vorher[0] != name or vorher[1] != ort
-                or (tag - vorher[2]).days > SERIE_MAX_LUECKE_TAGE):
+                or (tag - vorher[2]).days > SERIE_MAX_LUECKE_TAGE
+                or ((inoffiziell or vorher[3]) and tag != vorher[2])):
             cluster.append([])
         cluster[-1].append(events[i])
-        vorher = (name, ort, tag)
+        vorher = (name, ort, tag, inoffiziell)
     return cluster
 
 

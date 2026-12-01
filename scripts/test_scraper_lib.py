@@ -3657,9 +3657,14 @@ def test_inoffiziell() -> None:
     check("functions/index.js: Kategorie-Filter kennt 'Inoffiziell'",
           'filters.art2.includes("Inoffiziell") && event.inoffiziell === true' in fn, True)
     check("functions/index.js: Suche kennt das Merkmal", "if (event.inoffiziell) teile.push(" in fn, True)
+    check("functions/index.js: Länge-Haken 'fem' trifft nur den Zähllauf",
+          ('if (category === FEM_CATEGORY_KEY) return event.inoffiziell === true;' in fn,
+           'if (event.inoffiziell === true) return false;' in fn), (True, True))
+    # Seit dem 01.12.2026 im Länge-Panel unter "Marathon", nicht mehr im
+    # Kategorie-Panel (Wunsch des Nutzers).
     ui = (wurzel / "filter-ui.js").read_text(encoding="utf-8")
     zeile = next(l for l in ui.splitlines() if "'Laufen': [" in l)
-    check("filter-ui.js: Filterwert unter Laufen", "'Inoffiziell'" in zeile, True)
+    check("filter-ui.js: kein Kategorie-Wert 'Inoffiziell' mehr", "'Inoffiziell'" in zeile, False)
     node = shutil.which("node")
     if not node:
         print("  (node nicht vorhanden - übersprungen)")
@@ -3673,15 +3678,38 @@ def test_inoffiziell() -> None:
         "const st = EF.createState(); st.art2 = new Set(['Inoffiziell']);"
         "const st2 = EF.createState(); st2.art2 = new Set(['Straße']);"
         "const st3 = EF.createState(); st3.suche = 'inoffiziell';"
+        "const fem42 = Object.assign({}, fem, { laenge_km: 42.2 }), fem50 = Object.assign({}, fem, { laenge_km: 50 });"
+        "const b42 = Object.assign({}, berlin, { laenge_km: 42.2 });"
+        "const lm = EF.createState(); lm.distanceCategories = new Set(['Laufen:marathon']);"
+        "const lf = EF.createState(); lf.distanceCategories = new Set(['Laufen:fem']);"
+        "const lu = EF.createState(); lu.distanceCategories = new Set(['Laufen:ultra']);"
+        "const st4 = EF.createState(); st4.suche = 'fem-marathon';"
+        "const serie = EF.markSerien(["
+        " Object.assign({}, fem42, { standort: 'Hamburg', datum_start: '2026-12-02' }),"
+        " Object.assign({}, fem50, { standort: 'Hamburg', datum_start: '2026-12-02' }),"
+        " Object.assign({}, fem42, { standort: 'Hamburg', datum_start: '2026-12-31' })]);"
         "console.log(JSON.stringify([EF.matchEvent(st, fem), EF.matchEvent(st, berlin),"
-        " EF.matchEvent(st2, fem), EF.matchEvent(st3, fem), EF.matchEvent(st3, berlin)]));"
+        " EF.matchEvent(st2, fem), EF.matchEvent(st3, fem), EF.matchEvent(st3, berlin),"
+        " EF.matchEvent(lm, fem42), EF.matchEvent(lm, b42), EF.matchEvent(lf, fem42), EF.matchEvent(lf, fem50),"
+        " EF.matchEvent(lf, b42), EF.matchEvent(lu, fem50), EF.matchEvent(st4, fem),"
+        " serie.map(EF.groupKey)]));"
     )
     ergebnis = subprocess.run([node, "-e", skript], capture_output=True, text=True)
     if ergebnis.returncode != 0:
         check("filters.js läuft in node", ergebnis.stderr.strip()[:300], "")
         return
-    check("Filter 'Inoffiziell' trifft den Zähllauf, nicht den Berlin-Marathon; 'Straße' trifft ihn weiter; die Suche findet ihn",
-          _json.loads(ergebnis.stdout), [True, False, True, True, False])
+    erg = _json.loads(ergebnis.stdout)
+    check("Filter 'Inoffiziell' (alte Links) trifft den Zähllauf, nicht den Berlin-Marathon; 'Straße' trifft ihn weiter; die Suche findet ihn",
+          erg[:5], [True, False, True, True, False])
+    check("Länge 'Marathon' nur offiziell, Haken 'FEM-Marathon' jeder Zähllauf (auch 50 km), 'Ultra' ohne Zähllauf, Suche 'FEM-Marathon'",
+          erg[5:12], [False, True, True, True, False, False, True])
+    k = erg[12]
+    check("FEM: kein Serien-Zusammenfassen über Termine, derselbe Tag bleibt eine Veranstaltung",
+          (k[0] == k[1], k[0] != k[2]), (True, True))
+    from scraper_lib import serien_cluster
+    zeilen = [{"name": "Fun & Erlebnis Marathons", "standort": "Hamburg", "datum_start": d, "inoffiziell": True}
+              for d in ("2026-12-02", "2026-12-02", "2026-12-31")]
+    check("serien_cluster (Python-Zwilling): FEM je Termin", [len(c) for c in serien_cluster(zeilen)], [2, 1])
 def test_veranstalter_links() -> None:
     """Die Prüfregel von scripts/veranstalter_links.py: Eine Kandidatenseite
     gilt nur, wenn sie den Lauf am Namen nennt (neunter Durchgang,
