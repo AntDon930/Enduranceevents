@@ -5963,6 +5963,17 @@ möglich, alles selber bauen". Ausführlich im README („Instagram").
   „angestrengt“ (gerade Braue, Mund offen, Schweißtropfen – nie böse) oder „o“;
   `lauf()` wählt nach dem Tempo (≤ 1,6 lächelt), die Kacheln „hart“ sind
   angestrengt. Nicht wieder eine schräge Braue einbauen.
+- **Themenwahl: Fragen, die noch keiner durchgerechnet hat** (01.12.2026, vom Nutzer nach dem
+  Höhenmeter-Reel – 7.357 Aufrufe, 45 Speicherungen, 14 neue Follower in fünf Stunden, bis dahin
+  Rekord 2.104: „Das hat einfach noch keiner so analysiert auf Instagram. Und es ist nicht das
+  klassische Carboloading oder Zone 2 oder Tapering, was ausgelutscht ist.“): keine
+  Standardthemen, sondern eine konkrete Frage mit einer Zahl als Antwort („Was kostet X
+  wirklich?“), die Zahl in den ersten Sekunden im Bild, am Ende eine Faustregel zum Merken
+  (100 hm = 1 km extra), rund 28 s. Einstieg direkt mit der Frage, nicht „Forscher haben …“.
+  Stilregeln aus derselben Woche: im Deutschen nicht fluchen, Sprecher emotional, aber nie laut,
+  Titel und Einblendungen auf Deutsch, Untertitel 0,2 s vor dem Ton (`UNTERTITEL_VORLAUF`) –
+  und die `teile` jeder Szene an den Sprechpausen der Aufnahme prüfen (`silencedetect`), die
+  Automatik verrutscht am Szenenwechsel.
 - **Captions einfach halten (seit dem 23.11.2026)** (vom Nutzer, mit Bildschirmfotos seiner
   Uploads: „Bitte die Captions einfach halten. So wie ich bei meinen manuellen uploads gemacht
   habe“): eine Zeile mit der Frage bzw. dem Thema (Emoji), höchstens ein Satz mit der
