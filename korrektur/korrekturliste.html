@@ -173,6 +173,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 <nav class="blattleiste" aria-label="Blätter">
   <div class="blaetter" role="tablist" aria-label="Liste">
     <button type="button" role="tab" id="tab-events" aria-selected="true" data-liste="events">Events <span class="zahl" id="zahl-events">–</span></button>
+    <button type="button" role="tab" id="tab-fem" aria-selected="false" data-liste="fem" title="FEM-Marathons (inoffiziell) – alle sichtbaren Zeilen">FEM <span class="zahl" id="zahl-fem">–</span></button>
     <button type="button" role="tab" id="tab-clubs" aria-selected="false" data-liste="clubs">Clubs <span class="zahl" id="zahl-clubs">–</span></button>
   </div>
   <button type="button" class="erledigt-knopf" id="erledigt-knopf" aria-pressed="false" hidden></button>
@@ -214,12 +215,17 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     'Anmeldung (nein/empfohlen/pflicht)': 'Anmeldung', 'Distanz km (von–bis)': 'km (von–bis)',
   };
 
+  // Die Blätter. „fem“ (seit dem 01.12.2026): alle sichtbaren FEM-Marathons
+  // (inoffiziell, Datenregel 26) zum Durchsehen – dieselben Spalten wie
+  // „events“, die Antworten laufen durch denselben Import.
+  const LISTEN = ['events', 'fem', 'clubs'];
+  const proListe = (f) => Object.fromEntries(LISTEN.map((l) => [l, f()]));
   const S = {
     zeigeErledigte: false, rows: null,
-    liste: 'events', daten: { events: null, clubs: null }, index: { events: new Map(), clubs: new Map() },
-    antworten: { events: new Map(), clubs: new Map() },
-    quittungen: { events: new Map(), clubs: new Map() },   // id -> Set der übernommenen `geaendert`-Stände
-    notizen: { events: new Map(), clubs: new Map() },      // id -> Map(`geaendert` -> Antwort von Claude)
+    liste: 'events', daten: proListe(() => null), index: proListe(() => new Map()),
+    antworten: proListe(() => new Map()),
+    quittungen: proListe(() => new Map()),   // id -> Set der übernommenen `geaendert`-Stände
+    notizen: proListe(() => new Map()),      // id -> Map(`geaendert` -> Antwort von Claude)
     lokal: new Map(),          // liste|id -> Antwort, die noch gespeichert wird
     ketten: new Map(),         // liste|id -> Promise (eine Schreibung je Dokument zur Zeit)
     fehler: new Map(),         // liste|id -> Fehlertext
@@ -311,7 +317,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   // Fehler, Hinweis von außen, laufendes Speichern, bereit zur Übernahme, Stand.
   function zeichneLeiste() {
     let bereit = 0, nochmal = 0;
-    for (const l of ['events', 'clubs']) {
+    for (const l of LISTEN) {
       const n = zaehle(l), el = $('zahl-' + l);
       bereit += n.bereit;
       nochmal += n.nochmal;
@@ -650,7 +656,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 
   // ---------- Laden ----------
   async function ladeDaten() {
-    for (const l of ['events', 'clubs']) {
+    for (const l of LISTEN) {
       try {
         const r = await fetch('daten/' + l + '.json', { cache: 'no-store' });
         if (!r.ok) throw new Error(r.status);
@@ -660,8 +666,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
         S.daten[l] = null;
       }
     }
-    if (!S.daten.events && S.daten.clubs) S.liste = 'clubs';
-    if (!S.daten.events && !S.daten.clubs) {
+    if (!S.daten[S.liste]) S.liste = LISTEN.find((l) => S.daten[l]) || S.liste;
+    if (!LISTEN.some((l) => S.daten[l])) {
       $('laden').innerHTML = '<strong>Liste nicht geladen</strong>Die Zeilen ließen sich nicht laden. Lade die Seite neu – hilft das nicht, sag mir im Chat Bescheid.';
       return;
     }
@@ -703,16 +709,16 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
         zeichneLeiste();
         if (l === S.liste) zeichneErledigtKnopf();
       };
-      // Erst wenn Antworten UND Quittungen beider Listen einmal da sind, weiß
+      // Erst wenn Antworten UND Quittungen aller Listen einmal da sind, weiß
       // die Seite, was erledigt ist – dann einmal ganz neu aufbauen.
-      let ersteStaende = 4;
+      let ersteStaende = 2 * LISTEN.length;
       const erst = new Set();
       const ersterStand = () => {
         if (--ersteStaende !== 0 || !S.daten[S.liste] || S.editor) return;
         zeichneTabelle();
         $('rahmen').scrollTop = 0;
       };
-      for (const l of ['events', 'clubs']) {
+      for (const l of LISTEN) {
         db.collection('antworten_' + l).onSnapshot((snap) => {
           const m = new Map();
           snap.docs.forEach((doc) => { const v = doc.data(); if (v) m.set(doc.id, v); });

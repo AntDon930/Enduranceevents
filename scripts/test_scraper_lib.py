@@ -6560,6 +6560,24 @@ def test_korrektur_seite() -> None:
     # von Events zu Clubs“ – Blattreiter, Tabelle, Statuszeile, sonst nichts.
     check("Seite: Blattreiter für Events und Clubs",
           all(f'data-liste="{l}"' in seite for l in ("events", "clubs")), True)
+    # 01.12.2026: drittes Blatt „FEM“ – alle sichtbaren FEM-Marathons, Spalten
+    # und Import wie Events (vom Nutzer: „in einem neuen Tab“).
+    check("Seite: Blatt FEM, alle Listen über LISTEN",
+          ('data-liste="fem"' in seite, "const LISTEN = ['events', 'fem', 'clubs'];" in seite,
+           "'events', 'clubs'" in seite), (True, True, False))
+    check("korrektur_seite: fem wie events", (ks.wie_events("fem"), ks.LISTEN["fem"]["blatt"],
+                                               ks.LISTEN["fem"]["status"]),
+          (True, ks.LISTEN["events"]["blatt"], "Status"))
+    import korrekturliste as kl_fem
+    heute = "2026-12-01"
+    probe = [{"name": "Fun & Erlebnis Marathons", "datum_start": "2026-12-31", "inoffiziell": True,
+              "art1": "Laufen", "veranstalter_url": "https://my.raceresult.com/1/"},
+             {"name": "Versteckt", "datum_start": "2026-12-31", "inoffiziell": True, "pruefung_offen": True},
+             {"name": "Vorbei", "datum_start": "2026-11-30", "inoffiziell": True},
+             {"name": "Berlin-Marathon", "datum_start": "2027-09-26"}]
+    fz = kl_fem.fem_zeilen(probe, heute, {})
+    check("fem_zeilen: nur sichtbare künftige Zähläufe, mit Hinweis auf die Herkunft",
+          [(e["name"], f[0][2].split("? ")[1][:5]) for e, f in fz], [("Fun & Erlebnis Marathons", "Regel")])
     check("Seite: kein Kopf, keine Zähler, keine Suche, keine Hilfe",
           [t for t in ('<header', 'id="zaehler"', 'id="suche"', 'id="hilfe"') if t in seite], [])
     # 20.10.2026: Nr und „Termin vorläufig“ ausgeblendet (vorläufig steht im

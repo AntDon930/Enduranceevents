@@ -209,13 +209,45 @@ def als_zelle(feld: str, wert):
     return wert
 
 
-def export(ziel: Path) -> None:
+def fem_zeilen(events: list[dict], heute: str, overrides: dict) -> list[tuple[dict, list]]:
+    """Die Zeilen des Blatts „FEM“ der Korrekturseite (seit dem 01.12.2026,
+    vom Nutzer: „Gib mir bitte dann noch einmal die Liste der 80 Marathons
+    in die Korrekturliste in einem neuen Tab“): alle SICHTBAREN künftigen
+    Zeilen mit `inoffiziell` (Datenregel 26). Ausgeblendete stehen schon im
+    Blatt „Events“. Die Spalte „Was fehlt / fraglich“ sagt, woher die
+    Markierung kommt – das ist es, was der Nutzer prüft."""
+    from scraper_lib import find_override, ist_inoffiziell  # noqa: PLC0415
+    zeilen = []
+    for e in events:
+        if not e.get("inoffiziell") or e.get("pruefung_offen"):
+            continue
+        if (e.get("datum_ende") or e.get("datum_start") or "") < heute:
+            continue
+        ov = find_override(overrides, e.get("name"), e.get("datum_start"),
+                           e.get("laenge_km"), e.get("wettbewerb")) or {}
+        if ov.get("inoffiziell") is True:
+            beleg = "Einzeln geprüft (Override): " + (ov.get("_note") or ov.get("_quelle") or "ohne Notiz")
+        elif ist_inoffiziell(e.get("name"), e.get("veranstalter_url")):
+            beleg = "Regel: Name oder Veranstalterseite gehört zu einer Zähllauf-Serie"
+        else:
+            beleg = "Aus dem Gedächtnis (Markierung der vorigen Ausgabe)"
+        zeilen.append((e, [((), "fraglich", "FEM-Marathon (inoffiziell) – stimmt das? " + beleg)]))
+    zeilen.sort(key=lambda z: (z[0].get("datum_start") or "", (z[0].get("name") or "").casefold(),
+                               z[0].get("laenge_km") or 0))
+    return zeilen
+
+
+def export(ziel: Path, zeilen: list | None = None) -> None:
+    """Schreibt die Korrekturliste. `zeilen` (aus sammle() oder
+    fem_zeilen()) ersetzt die übliche Auswahl."""
     events = json.loads(EVENTS_JSON_PATH.read_text(encoding="utf-8"))
     heute = datetime.date.today().isoformat()
-    # Mit dem Gedächtnis: Strecken, die der Nutzer im Vorjahr gelöscht hat,
-    # stehen wieder in der Liste (dieselbe Auswahl wie mark_pruefung_offen).
-    import veranstalter_seiten  # noqa: PLC0415 - nur hier gebraucht
-    zeilen = sammle(events, heute, veranstalter_seiten.Gedaechtnis.laden())
+    if zeilen is None:
+        # Mit dem Gedächtnis: Strecken, die der Nutzer im Vorjahr gelöscht
+        # hat, stehen wieder in der Liste (dieselbe Auswahl wie
+        # mark_pruefung_offen).
+        import veranstalter_seiten  # noqa: PLC0415 - nur hier gebraucht
+        zeilen = sammle(events, heute, veranstalter_seiten.Gedaechtnis.laden())
 
     wb = Workbook()
     ws = wb.active

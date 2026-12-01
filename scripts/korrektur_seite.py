@@ -21,6 +21,10 @@ Dieses Skript erfindet keine eigene Regel – es übersetzt nur:
                                dieselben Spalten, dieselben Farben (rot = fehlt,
                                orange = fraglich, grau = nicht änderbar),
                                dieselben Auswahllisten.
+                               `fem` (seit 01.12.2026): das Blatt der
+                               sichtbaren FEM-Marathons, Spalten und Import
+                               wie `events` (eigener Ordner für `einlesen`,
+                               sonst überschreibt nochmal.json die Events).
     einlesen events|clubs DIR  Antworten (ArtifactData-Dateien in DIR) -> eine
                                Excel-Datei im Format des Exports -> der
                                VORHANDENE Import (mit --dry-run nur anzeigen).
@@ -103,6 +107,14 @@ LISTEN = {
                "anmerkung": "Deine Anmerkung", "name": "Name (nicht änderbar)",
                "datum": "Datum Start", "ort": "Ort", "hinweis": "Was fehlt / was ist fraglich",
                "link": "Veranstalter-Link"},
+    # Das Blatt „FEM“ (seit dem 01.12.2026): alle sichtbaren FEM-Marathons
+    # (inoffiziell, Datenregel 26) zum Durchsehen – dieselben Spalten und
+    # derselbe Import wie „events“, nur eine andere Auswahl der Zeilen
+    # (korrekturliste.fem_zeilen).
+    "fem": {"titel": "FEM-Marathons", "blatt": "Events prüfen", "status": "Status",
+            "anmerkung": "Deine Anmerkung", "name": "Name (nicht änderbar)",
+            "datum": "Datum Start", "ort": "Ort", "hinweis": "Was fehlt / was ist fraglich",
+            "link": "Veranstalter-Link"},
     "clubs": {"titel": "Clubs", "blatt": "Clubs prüfen", "status": "Status",
               "anmerkung": "Anmerkung", "name": "Name", "datum": None, "ort": "Stadt",
               "hinweis": "Grund der Prüfung", "link": "Webseite"},
@@ -113,8 +125,13 @@ LISTEN = {
 # Die beiden Excel-Skripte
 # ---------------------------------------------------------------------------
 
+def wie_events(liste: str) -> bool:
+    """Events und FEM teilen Spalten, Excel-Skript und Import."""
+    return liste in ("events", "fem")
+
+
 def modul(liste: str, clubs_repo: Path | None):
-    if liste == "events":
+    if wie_events(liste):
         sys.path.insert(0, str(REPO / "scripts"))
         import korrekturliste  # noqa: PLC0415
         return korrekturliste
@@ -131,7 +148,7 @@ def modul(liste: str, clubs_repo: Path | None):
 
 def editierbar(liste: str, m) -> dict[str, bool]:
     """Spaltenkopf -> änderbar, aus der Spaltenliste des Excel-Skripts."""
-    if liste == "events":
+    if wie_events(liste):
         return {kopf: (feld in m.AENDERBAR or feld in ("_status", "_anmerkung"))
                 for feld, kopf, _ in m.SPALTEN}
     return {kopf: bool(edit) for kopf, _, edit in m.SPALTEN}
@@ -178,7 +195,7 @@ def lies_export(liste: str, xlsx: Path, m) -> dict:
             spalte = column_index_from_string("".join(ch for ch in bereich.split(":")[0] if ch.isalpha()))
             auswahl[spalte - 1] = werte
     orig_json: dict[int, str] = {}
-    if liste == "events":
+    if wie_events(liste):
         for r in wb["_original"].iter_rows(min_row=2, values_only=True):
             if r[0] is not None:
                 orig_json[int(r[0])] = r[1]
@@ -215,7 +232,7 @@ def lies_export(liste: str, xlsx: Path, m) -> dict:
                 art = FARBE_ART.get(str(c.fill.fgColor.rgb or "")[-6:].upper())
                 if art:
                     markiert[str(i)] = art
-        orig = orig_json.get(int(zellen[0].value)) if liste == "events" and zellen[0].value else None
+        orig = orig_json.get(int(zellen[0].value)) if wie_events(liste) and zellen[0].value else None
         z = {"id": zeilen_id(liste, werte, kopf, orig), "z": werte}
         if markiert:
             z["m"] = markiert
@@ -231,7 +248,13 @@ def cmd_daten(args) -> int:
     m = modul(args.liste, args.clubs_repo)
     with tempfile.TemporaryDirectory() as tmp:
         xlsx = Path(tmp) / "liste.xlsx"
-        m.export(xlsx)
+        if args.liste == "fem":
+            import datetime as _dt  # noqa: PLC0415
+            events = json.loads(m.EVENTS_JSON_PATH.read_text(encoding="utf-8"))
+            overrides = json.loads(m.MANUAL_OVERRIDES_PATH.read_text(encoding="utf-8"))
+            m.export(xlsx, zeilen=m.fem_zeilen(events, _dt.date.today().isoformat(), overrides))
+        else:
+            m.export(xlsx)
         daten = lies_export(args.liste, xlsx, m)
     ziel = args.ziel or (ZIEL_DATEN / f"{args.liste}.json")
     ziel.parent.mkdir(parents=True, exist_ok=True)
@@ -289,7 +312,7 @@ def baue_excel(liste: str, antworten: list[dict], ziel: Path) -> None:
     orig = wb.create_sheet("_original")
     kopf = antworten[0]["kopf"]
     ws.append(kopf)
-    if liste == "events":
+    if wie_events(liste):
         orig.append(["Nr", "Werte beim Export (JSON) - nicht ändern"])
     else:
         orig.append(kopf)
@@ -303,7 +326,7 @@ def baue_excel(liste: str, antworten: list[dict], ziel: Path) -> None:
             werte[kopf.index(k)] = v
         werte[kopf.index(cfg["status"])] = a.get("status") or ""
         werte[kopf.index(cfg["anmerkung"])] = a.get("anmerkung") or ""
-        if liste == "events":
+        if wie_events(liste):
             werte[0] = nr
             orig.append([nr, a["orig"]])
         ws.append([None if v == "" else v for v in werte])
@@ -372,7 +395,7 @@ def cmd_einlesen(args) -> int:
     with tempfile.TemporaryDirectory() as tmp:
         xlsx = Path(tmp) / "antworten.xlsx"
         baue_excel(args.liste, neu, xlsx)
-        if args.liste == "events":
+        if wie_events(args.liste):
             rc = m.importiere(xlsx, args.dry_run, not args.ohne_aufraeumen)
         else:
             rc = m.importiere(xlsx, args.dry_run)
@@ -406,7 +429,7 @@ def cmd_erledigt(args) -> int:
         antwort, ergebnis = (e.get("antwort") or "").strip(), (e.get("ergebnis") or "").strip()
         if ergebnis and ergebnis not in ERGEBNISSE:
             fehler.append(f"{e['name']}: Ergebnis {ergebnis!r} unbekannt ({', '.join(sorted(ERGEBNISSE))})")
-        elif ergebnis and args.liste != "events":
+        elif ergebnis and not wie_events(args.liste):
             fehler.append(f"{e['name']}: ein Ergebnis gibt es nur bei Events – Clubs von Hand eintragen")
         elif ergebnis and not antwort:
             fehler.append(f"{e['name']}: Ergebnis ohne Antwort – der Nutzer soll lesen, was herauskam")
