@@ -1570,7 +1570,7 @@ def sz_temp(t: float, dauer: float, p: dict | None = None) -> Image.Image:
 # --- Verlauf über Tage (02.12.2026): Muskelkater – Schmerz über den Tagen nach der Belastung ---
 
 def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
-    """Schmerz über den Tagen (Training, Tag 1 … Tag 5): Kurve mit Gipfel bei Tag 2–3.
+    """Schmerz über den Tagen (Training, Tag 1 … Tag 5): Kurve mit Gipfel bei Tag `gipfel` (Vorgabe 2).
     `tag_bis`: bis zu welchem Tag die Kurve gezeichnet wird (`kurve_bei`, `kurve_dauer`),
     `band`: Gipfel 48–72 h hervorheben, `zweite`: flache zweite Kurve („2. Mal“, `zweite_bei`),
     `marken`: [[Tag, Text, Einsatz in s], …] als Punkt mit Beschriftung."""
@@ -1580,13 +1580,14 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     pop(d, B / 2, 470, p.get("titel", ""), p.get("titel_g", 92), t - 0.05, fill=CORAL)
     links, rechts, oben, unten = 130, 970, p.get("oben", 660), 1280
     X = lambda tag: links + tag / 5.2 * (rechts - links)
-    f = lambda tag, h=1.0: h * (tag / 2.5) ** 2.2 * math.exp(2.2 * (1 - tag / 2.5))
+    gipfel = p.get("gipfel", 2.0)
+    f = lambda tag, h=1.0: h * (tag / gipfel) ** 2.2 * math.exp(2.2 * (1 - tag / gipfel))
     Y = lambda w: unten - 20 - w * (unten - oben - 60)
     if p.get("band") and t > p.get("band_bei", 0.3):
         k = weich((t - p.get("band_bei", 0.3)) / 0.5)
-        d.rectangle([X(2), unten - (unten - oben) * k, X(3), unten], fill=(70, 44, 60))
+        d.rectangle([X(gipfel - 0.4), unten - (unten - oben) * k, X(gipfel + 0.4), unten], fill=(70, 44, 60))
         if k > 0.9:
-            d.text((X(2.5), unten - 40), "48–72 H", font=schrift(48), fill=CREME, anchor="mm")
+            d.text((X(gipfel), unten - 40), p.get("band_text", ""), font=schrift(48), fill=CREME, anchor="mm")
     d.line([(links, unten), (rechts, unten)], fill=CREME, width=8)
     for tag in range(6):
         d.line([(X(tag), unten), (X(tag), unten + 18)], fill=CREME, width=6)
@@ -1608,8 +1609,8 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         pts2 = [(X(i / 40), Y(f(i / 40, 0.35))) for i in range(max(2, int(5.2 * 40 * b)) + 1)]
         d.line(pts2, fill=GRUEN, width=14, joint="curve")
         if b > 0.6:
-            d.text((X(3.45), Y(f(3.45)) - 60), "1. MAL", font=schrift(56), fill=CORAL, anchor="lm")
-            d.text((X(3.3), Y(f(3.3, 0.35)) + 60), "2. MAL", font=schrift(56), fill=GRUEN, anchor="lm")
+            d.text((X(gipfel + 1.0), Y(f(gipfel + 1.0)) - 60), "1. MAL", font=schrift(56), fill=CORAL, anchor="lm")
+            d.text((X(gipfel + 0.8), Y(f(gipfel + 0.8, 0.35)) + 60), "2. MAL", font=schrift(56), fill=GRUEN, anchor="lm")
     for tag, wort, bei in p.get("marken", []):
         tt = t - bei
         if tt > 0:
@@ -1656,7 +1657,8 @@ def sz_hilft(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     eintraege = p.get("eintraege", [])
     n = max(1, len(eintraege))
     bei = p.get("bei") or [0.3 + i * (dauer - 0.8) / n for i in range(n)]
-    oben, abstand = 620, min(140, 840 / n)
+    abstand = min(190, 840 / n)
+    oben = 1040 - n * abstand / 2          # senkrecht mittig, auch bei zwei Zeilen
     for i, (wort, art) in enumerate(eintraege):
         tt = t - bei[i]
         if tt <= 0:
