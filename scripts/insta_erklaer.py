@@ -1618,7 +1618,9 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             x, y = X(tag), Y(f(tag))
             d.ellipse([x - 20 * k, y - 20 * k, x + 20 * k, y + 20 * k], fill=CREME, outline=MIDNIGHT, width=5)
             d.text((x, y - 70 * k), wort, font=schrift(60 * k), fill=CREME, anchor="mm", stroke_width=6, stroke_fill=MIDNIGHT)
-    for tag, kopf, unter, bei, lx, ly in p.get("pfeile", []):
+    for pf in p.get("pfeile", []):
+        tag, kopf, unter, bei, lx, ly = pf[:6]
+        sk = pf[6] if len(pf) > 6 else 1.0             # 7. Wert: Maßstab des Kastens (0,6 = klein)
         tt = t - bei
         if tt <= 0:
             continue
@@ -1627,21 +1629,25 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         dx, dy = px - lx, py - ly
         lang = math.hypot(dx, dy) or 1
         ux, uy = dx / lang, dy / lang
-        ex, ey = lx + dx * kk - ux * 30, ly + dy * kk - uy * 30
-        d.line([(lx, ly), (ex, ey)], fill=GELB, width=8)
+        ab = 30 * sk
+        ex, ey = lx + dx * kk - ux * ab, ly + dy * kk - uy * ab
+        d.line([(lx, ly), (ex, ey)], fill=GELB, width=max(5, int(8 * sk)))
         if kk > 0.95:
             for w in (2.6, -2.6):
-                d.line([(ex, ey), (ex - 34 * math.cos(math.atan2(uy, ux) + w / 6), ey - 34 * math.sin(math.atan2(uy, ux) + w / 6))],
-                       fill=GELB, width=8)
+                wk = math.atan2(uy, ux) + w / 6
+                d.line([(ex, ey), (ex - 34 * sk * math.cos(wk), ey - 34 * sk * math.sin(wk))], fill=GELB,
+                       width=max(5, int(8 * sk)))
             d.ellipse([px - 16, py - 16, px + 16, py + 16], fill=GELB, outline=MIDNIGHT, width=5)
-        bk = schrift(60).getlength(kopf)
-        bu = schrift(40).getlength(unter) if unter else 0
-        bw = max(bk, bu) / 2 + 26
-        hh = 76 if unter else 48
-        d.rounded_rectangle([lx - bw, ly - hh, lx + bw, ly + hh], radius=22, fill=MIDNIGHT, outline=GELB, width=5)
-        d.text((lx, ly - (24 if unter else 0)), kopf, font=schrift(60), fill=GELB, anchor="mm")
+        g1, g2 = 60 * sk, 40 * sk
+        bk = schrift(g1).getlength(kopf)
+        bu = schrift(g2).getlength(unter) if unter else 0
+        bw = max(bk, bu) / 2 + 26 * sk
+        hh = (76 if unter else 48) * sk
+        d.rounded_rectangle([lx - bw, ly - hh, lx + bw, ly + hh], radius=int(22 * sk), fill=MIDNIGHT, outline=GELB,
+                            width=max(3, int(5 * sk)))
+        d.text((lx, ly - (24 * sk if unter else 0)), kopf, font=schrift(g1), fill=GELB, anchor="mm")
         if unter:
-            d.text((lx, ly + 34), unter, font=schrift(40), fill=CREME, anchor="mm")
+            d.text((lx, ly + 34 * sk), unter, font=schrift(g2), fill=CREME, anchor="mm")
     pop(d, B / 2, 1460, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
     pop(d, B / 2, 1550, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
     return img

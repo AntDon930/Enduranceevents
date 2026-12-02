@@ -26,7 +26,7 @@
  },
  "caption": [
   "Warum ist Muskelkater am zweiten Tag schlimmer? 🦵",
-  "Wo hattest du deinen schlimmsten Muskelkater? 👇",
+  "Bei welchem Lauf hattest du deinen schlimmsten Muskelkater – und wie lange hielt er an? 👇",
   "#muskelkater #laufen #regeneration #lauftraining #runnersofinstagram"
  ],
  "szenen": [
@@ -66,10 +66,11 @@
     [
      0.15,
      "FEINE RISSE",
-     "die Faser spürt sie nicht",
+     "spürst du nicht",
      1.5,
-     430,
-     1150
+     108,
+     1075,
+     0.6
     ]
    ],
    "klein": "Milchsäure ist es nicht",
@@ -105,10 +106,11 @@
     [
      0.15,
      "FEINE RISSE",
-     "die Faser spürt sie nicht",
+     "spürst du nicht",
      -1,
-     430,
-     1150
+     108,
+     1075,
+     0.6
     ],
     [
      1.0,
@@ -157,10 +159,11 @@
     [
      0.15,
      "FEINE RISSE",
-     "die Faser spürt sie nicht",
+     "spürst du nicht",
      -1,
-     430,
-     1150
+     108,
+     1075,
+     0.6
     ],
     [
      1.0,
@@ -292,13 +295,18 @@
    "bild": "schluss",
    "frage": "DEIN SCHLIMMSTER MUSKELKATER?",
    "g": 68,
-   "blase": "AB IN DIE KOMMENTARE!",
+   "blase": "WIE LANGE HIELT ER AN?",
    "blase_g": 72,
-   "text": "Wo hattest du deinen schlimmsten Muskelkater?",
+   "text": "Bei welchem Lauf hattest du deinen schlimmsten Muskelkater? Und wie lange hielt er an?",
    "teile": [
     [
-     33.38,
-     35.79,
+     33.3,
+     36.5,
+     8
+    ],
+    [
+     36.75,
+     38.36,
      6
     ]
    ]
@@ -331,7 +339,7 @@
   ],
   [
    33.27,
-   36.02
+   38.6
   ]
  ],
  "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – muskelkater.mp3 neben dieser Datei",
