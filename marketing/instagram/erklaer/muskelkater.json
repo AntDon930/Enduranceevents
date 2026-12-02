@@ -110,7 +110,8 @@
      8.27,
      6
     ]
-   ]
+   ],
+   "stetig": true
   },
   {
    "bild": "verlauf",
@@ -177,7 +178,8 @@
      12.28,
      3
     ]
-   ]
+   ],
+   "stetig": true
   },
   {
    "bild": "verlauf",
@@ -258,7 +260,8 @@
      17.52,
      4
     ]
-   ]
+   ],
+   "stetig": true
   },
   {
    "bild": "verlauf",
@@ -343,7 +346,8 @@
      21.01,
      5
     ]
-   ]
+   ],
+   "stetig": true
   },
   {
    "bild": "hilft",

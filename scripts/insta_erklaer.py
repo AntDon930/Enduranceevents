@@ -1596,6 +1596,8 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     bis = p.get("tag_bis", 5.2)
     a = weich((t - p.get("kurve_bei", 0.2)) / max(0.5, p.get("kurve_dauer", dauer * 0.5)))
     von = p.get("tag_von", 0.0)
+    if p.get("stetig"):                       # gleichmäßig über die ganze Szene, ohne Halt am Szenenwechsel
+        a = max(0.0, min(1.0, t / max(0.1, dauer)))
     ende = von + (bis - von) * a
     n = max(2, int(ende * 40))
     pts = [(X(i / 40), Y(f(i / 40))) for i in range(n + 1)]
