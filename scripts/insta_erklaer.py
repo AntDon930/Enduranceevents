@@ -1578,7 +1578,7 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     img = nacht().copy()
     d = ImageDraw.Draw(img)
     pop(d, B / 2, 470, p.get("titel", ""), p.get("titel_g", 92), t - 0.05, fill=CORAL)
-    links, rechts, oben, unten = 130, 970, p.get("oben", 660), 1280
+    links, rechts, oben, unten = 130, 970, p.get("oben", 660), p.get("unten", 1280)
     X = lambda tag: links + tag / 5.2 * (rechts - links)
     gipfel = p.get("gipfel", 2.0)
     f = lambda tag, h=1.0: h * (tag / gipfel) ** 2.2 * math.exp(2.2 * (1 - tag / gipfel))
@@ -1648,6 +1648,17 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         d.text((lx, ly - (24 * sk if unter else 0)), kopf, font=schrift(g1), fill=GELB, anchor="mm")
         if unter:
             d.text((lx, ly + 34 * sk), unter, font=schrift(g2), fill=CREME, anchor="mm")
+    py0 = p.get("punkte_y", unten + 150)
+    for i, (wort, bei) in enumerate(p.get("punkte", [])):
+        tt = t - bei
+        if tt <= 0:
+            continue
+        kk = weich(tt / 0.3)
+        y = py0 + i * p.get("punkte_abstand", 74)
+        x = 100 - 40 * (1 - kk)
+        d.ellipse([x - 26, y - 26, x + 26, y + 26], fill=CORAL, outline=MIDNIGHT, width=4)
+        d.text((x, y - 2), str(i + 1), font=schrift(38), fill=WEISS, anchor="mm")
+        d.text((x + 46, y), wort, font=schrift(p.get("punkte_g", 44)), fill=CREME, anchor="lm")
     pop(d, B / 2, 1460, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
     pop(d, B / 2, 1550, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
     return img

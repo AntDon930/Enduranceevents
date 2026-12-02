@@ -49,14 +49,18 @@
    "teile": [
     [
      0,
-     2.89,
+     2.86,
      7
     ]
    ]
   },
   {
    "bild": "verlauf",
-   "oben": 800,
+   "oben": 640,
+   "unten": 1060,
+   "punkte_y": 1210,
+   "punkte_abstand": 76,
+   "punkte_g": 42,
    "titel": "BEIM SPORT",
    "titel_g": 100,
    "tag_bis": 0.6,
@@ -69,33 +73,42 @@
      "spürst du nicht",
      1.0,
      108,
-     1075,
+     870,
      0.6
     ]
    ],
-   "klein": "Milchsäure ist es nicht",
+   "punkte": [
+    [
+     "Feine Risse – nicht spürbar, keine Schmerzrezeptoren",
+     2.6
+    ]
+   ],
    "text": "Beim Sport entstehen feine Risse im Muskel. Die spürst du nicht, denn die Faser hat keine Schmerzrezeptoren.",
    "teile": [
     [
-     3.09,
-     5.45,
+     3.04,
+     5.35,
      7
     ],
     [
-     5.67,
-     6.47,
+     5.54,
+     6.32,
      4
     ],
     [
-     6.54,
-     8.6,
+     6.4,
+     8.27,
      6
     ]
    ]
   },
   {
    "bild": "verlauf",
-   "oben": 800,
+   "oben": 640,
+   "unten": 1060,
+   "punkte_y": 1210,
+   "punkte_abstand": 76,
+   "punkte_g": 42,
    "titel": "DANACH",
    "titel_g": 100,
    "tag_von": 0.6,
@@ -109,7 +122,7 @@
      "spürst du nicht",
      -1,
      108,
-     1075,
+     870,
      0.6
     ],
     [
@@ -117,35 +130,136 @@
      "SCHWELLUNG",
      "Wasser dringt ein",
      0.5,
-     310,
-     655
+     365,
+     575,
+     0.7
+    ]
+   ],
+   "punkte": [
+    [
+     "Feine Risse – nicht spürbar, keine Schmerzrezeptoren",
+     -1
+    ],
+    [
+     "Wasser dringt ein, der Muskel schwillt an",
+     0.9
     ]
    ],
    "text": "Dann dringt Wasser ein. Der Muskel schwillt an und entzündet sich.",
    "teile": [
     [
-     8.7,
-     9.0,
+     8.36,
+     8.64,
      1
     ],
     [
-     9.19,
-     10.37,
+     8.8,
+     9.96,
      3
     ],
     [
-     10.56,
-     12.66,
-     7
+     10.14,
+     11.23,
+     4
+    ],
+    [
+     11.33,
+     12.28,
+     3
     ]
    ]
   },
   {
    "bild": "verlauf",
-   "oben": 800,
+   "oben": 640,
+   "unten": 1060,
+   "punkte_y": 1210,
+   "punkte_abstand": 76,
+   "punkte_g": 42,
    "titel": "JETZT TUT ES WEH",
    "titel_g": 92,
    "tag_von": 1.3,
+   "tag_bis": 2.2,
+   "kurve_bei": 0.2,
+   "kurve_dauer": 2.2,
+   "pfeile": [
+    [
+     0.15,
+     "FEINE RISSE",
+     "spürst du nicht",
+     -1,
+     108,
+     870,
+     0.6
+    ],
+    [
+     1.0,
+     "SCHWELLUNG",
+     "Wasser dringt ein",
+     -1,
+     365,
+     575,
+     0.7
+    ],
+    [
+     2.0,
+     "ENTZÜNDUNG",
+     "erreicht die Nerven",
+     0.6,
+     800,
+     575,
+     0.7
+    ]
+   ],
+   "punkte": [
+    [
+     "Feine Risse – nicht spürbar, keine Schmerzrezeptoren",
+     -1
+    ],
+    [
+     "Wasser dringt ein, der Muskel schwillt an",
+     -1
+    ],
+    [
+     "Entzündung erreicht die Nerven – Höhepunkt Tag 2",
+     2.6
+    ]
+   ],
+   "klein": "schematisch · nach Cheung et al. 2003",
+   "text": "Erst wenn das die Nerven drumherum erreicht, tut es weh. Der Höhepunkt: nach etwa zwei Tagen.",
+   "teile": [
+    [
+     12.37,
+     14.75,
+     7
+    ],
+    [
+     14.83,
+     15.4,
+     3
+    ],
+    [
+     15.55,
+     16.15,
+     2
+    ],
+    [
+     16.35,
+     17.52,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "verlauf",
+   "oben": 640,
+   "unten": 1060,
+   "punkte_y": 1210,
+   "punkte_abstand": 76,
+   "punkte_g": 42,
+   "titel": "AB TAG 3",
+   "titel_g": 100,
+   "tag_von": 2.2,
    "tag_bis": 5.2,
    "kurve_bei": 0.2,
    "kurve_dauer": 2.5,
@@ -157,7 +271,7 @@
      "spürst du nicht",
      -1,
      108,
-     1075,
+     870,
      0.6
     ],
     [
@@ -165,43 +279,59 @@
      "SCHWELLUNG",
      "Wasser dringt ein",
      -1,
-     310,
-     655
+     365,
+     575,
+     0.7
     ],
     [
      2.0,
      "ENTZÜNDUNG",
      "erreicht die Nerven",
-     0.6,
-     790,
-     655
+     -1,
+     800,
+     575,
+     0.7
+    ],
+    [
+     3.8,
+     "REPARATUR",
+     "Entzündung klingt ab",
+     0.8,
+     820,
+     715,
+     0.7
     ]
    ],
-   "zeile": "HÖHEPUNKT NACH ETWA 2 TAGEN",
-   "g": 70,
-   "zeile_bei": 3.4,
+   "punkte": [
+    [
+     "Feine Risse – nicht spürbar, keine Schmerzrezeptoren",
+     -1
+    ],
+    [
+     "Wasser dringt ein, der Muskel schwillt an",
+     -1
+    ],
+    [
+     "Entzündung erreicht die Nerven – Höhepunkt Tag 2",
+     -1
+    ],
+    [
+     "Ab Tag 3: Entzündung klingt ab, Faser wird repariert",
+     1.2
+    ]
+   ],
    "klein": "schematisch · nach Cheung et al. 2003",
-   "text": "Erst wenn das die Nerven drumherum erreicht, tut es weh. Der Höhepunkt: nach etwa zwei Tagen.",
+   "text": "Ab Tag drei klingt die Entzündung ab, und die Faser wird repariert.",
    "teile": [
     [
-     12.77,
-     15.23,
+     17.68,
+     19.51,
      7
     ],
     [
-     15.31,
-     15.89,
-     3
-    ],
-    [
-     16.06,
-     16.72,
-     2
-    ],
-    [
-     16.9,
-     18.03,
-     4
+     19.72,
+     21.01,
+     5
     ]
    ]
   },
@@ -231,68 +361,63 @@
      "nein"
     ],
     [
-     "HARTE BELASTUNG",
+     "STARKE BELASTUNG",
      "nein"
     ]
    ],
    "klein": "ZU FESTES KNETEN REIZT DIE FASERN",
-   "text": "Das lindert den Schmerz: Bewegung, Wärme, Kompression. Das hilft nicht: feste Massage, Dehnen, harte Belastung. Zu festes Kneten reizt die Fasern nur noch mehr.",
+   "text": "Das lindert den Schmerz: Bewegung, Wärme, Kompression. Das hilft nicht: feste Massage, Dehnen, starke Belastung. Zu festes Kneten reizt die Fasern nur noch mehr.",
    "teile": [
     [
-     18.23,
-     19.53,
+     21.11,
+     22.4,
      4
     ],
     [
-     19.74,
-     20.38,
+     22.58,
+     23.2,
      1
     ],
     [
-     20.54,
-     21.11,
+     23.37,
+     23.91,
      1
     ],
     [
-     21.22,
-     21.89,
+     24.1,
+     24.73,
      1
     ],
     [
-     22.08,
-     22.93,
+     24.89,
+     25.8,
      3
     ],
     [
-     23.04,
-     24.29,
-     2
-    ],
-    [
-     24.37,
-     24.84,
-     1
-    ],
-    [
-     24.95,
-     25.91,
-     2
-    ],
-    [
-     26.11,
+     25.98,
      27.04,
-     3
+     2
     ],
     [
-     27.13,
-     28.87,
-     6
+     27.25,
+     27.71,
+     1
+    ],
+    [
+     27.83,
+     28.81,
+     2
+    ],
+    [
+     29.0,
+     31.61,
+     9
     ]
    ],
    "bei": [
-    1.6,
-    2.4,
-    3.1,
+    1.5,
+    2.3,
+    3.0,
     4.9,
     6.2,
     6.8
@@ -313,18 +438,18 @@
    "zweite_dauer": 1.5,
    "zeile": "DER MUSKEL HAT SICH ANGEPASST",
    "g": 66,
-   "zeile_bei": 4.2,
+   "zeile_bei": 4.0,
    "klein": "Repeated-Bout-Effekt · McHugh 2003",
    "text": "Und bei der gleichen Einheit empfindest du beim zweiten Mal viel weniger Schmerz. Der Muskel hat sich angepasst.",
    "teile": [
     [
-     29.07,
-     33.01,
+     31.81,
+     35.54,
      13
     ],
     [
-     33.19,
-     34.72,
+     35.73,
+     37.15,
      5
     ]
    ]
@@ -338,13 +463,13 @@
    "text": "Bei welchem Lauf hattest du deinen schlimmsten Muskelkater? Und wie lange hielt er an?",
    "teile": [
     [
-     34.85,
-     37.6,
+     37.28,
+     39.92,
      8
     ],
     [
-     37.81,
-     39.08,
+     40.14,
+     41.47,
      6
     ]
    ]
@@ -353,31 +478,35 @@
  "zeiten": [
   [
    0,
-   2.99
+   2.95
   ],
   [
-   2.99,
-   8.65
+   2.95,
+   8.31
   ],
   [
-   8.65,
-   12.71
+   8.31,
+   12.32
   ],
   [
-   12.71,
-   18.13
+   12.32,
+   17.6
   ],
   [
-   18.13,
-   28.97
+   17.6,
+   21.06
   ],
   [
-   28.97,
-   34.78
+   21.06,
+   31.71
   ],
   [
-   34.78,
-   39.34
+   31.71,
+   37.21
+  ],
+  [
+   37.21,
+   41.72
   ]
  ],
  "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – muskelkater.mp3 neben dieser Datei",
@@ -387,8 +516,8 @@
   "mchugh": "McHugh MP (2003), Scand J Med Sci Sports 13(2):88-97: Repeated-Bout-Effekt – eine einzige exzentrische Einheit schützt vor Muskelschäden bei der nächsten; die Schädigung breitet sich typischerweise in den Tagen nach der Belastung aus.",
   "dupuy": "Dupuy O et al. (2018), Front Physiol 9:403 (PMC5932411): Massage am wirksamsten gegen DOMS, aktive Erholung hilft ebenfalls.",
   "kurve": "Die Kurve ist eine schematische Darstellung (Gipfel bei Tag 2, Abklingen bis etwa Tag 5), keine Messreihe; „2. Mal“ zeigt den Repeated-Bout-Effekt qualitativ.",
-  "hilft": "Hilft: Bewegung (Cheung 2003: wirksamstes Mittel, Wirkung vorübergehend; Dupuy 2018: aktive Erholung), Wärme (Rheuma-Liga, natural elements), Kompression (Dupuy 2018). Hilft nicht: feste Massage (Vorgabe des Nutzers, 02.12.2026: zu starkes Kneten reizt die Fasern und kann die Risse verschlimmern – ACHTUNG: Dupuy 2018 fand Massage als wirksamstes Mittel gegen den Schmerz, deshalb ausdrücklich „feste“ Massage), Dehnen (Cheung 2003, Dupuy 2018), harte Belastung (Cheung 2003: Intensität und Dauer für 1–2 Tage reduzieren).",
+  "hilft": "Hilft: Bewegung (Cheung 2003: wirksamstes Mittel, Wirkung vorübergehend; Dupuy 2018: aktive Erholung), Wärme (Rheuma-Liga, natural elements), Kompression (Dupuy 2018). Hilft nicht: feste Massage (Vorgabe des Nutzers, 02.12.2026: zu starkes Kneten reizt die Fasern und kann die Risse verschlimmern – ACHTUNG: Dupuy 2018 fand Massage als wirksamstes Mittel gegen den Schmerz, deshalb ausdrücklich „feste“ Massage), Dehnen (Cheung 2003, Dupuy 2018), starke Belastung (Cheung 2003: Intensität und Dauer für 1–2 Tage reduzieren).",
   "zweites_mal": "McHugh 2003: Mechanismus nicht abschließend geklärt; belegt sind u. a. zusätzliche Sarkomere (weniger Faserschäden) und eine angepasste Entzündungsreaktion, die die Ausbreitung der Schäden begrenzt – daher „weniger Risse, weniger Entzündung“, nicht „der Muskel ist stärker“.",
-  "ablauf": "Ablauf nach den vom Nutzer genannten Artikeln (natural elements, Rheuma-Liga, Nike): Risse in der Faser tun zunächst nicht weh („Die Muskelfasern selbst haben keine Schmerzrezeptoren“), Flüssigkeit dringt ein, der Muskel schwillt an und entzündet sich; Schmerz, sobald Schwellung/Entzündung die umliegenden Nerven erreichen. Höhepunkt: Rheuma-Liga „am Tag danach oder zwei Tage später“, natural elements „Tag zwei oder drei“, Cheung 2003 24–72 h – im Reel „nach etwa zwei Tagen“ (Wunsch des Nutzers, 02.12.2026)."
+  "ablauf": "Ablauf nach den vom Nutzer genannten Artikeln (natural elements, Rheuma-Liga, Nike): Risse in der Faser tun zunächst nicht weh („Die Muskelfasern selbst haben keine Schmerzrezeptoren“), Flüssigkeit dringt ein, der Muskel schwillt an und entzündet sich; Schmerz, sobald Schwellung/Entzündung die umliegenden Nerven erreichen. Höhepunkt: Rheuma-Liga „am Tag danach oder zwei Tage später“, natural elements „Tag zwei oder drei“, Cheung 2003 24–72 h – im Reel „nach etwa zwei Tagen“ (Wunsch des Nutzers, 02.12.2026). Ab Tag 3: Reparatur und Abbau der Entzündung, nach einigen Tagen sind die Fasern repariert (natural elements); Cheung 2003: Symptome klingen innerhalb von 5–7 Tagen ab."
  }
 }
