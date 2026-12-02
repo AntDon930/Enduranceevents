@@ -1624,6 +1624,8 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         tag, kopf, unter, bei, lx, ly = pf[:6]
         sk = pf[6] if len(pf) > 6 else 1.0             # 7. Wert: Maßstab des Kastens (0,6 = klein)
         tt = t - bei
+        if p.get("stetig"):                         # Kasten kommt, wenn die Linie seinen Punkt erreicht
+            tt = 9.0 if tag <= von else t - (tag - von) / max(0.01, bis - von) * dauer
         if tt <= 0:
             continue
         kk = weich(tt / 0.3)
