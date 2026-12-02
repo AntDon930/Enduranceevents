@@ -1578,7 +1578,7 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     img = nacht().copy()
     d = ImageDraw.Draw(img)
     pop(d, B / 2, 470, p.get("titel", ""), p.get("titel_g", 92), t - 0.05, fill=CORAL)
-    links, rechts, oben, unten = 130, 970, 660, 1280
+    links, rechts, oben, unten = 130, 970, p.get("oben", 660), 1280
     X = lambda tag: links + tag / 5.2 * (rechts - links)
     f = lambda tag, h=1.0: h * (tag / 2.5) ** 2.2 * math.exp(2.2 * (1 - tag / 2.5))
     Y = lambda w: unten - 20 - w * (unten - oben - 60)
@@ -1586,7 +1586,7 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         k = weich((t - p.get("band_bei", 0.3)) / 0.5)
         d.rectangle([X(2), unten - (unten - oben) * k, X(3), unten], fill=(70, 44, 60))
         if k > 0.9:
-            d.text((X(2.5), oben - 40), "48–72 STUNDEN", font=schrift(60), fill=CORAL, anchor="mm")
+            d.text((X(2.5), unten - 40), "48–72 H", font=schrift(48), fill=CREME, anchor="mm")
     d.line([(links, unten), (rechts, unten)], fill=CREME, width=8)
     for tag in range(6):
         d.line([(X(tag), unten), (X(tag), unten + 18)], fill=CREME, width=6)
@@ -1617,8 +1617,64 @@ def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             x, y = X(tag), Y(f(tag))
             d.ellipse([x - 20 * k, y - 20 * k, x + 20 * k, y + 20 * k], fill=CREME, outline=MIDNIGHT, width=5)
             d.text((x, y - 70 * k), wort, font=schrift(60 * k), fill=CREME, anchor="mm", stroke_width=6, stroke_fill=MIDNIGHT)
+    for tag, kopf, unter, bei, lx, ly in p.get("pfeile", []):
+        tt = t - bei
+        if tt <= 0:
+            continue
+        kk = weich(tt / 0.3)
+        px, py = X(tag), Y(f(tag))
+        dx, dy = px - lx, py - ly
+        lang = math.hypot(dx, dy) or 1
+        ux, uy = dx / lang, dy / lang
+        ex, ey = lx + dx * kk - ux * 30, ly + dy * kk - uy * 30
+        d.line([(lx, ly), (ex, ey)], fill=GELB, width=8)
+        if kk > 0.95:
+            for w in (2.6, -2.6):
+                d.line([(ex, ey), (ex - 34 * math.cos(math.atan2(uy, ux) + w / 6), ey - 34 * math.sin(math.atan2(uy, ux) + w / 6))],
+                       fill=GELB, width=8)
+            d.ellipse([px - 16, py - 16, px + 16, py + 16], fill=GELB, outline=MIDNIGHT, width=5)
+        bk = schrift(60).getlength(kopf)
+        bu = schrift(40).getlength(unter) if unter else 0
+        bw = max(bk, bu) / 2 + 26
+        hh = 76 if unter else 48
+        d.rounded_rectangle([lx - bw, ly - hh, lx + bw, ly + hh], radius=22, fill=MIDNIGHT, outline=GELB, width=5)
+        d.text((lx, ly - (24 if unter else 0)), kopf, font=schrift(60), fill=GELB, anchor="mm")
+        if unter:
+            d.text((lx, ly + 34), unter, font=schrift(40), fill=CREME, anchor="mm")
     pop(d, B / 2, 1460, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
     pop(d, B / 2, 1550, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
+def sz_hilft(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Liste untereinander mit Haken oder Kreuz: `eintraege` [[Text, "ja"|"nein"], …],
+    Einsatz je Zeile in `bei` (Sekunden), sonst gleichmäßig."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 480, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
+    eintraege = p.get("eintraege", [])
+    n = max(1, len(eintraege))
+    bei = p.get("bei") or [0.3 + i * (dauer - 0.8) / n for i in range(n)]
+    oben, abstand = 620, min(140, 840 / n)
+    for i, (wort, art) in enumerate(eintraege):
+        tt = t - bei[i]
+        if tt <= 0:
+            continue
+        k = federn(tt / 0.3)
+        y = oben + abstand * (i + 0.5)
+        ja = art == "ja"
+        farbe = GRUEN if ja else CORAL
+        cx, r = 200, 46 * k
+        d.ellipse([cx - r, y - r, cx + r, y + r], fill=farbe, outline=MIDNIGHT, width=6)
+        if ja:
+            d.line([(cx - 22 * k, y + 2 * k), (cx - 6 * k, y + 18 * k), (cx + 24 * k, y - 18 * k)], fill=WEISS, width=10, joint="curve")
+        else:
+            d.line([(cx - 18 * k, y - 18 * k), (cx + 18 * k, y + 18 * k)], fill=WEISS, width=10)
+            d.line([(cx - 18 * k, y + 18 * k), (cx + 18 * k, y - 18 * k)], fill=WEISS, width=10)
+        d.text((290, y), wort, font=schrift(p.get("g", 88) * k), fill=CREME if ja else SOFT_BLUE, anchor="lm",
+               stroke_width=6, stroke_fill=MIDNIGHT)
+    pop(d, B / 2, 1500, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
     return img
 
 
@@ -1626,7 +1682,7 @@ SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
