@@ -23,6 +23,7 @@ vor dem Bau jede Zahl an der Originalstudie belegen.
 - Was kostet die Höhe (Rennen auf 1.500 m)?
 - Was kostet eine Nacht mit wenig Schlaf vor dem Rennen?
 - Was kostet eine Woche Pause – und wie schnell ist die Form zurück?
+- Was kostet dich eine Erkältung an Ausdauer? (Wunsch vom 02.12.2026; zu klären: Leistungsverlust während des Infekts, wie lange bis zur alten Form, „Neck-Check“ – ab wann wieder laufen)
 - Was kostet der Trinkstopp bzw. Gehen an der Verpflegung?
 - Was kosten zwei Prozent Flüssigkeitsverlust?
 - Was bringt Koffein in Minuten?
