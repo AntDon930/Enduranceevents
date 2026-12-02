@@ -1697,11 +1697,41 @@ def sz_hilft(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def sz_kalender(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Hook mit Abreißkalender: Die Figur hält den Kalender, das Blatt springt durch `blaetter`
+    ([[Zahl auf dem Blatt, Etikett, Schmerz 0–1], …], Einsatz in `bei`), rechts steigt die
+    Schmerz-Säule mit; unten die Frage (`zeile`)."""
+    p = p or {}
+    img = tag(t * 0.25)
+    d = ImageDraw.Draw(img)
+    blaetter = p.get("blaetter", [["0", "LAUFTAG", 0.06], ["1", "TAG 1", 0.45], ["2", "TAG 2", 1.0]])
+    bei = p.get("bei") or [i * dauer * 0.3 for i in range(len(blaetter))]
+    i = max([k for k, b in enumerate(bei) if t >= b] or [0])
+    seit = t - bei[i]
+    hopp = 1 + 0.06 * max(0.0, 1 - seit / 0.25)                 # kurzer Ruck beim Umblättern
+    aufkleben(img, M.figur("kalender", int(780 * hopp), text=blaetter[i][0]), B / 2 - 150, 1420)
+    pop(d, B / 2, 480, p.get("titel", "MUSKELKATER"), p.get("titel_g", 130), t - 0.05, fill=CORAL)
+    # Etikett des Tages über der Figur
+    text(d, B / 2 - 150, 640, blaetter[i][1], 84 * federn(seit / 0.25), fill=CREME)
+    # Schmerz-Säule rechts
+    x0, x1, oben, unten = 850, 930, 720, 1380
+    vor = blaetter[i - 1][2] if i else 0.0
+    stand = vor + (blaetter[i][2] - vor) * weich(seit / 0.35)
+    d.rounded_rectangle([x0 - 8, oben - 8, x1 + 8, unten + 8], radius=48, fill=MIDNIGHT)
+    d.rounded_rectangle([x0, oben, x1, unten], radius=40, fill=(214, 230, 238))
+    farbe = SOFT_BLUE if stand < 0.25 else (GELB if stand < 0.7 else CORAL)
+    y = unten - (unten - oben) * stand
+    d.rounded_rectangle([x0, min(y, unten - 40), x1, unten], radius=40, fill=farbe)
+    text(d, (x0 + x1) / 2, oben - 60, "SCHMERZ", 52, fill=CREME)
+    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 84), t - p.get("zeile_bei", bei[-1] + 0.2), fill=CREME)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
