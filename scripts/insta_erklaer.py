@@ -1682,7 +1682,7 @@ def sz_hilft(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             d.line([(cx - 18 * k, y + 18 * k), (cx + 18 * k, y - 18 * k)], fill=WEISS, width=10)
         d.text((290, y), wort, font=schrift(p.get("g", 88) * k), fill=CREME if ja else SOFT_BLUE, anchor="lm",
                stroke_width=6, stroke_fill=MIDNIGHT)
-    pop(d, B / 2, 1500, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    pop(d, B / 2, 1500, p.get("klein", ""), p.get("klein_g", 44), t - p.get("klein_bei", 0.3), fill=p.get("klein_farbe") == "coral" and CORAL or SOFT_BLUE, kontur=None)
     return img
 
 

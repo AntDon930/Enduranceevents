@@ -40,17 +40,17 @@
    ],
    "blasen_g": 60,
    "blasen_bei": [
-    0.9,
-    2.0
+    0.5,
+    1.3
    ],
    "zeile": "WARUM?",
    "g": 120,
-   "text": "Warum ist Muskelkater am zweiten Tag schlimmer als am ersten?",
+   "text": "Warum schmerzt Muskelkater am zweiten Tag mehr?",
    "teile": [
     [
      0,
-     3.88,
-     10
+     2.89,
+     7
     ]
    ]
   },
@@ -61,35 +61,35 @@
    "titel_g": 100,
    "tag_bis": 0.6,
    "kurve_bei": 0.3,
-   "kurve_dauer": 6.0,
+   "kurve_dauer": 2.5,
    "pfeile": [
     [
      0.15,
      "FEINE RISSE",
      "spürst du nicht",
-     1.5,
+     1.0,
      108,
      1075,
      0.6
     ]
    ],
    "klein": "Milchsäure ist es nicht",
-   "text": "Beim Sport entstehen feine Risse in der Muskelfaser. Die spürst du nicht. Denn die Faser selbst hat keine Schmerzrezeptoren.",
+   "text": "Beim Sport entstehen feine Risse im Muskel. Die spürst du nicht, denn die Faser hat keine Schmerzrezeptoren.",
    "teile": [
     [
-     4.13,
-     7.3,
-     8
+     3.09,
+     5.45,
+     7
     ],
     [
-     7.53,
-     8.43,
+     5.67,
+     6.47,
      4
     ],
     [
-     8.52,
-     11.32,
-     7
+     6.54,
+     8.6,
+     6
     ]
    ]
   },
@@ -101,7 +101,7 @@
    "tag_von": 0.6,
    "tag_bis": 1.3,
    "kurve_bei": 0.2,
-   "kurve_dauer": 3.4,
+   "kurve_dauer": 2.0,
    "pfeile": [
     [
      0.15,
@@ -116,7 +116,7 @@
      1.0,
      "SCHWELLUNG",
      "Wasser dringt ein",
-     0.6,
+     0.5,
      310,
      655
     ]
@@ -124,24 +124,19 @@
    "text": "Dann dringt Wasser ein. Der Muskel schwillt an und entzündet sich.",
    "teile": [
     [
-     11.55,
-     11.88,
+     8.7,
+     9.0,
      1
     ],
     [
-     11.97,
-     12.94,
+     9.19,
+     10.37,
      3
     ],
     [
-     13.16,
-     14.42,
-     4
-    ],
-    [
-     14.55,
-     15.3,
-     3
+     10.56,
+     12.66,
+     7
     ]
    ]
   },
@@ -153,7 +148,7 @@
    "tag_von": 1.3,
    "tag_bis": 5.2,
    "kurve_bei": 0.2,
-   "kurve_dauer": 4.5,
+   "kurve_dauer": 2.5,
    "punkt": false,
    "pfeile": [
     [
@@ -177,35 +172,35 @@
      2.0,
      "ENTZÜNDUNG",
      "erreicht die Nerven",
-     1.4,
+     0.6,
      790,
      655
     ]
    ],
    "zeile": "HÖHEPUNKT NACH ETWA 2 TAGEN",
    "g": 70,
-   "zeile_bei": 4.9,
+   "zeile_bei": 3.4,
    "klein": "schematisch · nach Cheung et al. 2003",
-   "text": "Erst wenn Schwellung und Entzündung die Nerven drumherum erreichen, tut es weh. Der Höhepunkt: nach etwa zwei Tagen.",
+   "text": "Erst wenn das die Nerven drumherum erreicht, tut es weh. Der Höhepunkt: nach etwa zwei Tagen.",
    "teile": [
     [
-     15.67,
-     19.38,
-     9
+     12.77,
+     15.23,
+     7
     ],
     [
-     19.5,
-     20.12,
+     15.31,
+     15.89,
      3
     ],
     [
-     20.36,
-     21.07,
+     16.06,
+     16.72,
      2
     ],
     [
-     21.29,
-     22.51,
+     16.9,
+     18.03,
      4
     ]
    ]
@@ -213,81 +208,124 @@
   {
    "bild": "hilft",
    "titel": "WAS HILFT?",
-   "g": 110,
+   "g": 92,
    "eintraege": [
     [
-     "LOCKER BEWEGEN",
+     "BEWEGUNG",
      "ja"
+    ],
+    [
+     "WÄRME",
+     "ja"
+    ],
+    [
+     "KOMPRESSION",
+     "ja"
+    ],
+    [
+     "FESTE MASSAGE",
+     "nein"
     ],
     [
      "DEHNEN",
      "nein"
+    ],
+    [
+     "HARTE BELASTUNG",
+     "nein"
     ]
    ],
-   "klein": "Cheung et al. 2003 · Dupuy et al. 2018",
-   "text": "Was hilft? Locker bewegen. Dehnen bringt nichts.",
+   "klein": "ZU FESTES KNETEN REIZT DIE FASERN",
+   "text": "Das lindert den Schmerz: Bewegung, Wärme, Kompression. Das hilft nicht: feste Massage, Dehnen, harte Belastung. Zu festes Kneten reizt die Fasern nur noch mehr.",
    "teile": [
     [
-     22.76,
-     23.35,
-     2
+     18.23,
+     19.53,
+     4
     ],
     [
-     23.5,
-     24.51,
-     2
+     19.74,
+     20.38,
+     1
     ],
     [
-     24.76,
-     25.91,
+     20.54,
+     21.11,
+     1
+    ],
+    [
+     21.22,
+     21.89,
+     1
+    ],
+    [
+     22.08,
+     22.93,
      3
+    ],
+    [
+     23.04,
+     24.29,
+     2
+    ],
+    [
+     24.37,
+     24.84,
+     1
+    ],
+    [
+     24.95,
+     25.91,
+     2
+    ],
+    [
+     26.11,
+     27.04,
+     3
+    ],
+    [
+     27.13,
+     28.87,
+     6
     ]
    ],
    "bei": [
-    0.9,
-    2.2
-   ]
+    1.6,
+    2.4,
+    3.1,
+    4.9,
+    6.2,
+    6.8
+   ],
+   "klein_bei": 8.0,
+   "klein_g": 50,
+   "klein_farbe": "coral"
   },
   {
    "bild": "verlauf",
    "oben": 800,
-   "titel": "BEIM ZWEITEN MAL",
-   "titel_g": 96,
+   "titel": "GLEICHE EINHEIT, 2. MAL",
+   "titel_g": 84,
    "kurve_bei": -5,
    "punkt": false,
    "zweite": true,
-   "zweite_bei": 1.8,
-   "zweite_dauer": 1.6,
-   "zeile": "WENIGER RISSE, WENIGER ENTZÜNDUNG",
-   "g": 62,
-   "zeile_bei": 5.05,
+   "zweite_bei": 1.5,
+   "zweite_dauer": 1.5,
+   "zeile": "DER MUSKEL HAT SICH ANGEPASST",
+   "g": 66,
+   "zeile_bei": 4.2,
    "klein": "Repeated-Bout-Effekt · McHugh 2003",
-   "text": "Und beim zweiten Mal? Viel weniger Schmerz. Der Muskel hat sich angepasst: weniger Risse, weniger Entzündung.",
+   "text": "Und bei der gleichen Einheit empfindest du beim zweiten Mal viel weniger Schmerz. Der Muskel hat sich angepasst.",
    "teile": [
     [
-     26.0,
-     27.47,
-     4
+     29.07,
+     33.01,
+     13
     ],
     [
-     27.72,
-     29.08,
-     3
-    ],
-    [
-     29.32,
-     30.84,
+     33.19,
+     34.72,
      5
-    ],
-    [
-     31.0,
-     31.85,
-     2
-    ],
-    [
-     32.09,
-     33.16,
-     2
     ]
    ]
   },
@@ -300,13 +338,13 @@
    "text": "Bei welchem Lauf hattest du deinen schlimmsten Muskelkater? Und wie lange hielt er an?",
    "teile": [
     [
-     33.3,
-     36.5,
+     34.85,
+     37.6,
      8
     ],
     [
-     36.75,
-     38.36,
+     37.81,
+     39.08,
      6
     ]
    ]
@@ -315,31 +353,31 @@
  "zeiten": [
   [
    0,
-   4.0
+   2.99
   ],
   [
-   4.0,
-   11.44
+   2.99,
+   8.65
   ],
   [
-   11.44,
-   15.5
+   8.65,
+   12.71
   ],
   [
-   15.5,
-   22.63
+   12.71,
+   18.13
   ],
   [
-   22.63,
-   25.95
+   18.13,
+   28.97
   ],
   [
-   25.95,
-   33.27
+   28.97,
+   34.78
   ],
   [
-   33.27,
-   38.6
+   34.78,
+   39.34
   ]
  ],
  "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – muskelkater.mp3 neben dieser Datei",
@@ -349,7 +387,7 @@
   "mchugh": "McHugh MP (2003), Scand J Med Sci Sports 13(2):88-97: Repeated-Bout-Effekt – eine einzige exzentrische Einheit schützt vor Muskelschäden bei der nächsten; die Schädigung breitet sich typischerweise in den Tagen nach der Belastung aus.",
   "dupuy": "Dupuy O et al. (2018), Front Physiol 9:403 (PMC5932411): Massage am wirksamsten gegen DOMS, aktive Erholung hilft ebenfalls.",
   "kurve": "Die Kurve ist eine schematische Darstellung (Gipfel bei Tag 2, Abklingen bis etwa Tag 5), keine Messreihe; „2. Mal“ zeigt den Repeated-Bout-Effekt qualitativ.",
-  "hilft": "Hilft: Bewegung (Cheung 2003: wirksamstes Mittel, Wirkung vorübergehend; Dupuy 2018: aktive Erholung), Massage (Dupuy 2018: am wirksamsten), Kompression (Dupuy 2018). Hilft nicht: Dehnen, Ultraschall, Reizstrom (Cheung 2003: ohne Wirkung; Dupuy 2018: Dehnen und Elektrostimulation ohne Veränderung). Kälte ist bewusst nicht in der Liste – Cheung und Dupuy widersprechen sich dort.",
+  "hilft": "Hilft: Bewegung (Cheung 2003: wirksamstes Mittel, Wirkung vorübergehend; Dupuy 2018: aktive Erholung), Wärme (Rheuma-Liga, natural elements), Kompression (Dupuy 2018). Hilft nicht: feste Massage (Vorgabe des Nutzers, 02.12.2026: zu starkes Kneten reizt die Fasern und kann die Risse verschlimmern – ACHTUNG: Dupuy 2018 fand Massage als wirksamstes Mittel gegen den Schmerz, deshalb ausdrücklich „feste“ Massage), Dehnen (Cheung 2003, Dupuy 2018), harte Belastung (Cheung 2003: Intensität und Dauer für 1–2 Tage reduzieren).",
   "zweites_mal": "McHugh 2003: Mechanismus nicht abschließend geklärt; belegt sind u. a. zusätzliche Sarkomere (weniger Faserschäden) und eine angepasste Entzündungsreaktion, die die Ausbreitung der Schäden begrenzt – daher „weniger Risse, weniger Entzündung“, nicht „der Muskel ist stärker“.",
   "ablauf": "Ablauf nach den vom Nutzer genannten Artikeln (natural elements, Rheuma-Liga, Nike): Risse in der Faser tun zunächst nicht weh („Die Muskelfasern selbst haben keine Schmerzrezeptoren“), Flüssigkeit dringt ein, der Muskel schwillt an und entzündet sich; Schmerz, sobald Schwellung/Entzündung die umliegenden Nerven erreichen. Höhepunkt: Rheuma-Liga „am Tag danach oder zwei Tage später“, natural elements „Tag zwei oder drei“, Cheung 2003 24–72 h – im Reel „nach etwa zwei Tagen“ (Wunsch des Nutzers, 02.12.2026)."
  }
