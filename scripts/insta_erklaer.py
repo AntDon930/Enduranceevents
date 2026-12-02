@@ -1567,11 +1567,66 @@ def sz_temp(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+# --- Verlauf über Tage (02.12.2026): Muskelkater – Schmerz über den Tagen nach der Belastung ---
+
+def sz_verlauf(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Schmerz über den Tagen (Training, Tag 1 … Tag 5): Kurve mit Gipfel bei Tag 2–3.
+    `tag_bis`: bis zu welchem Tag die Kurve gezeichnet wird (`kurve_bei`, `kurve_dauer`),
+    `band`: Gipfel 48–72 h hervorheben, `zweite`: flache zweite Kurve („2. Mal“, `zweite_bei`),
+    `marken`: [[Tag, Text, Einsatz in s], …] als Punkt mit Beschriftung."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 470, p.get("titel", ""), p.get("titel_g", 92), t - 0.05, fill=CORAL)
+    links, rechts, oben, unten = 130, 970, 660, 1280
+    X = lambda tag: links + tag / 5.2 * (rechts - links)
+    f = lambda tag, h=1.0: h * (tag / 2.5) ** 2.2 * math.exp(2.2 * (1 - tag / 2.5))
+    Y = lambda w: unten - 20 - w * (unten - oben - 60)
+    if p.get("band") and t > p.get("band_bei", 0.3):
+        k = weich((t - p.get("band_bei", 0.3)) / 0.5)
+        d.rectangle([X(2), unten - (unten - oben) * k, X(3), unten], fill=(70, 44, 60))
+        if k > 0.9:
+            d.text((X(2.5), oben - 40), "48–72 STUNDEN", font=schrift(60), fill=CORAL, anchor="mm")
+    d.line([(links, unten), (rechts, unten)], fill=CREME, width=8)
+    for tag in range(6):
+        d.line([(X(tag), unten), (X(tag), unten + 18)], fill=CREME, width=6)
+        d.text((X(tag), unten + 58), "SPORT" if tag == 0 else f"TAG {tag}", font=schrift(44), fill=CORAL if tag == 0 else SOFT_BLUE, anchor="mm")
+    d.text((links - 20, oben - 20), "SCHMERZ", font=schrift(40), fill=SOFT_BLUE, anchor="lm")
+    bis = p.get("tag_bis", 5.2)
+    a = weich((t - p.get("kurve_bei", 0.2)) / max(0.5, p.get("kurve_dauer", dauer * 0.5)))
+    von = p.get("tag_von", 0.0)
+    ende = von + (bis - von) * a
+    n = max(2, int(ende * 40))
+    pts = [(X(i / 40), Y(f(i / 40))) for i in range(n + 1)]
+    d.line(pts, fill=CORAL, width=14, joint="curve")
+    xm, ym = pts[-1]
+    if a < 1 or p.get("punkt", True):
+        d.ellipse([xm - 22, ym - 22, xm + 22, ym + 22], fill=GELB, outline=MIDNIGHT, width=5)
+    tz = t - p.get("zweite_bei", dauer * 0.4)
+    if p.get("zweite") and tz > 0:
+        b = weich(tz / max(0.5, p.get("zweite_dauer", 1.2)))
+        pts2 = [(X(i / 40), Y(f(i / 40, 0.35))) for i in range(max(2, int(5.2 * 40 * b)) + 1)]
+        d.line(pts2, fill=GRUEN, width=14, joint="curve")
+        if b > 0.6:
+            d.text((X(3.45), Y(f(3.45)) - 60), "1. MAL", font=schrift(56), fill=CORAL, anchor="lm")
+            d.text((X(3.3), Y(f(3.3, 0.35)) + 60), "2. MAL", font=schrift(56), fill=GRUEN, anchor="lm")
+    for tag, wort, bei in p.get("marken", []):
+        tt = t - bei
+        if tt > 0:
+            k = federn(tt / 0.35)
+            x, y = X(tag), Y(f(tag))
+            d.ellipse([x - 20 * k, y - 20 * k, x + 20 * k, y + 20 * k], fill=CREME, outline=MIDNIGHT, width=5)
+            d.text((x, y - 70 * k), wort, font=schrift(60 * k), fill=CREME, anchor="mm", stroke_width=6, stroke_fill=MIDNIGHT)
+    pop(d, B / 2, 1460, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
+    pop(d, B / 2, 1550, p.get("klein", ""), 44, t - 0.3, fill=SOFT_BLUE, kontur=None)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------

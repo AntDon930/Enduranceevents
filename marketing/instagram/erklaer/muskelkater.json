@@ -1,5 +1,5 @@
 {
- "thema": "Muskelkater: Warum Tag zwei schlimmer ist",
+ "thema": "Warum ist Muskelkater am zweiten Tag schlimmer?",
  "seed": 22,
  "quellen": [
   "https://doi.org/10.1055/a-0753-1884",
@@ -10,8 +10,8 @@
  "cover": {
   "titel": [
    "MUSKELKATER",
-   "TAG 2",
-   "IST SCHLIMMER"
+   "WARUM TAG 2",
+   "SCHLIMMER IST"
   ],
   "hervor": 1,
   "farbe": "blau",
@@ -22,53 +22,125 @@
   ]
  },
  "caption": [
-  "Muskelkater am zweiten Tag schlimmer? Völlig normal. 🦵",
+  "Warum ist Muskelkater am zweiten Tag schlimmer? 🦵",
   "Wo hattest du deinen schlimmsten Muskelkater? 👇",
   "#muskelkater #laufen #regeneration #lauftraining #runnersofinstagram"
  ],
  "szenen": [
   {
-   "bild": "zahl",
-   "zahl": 72,
-   "vor": "48–",
-   "nach": "",
-   "oben": "AM SCHLIMMSTEN NACH",
-   "einheit": "STUNDEN",
-   "zeile": "TAG 2 IST NORMAL",
-   "text": "Muskelkater ist am zweiten Tag schlimmer als am ersten? Völlig normal. Am stärksten schmerzt er achtundvierzig bis zweiundsiebzig Stunden nach der Belastung.",
-   "teile": [
+   "bild": "verlauf",
+   "titel": "TAG 2 IST SCHLIMMER",
+   "kurve_bei": 0.2,
+   "kurve_dauer": 2.6,
+   "marken": [
     [
-     0.0,
-     3.38,
-     9
+     1,
+     "TAG 1: GEHT",
+     1.3
     ],
     [
-     3.63,
-     4.6,
+     2.5,
+     "TAG 2: AUTSCH!",
+     2.9
+    ]
+   ],
+   "text": "Warum ist Muskelkater am zweiten Tag schlimmer als am ersten?",
+   "teile": [
+    [
+     0,
+     3.96,
+     10
+    ]
+   ],
+   "tag_bis": 2.5
+  },
+  {
+   "bild": "verlauf",
+   "titel": "NICHT DER SCHADEN TUT WEH",
+   "titel_g": 80,
+   "kurve_bei": -5,
+   "marken": [
+    [
+     0.25,
+     "SCHADEN",
+     0.3
+    ],
+    [
+     2.0,
+     "ENTZÜNDUNG",
+     2.2
+    ]
+   ],
+   "zeile": "SIE BAUT SICH ÜBER TAGE AUF",
+   "g": 76,
+   "zeile_bei": 4.6,
+   "text": "Weil der Schaden selbst kaum wehtut. Erst die Entzündung danach macht die Schmerzen. Und die baut sich über Tage auf.",
+   "teile": [
+    [
+     4.15,
+     6.35,
+     6
+    ],
+    [
+     6.54,
+     8.84,
+     7
+    ],
+    [
+     9.08,
+     9.58,
      2
     ],
     [
-     4.85,
-     9.75,
-     11
+     9.7,
+     11.18,
+     5
     ]
-   ]
+   ],
+   "tag_bis": 2.5
+  },
+  {
+   "bild": "verlauf",
+   "titel": "DER HÖHEPUNKT",
+   "titel_g": 100,
+   "kurve_bei": 0.1,
+   "kurve_dauer": 2.4,
+   "band": true,
+   "band_bei": 0.2,
+   "punkt": false,
+   "zeile": "DANACH KLINGT ER AB",
+   "g": 80,
+   "klein": "schematisch · nach Cheung et al. 2003",
+   "text": "Der Höhepunkt: achtundvierzig bis zweiundsiebzig Stunden später.",
+   "teile": [
+    [
+     11.39,
+     12.11,
+     2
+    ],
+    [
+     12.34,
+     15.26,
+     5
+    ]
+   ],
+   "tag_bis": 5.2,
+   "tag_von": 2.5
   },
   {
    "bild": "figur",
    "pose": "zeigen",
    "titel": "KEINE MILCHSÄURE",
    "blasen": [
-    "feine Schäden im Muskel",
-    "vor allem bergab"
+    "feine Schäden in der Faser"
    ],
    "blasen_g": 60,
-   "text": "Schuld ist keine Milchsäure, sondern feine Schäden in der Muskelfaser. Besonders nach Bergabläufen.",
+   "text": "Milchsäure ist es übrigens nicht.",
    "teile": [
     [
-     9.97,
-     14.22,
-     13
+     15.49,
+     17.37,
+     5
     ]
    ]
   },
@@ -80,60 +152,53 @@
     "MASSAGE",
     "DEHNEN BRINGT NICHTS"
    ],
-   "text": "Was hilft? Locker bewegen, zum Beispiel ein ruhiger Lauf. Und Massage. Dehnen bringt dagegen nichts.",
+   "text": "Was hilft? Locker bewegen und Massage. Dehnen bringt nichts.",
    "teile": [
     [
-     14.47,
-     15.97,
+     17.53,
+     18.16,
      2
     ],
     [
-     16.17,
-     16.73,
-     2
-    ],
-    [
-     16.9,
-     17.82,
-     5
-    ],
-    [
-     18.05,
-     19.73,
-     2
-    ],
-    [
-     19.93,
-     20.78,
+     18.39,
+     20.23,
      4
+    ],
+    [
+     20.46,
+     21.82,
+     3
     ]
    ]
   },
   {
-   "bild": "figur",
-   "pose": "daumen",
+   "bild": "verlauf",
    "titel": "DER MUSKEL LERNT",
-   "blasen": [
-    "1 Einheit",
-    "schützt nächstes Mal"
-   ],
-   "blasen_g": 56,
-   "text": "Die gute Nachricht: Der Muskel lernt schnell. Schon eine einzige Einheit schützt ihn beim nächsten Mal vor einem Großteil der Schäden.",
+   "kurve_bei": -5,
+   "punkt": false,
+   "zweite": true,
+   "zweite_bei": 1.4,
+   "zweite_dauer": 1.6,
+   "zeile": "GLEICHE EINHEIT, VIEL WENIGER SCHMERZ",
+   "g": 60,
+   "zeile_bei": 3.0,
+   "klein": "Repeated-Bout-Effekt · McHugh 2003",
+   "text": "Und die gute Nachricht: Beim zweiten Mal tut dieselbe Einheit viel weniger weh.",
    "teile": [
     [
-     21.03,
-     23.93,
-     3
-    ],
-    [
-     24.18,
-     25.56,
+     22.04,
+     23.07,
      4
     ],
     [
-     25.78,
-     30.34,
-     14
+     23.23,
+     24.2,
+     3
+    ],
+    [
+     24.29,
+     26.64,
+     6
     ]
    ]
   },
@@ -143,42 +208,52 @@
    "g": 68,
    "blase": "AB IN DIE KOMMENTARE!",
    "blase_g": 72,
-   "text": "Wo hattest du deinen schlimmsten Muskelkater? Ab in die Kommentare!",
+   "text": "Wo hattest du deinen schlimmsten Muskelkater?",
    "teile": [
     [
-     30.57,
-     32.83,
+     26.84,
+     29.2,
      6
-    ],
-    [
-     33.05,
-     34.17,
-     4
     ]
    ]
   }
  ],
  "zeiten": [
   [
-   0.0,
-   9.86
+   0,
+   4.05
   ],
   [
-   9.86,
-   14.35
+   4.05,
+   11.28
   ],
   [
-   14.35,
-   20.91
+   11.28,
+   15.37
   ],
   [
-   20.91,
-   30.45
+   15.37,
+   17.45
   ],
   [
-   30.45,
-   34.61
+   17.45,
+   21.93
+  ],
+  [
+   21.93,
+   26.74
+  ],
+  [
+   26.74,
+   29.47
   ]
  ],
- "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – muskelkater.mp3 neben dieser Datei"
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – muskelkater.mp3 neben dieser Datei",
+ "_quellen": {
+  "hotfiel": "Hotfiel T et al. (2018), Sportverletz Sportschaden 32(4):243-250: DOMS ist eine ultrastrukturelle Muskelverletzung nach exzentrischer/ungewohnter Belastung.",
+  "cheung": "Cheung K, Hume P, Maxwell L (2003), Sports Med 33(2):145-64: Schmerz am stärksten 24–72 h nach der Belastung; Milchsäure-Theorie verworfen; Entzündung als Teil der Entstehung; Dehnen ohne Wirkung, Massage und Bewegung lindern.",
+  "mchugh": "McHugh MP (2003), Scand J Med Sci Sports 13(2):88-97: Repeated-Bout-Effekt – eine einzige exzentrische Einheit schützt vor Muskelschäden bei der nächsten; die Schädigung breitet sich typischerweise in den Tagen nach der Belastung aus.",
+  "dupuy": "Dupuy O et al. (2018), Front Physiol 9:403 (PMC5932411): Massage am wirksamsten gegen DOMS, aktive Erholung hilft ebenfalls.",
+  "kurve": "Die Kurve ist eine schematische Darstellung (Gipfel bei 48–72 h, Abklingen bis etwa Tag 5), keine Messreihe; „2. Mal“ zeigt den Repeated-Bout-Effekt qualitativ."
+ }
 }
