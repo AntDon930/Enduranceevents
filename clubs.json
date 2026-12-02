@@ -9526,7 +9526,7 @@
    "https://www.strava.com/clubs/184258"
   ],
   "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Do 22.10.2026 18:30, Kronenstrasse 38; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
+  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Do 22.10.2026 18:30, Kronenstrasse 38; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen; Strava-Club am 02.12.2026 gelesen: nur der Gravel Tuesday steht dort, kein Donnerstagstermin",
   "land": "Schweiz",
   "geprueft": "2026-10-19"
  },
@@ -9542,7 +9542,8 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 2,
-    "uhrzeit": "17:00"
+    "uhrzeit": "17:15",
+    "bezeichnung": "kurze, knackige Gravelrunde (Pfannenstiel, Uetliberg oder Albis) für Fortgeschrittene, bei jedem Wetter"
    }
   ],
   "strava": "https://www.strava.com/clubs/184258",
@@ -9552,13 +9553,13 @@
   "beschreibung_en": "Tuesday gravel ride from the Velo67 shop.",
   "quelle": [
    "https://rundedrehen.de/grouprides/zuerich",
-   "https://www.strava.com/clubs/184258"
+   "https://www.strava.com/clubs/184258",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Di 20.10.2026 17:00, Kronenstrasse 38; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
   "rad_typ": "Gravel",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-02",
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "zuerich-nolimits-social-ride",
@@ -9582,27 +9583,28 @@
   "beschreibung_en": "Moderate social ride of the NoLimits gravel group from Café Thiwa at Triemli.",
   "quelle": [
    "https://rundedrehen.de/grouprides/zuerich",
-   "https://www.strava.com/clubs/729465"
+   "https://www.strava.com/clubs/729465",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Di 20.10.2026 18:00, Thiwa Cafe Triemli, „Moderat“; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
   "rad_typ": "Gravel",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-02",
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "zuerich-cyclophile-wednesday-ride",
   "name": "Cyclophile Zurich – Wednesday Ride",
   "art": "Fahrrad",
   "stadt": "Zürich",
-  "treffpunkt": "Brupbacherplatz",
-  "lat": 47.37472,
-  "lon": 8.51706,
+  "treffpunkt": "Friesenberg",
+  "lat": 47.36242,
+  "lon": 8.50475,
   "termine": [
    {
     "rhythmus": "woechentlich",
     "wochentag": 3,
-    "uhrzeit": "20:00"
+    "uhrzeit": "20:00",
+    "bezeichnung": "ca. 40 km Social Ride, No-Drop"
    }
   ],
   "strava": "https://www.strava.com/clubs/191896",
@@ -9612,12 +9614,14 @@
   "beschreibung_en": "Moderate Wednesday evening ride from Brupbacherplatz.",
   "quelle": [
    "https://rundedrehen.de/grouprides/zuerich",
-   "https://www.strava.com/clubs/191896"
+   "https://www.strava.com/clubs/191896",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Mi 21.10.2026 20:00, Brupbacherplatz, „Moderat“; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
+  "pruefung_grund": "Strava-Termin (02.12.2026): mittwochs 20:00, Titel „Hallenturnen“, Ort nur „Friesenberg“ – genauer Treffpunkt fehlt (früher Brupbacherplatz)",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-02",
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "zuerich-vc-wiedikon-afterwork",
@@ -9631,7 +9635,8 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 4,
-    "uhrzeit": "19:00"
+    "uhrzeit": "19:00",
+    "bezeichnung": "Rennrad, 22–25 km/h, ca. 40 km und 500 Höhenmeter, danach zu Mikkeller"
    }
   ],
   "strava": "https://www.strava.com/clubs/930978",
@@ -9641,12 +9646,14 @@
   "beschreibung_en": "Weekly after-work social ride of VC Wiedikon at a moderate pace.",
   "quelle": [
    "https://rundedrehen.de/grouprides/zuerich",
-   "https://www.strava.com/clubs/930978"
+   "https://www.strava.com/clubs/930978",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Do 22.10.2026 19:00, nur Koordinaten 47.3702/8.5188 (keine Adresse); Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
+  "pruefung_grund": "Strava-Termin (02.12.2026) bestätigt Do 19:00, nennt als Treffpunkt aber nur Koordinaten (47.3702/8.5188) – Ortsangabe fehlt",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-02",
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "zuerich-cyclingup-lake-loop",
@@ -9654,8 +9661,8 @@
   "art": "Fahrrad",
   "stadt": "Zürich",
   "treffpunkt": "Schillerstrasse 5 (beim Opernhaus)",
-  "lat": 47.36559,
-  "lon": 8.54648,
+  "lat": 47.36504,
+  "lon": 8.54676,
   "termine": [
    {
     "rhythmus": "woechentlich",
@@ -9670,12 +9677,12 @@
   "beschreibung_en": "Early-morning lake loop before work from Schillerstrasse near the opera house.",
   "quelle": [
    "https://rundedrehen.de/grouprides/zuerich",
-   "https://www.strava.com/clubs/1775547"
+   "https://www.strava.com/clubs/1775547",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Do 22.10.2026 05:50, Schillerstrasse 5; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-02",
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "basel-vcc-thursday-ride",
@@ -9915,9 +9922,11 @@
   "lon": 9.37602,
   "termine": [
    {
-    "rhythmus": "woechentlich",
+    "rhythmus": "zweiwoechentlich",
     "wochentag": 2,
-    "uhrzeit": "18:30"
+    "uhrzeit": "18:30",
+    "ab": "2027-03-30",
+    "bezeichnung": "Tempogruppen von 21–23 bis 27–30 km/h, dazu Gravel- und Women’s Ride; danach Drinks im Kafi Otmar"
    }
   ],
   "strava": "https://www.strava.com/clubs/1035544",
@@ -9927,16 +9936,21 @@
   "beschreibung_en": "Tuesday evening ride from Gallusplatz with a road and a gravel group, sometimes with a separate women's ride.",
   "quelle": [
    "https://rundedrehen.de/grouprides/st-gallen",
-   "https://www.strava.com/clubs/1035544"
+   "https://www.strava.com/clubs/1035544",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "pruefung_offen": true,
-  "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Di 20.10. und 27.10.2026, je 18:30, Gallusplatz (bei der Linde); auch Gravel- und Women’s-Ride-Varianten; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
   "rad_typ": "gemischt",
   "merkmale": [
    "mehrere_gruppen"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-02",
+  "pause": {
+   "bis": "2027-03-29",
+   "hinweis_de": "Winterpause – der nächste Group Ride ist am 30.03.2027.",
+   "hinweis_en": "Winter break – the next group ride is on 30 March 2027."
+  },
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "hamburg-niendorfer-laufladen-community-run",
@@ -14163,11 +14177,12 @@
   "quelle": [
    "https://portabellos.club/running-club-frankfurt/",
    "https://www.meetup.com/running-club-frankfurt/events/",
-   "https://socialrunclubs.de/frankfurt-am-main/portobello-running-club-frankfurt/"
+   "https://socialrunclubs.de/frankfurt-am-main/portobello-running-club-frankfurt/",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Deutschland",
   "art": "Laufen",
-  "geprueft": "2026-11-30",
+  "geprueft": "2026-12-02",
   "distanz_km": [
    5,
    10
@@ -14181,7 +14196,7 @@
    "anfaengerfreundlich",
    "mehrere_gruppen"
   ],
-  "zuletzt_aktiv": "2026-11-28"
+  "zuletzt_aktiv": "2026-12-02"
  },
  {
   "id": "frankfurt-bad-habits-run-club",
@@ -32158,5 +32173,32 @@
    "https://www.strava.com/clubs/paniaguacyclingclub",
    "Strava-Club-Termine, abgerufen am 01.12.2026 über das Strava-Konto des Betreibers"
   ]
+ },
+ {
+  "id": "stuttgart-bewegt-sich-samstags-oeschis",
+  "name": "STUTTGART BEWEGT SICH! – Die Samstags-Öschis",
+  "art": "Fahrrad",
+  "stadt": "Stuttgart",
+  "land": "Deutschland",
+  "treffpunkt": "Paulinenstraße 6/1",
+  "lat": 48.76967,
+  "lon": 9.17365,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:30",
+    "bezeichnung": "im Winter bei trockenem Wetter Rennrad, sonst Gravelrunde – kurzfristige Infos per WhatsApp"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/Stuttgart-bewegt-sich",
+  "beschreibung_de": "Wöchentliche geführte Samstagsausfahrt in Stuttgart, auch im Winter: bei gutem Wetter mit dem Rennrad, sonst als Gravelrunde.",
+  "beschreibung_en": "Weekly guided Saturday ride in Stuttgart, in winter too: road bikes in good weather, otherwise a gravel loop.",
+  "quelle": [
+   "https://www.strava.com/clubs/Stuttgart-bewegt-sich",
+   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-02",
+  "zuletzt_aktiv": "2026-12-02"
  }
 ]

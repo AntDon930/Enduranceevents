@@ -4924,16 +4924,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:stuttgart-bewegt-sich",
-  "name": "STUTTGART BEWEGT SICH!",
-  "stadt": "Stuttgart",
-  "art": "Fahrrad",
-  "strava": "https://www.strava.com/clubs/Stuttgart-bewegt-sich",
-  "letzter_beleg": null,
-  "grund": "Laut Strava kostenlose geführte Rennradausfahrten; Strava 403, Websuche ohne Treffer, keine Termine",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "strava:8982",
   "name": "Stuttgart Local Area Cycle Riders (SLACRs)",
   "stadt": "Stuttgart",
