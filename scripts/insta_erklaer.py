@@ -1825,7 +1825,7 @@ def sz_wahrheit(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     if k > 0.9:
         d.text((B / 2, 470), p.get("serie", "GEFÜHLTE WAHRHEITEN"), font=schrift(88), fill=CREME, anchor="mm")
     tp = t - 0.45
-    if tp > 0:
+    if tp > 0 and p.get("part", 1) is not None:
         kp = federn(tp / 0.25)
         d.rounded_rectangle([B / 2 - 150 * kp, 560, B / 2 + 150 * kp, 650], radius=45, fill=CORAL, outline=MIDNIGHT, width=8)
         if kp > 0.9:
@@ -1847,11 +1847,51 @@ def sz_wahrheit(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def sz_urteil(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """„Wahrheit oder frei erfunden?“: zwei Karten wechseln sich ab, dann (`urteil_bei`, Sekunden)
+    knallt der Stempel auf die richtige (`urteil`: 0 oder 1); `satz` klein darüber, `zeile` am Ende."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    karten = p.get("karten", ["WAHRHEIT", "FREI ERFUNDEN"])
+    ub = p.get("urteil_bei", dauer * 0.5)
+    sieger = p.get("urteil", 0)
+    pop(d, B / 2, 440, p.get("titel", "WAHRHEIT ODER FREI ERFUNDEN?"), p.get("titel_g", 72), t - 0.05, fill=CREME, kontur=None)
+    for i, z in enumerate(p.get("satz", [])):
+        d.text((B / 2, 560 + i * 62), z, font=schrift(52), fill=SOFT_BLUE, anchor="mm")
+    entschieden = t >= ub
+    for i, name in enumerate(karten):
+        cy = 860 + i * 250
+        an = (i == sieger) if entschieden else (int(t / 0.22) % 2 == i)
+        if entschieden and i != sieger:
+            rand, flaeche, schriftfarbe = (60, 90, 110), (10, 40, 60), (90, 120, 140)
+        else:
+            rand = GELB if an else CREME
+            flaeche = (GRUEN if entschieden else NACHT_HELL) if an else MIDNIGHT
+            schriftfarbe = CREME
+        w = 400 * (1.06 if an and not entschieden else 1.0)
+        d.rounded_rectangle([B / 2 - w, cy - 95, B / 2 + w, cy + 95], radius=44, fill=flaeche, outline=rand, width=10)
+        d.text((B / 2, cy), name, font=schrift(104), fill=schriftfarbe, anchor="mm")
+    if entschieden:
+        k = federn((t - ub) / 0.25)
+        cy = 860 + sieger * 250
+        ebene = Image.new("RGBA", (520, 220), (0, 0, 0, 0))
+        e = ImageDraw.Draw(ebene)
+        e.rounded_rectangle([10, 10, 510, 210], radius=30, outline=CORAL, width=14)
+        e.text((260, 110), p.get("stempel", "STIMMT!"), font=schrift(120), fill=CORAL, anchor="mm")
+        ebene = ebene.rotate(-12, expand=True, resample=Image.BICUBIC)
+        gr = max(0.05, k)
+        ebene = ebene.resize((int(ebene.width * gr), int(ebene.height * gr)))
+        img.alpha_composite(ebene, (int(B / 2 + 250 - ebene.width / 2), int(cy - 130 - ebene.height / 2)))
+        pop(d, B / 2, 1450, p.get("zeile", ""), p.get("g", 80), t - ub - 0.6, fill=GELB)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe, "wahrheit": sz_wahrheit}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe, "wahrheit": sz_wahrheit, "urteil": sz_urteil}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
