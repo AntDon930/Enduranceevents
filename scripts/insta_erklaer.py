@@ -1813,11 +1813,45 @@ def sz_treppe(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def sz_wahrheit(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Serie „Gefühlte Wahrheiten“: Etikett mit Folge (`part`), der Läufer trabt locker,
+    in der Sprechblase der Satz (`satz`: Liste von Zeilen, Einsatz `satz_bei`)."""
+    p = p or {}
+    img = tag(t * 0.6)
+    d = ImageDraw.Draw(img)
+    aufkleben(img, lauf(t, 1.2, hoehe=470, mund=p.get("mund", "laecheln")), B / 2 - 60, 1408)
+    k = federn(t / 0.3)
+    d.rounded_rectangle([B / 2 - 430 * k, 395, B / 2 + 430 * k, 545], radius=40, fill=MIDNIGHT, outline=CORAL, width=8)
+    if k > 0.9:
+        d.text((B / 2, 470), p.get("serie", "GEFÜHLTE WAHRHEITEN"), font=schrift(88), fill=CREME, anchor="mm")
+    tp = t - 0.45
+    if tp > 0:
+        kp = federn(tp / 0.25)
+        d.rounded_rectangle([B / 2 - 150 * kp, 560, B / 2 + 150 * kp, 650], radius=45, fill=CORAL, outline=MIDNIGHT, width=8)
+        if kp > 0.9:
+            d.text((B / 2, 605), "PART " + str(p.get("part", 1)), font=schrift(64), fill=CREME, anchor="mm")
+    zeilen = p.get("satz", [])
+    ts = t - p.get("satz_bei", dauer * 0.35)
+    if zeilen and ts > 0:
+        ks = federn(ts / 0.3)
+        g = p.get("g", 76)
+        breit = max(schrift(g).getlength(z) for z in zeilen) / 2 + 50
+        hoch = len(zeilen) * (g + 14) / 2 + 34
+        mx, my = B / 2 + 30, 790
+        d.polygon([(mx - 60, my + hoch - 6), (mx + 20, my + hoch - 6), (mx - 90, my + hoch + 70)], fill=CREME, outline=MIDNIGHT)
+        d.rounded_rectangle([mx - breit * ks, my - hoch * ks, mx + breit * ks, my + hoch * ks], radius=44, fill=CREME,
+                            outline=MIDNIGHT, width=8)
+        if ks > 0.9:
+            for i, z in enumerate(zeilen):
+                d.text((mx, my + (i - (len(zeilen) - 1) / 2) * (g + 14)), z, font=schrift(g), fill=MIDNIGHT, anchor="mm")
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe, "wahrheit": sz_wahrheit}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
