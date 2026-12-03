@@ -41,7 +41,7 @@
    "teile": [
     [
      0,
-     2.72,
+     2.8,
      7
     ]
    ],
@@ -61,18 +61,18 @@
    "text": "Fast zwei Millionen Zielzeiten sagen: kälter, als du denkst. Zwischen vier und zehn Grad.",
    "teile": [
     [
-     2.94,
-     5.06,
+     3.02,
+     5.14,
      5
     ],
     [
-     5.25,
-     6.45,
+     5.35,
+     6.56,
      4
     ],
     [
-     6.5,
-     8.26,
+     6.67,
+     8.32,
      5
     ]
    ]
@@ -98,20 +98,20 @@
    "text": "Darüber wird jeder langsamer. Mit jedem Grad ein bisschen mehr.",
    "teile": [
     [
-     8.35,
-     10.04,
+     8.49,
+     10.09,
      4
     ],
     [
-     10.26,
-     11.97,
+     10.31,
+     12.06,
      6
     ]
    ]
   },
   {
    "bild": "balken",
-   "oben": "DIE SCHNELLSTEN MÄNNER",
+   "oben": "PROFISPORTLER",
    "oben_g": 88,
    "balken": [
     [
@@ -141,31 +141,31 @@
    ],
    "zeile": "LANGSAMER ALS BEI 5–10 °C · nach Ely et al. 2007 (WBGT)",
    "g": 40,
-   "text": "Selbst die Schnellsten verlieren Zeit: bei über fünfzehn Grad schon 1,6 Prozent, bei über zwanzig Grad fast drei. Hobbyläufer verlieren noch mehr.",
+   "text": "Sogar Profisportler verlieren bei über fünfzehn Grad ungefähr 1,6 Prozent. Bei über zwanzig Grad fast drei. Hobbyläufer verlieren noch mehr.",
    "teile": [
     [
-     12.18,
-     13.73,
-     5
-    ],
-    [
-     13.87,
-     15.2,
-     5
-    ],
-    [
-     15.31,
-     16.6,
+     12.27,
+     12.97,
      2
     ],
     [
-     16.78,
-     18.67,
+     13.06,
+     15.6,
      6
     ],
     [
-     18.86,
-     20.36,
+     15.69,
+     17.02,
+     2
+    ],
+    [
+     17.2,
+     19.14,
+     6
+    ],
+    [
+     19.32,
+     20.87,
      4
     ]
    ]
@@ -190,13 +190,13 @@
    "text": "Zu kalt bremst übrigens auch.",
    "teile": [
     [
-     20.58,
-     21.07,
+     21.08,
+     21.59,
      2
     ],
     [
-     21.17,
-     22.13,
+     21.71,
+     22.69,
      3
     ]
    ]
@@ -213,18 +213,18 @@
    "text": "Faustregel: Wenn du am Start leicht frierst, ist es perfekt.",
    "teile": [
     [
-     22.31,
-     22.94,
+     22.9,
+     23.5,
      1
     ],
     [
-     23.14,
-     24.6,
+     23.72,
+     25.34,
      6
     ],
     [
-     24.6,
-     25.45,
+     25.42,
+     26.2,
      3
     ]
    ]
@@ -238,13 +238,13 @@
    "text": "Was war dein kältestes Rennen? Ab in die Kommentare!",
    "teile": [
     [
-     25.58,
-     27.06,
+     26.3,
+     27.77,
      5
     ],
     [
-     27.27,
-     28.27,
+     27.99,
+     29.04,
      4
     ]
    ]
@@ -253,31 +253,31 @@
  "zeiten": [
   [
    0,
-   2.83
+   2.91
   ],
   [
-   2.83,
-   8.3
+   2.91,
+   8.4
   ],
   [
-   8.3,
-   12.07
+   8.4,
+   12.16
   ],
   [
-   12.07,
-   20.47
+   12.16,
+   20.97
   ],
   [
-   20.47,
-   22.22
+   20.97,
+   22.8
   ],
   [
-   22.22,
-   25.51
+   22.8,
+   26.25
   ],
   [
-   25.51,
-   28.42
+   26.25,
+   29.28
   ]
  ],
  "_sprecher": "Aaron (voiceId C8ZGTRs8koIlo6hG4dtq, eleven_v4, speed 1.2, atempo 0.97) – auf Wunsch des Nutzers vom 03.12.2026 als Abwechslung zu Dennis"
