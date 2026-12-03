@@ -1532,7 +1532,8 @@ def sz_temp(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             d.line([(x + 60, y), (x + 100, y)], fill=CREME, width=6)
             d.text((x + 118, y), str(g), font=schrift(46), fill=SOFT_BLUE, anchor="lm")
         d.text((690, 900), f"{grad:.0f}°", font=schrift(360), fill=farbe, anchor="mm", stroke_width=10, stroke_fill=MIDNIGHT)
-        pop(d, 690, 1140, "?", 200, t - p.get("frage_bei", dauer * 0.55), fill=CREME, kontur=None)
+        if p.get("frage", True):
+            pop(d, 690, 1140, "?", 200, t - p.get("frage_bei", dauer * 0.55), fill=CREME, kontur=None)
     else:
         links, rechts, oben, unten = 120, 970, 640, 1300
         g0, g1, opt = -5.0, 30.0, 7.0

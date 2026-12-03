@@ -14,7 +14,7 @@
   "titel": [
    "DIE PERFEKTE",
    "TEMPERATUR",
-   "FÜR DEIN RENNEN"
+   "FÜR BESTZEITEN"
   ],
   "hervor": 1,
   "farbe": "blau",
@@ -23,7 +23,7 @@
   "deko": "schnee"
  },
  "caption": [
-  "Was ist die perfekte Temperatur für deinen Marathon? 🌡️",
+  "Was ist die perfekte Temperatur für Bestzeiten? 🌡️",
   "Was war dein kältestes Rennen? 👇",
   "#marathon #laufen #lauftraining #wetter #bestzeit"
  ],
@@ -31,20 +31,21 @@
   {
    "bild": "temp",
    "gross": true,
-   "titel": "DIE PERFEKTE TEMPERATUR",
+   "titel": "TEMPERATUR FÜR BESTZEITEN",
    "titel_g": 88,
    "marke_von": 30,
    "marke_bis": 2,
    "marke_bei": 0.1,
    "marke_dauer": 2.2,
-   "text": "Was ist die perfekte Temperatur für deinen Marathon?",
+   "text": "Was ist die perfekte Temperatur für Bestzeiten?",
    "teile": [
     [
      0,
-     3.23,
-     8
+     2.61,
+     7
     ]
-   ]
+   ],
+   "frage": false
   },
   {
    "bild": "zahl",
@@ -60,18 +61,18 @@
    "text": "Fast zwei Millionen Zielzeiten sagen: kälter, als du denkst. Zwischen vier und zehn Grad.",
    "teile": [
     [
-     3.45,
-     5.76,
+     2.97,
+     5.12,
      5
     ],
     [
-     6.01,
-     7.32,
+     5.34,
+     6.56,
      4
     ],
     [
-     7.45,
-     9.28,
+     6.69,
+     8.39,
      5
     ]
    ]
@@ -97,19 +98,14 @@
    "text": "Darüber wird jeder langsamer. Mit jedem Grad ein bisschen mehr.",
    "teile": [
     [
-     9.53,
-     11.17,
+     8.52,
+     10.01,
      4
     ],
     [
-     11.39,
-     12.46,
-     3
-    ],
-    [
-     12.57,
-     13.27,
-     3
+     10.18,
+     12.03,
+     6
     ]
    ]
   },
@@ -133,22 +129,32 @@
    ],
    "zeile": "RÜCKSTAND AUF DEN STRECKENREKORD · Ely et al. 2007 (WBGT)",
    "g": 40,
-   "text": "Selbst die Sieger verlieren bei über zwanzig Grad fast drei Prozent. Hobbyläufer noch mehr.",
+   "text": "Bei fünf bis zehn Grad fehlen den Schnellsten 1,7 Prozent zum Streckenrekord. Bei über zwanzig Grad sind es 4,5. Hobbyläufer verlieren noch mehr.",
    "teile": [
     [
-     13.47,
-     16.53,
+     12.21,
+     14.65,
      8
     ],
     [
-     16.64,
-     17.56,
+     14.79,
+     17.08,
+     4
+    ],
+    [
+     17.31,
+     18.46,
+     4
+    ],
+    [
+     18.58,
+     19.92,
      3
     ],
     [
-     17.73,
-     18.93,
-     3
+     20.1,
+     21.71,
+     4
     ]
    ]
   },
@@ -172,42 +178,41 @@
    "text": "Zu kalt bremst übrigens auch.",
    "teile": [
     [
-     19.14,
-     19.71,
+     21.85,
+     22.39,
      2
     ],
     [
-     19.86,
-     20.96,
+     22.53,
+     23.52,
      3
     ]
    ]
   },
   {
-   "bild": "zahl",
-   "zahl": 10,
-   "vor": "4–",
-   "nach": " °C",
-   "oben": "FAUSTREGEL",
-   "einheit": "AM START LEICHT FRIEREN",
+   "bild": "figur",
+   "pose": "daumen",
+   "titel": "FAUSTREGEL",
+   "blasen": [
+    "Am Start leicht frieren?"
+   ],
    "zeile": "= PERFEKT",
    "g": 120,
-   "zaehlen": 0.3,
    "text": "Faustregel: Wenn du am Start leicht frierst, ist es perfekt.",
    "teile": [
     [
-     21.17,
-     21.87,
+     23.73,
+     24.39,
      1
     ],
     [
-     22.08,
-     23.83,
+     24.57,
+     26.11,
      6
     ],
     [
-     23.96,
-     24.67,
+     26.33,
+     26.96,
      3
     ]
    ]
@@ -221,13 +226,13 @@
    "text": "Was war dein kältestes Rennen? Ab in die Kommentare!",
    "teile": [
     [
-     24.81,
-     26.62,
+     27.09,
+     28.65,
      5
     ],
     [
-     26.86,
-     27.94,
+     28.85,
+     29.86,
      4
     ]
    ]
@@ -236,31 +241,31 @@
  "zeiten": [
   [
    0,
-   3.34
+   2.79
   ],
   [
-   3.34,
-   9.4
+   2.79,
+   8.45
   ],
   [
-   9.4,
-   13.37
+   8.45,
+   12.12
   ],
   [
-   13.37,
-   19.03
+   12.12,
+   21.78
   ],
   [
-   19.03,
-   21.07
+   21.78,
+   23.62
   ],
   [
-   21.07,
-   24.74
+   23.62,
+   27.02
   ],
   [
-   24.74,
-   28.21
+   27.02,
+   30.07
   ]
  ]
 }
