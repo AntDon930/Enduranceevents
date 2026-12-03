@@ -7,7 +7,7 @@
  ],
  "_quellen": {
   "elhelou": "El Helou N et al. (2012), PLoS One 7(5):e37407: 1.791.972 Zielzeiten aus Paris, London, Berlin, Boston, Chicago, New York 2001–2010; Tempo und Lufttemperatur hängen quadratisch zusammen; Optimum je nach Leistungsniveau 3,8 bis 9,9 °C; darüber sinkt das Tempo und mehr Läufer steigen aus; deutlich unter dem Optimum sinkt die Leistung ebenfalls.",
-  "ely": "Ely MR et al. (2007), Med Sci Sports Exerc 39(3):487-93: sieben Marathons; die drei schnellsten Männer lagen bei WBGT 5,1–10 °C 1,7 %, bei 20,1–25 °C 4,5 % hinter dem Streckenrekord (Differenz 2,8 Prozentpunkte); langsamere Läufer werden mit steigender WBGT stärker gebremst. WBGT ist ein Hitzeindex (Temperatur, Feuchte, Strahlung), nicht die reine Lufttemperatur.",
+  "ely": "Ely MR et al. (2007), Med Sci Sports Exerc 39(3):487-93: sieben Marathons; die drei schnellsten Männer lagen bei WBGT 5,1–10 °C 1,7 %, bei 20,1–25 °C 4,5 % hinter dem Streckenrekord (Differenz 2,8 Prozentpunkte); langsamere Läufer werden mit steigender WBGT stärker gebremst. WBGT ist ein Hitzeindex (Temperatur, Feuchte, Strahlung), nicht die reine Lufttemperatur. Im Balkenbild steht die Differenz zum kühlsten Bereich (Q1): Q2 +0,8, Q3 +1,6, Q4 +2,8 Prozentpunkte – selbst gerechnet aus 1,7 / 2,5 / 3,3 / 4,5 %.",
   "faustregel": "„Am Start leicht frieren“ ist eine Merkhilfe für den Bereich 4–10 °C in Laufkleidung, keine Aussage der Studien."
  },
  "cover": {
@@ -41,7 +41,7 @@
    "teile": [
     [
      0,
-     2.61,
+     2.59,
      7
     ]
    ],
@@ -61,18 +61,18 @@
    "text": "Fast zwei Millionen Zielzeiten sagen: kälter, als du denkst. Zwischen vier und zehn Grad.",
    "teile": [
     [
-     2.97,
-     5.12,
+     2.99,
+     5.15,
      5
     ],
     [
-     5.34,
-     6.56,
+     5.37,
+     6.48,
      4
     ],
     [
      6.69,
-     8.39,
+     8.42,
      5
     ]
    ]
@@ -98,13 +98,13 @@
    "text": "Darüber wird jeder langsamer. Mit jedem Grad ein bisschen mehr.",
    "teile": [
     [
-     8.52,
-     10.01,
+     8.6,
+     10.34,
      4
     ],
     [
-     10.18,
-     12.03,
+     10.53,
+     12.29,
      6
     ]
    ]
@@ -116,44 +116,56 @@
    "balken": [
     [
      "5–10 °C",
-     1.7,
-     "1,7 %",
+     0.12,
+     "±0",
      "blau"
     ],
     [
+     "10–15 °C",
+     0.8,
+     "+0,8 %",
+     "gelb"
+    ],
+    [
+     "15–20 °C",
+     1.6,
+     "+1,6 %",
+     "coral"
+    ],
+    [
      "20–25 °C",
-     4.5,
-     "4,5 %",
+     2.8,
+     "+2,8 %",
      "coral"
     ]
    ],
-   "zeile": "RÜCKSTAND AUF DEN STRECKENREKORD · Ely et al. 2007 (WBGT)",
+   "zeile": "LANGSAMER ALS BEI 5–10 °C · nach Ely et al. 2007 (WBGT)",
    "g": 40,
-   "text": "Bei fünf bis zehn Grad fehlen den Schnellsten 1,7 Prozent zum Streckenrekord. Bei über zwanzig Grad sind es 4,5. Hobbyläufer verlieren noch mehr.",
+   "text": "Selbst die schnellsten Männer verlieren Zeit: bei über fünfzehn Grad schon 1,6 Prozent, bei über zwanzig Grad fast drei. Hobbyläufer verlieren noch mehr.",
    "teile": [
     [
-     12.21,
-     14.65,
-     8
+     12.47,
+     14.34,
+     6
     ],
     [
-     14.79,
-     17.08,
-     4
+     14.56,
+     15.95,
+     5
     ],
     [
-     17.31,
-     18.46,
-     4
+     16.11,
+     17.41,
+     2
     ],
     [
-     18.58,
-     19.92,
-     3
+     17.56,
+     19.53,
+     6
     ],
     [
-     20.1,
-     21.71,
+     19.72,
+     21.28,
      4
     ]
    ]
@@ -178,13 +190,13 @@
    "text": "Zu kalt bremst übrigens auch.",
    "teile": [
     [
-     21.85,
-     22.39,
+     21.48,
+     21.96,
      2
     ],
     [
-     22.53,
-     23.52,
+     22.08,
+     23.09,
      3
     ]
    ]
@@ -201,18 +213,18 @@
    "text": "Faustregel: Wenn du am Start leicht frierst, ist es perfekt.",
    "teile": [
     [
-     23.73,
-     24.39,
+     23.3,
+     23.96,
      1
     ],
     [
-     24.57,
-     26.11,
+     24.17,
+     25.74,
      6
     ],
     [
-     26.33,
-     26.96,
+     25.94,
+     26.75,
      3
     ]
    ]
@@ -226,13 +238,13 @@
    "text": "Was war dein kältestes Rennen? Ab in die Kommentare!",
    "teile": [
     [
-     27.09,
-     28.65,
+     26.85,
+     28.3,
      5
     ],
     [
-     28.85,
-     29.86,
+     28.48,
+     29.48,
      4
     ]
    ]
@@ -245,27 +257,27 @@
   ],
   [
    2.79,
-   8.45
+   8.51
   ],
   [
-   8.45,
-   12.12
+   8.51,
+   12.38
   ],
   [
-   12.12,
-   21.78
+   12.38,
+   21.38
   ],
   [
-   21.78,
-   23.62
+   21.38,
+   23.2
   ],
   [
-   23.62,
-   27.02
+   23.2,
+   26.8
   ],
   [
-   27.02,
-   30.07
+   26.8,
+   29.7
   ]
  ]
 }
