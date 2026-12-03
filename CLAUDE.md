@@ -5998,6 +5998,17 @@ möglich, alles selber bauen". Ausführlich im README („Instagram").
   Titel und Einblendungen auf Deutsch, Untertitel 0,2 s vor dem Ton (`UNTERTITEL_VORLAUF`) –
   und die `teile` jeder Szene an den Sprechpausen der Aufnahme prüfen (`silencedetect`), die
   Automatik verrutscht am Szenenwechsel.
+- **Drei Reel-Serien (03.12.2026, vom Nutzer: „wir machen Gefühlte Wahrheit eine Serie, dann machen
+  wir Mythbuster eine Serie und dann machen wir Erklärt in 30 Sekunden eine Serie“)**: (1) „Erklärt
+  in 30 Sekunden“ = die Erklär-Reels (Nischenfrage, Zahl, Grafik als Kern – „Die Grafiken gefällt
+  den Leuten“; Pfeil-Kästen an der Kurve, nummerierte Stichpunkte, Linie läuft stetig mit dem
+  Sprecher); (2) „Mythbuster“ = Lauf-Mythos, Studienlage, Urteil, jede Folge belegt; (3) „Gefühlte
+  Wahrheiten“ = Spaß, 10–15 s, Szenen `wahrheit` und `urteil` („Wahrheit oder frei erfunden?“,
+  Stempel, „Bitte alles mit Humor nehmen“). Kandidaten und Muster in
+  `marketing/instagram/erklaer/themen.md`. Sprecher im Wechsel: Dennis und Aaron (voiceId
+  `C8ZGTRs8koIlo6hG4dtq`, seit dem 03.12.2026). Neutral formulieren („Profisportler“, nicht „die
+  schnellsten Männer“). Szenen-Parameter nie `von`/`bis` nennen – der Renderer belegt sie mit der
+  Szenenzeit.
 - **Captions einfach halten (seit dem 23.11.2026)** (vom Nutzer, mit Bildschirmfotos seiner
   Uploads: „Bitte die Captions einfach halten. So wie ich bei meinen manuellen uploads gemacht
   habe“): eine Zeile mit der Frage bzw. dem Thema (Emoji), höchstens ein Satz mit der

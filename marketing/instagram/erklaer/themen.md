@@ -33,6 +33,29 @@ vor dem Bau jede Zahl an der Originalstudie belegen.
 - Rad: Was kostet ein Kilo am Berg? Was bringt die Aero-Haltung?
 - Schwimmen: Was bringt der Neoprenanzug? Was bringt Wasserschatten?
 
+## Die drei Serien (vom Nutzer am 03.12.2026 festgelegt)
+
+1. **Erklärt in 30 Sekunden** – die bisherigen Erklär-Reels: eine konkrete Frage, eine Zahl,
+   Grafik als Kern, Faustregel, rund 30 s („Was kostet X wirklich?“).
+2. **Mythbuster** – ein verbreiteter Lauf-Mythos, was die Studien sagen, klares Urteil
+   (stimmt / stimmt halb / stimmt nicht). Jede Folge belegt.
+3. **Gefühlte Wahrheiten** – Spaß, 10–15 s: Etikett + Part n, der Satz, „Wahrheit oder frei
+   erfunden?“, Stempel, „Bitte alles mit Humor nehmen“. Muster: `wahrheit1.json`, `stimmts1.json`.
+
+### Mythbuster – Kandidaten (Urteile noch NICHT geprüft)
+
+- „Laufen macht die Knie kaputt“
+- „Dehnen vor dem Lauf schützt vor Verletzungen“
+- „Seitenstechen kommt vom Trinken“
+- „Muskelkater kommt von der Milchsäure“
+- „Nüchtern laufen verbrennt mehr Fett“
+- „Wer schwitzt, verbrennt mehr Fett“
+- „Bei Kälte laufen macht krank“
+- „Teure Schuhe schützen vor Verletzungen“
+- „Krämpfe kommen vom Magnesiummangel“
+- „Durch die Nase atmen ist besser“
+- „Ab 40 wird man automatisch langsamer“
+
 ## Serie „Gefühlte Wahrheiten beim Laufen“ (Idee des Nutzers, 03.12.2026)
 
 Auf Spaß angelegt (vom Nutzer: „eher bisschen auf Spaß … 6:00 Pace macht mich nicht
