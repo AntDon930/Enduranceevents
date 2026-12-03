@@ -1,5 +1,22 @@
 [
  {
+  "slug": "mitochondrien-kapillaren",
+  "titel": "Mitochondrien und Kapillaren: Was im Muskel passiert, wenn du Ausdauer trainierst",
+  "titel_en": "Mitochondria and capillaries: what happens inside your muscles when you train endurance",
+  "teaser": "Mehr Kraftwerke, dichtere Versorgung, mehr Fettverbrennung: wie Ausdauertraining den Muskel umbaut, wie schnell das geht – und wie schnell es wieder verloren ist.",
+  "teaser_en": "More power plants, denser supply lines, more fat burned: how endurance training remodels your muscles, how fast it happens – and how fast it's lost again.",
+  "datum": "2026-12-03",
+  "kategorie": "Training",
+  "serie": "wissenschaft",
+  "lesezeit_min": 7,
+  "bild": "bilder/blog/mitochondrien-kapillaren.webp",
+  "bild_klein": "bilder/blog/mitochondrien-kapillaren-480.webp",
+  "bild_alt": "Große Menschenmenge am Seeufer vor dem Schwimmstart eines Triathlons in der Morgendämmerung",
+  "bild_alt_en": "Large crowd on a lakeshore before a triathlon swim start at dawn",
+  "bild_nachweis": "Schwimmstart beim Ironman 70.3 Florida 2012. Foto: VisitCentralFL, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_start_at_Ironman_70.3_Florida_2012.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>",
+  "bild_nachweis_en": "Swim start at Ironman 70.3 Florida 2012. Photo: VisitCentralFL, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_start_at_Ironman_70.3_Florida_2012.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>"
+ },
+ {
   "slug": "erster-10-km-lauf",
   "titel": "Dein erster 10-km-Lauf: Vom Einsteiger zur ersten Startnummer",
   "titel_en": "From first steps to start line: your first 10K",
