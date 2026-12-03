@@ -1732,11 +1732,53 @@ def sz_kalender(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def sz_ziel(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Zieleinlauf: Der Läufer rennt bei kühlem Wetter durchs Zielband, die Uhr läuft –
+    beim Durchlauf (`ziel_bei`, Anteil der Dauer) bleibt sie stehen und „NEUE BESTZEIT“ springt auf.
+    `grad` = Anzeige am Thermometer, `titel`, `uhr_von`/`uhr_bis` (Sekunden), `zeile`."""
+    p = p or {}
+    zb = dauer * p.get("ziel_bei", 0.55)
+    img = tag(t * 0.9, tempo=1.6)
+    d = ImageDraw.Draw(img)
+    # Zielbogen wandert von rechts herein und bleibt hinter dem Läufer stehen
+    bx = 1500 - (1500 - 420) * weich(t / zb)
+    for x in (bx - 250, bx + 250):
+        d.rounded_rectangle([x - 22, 760, x + 22, 1410], radius=12, fill=CREME, outline=MIDNIGHT, width=8)
+    d.rounded_rectangle([bx - 300, 700, bx + 300, 850], radius=26, fill=CORAL, outline=MIDNIGHT, width=10)
+    d.text((bx, 775), "ZIEL", font=schrift(110), fill=CREME, anchor="mm")
+    durch = t >= zb
+    if not durch:                                   # Zielband
+        d.line([(bx - 228, 1150), (bx + 228, 1150)], fill=GELB, width=14)
+    aufkleben(img, lauf(t, 2.0, hoehe=620, mund="laecheln"), 420, 1416)
+    pop(d, B / 2, 470, p.get("titel", "KÜHL + GUTES GEFÜHL"), p.get("titel_g", 104), t - 0.05, fill=CORAL)
+    # Thermometer-Marke links
+    d.rounded_rectangle([60, 880, 290, 1010], radius=40, fill=MIDNIGHT, outline=GRUEN, width=8)
+    d.text((175, 945), p.get("grad", "7 °C"), font=schrift(84), fill=GRUEN, anchor="mm")
+    # Uhr rechts
+    a, b_ = p.get("uhr_von", 3 * 3600 + 58 * 60 + 40), p.get("uhr_bis", 3 * 3600 + 58 * 60 + 52)
+    sek = int(a + (b_ - a) * min(1.0, t / zb))
+    zeit = f"{sek // 3600}:{sek % 3600 // 60:02d}:{sek % 60:02d}"
+    d.rounded_rectangle([690, 880, 1030, 1010], radius=40, fill=MIDNIGHT, outline=GELB if durch else CREME, width=8)
+    d.text((860, 945), zeit, font=schrift(84), fill=GELB if durch else CREME, anchor="mm")
+    if durch:
+        rng = random.Random(11)
+        for i in range(40):
+            x = rng.uniform(40, B - 40)
+            y = (rng.uniform(-300, 700) + (t - zb) * rng.uniform(300, 560)) % 1450
+            w = rng.uniform(0, 3.1) + t * 4
+            farbe = (CORAL, CREME, GELB, GRUEN)[i % 4]
+            d.line([(x - 15 * math.cos(w), y - 15 * math.sin(w)), (x + 15 * math.cos(w), y + 15 * math.sin(w))],
+                   fill=farbe, width=11)
+        pop(d, B / 2, 620, p.get("stempel", "NEUE BESTZEIT!"), 120, t - zb, fill=GELB)
+    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 84), t - dauer * 0.25, fill=CREME)
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------

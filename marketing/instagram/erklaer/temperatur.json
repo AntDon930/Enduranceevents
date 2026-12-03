@@ -8,7 +8,8 @@
  "_quellen": {
   "elhelou": "El Helou N et al. (2012), PLoS One 7(5):e37407: 1.791.972 Zielzeiten aus Paris, London, Berlin, Boston, Chicago, New York 2001–2010; Tempo und Lufttemperatur hängen quadratisch zusammen; Optimum je nach Leistungsniveau 3,8 bis 9,9 °C; darüber sinkt das Tempo und mehr Läufer steigen aus; deutlich unter dem Optimum sinkt die Leistung ebenfalls.",
   "ely": "Ely MR et al. (2007), Med Sci Sports Exerc 39(3):487-93: sieben Marathons; die drei schnellsten Männer lagen bei WBGT 5,1–10 °C 1,7 %, bei 20,1–25 °C 4,5 % hinter dem Streckenrekord (Differenz 2,8 Prozentpunkte); langsamere Läufer werden mit steigender WBGT stärker gebremst. WBGT ist ein Hitzeindex (Temperatur, Feuchte, Strahlung), nicht die reine Lufttemperatur. Im Balkenbild steht die Differenz zum kühlsten Bereich (Q1): Q2 +0,8, Q3 +1,6, Q4 +2,8 Prozentpunkte – selbst gerechnet aus 1,7 / 2,5 / 3,3 / 4,5 %.",
-  "faustregel": "„Am Start leicht frieren“ ist eine Merkhilfe für den Bereich 4–10 °C in Laufkleidung, keine Aussage der Studien."
+  "faustregel": "„Am Start leicht frieren“ ist eine Merkhilfe für den Bereich 4–10 °C in Laufkleidung, keine Aussage der Studien.",
+  "bestzeit": "Schlusssatz „Es ist kühl und du fühlst dich gut? Dann greif deine Bestzeit an“ ist ein Rat (Wunsch des Nutzers, 03.12.2026), keine Aussage der Studien; die Uhr im Bild (3:58:52) ist ein Beispiel."
  },
  "cover": {
   "titel": [
@@ -41,7 +42,7 @@
    "teile": [
     [
      0,
-     2.8,
+     2.72,
      7
     ]
    ],
@@ -61,18 +62,18 @@
    "text": "Fast zwei Millionen Zielzeiten sagen: kälter, als du denkst. Zwischen vier und zehn Grad.",
    "teile": [
     [
-     3.02,
-     5.14,
+     2.93,
+     5.09,
      5
     ],
     [
-     5.35,
-     6.56,
+     5.29,
+     6.45,
      4
     ],
     [
-     6.67,
-     8.32,
+     6.5,
+     8.18,
      5
     ]
    ]
@@ -98,13 +99,13 @@
    "text": "Darüber wird jeder langsamer. Mit jedem Grad ein bisschen mehr.",
    "teile": [
     [
-     8.49,
-     10.09,
+     8.35,
+     10.0,
      4
     ],
     [
-     10.31,
-     12.06,
+     10.21,
+     11.86,
      6
     ]
    ]
@@ -144,28 +145,28 @@
    "text": "Sogar Profisportler verlieren bei über fünfzehn Grad ungefähr 1,6 Prozent. Bei über zwanzig Grad fast drei. Hobbyläufer verlieren noch mehr.",
    "teile": [
     [
-     12.27,
-     12.97,
+     12.07,
+     12.81,
      2
     ],
     [
-     13.06,
-     15.6,
+     12.89,
+     15.49,
      6
     ],
     [
-     15.69,
-     17.02,
+     15.57,
+     16.84,
      2
     ],
     [
-     17.2,
-     19.14,
+     17.01,
+     18.95,
      6
     ],
     [
-     19.32,
-     20.87,
+     19.16,
+     20.72,
      4
     ]
    ]
@@ -190,13 +191,13 @@
    "text": "Zu kalt bremst übrigens auch.",
    "teile": [
     [
-     21.08,
-     21.59,
+     20.94,
+     21.43,
      2
     ],
     [
-     21.71,
-     22.69,
+     21.55,
+     22.59,
      3
     ]
    ]
@@ -213,19 +214,45 @@
    "text": "Faustregel: Wenn du am Start leicht frierst, ist es perfekt.",
    "teile": [
     [
-     22.9,
-     23.5,
+     22.77,
+     23.41,
      1
     ],
     [
-     23.72,
-     25.34,
+     23.62,
+     25.29,
      6
     ],
     [
-     25.42,
-     26.2,
+     25.37,
+     25.99,
      3
+    ]
+   ]
+  },
+  {
+   "bild": "ziel",
+   "titel": "KÜHL + GUTES GEFÜHL",
+   "grad": "7 °C",
+   "ziel_bei": 0.72,
+   "zeile": "DANN GREIF DEINE BESTZEIT AN",
+   "g": 80,
+   "text": "Also: Es ist kühl, und du fühlst dich gut? Dann greif deine Bestzeit an!",
+   "teile": [
+    [
+     26.1,
+     26.56,
+     1
+    ],
+    [
+     26.75,
+     28.45,
+     8
+    ],
+    [
+     28.64,
+     30.21,
+     5
     ]
    ]
   },
@@ -238,13 +265,13 @@
    "text": "Was war dein kältestes Rennen? Ab in die Kommentare!",
    "teile": [
     [
-     26.3,
-     27.77,
+     30.42,
+     31.82,
      5
     ],
     [
-     27.99,
-     29.04,
+     32.03,
+     33.1,
      4
     ]
    ]
@@ -253,31 +280,35 @@
  "zeiten": [
   [
    0,
-   2.91
+   2.83
   ],
   [
-   2.91,
-   8.4
+   2.83,
+   8.27
   ],
   [
-   8.4,
-   12.16
+   8.27,
+   11.97
   ],
   [
-   12.16,
-   20.97
+   11.97,
+   20.83
   ],
   [
-   20.97,
-   22.8
+   20.83,
+   22.68
   ],
   [
-   22.8,
-   26.25
+   22.68,
+   26.05
   ],
   [
-   26.25,
-   29.28
+   26.05,
+   30.32
+  ],
+  [
+   30.32,
+   33.36
   ]
  ],
  "_sprecher": "Aaron (voiceId C8ZGTRs8koIlo6hG4dtq, eleven_v4, speed 1.2, atempo 0.97) – auf Wunsch des Nutzers vom 03.12.2026 als Abwechslung zu Dennis"
