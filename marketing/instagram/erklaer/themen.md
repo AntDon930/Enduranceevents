@@ -33,6 +33,27 @@ vor dem Bau jede Zahl an der Originalstudie belegen.
 - Rad: Was kostet ein Kilo am Berg? Was bringt die Aero-Haltung?
 - Schwimmen: Was bringt der Neoprenanzug? Was bringt Wasserschatten?
 
+## Serie „Gefühlte Wahrheiten beim Laufen“ (Idee des Nutzers, 03.12.2026)
+
+Aufbau je Folge: gefühlte Wahrheit als Satz → was die Studien sagen (Grafik) → Urteil
+(stimmt / stimmt halb / stimmt nicht) → Frage in die Kommentare. Studienlage je Folge
+vorher prüfen – die Urteile unten sind noch NICHT belegt.
+
+- „Seitenstechen kommt vom Trinken / falschen Atmen“
+- „Dehnen vor dem Lauf schützt vor Verletzungen“
+- „Laufen macht die Knie kaputt“
+- „Muskelkater kommt von der Milchsäure“ (Laktat)
+- „Wer schwitzt, verbrennt mehr Fett“
+- „Morgens nüchtern laufen verbrennt mehr Fett“
+- „Ohne Schmerz kein Fortschritt“ (No pain, no gain)
+- „Bei Kälte laufen macht krank“
+- „Teure Schuhe schützen vor Verletzungen“
+- „Je mehr Kilometer, desto besser“
+- „Durch die Nase atmen ist besser“
+- „Krämpfe kommen vom Magnesiummangel“
+- „Alkohol am Vorabend schadet nicht, wenn man genug trinkt“
+- „Ab 40 wird man automatisch langsamer“
+
 ## Ideenquellen
 Magazine nur für die Frage, die Zahl aus der Studie: laufen.de, Runner's World,
 Fit for Life, Trail Magazin, tri-mag.de, iRunFar, Sweat Science (Outside),
