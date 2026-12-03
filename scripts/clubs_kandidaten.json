@@ -1721,6 +1721,18 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "club:bielefeld-cycling-bats",
+  "name": "Cycling Bats x Active – Lauf",
+  "stadt": "Bielefeld",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1098712",
+  "instagram": "https://www.instagram.com/cycling_bats/",
+  "letzter_beleg": "2026-11-30",
+  "geprueft": "2026-12-03",
+  "grund": "War Club mit Einzeltermin (Lauf mit Active am 30.11.2026, Niederwall 6); danach kein neuer Termin auf Strava. Wieder anlegen, sobald einer steht.",
+  "hinweis": "aus clubs.json übernommen am 03.12.2026"
+ },
+ {
   "schluessel": "ig:europeancyclingindustries",
   "name": "europeancyclingindustries · Brussels · Instagram photos and videos",
   "stadt": "Bocholt",

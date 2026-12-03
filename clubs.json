@@ -6653,6 +6653,12 @@
     "ab": "2026-06-18",
     "wochentag": 4,
     "uhrzeit": "18:30"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-03",
+    "uhrzeit": "18:00",
+    "bezeichnung": "43. Socialrun ab dem Kunsthaus: gemütliche 4–5 km entlang der Mur"
    }
   ],
   "distanz_km": [
@@ -6678,14 +6684,14 @@
    "https://www.run-clubs.eu/clubs/socialrunclub-graz",
    "https://www.1000thingsmagazine.com/de/a/2188663/run-clubs-oesterreich/",
    "https://www.strava.com/clubs/1248494",
-   "Strava-Club-Termine, abgerufen am 18.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 03.12.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
-  "pruefung_grund": "Nur run-clubs.eu (Do 18:30, Südtiroler Platz; Instagram-Bio „jeden 2. Donnerstag“, nächster Run 18.06., Instagram laut run-clubs.eu zuletzt vor ~4 Monaten aktiv); 1000things (03/2026): zwei Läufe im Monat; Strava-Club (verlinkt) nicht lesbar – Uhrzeit, Treffpunkt und Takt auf eigener Quelle unbestätigt",
+  "pruefung_grund": "Nur run-clubs.eu (Do 18:30, Südtiroler Platz; Instagram-Bio „jeden 2. Donnerstag“, nächster Run 18.06., Instagram laut run-clubs.eu zuletzt vor ~4 Monaten aktiv); 1000things (03/2026): zwei Läufe im Monat; Strava-Club (verlinkt) nicht lesbar – Uhrzeit, Treffpunkt und Takt auf eigener Quelle unbestätigt; Strava 03.12.2026: 43. Socialrun heute 18:00 ab Kunsthaus – Uhrzeit/Treffpunkt des Regeltermins (18:30 Südtiroler Platz) damit fraglich",
   "land": "Österreich",
-  "geprueft": "2026-11-18",
+  "geprueft": "2026-12-03",
   "strava": "https://www.strava.com/clubs/socialrunclub-graz",
-  "zuletzt_aktiv": "2026-11-18"
+  "zuletzt_aktiv": "2026-12-03"
  },
  {
   "id": "graz-running-buddys",
@@ -9896,6 +9902,12 @@
     "rhythmus": "woechentlich",
     "wochentag": 4,
     "uhrzeit": "18:15"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-12",
+    "uhrzeit": "11:00",
+    "bezeichnung": "Christmas Ride ab Güterstrasse 4: ca. 40–50 km, danach warme Getränke und Bratwurst vom Grill"
    }
   ],
   "strava": "https://www.strava.com/clubs/1514481",
@@ -9905,12 +9917,14 @@
   "beschreibung_en": "Moderate Thursday social ride from the BikeLokal bike shop in Tribschen.",
   "quelle": [
    "https://rundedrehen.de/grouprides/luzern",
-   "https://www.strava.com/clubs/1514481"
+   "https://www.strava.com/clubs/1514481",
+   "Strava-Club-Termine, abgerufen am 03.12.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
   "pruefung_grund": "rundedrehen.de (Abruf 19.10.2026) zeigt das Strava-Event des Clubs: Do 22.10. und 29.10.2026, je 18:15, Bürgenstrasse 4; Strava (403) und keine eigene Club-Seite lesbar, Websuche ohne weitere Quelle – Tempo, Offenheit und Saison von Hand prüfen",
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-03",
+  "zuletzt_aktiv": "2026-12-03"
  },
  {
   "id": "st-gallen-saint-city-group-ride",
@@ -11112,10 +11126,10 @@
   "quelle": [
    "https://socialrunclubs.de/hamburg/tru-running-club/",
    "https://www.strava.com/clubs/2281509",
-   "Strava-Club-Termine, abgerufen am 15.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 03.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-15",
-  "zuletzt_aktiv": "2026-11-15"
+  "geprueft": "2026-12-03",
+  "zuletzt_aktiv": "2026-12-03"
  },
  {
   "id": "hamburg-alster-lauftreff",
@@ -22959,6 +22973,12 @@
     "rhythmus": "woechentlich",
     "wochentag": 5,
     "uhrzeit": "07:15"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-12",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Winter Long Run ab Studio Butter & Bohne, Bucher Straße 20: 16 km in 5:30 min/km, teils Schotter und Waldwege, danach Brunch; Taschenabgabe möglich"
    }
   ],
   "distanz_km": [
@@ -22981,10 +23001,10 @@
    "https://socialrunclubs.de/nuernberg/be-right-back-run-club/",
    "https://socialrunclubs.de/nuernberg/bb-running-club/",
    "https://www.strava.com/clubs/1237143",
-   "Strava-Club-Termine, abgerufen am 18.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 03.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-18",
-  "zuletzt_aktiv": "2026-11-18"
+  "geprueft": "2026-12-03",
+  "zuletzt_aktiv": "2026-12-03"
  },
  {
   "id": "nuernberg-caya-run-club",
@@ -31281,38 +31301,6 @@
   "zuletzt_aktiv": "2026-11-30"
  },
  {
-  "id": "bielefeld-cycling-bats",
-  "name": "Cycling Bats x Active – Lauf",
-  "art": "Laufen",
-  "stadt": "Bielefeld",
-  "land": "Deutschland",
-  "treffpunkt": "Niederwall 6 (Active)",
-  "lat": 52.02193,
-  "lon": 8.5336,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-11-30",
-    "uhrzeit": "18:45",
-    "bezeichnung": "Lauf mit Active, drei Tempogruppen (5:30–7:00 min/km), Licht mitbringen"
-   }
-  ],
-  "pace": {
-   "von": "5:30",
-   "bis": "7:00"
-  },
-  "instagram": "https://www.instagram.com/cycling_bats/",
-  "strava": "https://www.strava.com/clubs/1098712",
-  "beschreibung_de": "Die Cycling Bats laufen ab und zu gemeinsam mit dem Laufgeschäft Active – in drei Tempogruppen durch Bielefeld.",
-  "beschreibung_en": "The Cycling Bats occasionally run together with the Active running shop – in three pace groups through Bielefeld.",
-  "quelle": [
-   "https://www.strava.com/clubs/1098712",
-   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
-  ],
-  "geprueft": "2026-11-30",
-  "zuletzt_aktiv": "2026-11-30"
- },
- {
   "id": "passau-p-town-run-club",
   "name": "P-Town Run Club",
   "art": "Laufen",
@@ -31769,11 +31757,6 @@
   "lat": 52.27438,
   "lon": 10.52261,
   "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-02",
-    "uhrzeit": "17:00"
-   },
    {
     "rhythmus": "einmalig",
     "datum": "2026-12-09",
