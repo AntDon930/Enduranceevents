@@ -570,7 +570,7 @@ def sz_frage(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         aufkleben(img, M.figur(f"curl{stufe}", 760), B / 2 - 130, 1420)
     elif aktion == "kalender":
         img = tag(t * 0.25)
-        von = int(p.get("von", 14))
+        von = int(p.get("tage", p.get("von", 14)))   # `tage`: der Renderer belegt `von` mit der Szenenzeit
         tag_ = max(1, von - int(t / max(0.2, dauer * 0.8) * (von - 1)))
         aufkleben(img, M.figur("kalender", 760, text=str(tag_)), B / 2 - 130, 1420)
     elif aktion == "winter":
@@ -1774,11 +1774,50 @@ def sz_ziel(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def sz_treppe(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Treppe: Stufen wachsen nacheinander (`stufen` [[Text auf der Stufe, Wert, Schild darüber], …]),
+    der Läufer steht jeweils auf der neuesten; `titel`, `zeile`, `klein`."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    stufen = p.get("stufen", [])
+    n = max(1, len(stufen))
+    hoechst = max([s_[1] for s_ in stufen] or [1])
+    tief = p.get("sockel", min([s_[1] for s_ in stufen] or [0]) * 0.75)
+    boden, voll = 1330, 560
+    links, rechts = 90, B - 90
+    bw = (rechts - links) / n
+    pop(d, B / 2, 430, p.get("titel", ""), p.get("titel_g", 96), t - 0.05, fill=CORAL)
+    takt = p.get("takt", dauer * 0.8 / n)
+    oben_auf = None
+    for i, st in enumerate(stufen):
+        tt = t - 0.2 - i * takt
+        if tt <= 0:
+            break
+        k = weich(tt / 0.35)
+        h = (80 + (st[1] - tief) / max(0.01, hoechst - tief) * (voll - 80)) * k
+        x0, x1 = links + i * bw + 6, links + (i + 1) * bw - 6
+        farbe = SOFT_BLUE if i == 0 else (GRUEN if i < n - 1 else GELB)
+        d.rounded_rectangle([x0 - 6, boden - h - 6, x1 + 6, boden + 6], radius=22, fill=(0, 22, 36))
+        d.rounded_rectangle([x0, boden - h, x1, boden], radius=16, fill=farbe)
+        d.text(((x0 + x1) / 2, boden - 60), st[0], font=schrift(min(76, bw * 0.42)), fill=MIDNIGHT, anchor="mm")
+        d.text(((x0 + x1) / 2, boden + 56), "KM", font=schrift(40), fill=SOFT_BLUE, anchor="mm")
+        if len(st) > 2 and st[2] and k > 0.9:
+            d.text(((x0 + x1) / 2, boden - h + 46), st[2], font=schrift(min(46, bw * 0.26)), fill=MIDNIGHT, anchor="mm")
+        oben_auf = ((x0 + x1) / 2, boden - h)
+    if oben_auf:
+        aufkleben(img, lauf(t, 1.4, hoehe=270, mund="laecheln"), oben_auf[0], oben_auf[1] + 6)
+    pop(d, B / 2, 1470, p.get("zeile", ""), p.get("g", 80), t - dauer * 0.55, fill=CREME)
+    if p.get("klein") and t > dauer * 0.55:
+        d.text((B / 2, 1560), p["klein"], font=schrift(40), fill=SOFT_BLUE, anchor="mm")
+    return img
+
+
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
-          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel}
+          "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe}
 
 
 # --- Untertitel: Wort für Wort ----------------------------------------------
