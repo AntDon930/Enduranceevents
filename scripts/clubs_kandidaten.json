@@ -236,6 +236,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:2122790",
+  "name": "Social Running Club Abensberg",
+  "stadt": "Abensberg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/2122790",
+  "letzter_beleg": "2026-12-06",
+  "grund": "Strava beigetreten 05.12.2026: nur ein Einzeltermin (Nikolauslauf, 06.12.2026, 14:00, Freibadweg 2A, 2 × 5 km in 7:00 min/km); regelmäßiger Treff nicht belegt.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
   "schluessel": "ig:edelstencyclingclub",
   "name": "Edelsten Cycling Club",
   "stadt": "Aschaffenburg",
@@ -1570,6 +1581,17 @@
   "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
  },
  {
+  "schluessel": "strava:481408",
+  "name": "Berner Cycling League",
+  "stadt": "Bern",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/481408",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
   "schluessel": "strava:biel-bienne",
   "name": "BielBienne – Swimmers, Bikers, Runners and Triathletes",
   "stadt": "Biel",
@@ -1922,6 +1944,17 @@
   "geprueft": "2026-12-01",
   "grund": "Gravel-Ride am 13.12.2026 in Bochum bei grouprides.cc (privat organisiert); bisher nur ein Termin, Treffpunkt nicht gelesen.",
   "hinweis": "grouprides.cc, 01.12.2026"
+ },
+ {
+  "schluessel": "strava:110387",
+  "name": "Bonn-Rhein-Sieg Runner",
+  "stadt": "Bonn",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/110387",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
  },
  {
   "schluessel": "ig:bz_trailrunclub",
@@ -2507,6 +2540,17 @@
   "hinweis": "parkrun events.json, 01.12.2026"
  },
  {
+  "schluessel": "strava:490241",
+  "name": "Dirty Crew – Trailrunner Erfurt",
+  "stadt": "Erfurt",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/490241",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
   "schluessel": "ig:beyond.runclub",
   "name": "beyond run club",
   "stadt": "Essen",
@@ -2843,6 +2887,39 @@
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/werungrz/",
   "webseite": "https://www.runningraz.at/"
+ },
+ {
+  "schluessel": "strava:1147353",
+  "name": "coffee ride Graz",
+  "stadt": "Graz",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1147353",
+  "letzter_beleg": "2026-12-06",
+  "grund": "Strava beigetreten 05.12.2026: Ausfahrt am 06.12.2026 ab Lotti’s – Cafe & Croissants in drei Gruppen (10:00/10:15/10:30); Rhythmus nicht belegt.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "strava:1078948",
+  "name": "Gravel Grinders Graz",
+  "stadt": "Graz",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1078948",
+  "letzter_beleg": "2026-12-06",
+  "grund": "Strava beigetreten 05.12.2026: nur ein Einzeltermin (Ugly Sweater Ride, 06.12.2026, 10:00, Augartensteg); regelmäßiger Treff nicht belegt.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "strava:106233",
+  "name": "Fahrradtreff Graz – Steiermark",
+  "stadt": "Graz",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/106233",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
  },
  {
   "schluessel": "strava:1296762",
@@ -3190,6 +3267,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:491074",
+  "name": "@bergziegenHD",
+  "stadt": "Heidelberg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/491074",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
   "schluessel": "ig:asicsrunningclub_id",
   "name": "ASICS Running Club ID",
   "stadt": "Innsbruck",
@@ -3280,6 +3368,28 @@
   "geprueft": "2026-12-01",
   "grund": "Laut Blog von Innsbruck Tourismus dienstags, kostenlos, ganzjährig, ohne Anmeldung, nur Frauen; der Blog war nicht abrufbar (HTTP 403), Uhrzeit und Treffpunkt nicht gelesen.",
   "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "strava:776255",
+  "name": "RV-Innsbrucker Schwalben",
+  "stadt": "Innsbruck",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/776255",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "strava:218867",
+  "name": "Lauftreff Kassel",
+  "stadt": "Kassel",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/218867",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
  },
  {
   "schluessel": "club:klagenfurt-oats-run-club",
@@ -3540,6 +3650,17 @@
   "hinweis": "aus clubs.json übernommen am 26.11.2026",
   "strava": "https://www.strava.com/clubs/260630",
   "webseite": "https://www.sportscheck.com/"
+ },
+ {
+  "schluessel": "strava:1438055",
+  "name": "gruppetto südpfalz",
+  "stadt": "Landau in der Pfalz",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1438055",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
  },
  {
   "schluessel": "web:lausanne-esn-running-club",
@@ -4012,6 +4133,17 @@
   "letzter_beleg": null,
   "grund": "Nur Instagram (laut Profiltext Mi 18:30 Uni Luzern, 5 km @ 6:30); kein datierter Beleg auffindbar. Zweiter Treff in Tenero (TI).",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "strava:130696",
+  "name": "Magdeburg Running",
+  "stadt": "Magdeburg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/130696",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
  },
  {
   "schluessel": "strava:bregenzerwaldcyclingclub",
@@ -4658,6 +4790,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:2233073",
+  "name": "8821 runners",
+  "stadt": "Ravensburg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/2233073",
+  "letzter_beleg": "2026-12-06",
+  "grund": "Strava beigetreten 05.12.2026: nur ein Einzeltermin (Nikolaus Run & Rave, Sonntag 06.12.2026, 17:00, Sport Reischmann Ravensburg, 6 km in 7:30 min/km); regelmäßiger Treff nicht belegt.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
   "schluessel": "club:rostock-unirunclub",
   "name": "UniRunClub (Hochschulsport Uni Rostock)",
   "stadt": "Rostock",
@@ -4772,6 +4915,17 @@
   "webseite": "https://www.trail.community/"
  },
  {
+  "schluessel": "strava:579604",
+  "name": "Radsportfreunde Spiez RSF",
+  "stadt": "Spiez",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/579604",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
+ },
+ {
   "schluessel": "strava:916130",
   "name": "Laufgruppe Ostschweiz",
   "stadt": "St. Gallen",
@@ -4863,17 +5017,6 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:1464058",
-  "name": "JONNY M. RUN CLUB",
-  "stadt": "Stuttgart",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/1464058",
-  "letzter_beleg": null,
-  "grund": "Kostenloser Community Run ab JONNY M. Königstraße 32 laut rausgegangen.de-Suchsnippets (Termin „19. Juli“, Jahr unklar); rausgegangen 403, jonny-m.de nennt keinen Run Club; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
-  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "ig:milez.runningclub",
@@ -5481,8 +5624,9 @@
   "art": "Fahrrad",
   "strava": "https://www.strava.com/clubs/KolibriCycling",
   "letzter_beleg": null,
-  "grund": "Ort unbekannt (Suchstadt Bad Pyrmont); nur Strava-Club; Strava antwortet 403, kein datierter Beleg auffindbar",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "grund": "Ort unbekannt (Suchstadt Bad Pyrmont); nur Strava-Club; Strava antwortet 403, kein datierter Beleg auffindbar Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "geprueft": "2026-12-05"
  },
  {
   "schluessel": "strava:1595470",
@@ -5495,5 +5639,16 @@
   "geprueft": "2026-11-23",
   "grund": "Einzelner Social Run des Run Store Zurich am 21.11.2026; danach auf Strava kein neuer Termin. Wieder anlegen, sobald ein neuer Treff angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 23.11.2026"
+ },
+ {
+  "schluessel": "strava:1233943",
+  "name": "SOYL | Trailrunning Community",
+  "stadt": "unbekannt",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1233943",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
+  "geprueft": "2026-12-05"
  }
 ]

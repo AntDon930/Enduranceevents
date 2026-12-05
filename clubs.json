@@ -267,7 +267,8 @@
   "sprachen": [
    "de"
   ],
-  "instagram": "https://www.instagram.com/kraftrunners/"
+  "instagram": "https://www.instagram.com/kraftrunners/",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "hamburg-lunchride",
@@ -567,7 +568,8 @@
   "sprachen": [
    "de"
   ],
-  "instagram": "https://www.instagram.com/kraftrunners/"
+  "instagram": "https://www.instagram.com/kraftrunners/",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "berlin-tsv-gutsmuths-lauftreff",
@@ -1729,7 +1731,8 @@
    "https://kraftrunners.de/leipzig"
   ],
   "land": "Deutschland",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "leipzig-bdo-feierabendrunde",
@@ -1906,7 +1909,8 @@
    "gratis": true,
    "betrag_eur": null,
    "text": null
-  }
+  },
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "dresden-pace-killers",
@@ -2343,7 +2347,8 @@
    "gratis": true,
    "betrag_eur": null,
    "text": null
-  }
+  },
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "erfurt-runnerschaft",
@@ -2665,21 +2670,22 @@
   "art": "Laufen",
   "stadt": "Stuttgart",
   "land": "Deutschland",
-  "treffpunkt": "Servicestelle im AlpinZentrum, Waldau (Degerloch)",
-  "lat": 48.75101,
-  "lon": 9.18689,
+  "treffpunkt": "AlpinZentrum Waldau, Georgiiweg 5, 70597 Stuttgart",
+  "lat": 48.751,
+  "lon": 9.18691,
   "termine": [
    {
     "rhythmus": "woechentlich",
     "wochentag": 2,
-    "uhrzeit": "18:30"
+    "uhrzeit": "18:30",
+    "bezeichnung": "Offener Lauftreff: 50–70 Minuten auf Trails mit bis zu 300 Höhenmetern, bei vielen Teilnehmenden in zwei Gruppen"
    }
   ],
   "dauer_min": 60,
   "anmeldung": "empfohlen",
   "anmeldung_ueber": "Kontakt zur Gruppe vor der ersten Teilnahme",
   "webseite": "https://www.alpenverein-schwaben.de/gruppen/trailrunning",
-  "strava": "https://www.strava.com/clubs/trailrunning_dav_schwaben",
+  "strava": "https://www.strava.com/clubs/1178860",
   "merkmale": [
    "mehrere_gruppen"
   ],
@@ -2687,9 +2693,12 @@
   "beschreibung_en": "Weekly trail run of about an hour on the trails around Waldau, pace adapted to the group; please get in touch before your first time.",
   "quelle": [
    "https://www.alpenverein-schwaben.de/gruppen/trailrunning",
-   "https://www.alpenverein-schwaben.de/trailrunning"
+   "https://www.alpenverein-schwaben.de/trailrunning",
+   "https://www.strava.com/clubs/1178860",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "stuttgart-kesselrun-club",
@@ -3237,7 +3246,8 @@
   "quelle": [
    "https://kraftrunners.de/mannheim"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "mannheim-tuesday-run-club",
@@ -3832,12 +3842,14 @@
   "beschreibung_en": "Sunday run over 5 or 8 km and a 5 km women-only run on Wednesdays, both from the Johanneskirche.",
   "quelle": [
    "https://socialrunclubs.de/freiburg-im-breisgau/lavender-run-club/",
-   "https://www.strava.com/clubs/LAVENDERRUNCLUB"
+   "https://www.strava.com/clubs/LAVENDERRUNCLUB",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-05",
   "pruefung_offen": true,
   "pruefung_grund": "Strava-Club (1.628 Mitglieder, „keine Anmeldung erforderlich“) zeigt Sonntagslauf 11:30 ab Johanneskirche, Kirchstraße 4 (21.12.2025, 5/8 km), daneben Marathon-Prep donnerstags 18:30 ab Günterstalstraße (Jan. 2026); Mittwoch 19:00 Women Run nur auf socialrunclubs.de; aktuelle Termine nur in Strava-Events/Instagram (nicht lesbar); Runde 4 (20.10.2026): lavender-club.com ist nur Shop ohne Lauftermine; Websuche ohne Treffer",
-  "anmeldung": "nein"
+  "anmeldung": "nein",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "freiburg-unrushed",
@@ -6345,7 +6357,8 @@
    "https://kraftrunners.de/"
   ],
   "land": "Österreich",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "wien-frontrunners",
@@ -6960,7 +6973,8 @@
    "https://kraftrunners.de/"
   ],
   "land": "Österreich",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "innsbruck-base-five",
@@ -7521,7 +7535,8 @@
    "https://socialrunclubs.de/muenchen/kraft-runners-muenchen/"
   ],
   "land": "Deutschland",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "augsburg-kraft-runners",
@@ -7562,7 +7577,8 @@
   "geprueft": "2026-10-19",
   "sprachen": [
    "de"
-  ]
+  ],
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "muenchen-isartrail-runners",
@@ -8394,11 +8410,11 @@
    "https://img1.wsimg.com/blobby/go/5844c0cf-a8c6-41e2-8150-db0c2c524167/WHAT%20WHERE%20%26%20WHEN.pdf",
    "Instagram-Profil @the6zhclub (Bio und Beiträge), Screenshot des Betreibers vom 19.10.2026",
    "https://www.strava.com/clubs/1153380",
-   "Strava-Club-Termine, abgerufen am 23.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-11-23",
-  "zuletzt_aktiv": "2026-11-23"
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "zuerich-district-runners",
@@ -9479,6 +9495,12 @@
     "wochentag": 7,
     "uhrzeit": "16:00",
     "bezeichnung": "Sunset Run, 5–12 km in sechs Tempogruppen"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-13",
+    "uhrzeit": "14:00",
+    "bezeichnung": "Bridge the Gap mit dem Morges Run Club: Treffen 14:00 am Lacustre, Start 14:15, Lauf Richtung St-Sulpice, danach heiße Schokolade"
    }
   ],
   "kosten": {
@@ -9501,11 +9523,11 @@
   "beschreibung_en": "Large free run club with no sign-up from The Lacustre in Ouchy (bag drop): social run on Wednesdays, Sunset Run on Sundays – 16:00 in autumn/winter, 18:30 in spring/summer.",
   "quelle": [
    "https://www.strava.com/clubs/1221823",
-   "Strava-Club-Termine, abgerufen am 26.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-11-26",
-  "zuletzt_aktiv": "2026-11-26"
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "zuerich-velo67-cc-rideout",
@@ -11616,7 +11638,8 @@
   "geprueft": "2026-10-19",
   "sprachen": [
    "de"
-  ]
+  ],
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "hannover-girls-run",
@@ -12413,7 +12436,8 @@
   "geprueft": "2026-10-19",
   "sprachen": [
    "de"
-  ]
+  ],
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "kiel-kieler-running-crew",
@@ -14088,7 +14112,8 @@
   "geprueft": "2026-10-19",
   "sprachen": [
    "de"
-  ]
+  ],
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "frankfurt-laufshop-montagslauftreff",
@@ -16662,9 +16687,11 @@
   "quelle": [
    "https://socialrunclubs.de/bielefeld/teilzeitlaeufer/",
    "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24273804_Running-Clubs-in-OWL-16-Lauftreffs-mit-Zeiten-und-Paces-im-Ueberblick.html",
-   "https://www.teilzeitlaeufer.de/"
+   "https://www.teilzeitlaeufer.de/",
+   "https://www.strava.com/clubs/318051",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-05",
   "distanz_km": [
    10,
    15
@@ -16675,7 +16702,9 @@
   },
   "merkmale": [
    "mehrere_gruppen"
-  ]
+  ],
+  "strava": "https://www.strava.com/clubs/318051",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "bielefeld-up-running-club",
@@ -17622,7 +17651,8 @@
    "https://sites.google.com/view/anchorrunningcrew",
    "https://socialrunclubs.de/duisburg/anchor-running-crew/"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/246470"
  },
  {
   "id": "duisburg-lc-lauftreff",
@@ -17873,7 +17903,8 @@
    "gratis": true,
    "betrag_eur": null,
    "text": null
-  }
+  },
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "koeln-milers-afterwork",
@@ -18841,7 +18872,8 @@
    "https://kraftrunners.de/muenster",
    "https://socialrunclubs.de/muenster/kraft-runners-muenster/"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/291487"
  },
  {
   "id": "muenster-active-laufshop-club",
@@ -18918,11 +18950,13 @@
   "beschreibung_de": "Gemeinsame 6 km am Donnerstagabend ohne Leistungsdruck.",
   "beschreibung_en": "A 6 km group run on Thursday evenings without pressure.",
   "quelle": [
-   "https://socialrunclubs.de/muenster/oace-club-muenster/"
+   "https://socialrunclubs.de/muenster/oace-club-muenster/",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-05",
   "pruefung_offen": true,
-  "pruefung_grund": "Termin nur auf der Sammelseite socialrunclubs.de, eigene Kanäle (Instagram/Strava) nicht lesbar; dritte Recherche 20.10.2026 (Websuche, Linktree, Eventbrite, Urban Sports Club) fand keine eigene Quelle; Instagram/Strava aus der Sandbox gesperrt"
+  "pruefung_grund": "Termin nur auf der Sammelseite socialrunclubs.de, eigene Kanäle (Instagram/Strava) nicht lesbar; dritte Recherche 20.10.2026 (Websuche, Linktree, Eventbrite, Urban Sports Club) fand keine eigene Quelle; Instagram/Strava aus der Sandbox gesperrt",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "muenster-running-crew",
@@ -20796,11 +20830,15 @@
   "beschreibung_de": "Laufverein mit Trainings am Dienstag bei St. Jakob und am Donnerstag an der Schützenmatte.",
   "beschreibung_en": "Running club with sessions on Tuesdays at St. Jakob and Thursdays at Schützenmatte stadium.",
   "quelle": [
-   "https://swissrunclubhub.ch/"
+   "https://swissrunclubhub.ch/",
+   "https://www.strava.com/clubs/196989",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-05",
   "pruefung_offen": true,
-  "pruefung_grund": "Nur Swiss Run Club Hub: Verein (laut Hub nicht gratis), ob Gäste ein Probetraining machen können, unklar; Donnerstag-Treffpunkt Schützenmatte (47.55165, 7.57139), Koordinaten = St. Jakob"
+  "pruefung_grund": "Nur Swiss Run Club Hub: Verein (laut Hub nicht gratis), ob Gäste ein Probetraining machen können, unklar; Donnerstag-Treffpunkt Schützenmatte (47.55165, 7.57139), Koordinaten = St. Jakob",
+  "strava": "https://www.strava.com/clubs/196989",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "basel-distance-run-club",
@@ -21247,11 +21285,15 @@
   "beschreibung_en": "adidas Runners community runs with social runs, women's runs and speed sessions.",
   "quelle": [
    "https://www.run-clubs.eu/blog/laufgruppen-vienna",
-   "https://www.adidas.at/adidasrunners/community/vienna"
+   "https://www.adidas.at/adidasrunners/community/vienna",
+   "https://www.strava.com/clubs/247349",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-19",
+  "geprueft": "2026-12-05",
   "pruefung_offen": true,
-  "pruefung_grund": "Zeiten nur aus run-clubs.eu (Mo/Mi 18:30, Sa 09:00), Treffpunkt Social Hub nur aus Suchsnippet – auf adidas-Running-App prüfen"
+  "pruefung_grund": "Zeiten nur aus run-clubs.eu (Mo/Mi 18:30, Sa 09:00), Treffpunkt Social Hub nur aus Suchsnippet – auf adidas-Running-App prüfen",
+  "strava": "https://www.strava.com/clubs/247349",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "wien-run-and-roast",
@@ -21440,8 +21482,8 @@
   "stadt": "Innsbruck",
   "land": "Österreich",
   "treffpunkt": "Sparkassenplatz 2, 6020 Innsbruck",
-  "lat": 47.26588,
-  "lon": 11.3951,
+  "lat": 47.26589,
+  "lon": 11.39506,
   "termine": [
    {
     "rhythmus": "woechentlich",
@@ -21450,7 +21492,8 @@
     "distanz_km": [
      6,
      6
-    ]
+    ],
+    "bezeichnung": "5–6 km Runde am Inn in zwei Tempogruppen"
    }
   ],
   "distanz_km": [
@@ -21473,9 +21516,13 @@
   "beschreibung_en": "Flat 6 km loop along the Inn at conversational pace every Monday, no one left behind, no registration.",
   "quelle": [
    "https://www.from13to13.com/loops/loop6-lauftreff-innsbruck-montag-community-run",
-   "https://www.from13to13.com/loops/runclubs-innsbruck"
+   "https://www.from13to13.com/loops/runclubs-innsbruck",
+   "https://www.strava.com/clubs/1915138",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-05",
+  "strava": "https://www.strava.com/clubs/1915138",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "lans-laufwerkstatt-lauftreff",
@@ -21511,14 +21558,36 @@
   "art": "Laufen",
   "stadt": "Wien",
   "land": "Österreich",
-  "treffpunkt": "Wien Innenstadt (Startpunkt in der Heylo-App)",
-  "lat": 48.20846,
-  "lon": 16.37204,
+  "treffpunkt": "vor dem MALU Sportsclub, Neutorgasse 16, 1010 Wien",
+  "lat": 48.21432,
+  "lon": 16.37003,
   "termine": [
    {
     "rhythmus": "woechentlich",
     "wochentag": 1,
-    "uhrzeit": "06:30"
+    "uhrzeit": "06:30",
+    "bezeichnung": "Monday Easy Run: Aufwärmen, dann 5 km um den Ring in drei Tempogruppen (4:30–7:00 min/km)"
+   },
+   {
+    "rhythmus": "monatlich",
+    "nter": 2,
+    "wochentag": 5,
+    "uhrzeit": "06:30",
+    "bezeichnung": "Friday Intervals in mindestens zwei Gruppen, danach Kaffee im Malu; Taschenabgabe möglich"
+   },
+   {
+    "rhythmus": "monatlich",
+    "nter": 3,
+    "wochentag": 5,
+    "uhrzeit": "06:30",
+    "bezeichnung": "Friday Intervals in mindestens zwei Gruppen, danach Kaffee im Malu; Taschenabgabe möglich"
+   },
+   {
+    "rhythmus": "monatlich",
+    "nter": 4,
+    "wochentag": 5,
+    "uhrzeit": "06:30",
+    "bezeichnung": "Friday Intervals in mindestens zwei Gruppen, danach Kaffee im Malu; Taschenabgabe möglich"
    }
   ],
   "kosten": {
@@ -21535,11 +21604,22 @@
   "quelle": [
    "https://earlybirds.community",
    "https://www.from13to13.com/loops/runclubs-innsbruck",
-   "https://www.run-clubs.eu/blog/laufgruppen-vienna"
+   "https://www.run-clubs.eu/blog/laufgruppen-vienna",
+   "https://www.strava.com/clubs/1218765",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
-  "pruefung_offen": true,
-  "pruefung_grund": "earlybirds.community und Heylo-Gruppe (Abruf 20.10.2026): Haupttrainings gratis, „every weekday 6.30am“, Startpunkt zentral, aber nur in der Heylo-App, Zusage am Vortag erbeten – genauen Treffpunkt des Montagslaufs prüfen; Koordinaten = Stadtzentrum"
+  "geprueft": "2026-12-05",
+  "strava": "https://www.strava.com/clubs/1218765",
+  "merkmale": [
+   "gepaeck",
+   "kaffee",
+   "mehrere_gruppen"
+  ],
+  "pace": {
+   "von": "4:30",
+   "bis": "7:00"
+  },
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "innsbruck-early-birds-montags-run",
@@ -26098,9 +26178,13 @@
   "beschreibung_en": "After-work gravel ride every Tuesday in three groups from chill (about 40 km, 18–20 km/h) to fast (about 55 km, 25–27 km/h); newcomers start in the chill group.",
   "quelle": [
    "https://gravel-club.com/ausfahrten/berlin/",
-   "https://www.grouprides.cc/rides/berlin-awgr-classico-10-2026-10-20"
+   "https://www.grouprides.cc/rides/berlin-awgr-classico-10-2026-10-20",
+   "https://www.strava.com/clubs/540499",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-05",
+  "strava": "https://www.strava.com/clubs/540499",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "berlin-gravel-club-awgr-globetrotter",
@@ -26147,9 +26231,13 @@
   "beschreibung_en": "Gravel ride every Wednesday evening from the Globetrotter store in Steglitz with a chill and a normal group; free coffee in the club room from 5:30 pm.",
   "quelle": [
    "https://gravel-club.com/ausfahrten/berlin/",
-   "https://www.grouprides.cc/rides/berlin-awgr-globetrotter-5-2026-10-21"
+   "https://www.grouprides.cc/rides/berlin-awgr-globetrotter-5-2026-10-21",
+   "https://www.strava.com/clubs/540499",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-12-05",
+  "strava": "https://www.strava.com/clubs/540499",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "frankfurt-gravel-club-tuesday-night-gravel",
@@ -27658,11 +27746,15 @@
   "beschreibung_en": "Monthly beginner-friendly gravel ride of Gravel Club Berlin with a café stop halfway; the start location varies.",
   "quelle": [
    "https://www.grouprides.cc/rides/chillrookie-ride-2026-11-14",
-   "https://gravel-club.com/ausfahrten/berlin/"
+   "https://gravel-club.com/ausfahrten/berlin/",
+   "https://www.strava.com/clubs/540499",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-05",
   "pruefung_offen": true,
-  "pruefung_grund": "gravel-club.com bestätigt 'unser monatlicher Chill/Rookie Ride' (Anfänger, 48 km), aber nur ein Termin (Sa 14.11.2026, 10:00, S-Bhf Buch); ob immer 2. Samstag und immer ab Buch, nicht belegt"
+  "pruefung_grund": "gravel-club.com bestätigt 'unser monatlicher Chill/Rookie Ride' (Anfänger, 48 km), aber nur ein Termin (Sa 14.11.2026, 10:00, S-Bhf Buch); ob immer 2. Samstag und immer ab Buch, nicht belegt",
+  "strava": "https://www.strava.com/clubs/540499",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "bocholt-fritz-brauser-gravel-social-ride",
@@ -30313,10 +30405,10 @@
   "beschreibung_en": "Saturday social run at 10 am from Bistro Aranzulla in three groups over 4, 6 and 8 km, followed by coffee at the bistro.",
   "quelle": [
    "https://www.strava.com/clubs/1485068",
-   "Strava-Club-Termine, abgerufen am 09.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-09",
-  "zuletzt_aktiv": "2026-11-09"
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05"
  },
  {
   "id": "aachen-runs",
@@ -31327,6 +31419,12 @@
     "wochentag": 4,
     "uhrzeit": "19:00",
     "bezeichnung": "Girls Run (nur Frauen), 7 km in 6:30 oder 7:30 min/km"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-06",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Nikolauslauf ab dem Theatercafé: 6 km in ca. 6:30 min/km, danach Glühwein und Kinderpunsch"
    }
   ],
   "strava": "https://www.strava.com/clubs/ptownrunclub",
@@ -31334,10 +31432,10 @@
   "beschreibung_en": "Run club in Passau: the big Monday social run in four pace groups along the Inn, an early bird run on Wednesday mornings and a women-only run on Thursdays. Bring bright clothing or a headlamp in the dark.",
   "quelle": [
    "https://www.strava.com/clubs/ptownrunclub",
-   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-30",
-  "zuletzt_aktiv": "2026-11-30",
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05",
   "distanz_km": [
    6,
    9
@@ -31539,9 +31637,9 @@
   "art": "Laufen",
   "stadt": "Frankfurt am Main",
   "land": "Deutschland",
-  "treffpunkt": "Theatertunnel (Willy-Brandt-Platz)",
-  "lat": 50.10837,
-  "lon": 8.67299,
+  "treffpunkt": "Römerberg 15 (mittwochs)",
+  "lat": 50.10999,
+  "lon": 8.68146,
   "termine": [
    {
     "rhythmus": "woechentlich",
@@ -31561,10 +31659,10 @@
   "beschreibung_en": "Runs of the Ukrainian running community in Frankfurt: Wednesday evenings and Saturday mornings from the Theatertunnel, everyone welcome.",
   "quelle": [
    "https://www.strava.com/clubs/ukrainianrunningclub",
-   "Strava-Club-Termine, abgerufen am 30.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-30",
-  "zuletzt_aktiv": "2026-11-30",
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05",
   "distanz_km": [
    5,
    10
@@ -32183,5 +32281,168 @@
   ],
   "geprueft": "2026-12-02",
   "zuletzt_aktiv": "2026-12-02"
+ },
+ {
+  "id": "heidelberg-cheaper-than-therapy",
+  "name": "Cheaper than therapy run club",
+  "art": "Laufen",
+  "stadt": "Heidelberg",
+  "land": "Deutschland",
+  "treffpunkt": "unter der Theodor-Heuss-Brücke (dienstags); samstags Mom’s Café & Bar, Europaplatz 16, Bahnstadt",
+  "lat": 49.41305,
+  "lon": 8.69216,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "19:00",
+    "bezeichnung": "weekly therapy: 5–8 km in lockerem Tempo"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "10:00",
+    "bezeichnung": "Exposure Therapy: Intervalle auf einer Runde ab Mom’s Café & Bar (Europaplatz 16), jede:r im eigenen Tempo, danach Kaffee"
+   }
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "strava": "https://www.strava.com/clubs/1240325",
+  "beschreibung_de": "Run Club in Heidelberg: dienstags ein lockerer Lauf über 5–8 km ab der Theodor-Heuss-Brücke, samstags Intervalle in der Bahnstadt mit Kaffee danach. Alle sind willkommen, ohne Leistungsdruck.",
+  "beschreibung_en": "Run club in Heidelberg: an easy 5–8 km run from Theodor-Heuss bridge on Tuesdays and interval sessions in Bahnstadt on Saturdays, followed by coffee. Everyone is welcome, no pressure.",
+  "quelle": [
+   "https://www.strava.com/clubs/1240325",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05",
+  "distanz_km": [
+   5,
+   8
+  ],
+  "merkmale": [
+   "anfaengerfreundlich",
+   "kaffee"
+  ]
+ },
+ {
+  "id": "ravensburg-redrave-track-tuesday",
+  "name": "RedRave Social Running Club – Track Tuesday",
+  "art": "Laufen",
+  "stadt": "Ravensburg",
+  "land": "Deutschland",
+  "treffpunkt": "Laufbahn am Spohn-Gymnasium",
+  "lat": 47.78564,
+  "lon": 9.62088,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "18:15",
+    "bezeichnung": "Track Tuesday: Treffen 18:15, Start 18:30, gemeinsames Aufwärmen, 25 Minuten Intervalle auf der 200-m-Bahn im eigenen Tempo, Cool-down"
+   }
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "anmeldung": "nein",
+  "strava": "https://www.strava.com/clubs/1271725",
+  "beschreibung_de": "Kostenloses Bahntraining in Ravensburg, jeden Dienstag ohne Anmeldung: Aufwärmen, wöchentlich wechselnde Intervalle auf der übersichtlichen 200-m-Bahn, Cool-down. Dauer etwa eine Stunde.",
+  "beschreibung_en": "Free track session in Ravensburg every Tuesday, no sign-up: warm-up, weekly changing intervals on a 200 m track at your own pace, cool-down. About one hour.",
+  "quelle": [
+   "https://www.strava.com/clubs/1271725",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05"
+ },
+ {
+  "id": "stuttgart-jonny-m-run-club",
+  "name": "JONNY M. RUN CLUB – Community Run Stuttgart",
+  "art": "Laufen",
+  "stadt": "Stuttgart",
+  "land": "Deutschland",
+  "treffpunkt": "JONNY M. Club Königstraße",
+  "lat": 48.77802,
+  "lon": 9.17715,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-13",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Community Run ab dem JONNY M. Club, danach Cool-down und Get-together"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-20",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Community Run ab dem JONNY M. Club, danach Cool-down und Get-together"
+   }
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "strava": "https://www.strava.com/clubs/1464058",
+  "beschreibung_de": "Kostenlose Community-Läufe des Fitnessclubs JONNY M. am Samstagvormittag, offen für alle. Die Läufe wechseln zwischen den Clubs in Stuttgart, Ludwigsburg, Bietigheim-Bissingen und Karlsruhe; die Termine stehen im Strava-Club.",
+  "beschreibung_en": "Free Saturday-morning community runs hosted by the JONNY M. fitness clubs, open to everyone. The runs rotate between the clubs in Stuttgart, Ludwigsburg, Bietigheim-Bissingen and Karlsruhe; dates are listed in the Strava club.",
+  "quelle": [
+   "https://www.strava.com/clubs/1464058",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05"
+ },
+ {
+  "id": "mannheim-running-with-attitude",
+  "name": "RUNNING WITH ATTITUDE RUN CLUB",
+  "art": "Laufen",
+  "stadt": "Mannheim",
+  "land": "Deutschland",
+  "treffpunkt": "wechselnd – siehe Termin",
+  "lat": 49.48341,
+  "lon": 8.47445,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-10",
+    "uhrzeit": "18:30",
+    "bezeichnung": "Weihnachtsmarkt Run in Schwetzingen: Start bei der Spargelfrau am Schlossplatz, 5–6 km in 6:00–6:30 min/km, danach Weihnachtsmarkt"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-19",
+    "uhrzeit": "11:00",
+    "bezeichnung": "Hotel Run ab dem Parkhotel Mannheim: 5–6 km in 6:00–6:30 min/km, letzter Lauf des Jahres"
+   }
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "strava": "https://www.strava.com/clubs/1803723",
+  "beschreibung_de": "Run Club im Raum Mannheim/Heidelberg mit lockeren Gemeinschaftsläufen über 5–6 km an wechselnden Orten. Die Termine stehen im Strava-Club.",
+  "beschreibung_en": "Run club in the Mannheim/Heidelberg area with easy 5–6 km community runs at changing locations. Dates are listed in the Strava club.",
+  "quelle": [
+   "https://www.strava.com/clubs/1803723",
+   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-05",
+  "zuletzt_aktiv": "2026-12-05",
+  "distanz_km": [
+   5,
+   6
+  ],
+  "pace": {
+   "von": "6:00",
+   "bis": "6:30"
+  }
  }
 ]
