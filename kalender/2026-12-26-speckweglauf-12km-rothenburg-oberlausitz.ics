@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-speckweglauf-12km-rothenburg-oberlausitz@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Speckweglauf – 12 km Lauf (Jahrgang 2014 und älter)
+LOCATION:Rothenburg/Oberlausitz\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 km\nhttps://my.raceresult
+ .com/430912/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/430912/
+END:VEVENT
+END:VCALENDAR

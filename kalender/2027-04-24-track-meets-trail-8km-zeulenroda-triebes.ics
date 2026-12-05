@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-track-meets-trail-8km-zeulenroda-triebes@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Track meets Trail
+LOCATION:Zeulenroda-Triebes\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://www.tsv-zeulenr
+ oda.de/event/track-meets-trail-2027/
+TRANSP:TRANSPARENT
+URL:https://www.tsv-zeulenroda.de/event/track-meets-trail-2027/
+END:VEVENT
+END:VCALENDAR

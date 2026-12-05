@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-06-karlskroner-nikolauslauf-6km-karlskron@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Karlskroner Nikolauslauf – Hauptlauf U18 und älter
+LOCATION:Karlskron\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://ladv.de/aussch
+ reibung/detail/49937/1.Karlskroner-Nikolauslauf-Karlskron.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/49937/1.Karlskroner-Nikolauslauf-
+ Karlskron.htm
+END:VEVENT
+END:VCALENDAR

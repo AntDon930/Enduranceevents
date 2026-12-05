@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-arena-run-oschersleben-2027-10km-oschersleben@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Arena Run Oschersleben 2027
+LOCATION:Oschersleben\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.motorspor
+ tarena.com/Erlebnis/Feiern-und-Erlebnisse/Arena-Run-Oschersleben-2027-BEY
+ OND-YOURSELF
+TRANSP:TRANSPARENT
+URL:https://www.motorsportarena.com/Erlebnis/Feiern-und-Erlebnisse/Arena-R
+ un-Oschersleben-2027-BEYOND-YOURSELF
+END:VEVENT
+END:VCALENDAR

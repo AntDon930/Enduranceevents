@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-6-beck-hochrhon-bergtrail-mit-42k-trail-marathon-42-2km-hil
+ ders@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:6. Beck HochRhön Bergtrail mit 42k Trail-Marathon
+LOCATION:Hilders\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 42.2 km\nhttps://beck-bergtra
+ il.de
+TRANSP:TRANSPARENT
+URL:https://beck-bergtrail.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-crosslauf-gottin-8km-gottin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Crosslauf Göttin – 8 km \, zwei Runden\, ca. 21 m Anstieg/Abstieg 
+ pro Runde
+LOCATION:Göttin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://vfl-brandenburg
+ .de/veranstaltungen/crosslauf-goettin-2027
+TRANSP:TRANSPARENT
+URL:https://vfl-brandenburg.de/veranstaltungen/crosslauf-goettin-2027
+END:VEVENT
+END:VCALENDAR

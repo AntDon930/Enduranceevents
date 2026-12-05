@@ -1,0 +1,105 @@
+{
+ "hinweis": "Fertige Beiträge der Reihe nach (insta_inhalte.warteschlange_plan): der vorderste offene bekommt den nächsten freien Post-Tag (Mo, Mi, Fr, Sa, So). `ab` = frühester Tag, `gepostet` = von Hand eingetragenes Datum, wenn der Beitrag draußen ist (sonst erkennt es der Lauf an der Caption). Sonntags kommt der Content der nächsten Woche dazu.",
+ "beitraege": [
+  {
+   "id": "schwelle",
+   "format": "erklaer",
+   "thema": "schwelle",
+   "gepostet": "2026-11-22"
+  },
+  {
+   "id": "locker",
+   "format": "erklaer",
+   "thema": "locker",
+   "ab": "2026-11-23",
+   "gepostet": "2026-11-23"
+  },
+  {
+   "id": "zwiebel",
+   "format": "erklaer",
+   "thema": "zwiebel",
+   "ab": "2026-11-24",
+   "gepostet": "2026-11-24"
+  },
+  {
+   "id": "tapering",
+   "format": "erklaer",
+   "thema": "tapering",
+   "ab": "2026-11-23",
+   "gepostet": "2026-11-25"
+  },
+  {
+   "id": "kraft",
+   "format": "erklaer",
+   "thema": "kraft",
+   "ab": "2026-11-23",
+   "gepostet": "2026-11-26"
+  },
+  {
+   "id": "renntagswaage",
+   "format": "erklaer",
+   "thema": "renntagswaage",
+   "ab": "2026-11-23",
+   "gepostet": "2026-11-28"
+  },
+  {
+   "id": "carboloading",
+   "format": "erklaer",
+   "thema": "carboloading",
+   "ab": "2026-11-30",
+   "gepostet": "2026-11-30"
+  },
+  {
+   "id": "hoehenmeter",
+   "format": "erklaer",
+   "thema": "hoehenmeter",
+   "ab": "2026-12-01",
+   "gepostet": "2026-12-01"
+  },
+  {
+   "id": "muskelkater",
+   "format": "erklaer",
+   "thema": "muskelkater",
+   "ab": "2026-12-02",
+   "gepostet": "2026-12-02"
+  },
+  {
+   "id": "schlaf",
+   "format": "erklaer",
+   "thema": "schlaf",
+   "ab": "2026-12-02"
+  },
+  {
+   "id": "dawg",
+   "format": "erklaer",
+   "thema": "dawg",
+   "ab": "2026-11-29",
+   "_note": "Bestes Reel – Sonntag, 29.11., 18 Uhr (vom Nutzer am 28.11.2026 so entschieden)",
+   "gepostet": "2026-11-29"
+  },
+  {
+   "id": "eisbad",
+   "format": "erklaer",
+   "thema": "eisbad",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "langerlauf",
+   "format": "erklaer",
+   "thema": "langerlauf",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "gels",
+   "format": "erklaer",
+   "thema": "gels",
+   "ab": "2026-11-30"
+  },
+  {
+   "id": "silvester",
+   "format": "erklaer",
+   "thema": "silvester",
+   "ab": "2026-11-30"
+  }
+ ]
+}

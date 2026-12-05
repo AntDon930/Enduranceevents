@@ -1,0 +1,169 @@
+{
+ "thema": "Eisbad nach dem Krafttraining?",
+ "seed": 23,
+ "quellen": [
+  "https://doi.org/10.1113/JP270570",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594298/"
+ ],
+ "cover": {
+  "titel": [
+   "EISBAD",
+   "NACH DEM",
+   "KRAFTTRAINING?"
+  ],
+  "hervor": 0,
+  "farbe": "coral",
+  "figur": "stopp",
+  "deko": "schnee",
+  "blasen": [
+   "bremst die",
+   "Fortschritte"
+  ]
+ },
+ "caption": [
+  "Eisbad nach dem Krafttraining? Kann deine Fortschritte bremsen. 🧊",
+  "Team Eisbad oder Team warme Dusche? 👇",
+  "#eisbad #krafttraining #regeneration #laufen #triathlon"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "hantel",
+   "symbol": "EIS?",
+   "zeile": "BREMST DEINE FORTSCHRITTE",
+   "text": "Eisbad nach dem Krafttraining? Klingt nach Profi. Kann aber deine Fortschritte bremsen.",
+   "teile": [
+    [
+     0.0,
+     1.87,
+     4
+    ],
+    [
+     2.12,
+     3.18,
+     3
+    ],
+    [
+     3.43,
+     5.32,
+     5
+    ]
+   ],
+   "g": 84
+  },
+  {
+   "bild": "zahl",
+   "zahl": 17,
+   "vor": "+",
+   "nach": " %",
+   "oben": "12 WOCHEN KRAFTTRAINING",
+   "einheit": "MUSKELFASERN OHNE EISBAD",
+   "zeile": "MIT EISBAD: KEIN DEUTLICHES PLUS",
+   "g": 72,
+   "klein": "Roberts et al. 2015, J Physiol",
+   "text": "In einer Studie trainierten Männer zwölf Wochen lang Kraft. Ohne Eisbad wuchsen ihre schnellen Muskelfasern um siebzehn Prozent. Mit zehn Minuten Eisbad nach jeder Einheit: kein deutlicher Zuwachs.",
+   "teile": [
+    [
+     5.54,
+     13.2,
+     18
+    ],
+    [
+     13.37,
+     15.72,
+     7
+    ],
+    [
+     15.9,
+     17.23,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "stopp",
+   "grund": "nacht",
+   "titel": "WARUM?",
+   "blasen": [
+    "Kälte dämpft",
+    "das Wachstumssignal"
+   ],
+   "blasen_g": 64,
+   "text": "Der Grund: Kälte dämpft die Signale, mit denen der Muskel auf das Training reagiert.",
+   "teile": [
+    [
+     17.48,
+     17.94,
+     2
+    ],
+    [
+     18.17,
+     22.29,
+     12
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "daumen",
+   "titel": "DEIN TIPP",
+   "blasen": [
+    "locker auslaufen",
+    "oder ausradeln"
+   ],
+   "blasen_g": 64,
+   "text": "Nach dem Krafttraining also lieber locker auslaufen oder ausradeln.",
+   "teile": [
+    [
+     22.47,
+     26.52,
+     9
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "TEAM EISBAD ODER WARME DUSCHE?",
+   "g": 66,
+   "blase": "AB IN DIE KOMMENTARE!",
+   "blase_g": 72,
+   "text": "Team Eisbad oder Team warme Dusche? Ab in die Kommentare!",
+   "teile": [
+    [
+     26.72,
+     29.21,
+     6
+    ],
+    [
+     29.46,
+     30.56,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0.0,
+   5.43
+  ],
+  [
+   5.43,
+   17.36
+  ],
+  [
+   17.36,
+   22.38
+  ],
+  [
+   22.38,
+   26.62
+  ],
+  [
+   26.62,
+   30.95
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – eisbad.mp3 neben dieser Datei"
+}

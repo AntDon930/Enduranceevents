@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-16-everest-challenge-gutenstein-24h-gutenstein@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:Everest Challenge Gutenstein – 24 hr
+LOCATION:Gutenstein\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 24 h\nhttps://www.everest-gu
+ tenstein.at/
+TRANSP:TRANSPARENT
+URL:https://www.everest-gutenstein.at/
+END:VEVENT
+END:VCALENDAR

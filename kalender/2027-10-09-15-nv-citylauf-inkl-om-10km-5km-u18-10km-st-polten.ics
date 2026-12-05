@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-09-15-nv-citylauf-inkl-om-10km-5km-u18-10km-st-polten@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:15. NV Citylauf (inkl. ÖM 10km / 5km U18)
+LOCATION:St.Pölten\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ustp-la.sport
+ union.at/nv-citylauf
+TRANSP:TRANSPARENT
+URL:https://ustp-la.sportunion.at/nv-citylauf
+END:VEVENT
+END:VCALENDAR
