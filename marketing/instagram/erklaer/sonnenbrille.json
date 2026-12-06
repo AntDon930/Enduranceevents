@@ -1,0 +1,299 @@
+{
+ "thema": "Warum Läufer Sonnenbrille tragen",
+ "seed": 52,
+ "quellen": [
+  "https://cronfa.swan.ac.uk/Record/cronfa35692",
+  "https://pubmed.ncbi.nlm.nih.gov/28968413/",
+  "https://www.sciencedaily.com/releases/2017/10/171031111451.htm",
+  "https://pubmed.ncbi.nlm.nih.gov/21879350/",
+  "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+ ],
+ "_quellen": {
+  "gesicht": "Brick NE, McElhinney MJ, Metcalfe RS (2018), Psychol Sport Exerc 34:20-28: 24 trainierte Läufer, vier 6-Minuten-Läufe bei 70 % der Geschwindigkeit an der VO2max; Sauerstoffverbrauch beim Lächeln 2,78 % niedriger als beim Stirnrunzeln und 2,23 % niedriger als in der Kontrolle (d = −0,23 / −0,19). Im Balkenbild umgekehrt als Mehrverbrauch gegenüber Lächeln gezeigt. GEMESSEN WURDE STIRNRUNZELN, NICHT BLINZELN – und keine Studie hat gemessen, dass eine Sonnenbrille die Laufökonomie verbessert. Die Brücke „Blinzeln → verkrampftes Gesicht → mehr Aufwand“ ist ein Schluss von uns, kein Studienergebnis; das Bild sagt es in der Quellenzeile. de Morree & Marcora (2012): Aktivität des Stirnrunzel-Muskels steigt mit der Belastung (Radfahren).",
+  "uv": "Pratt H et al. (2017), PLoS One 12(10):e0185297: Augenlider werden beim Eincremen überproportional ausgelassen (Median 14 % der Lidregion gegen 7 % im übrigen Gesicht); im Text „10 % aller Hautkrebsfälle am Augenlid“, die Pressemitteilung der Universität Liverpool nennt 5–10 %; die Autoren empfehlen UV-Sonnenbrillen. WHO: Sonnenbrille mit 99–100 % UV-A/UV-B-Schutz, am besten seitlich geschlossen.",
+  "wind": "Wind, Staub, Mücken: Erfahrungssatz, keine Studie.",
+  "witz": "„Niemand sieht, wie sehr du leidest“ ist ein Scherz."
+ },
+ "cover": {
+  "titel": [
+   "WARUM LÄUFER",
+   "SONNENBRILLE",
+   "TRAGEN"
+  ],
+  "hervor": 1,
+  "farbe": "blau",
+  "figur": "cool"
+ },
+ "caption": [
+  "Warum tragen Läufer Sonnenbrille? 😎",
+  "Läufst du mit oder ohne? 👇",
+  "#laufen #lauftraining #sonnenbrille #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "figur",
+   "pose": "brille",
+   "titel": "WARUM SONNENBRILLE?",
+   "titel_g": 96,
+   "blasen": [
+    "Nicht nur Look!"
+   ],
+   "blasen_bei": [
+    2.3
+   ],
+   "zeile": "",
+   "text": "Warum tragen Läufer Sonnenbrille? Nicht nur wegen des Looks.",
+   "teile": [
+    [
+     0,
+     2.06,
+     4
+    ],
+    [
+     2.27,
+     3.52,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "blinzeln",
+   "titel": "GRUND 1",
+   "blasen": [
+    "Die Sonne blendet"
+   ],
+   "blasen_bei": [
+    1.0
+   ],
+   "zeile": "DAS GESICHT VERKRAMPFT",
+   "g": 84,
+   "text": "Grund eins: Wer in die Sonne blinzelt, verkrampft das Gesicht.",
+   "teile": [
+    [
+     3.68,
+     4.39,
+     2
+    ],
+    [
+     4.56,
+     6.95,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "SAUERSTOFFVERBRAUCH",
+   "oben_g": 84,
+   "balken": [
+    [
+     "LÄCHELN",
+     0.3,
+     "±0",
+     "blau"
+    ],
+    [
+     "NORMAL",
+     2.23,
+     "+2,2 %",
+     "gelb"
+    ],
+    [
+     "STIRNRUNZELN",
+     2.78,
+     "+2,8 %",
+     "coral"
+    ]
+   ],
+   "ab": [
+    0.2,
+    1.0,
+    1.7
+   ],
+   "zeile": "GLEICHES TEMPO · 24 LÄUFER",
+   "zeile_bei": 3.2,
+   "g": 72,
+   "klein": "Brick et al. 2018 · gemessen: Stirnrunzeln, nicht die Brille selbst",
+   "text": "Und im Labor kostete ein Stirnrunzeln fast 3 Prozent mehr Sauerstoff als ein Lächeln.",
+   "teile": [
+    [
+     7.02,
+     9.68,
+     6
+    ],
+    [
+     9.77,
+     12.11,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "cool",
+   "titel": "GRUND 2",
+   "blasen": [],
+   "zeile": "UV-SCHUTZ",
+   "g": 130,
+   "text": "Grund zwei: UV-Schutz.",
+   "teile": [
+    [
+     12.33,
+     13.01,
+     2
+    ],
+    [
+     13.2,
+     14.01,
+     1
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 10,
+   "vor": "5–",
+   "nach": " %",
+   "oben": "ALLER HAUTKREBSFÄLLE",
+   "einheit": "SITZEN AM AUGENLID",
+   "zeile": "DORT FEHLT OFT DIE SONNENCREME",
+   "g": 64,
+   "klein": "Pratt et al. 2017 · Universität Liverpool",
+   "zaehlen": 0.5,
+   "text": "5 bis 10 Prozent aller Hautkrebsfälle sitzen am Augenlid. Genau da, wo die Sonnencreme oft fehlt.",
+   "teile": [
+    [
+     14.17,
+     17.62,
+     9
+    ],
+    [
+     17.77,
+     19.82,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "hilft",
+   "titel": "GRUND 3: BLEIBT DRAUSSEN",
+   "titel_g": 80,
+   "eintraege": [
+    [
+     "WIND",
+     "nein"
+    ],
+    [
+     "STAUB",
+     "nein"
+    ],
+    [
+     "MÜCKEN",
+     "nein"
+    ]
+   ],
+   "bei": [
+    1.0,
+    1.5,
+    1.9
+   ],
+   "g": 110,
+   "text": "Grund drei: Wind, Staub und Mücken bleiben draußen.",
+   "teile": [
+    [
+     19.98,
+     20.61,
+     2
+    ],
+    [
+     20.83,
+     23.14,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "brille",
+   "titel": "UND JA …",
+   "blasen": [
+    "Niemand sieht,",
+    "wie sehr du leidest"
+   ],
+   "blasen_bei": [
+    0.75,
+    1.3
+   ],
+   "zeile": "",
+   "text": "Und ja: Niemand sieht, wie sehr du leidest.",
+   "teile": [
+    [
+     23.36,
+     23.84,
+     2
+    ],
+    [
+     24.04,
+     25.72,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "MIT ODER OHNE?",
+   "g": 110,
+   "blase": "SONNENBRILLE?",
+   "blase_g": 80,
+   "text": "Läufst du mit oder ohne? Ab in die Kommentare!",
+   "teile": [
+    [
+     25.8,
+     27.14,
+     5
+    ],
+    [
+     27.35,
+     28.43,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   3.6
+  ],
+  [
+   3.6,
+   6.98
+  ],
+  [
+   6.98,
+   12.2
+  ],
+  [
+   12.2,
+   14.08
+  ],
+  [
+   14.08,
+   19.9
+  ],
+  [
+   19.9,
+   23.25
+  ],
+  [
+   23.25,
+   25.76
+  ],
+  [
+   25.76,
+   28.6
+  ]
+ ],
+ "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,2 s, atempo 0,97) – sonnenbrille.mp3 neben dieser Datei"
+}

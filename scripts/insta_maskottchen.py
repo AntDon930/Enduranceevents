@@ -89,6 +89,10 @@ POSEN: dict[str, dict] = {
     "waage": {"links": (75, 120), "rechts": (75, 120), "mund": "o", "zubehoer": ["waage"]},
     "kalender": {"links": (-30, -100), "rechts": (-30, -100), "mund": "laecheln", "zubehoer": ["kalender"]},
     "jubeln": {"links": (150, 165), "rechts": (150, 165), "mund": "lachen", "zubehoer": ["konfetti"]},
+    # Sonnenbrille (Sportbrille, nur als Zubehör beim Thema – das Maskottchen bleibt sonst ohne Brille)
+    "brille": {"links": (20, 20), "rechts": (20, 20), "mund": "laecheln", "brille": True},
+    "cool": {"links": (20, 20), "rechts": (110, 165), "mund": "lachen", "zubehoer": ["daumen"], "brille": True},
+    "blinzeln": {"links": (20, 20), "rechts": (20, 20), "mund": "streng", "blinzeln": True},
 }
 # Bizepscurl mit der Langhantel in fünf Stufen (curl0 = Arme unten,
 # curl4 = Hantel vor der Brust) – für Krafttraining-Szenen im Wechsel
@@ -375,6 +379,8 @@ def _gesicht(s: _Stift, pose: str, mund: str, mx, my, person: str) -> None:
     haar = PERSONEN[person]["haar"]
     # Brauen
     for sx in (-1, 1):
+        if POSEN.get(pose, {}).get("brille") or POSEN.get(pose, {}).get("blinzeln"):
+            break
         bx, by = mx + sx * 23, my - 14
         if mund == "streng":
             innen, aussen = by + 4, by - 4
@@ -384,6 +390,30 @@ def _gesicht(s: _Stift, pose: str, mund: str, mx, my, person: str) -> None:
                 5 if person == "er" else 3.8, haar)
     # Augen: freundlich, mit Lichtpunkt
     zwinker = pose == "daumen"
+    if POSEN.get(pose, {}).get("brille"):          # Sportsonnenbrille statt Augen
+        glas = (22, 32, 44)
+        s.d.line([s.p(mx - 58, my + 2), s.p(mx + 58, my + 2)], fill=KONTUR, width=int(7 * k))
+        for sx in (-1, 1):
+            ax, ay = mx + sx * 24, my + 5
+            s.d.rounded_rectangle([(ax - 22) * k, (ay - 15) * k, (ax + 22) * k, (ay + 17) * k],
+                                  radius=int(12 * k), fill=glas, outline=KONTUR, width=int(4 * k))
+            s.d.line([s.p(ax - 13, ay + 6), s.p(ax - 3, ay - 8)], fill=(120, 190, 214), width=int(4 * k))
+            s.d.line([s.p(ax - 3, ay + 8), s.p(ax + 3, ay)], fill=(120, 190, 214), width=int(3 * k))
+        s.d.arc([(mx - 6) * k, (my + 10) * k, (mx + 8) * k, (my + 24) * k], 20, 130, fill=KONTUR,
+                width=int(3.5 * k))
+        _mund(s, mund, mx, my + 40)
+        return
+    if POSEN.get(pose, {}).get("blinzeln"):        # zusammengekniffene Augen, Stirnfalten
+        for sx in (-1, 1):
+            ax, ay = mx + sx * 23, my + 5
+            s.linie([(ax - 10, ay - 3), (ax, ay + 2), (ax + 10, ay - 3)], 4.5, KONTUR)
+            s.linie([(ax - sx * 12, ay - 16), (ax + sx * 10, ay - 22)], 5, haar)
+        for dy in (-34, -42):
+            s.linie([(mx - 14, my + dy), (mx, my + dy + 3), (mx + 14, my + dy)], 2.5, (196, 150, 120))
+        s.d.arc([(mx - 6) * k, (my + 10) * k, (mx + 8) * k, (my + 24) * k], 20, 130, fill=KONTUR,
+                width=int(3.5 * k))
+        _mund(s, mund, mx, my + 40)
+        return
     for sx in (-1, 1):
         ax, ay = mx + sx * 23, my + 4
         if zwinker and sx == 1:
