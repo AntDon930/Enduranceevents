@@ -28,6 +28,14 @@
     "Berlin-Marathon",
     "Vienna City Marathon"
    ]
+  },
+  "2026-12-07": {
+   "format": "erklaer",
+   "thema": "untergrund"
+  },
+  "2026-12-08": {
+   "format": "erklaer",
+   "thema": "sonnenbrille"
   }
  }
 }
