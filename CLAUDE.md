@@ -5998,6 +5998,13 @@ möglich, alles selber bauen". Ausführlich im README („Instagram").
   Titel und Einblendungen auf Deutsch, Untertitel 0,2 s vor dem Ton (`UNTERTITEL_VORLAUF`) –
   und die `teile` jeder Szene an den Sprechpausen der Aufnahme prüfen (`silencedetect`), die
   Automatik verrutscht am Szenenwechsel.
+- **TikTok-Konto `ausdauermaschine` (seit 06.12.2026, vom Nutzer angelegt)**: gleiches Profilbild
+  (`marketing/instagram/profil/profilbild.png`), Bio „Läufe, Radrennen, Triathlons & Schwimm-Events in
+  DE · AT · CH · Südtirol 🏃🚴🏊“ (160 Zeichen erlaubt), Link
+  `https://endurance-events.de/?utm_source=tiktok&utm_medium=bio` (klickbar erst im Feld „Website“ –
+  Business-Konto oder ab ~1.000 Followern). Der Nutzer lädt dieselben Reels von Hand hoch; kein
+  automatischer Upload, keine eigene Kanal-Auswertung (TikTok zählt im Dashboard unter den sozialen
+  Netzen).
 - **Drei Reel-Serien (03.12.2026, vom Nutzer: „wir machen Gefühlte Wahrheit eine Serie, dann machen
   wir Mythbuster eine Serie und dann machen wir Erklärt in 30 Sekunden eine Serie“)**: (1) „Erklärt
   in 30 Sekunden“ = die Erklär-Reels (Nischenfrage, Zahl, Grafik als Kern – „Die Grafiken gefällt
