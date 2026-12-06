@@ -1,0 +1,258 @@
+{
+ "thema": "Was kostet dich der Untergrund?",
+ "seed": 41,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/20647952/",
+  "https://pubmed.ncbi.nlm.nih.gov/25617451/",
+  "https://pubmed.ncbi.nlm.nih.gov/9622579/",
+  "https://pubmed.ncbi.nlm.nih.gov/11905936/",
+  "https://pubmed.ncbi.nlm.nih.gov/30487109/"
+ ],
+ "_quellen": {
+  "rasen": "Sassi A et al. (2011), J Strength Cond Res 25(3):606-11: acht Amateurfußballer, 8–12 km/h; Energiekosten des Laufens 4,02 J/kg/m auf Asphalt, 4,22 auf Naturrasen, 4,21 auf Kunstrasen – also rund +5 % (selbst gerechnet: 4,22/4,02).",
+  "trail": "Voloshina AS, Ferris DP (2015), J Exp Biol 218:711-9: zwölf Läufer bei 2,3 m/s auf einem Laufband mit unebener Fläche (bis 2,5 cm Höhenunterschied): Energieverbrauch +5 %. Laborband, kein echter Waldweg – steht für „uneben“, nicht für jeden Trail.",
+  "sand": "Lejeune TM, Willems PA, Heglund NC (1998), J Exp Biol 201:2071-80: Laufen auf Sand braucht bei gleichem Tempo 1,6-mal so viel Energie wie auf festem Boden (Gehen 2,1–2,7-mal); Ursache: Arbeit am Sand und schlechterer Wirkungsgrad von Muskeln und Sehnen. Pinnington & Dawson (2001), J Sci Med Sport 4(4):416-30: weicher trockener Strandsand gegen Rasen 1,5–1,6-mal. Gilt für weichen, trockenen Sand – nasser, fester Sand kostet weniger.",
+  "schnee": "Für das LAUFEN auf Schnee gibt es keine belastbare Messung. Richmond PW et al. (2019), Appl Ergon 74:48-54 (Gehen): Geländefaktor = 0,0005z³ + 0,0001z² + 0,1072z + 1,2604 mit z = Einsinktiefe in cm, bezogen auf festen Boden = 1. Selbst gerechnet: z = 5 cm → 1,86, also +86 % („fast das Doppelte“); fest getretener Schnee (z = 0) → +26 %.",
+  "faustregel": "„Auf weichem Boden nach Gefühl laufen, nicht nach Pace“ ist ein Rat, keine Aussage der Studien."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "DICH DER",
+   "UNTERGRUND?"
+  ],
+  "hervor": 2,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Was kostet dich der Untergrund? 🏖️",
+  "Wo läufst du am liebsten? 👇",
+  "#laufen #lauftraining #trailrunning #strandlauf #laufwissen"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "lauf",
+   "symbol": "+ %",
+   "zeile": "WAS KOSTET DICH DER UNTERGRUND?",
+   "g": 64,
+   "text": "Was kostet dich der Untergrund?",
+   "teile": [
+    [
+     0,
+     1.71,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "ENERGIE JE KILOMETER",
+   "oben_g": 84,
+   "balken": [
+    [
+     "ASPHALT",
+     100,
+     "±0",
+     "blau"
+    ],
+    [
+     "RASEN",
+     105,
+     "+5 %",
+     "gelb"
+    ],
+    [
+     "TRAIL",
+     105,
+     "+5 %",
+     "gelb"
+    ],
+    [
+     "SAND",
+     160,
+     "+60 %",
+     "coral"
+    ]
+   ],
+   "ab": [
+    0.1,
+    1.6,
+    4.2,
+    7.7
+   ],
+   "zeile": "BEI GLEICHEM TEMPO",
+   "zeile_bei": 9.3,
+   "g": 88,
+   "klein": "Sassi 2011 · Voloshina & Ferris 2015 (uneben, Labor) · Lejeune 1998 (weicher Sand)",
+   "text": "Asphalt ist die Basis. Rasen kostet 5 Prozent mehr Energie. Ein unebener Trail auch, ganz ohne Höhenmeter. Und Sand? 60 Prozent mehr! Bei gleichem Tempo.",
+   "teile": [
+    [
+     1.81,
+     3.17,
+     4
+    ],
+    [
+     3.37,
+     4.61,
+     4
+    ],
+    [
+     4.73,
+     5.78,
+     2
+    ],
+    [
+     5.96,
+     7.37,
+     4
+    ],
+    [
+     7.56,
+     8.63,
+     3
+    ],
+    [
+     8.83,
+     9.31,
+     2
+    ],
+    [
+     9.49,
+     10.95,
+     3
+    ],
+    [
+     11.15,
+     12.11,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "denken",
+   "titel": "WARUM SAND?",
+   "blasen": [
+    "Der Fuß sinkt ein"
+   ],
+   "zeile": "ENERGIE BLEIBT IM BODEN",
+   "g": 84,
+   "text": "Dein Fuß sinkt ein, und die Energie bleibt im Boden.",
+   "teile": [
+    [
+     12.32,
+     13.01,
+     4
+    ],
+    [
+     13.09,
+     14.94,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 86,
+   "vor": "+",
+   "nach": " %",
+   "oben": "SCHNEE · 5 CM EINSINKEN",
+   "einheit": "MEHR ENERGIE",
+   "zeile": "NUR BEIM GEHEN GEMESSEN",
+   "g": 76,
+   "klein": "Formel nach Richmond et al. 2019",
+   "zaehlen": 0.5,
+   "text": "Schnee wurde nur beim Gehen gemessen: 5 Zentimeter Einsinken kosten fast das Doppelte.",
+   "teile": [
+    [
+     15.15,
+     16.91,
+     6
+    ],
+    [
+     17.11,
+     19.5,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "daumen",
+   "titel": "FAUSTREGEL",
+   "blasen": [
+    "Weicher Boden?"
+   ],
+   "zeile": "GEFÜHL STATT PACE",
+   "g": 110,
+   "text": "Also: Auf weichem Boden nach Gefühl laufen, nicht nach Pace.",
+   "teile": [
+    [
+     19.6,
+     20.05,
+     1
+    ],
+    [
+     20.23,
+     22.63,
+     6
+    ],
+    [
+     22.79,
+     23.72,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "WO LÄUFST DU AM LIEBSTEN?",
+   "g": 84,
+   "blase": "ASPHALT, TRAIL, SAND?",
+   "blase_g": 68,
+   "text": "Wo läufst du am liebsten? Ab in die Kommentare!",
+   "teile": [
+    [
+     23.92,
+     25.03,
+     5
+    ],
+    [
+     25.25,
+     26.25,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   1.76
+  ],
+  [
+   1.76,
+   12.2
+  ],
+  [
+   12.2,
+   15.05
+  ],
+  [
+   15.05,
+   19.55
+  ],
+  [
+   19.55,
+   23.82
+  ],
+  [
+   23.82,
+   26.49
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,2 s, atempo 0,97) – untergrund.mp3 neben dieser Datei"
+}

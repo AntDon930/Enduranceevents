@@ -726,7 +726,8 @@ def sz_balken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     d.rectangle([90, boden, B - 90, boden + 10], fill=CREME)
     farben = {"coral": CORAL, "blau": SOFT_BLUE, "gruen": GRUEN, "gelb": GELB}
     for i, b in enumerate(balken):
-        tt = t - 0.3 - i * dauer * 0.16
+        ab = p.get("ab")                       # Sekunden in der Szene je Balken (zum Sprecher)
+        tt = t - (ab[i] if ab and i < len(ab) else 0.3 + i * dauer * 0.16)
         if tt <= 0:
             continue
         k = weich(tt / 0.6)
@@ -738,7 +739,9 @@ def sz_balken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         if k > 0.95:
             d.text((cx, boden - h - 60), b[2], font=schrift(84), fill=CREME, anchor="mm")
         d.text((cx, boden + 62), b[0], font=schrift(52), fill=SOFT_BLUE, anchor="mm")
-    pop(d, B / 2, 1450, p.get("zeile", ""), p.get("g", 88), t - dauer * 0.7, fill=GRUEN, kontur=None)
+    pop(d, B / 2, 1450, p.get("zeile", ""), p.get("g", 88), t - p.get("zeile_bei", dauer * 0.7), fill=GRUEN, kontur=None)
+    if p.get("klein"):
+        d.text((B / 2, 1530), p["klein"], font=schrift(34), fill=SOFT_BLUE, anchor="mm")
     return img
 
 
