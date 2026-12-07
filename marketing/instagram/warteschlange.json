@@ -78,6 +78,18 @@
    "gepostet": "2026-11-29"
   },
   {
+   "id": "temperatur",
+   "format": "erklaer",
+   "thema": "temperatur",
+   "gepostet": "2026-12-06"
+  },
+  {
+   "id": "untergrund",
+   "format": "erklaer",
+   "thema": "untergrund",
+   "gepostet": "2026-12-07"
+  },
+  {
    "id": "eisbad",
    "format": "erklaer",
    "thema": "eisbad",
