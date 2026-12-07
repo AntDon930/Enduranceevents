@@ -552,7 +552,7 @@ def winter(t: float, tempo: float = 1.0) -> Image.Image:
 
 # Die Figur im Hook passt zum Thema: läuft (Standard), hebt die Langhantel,
 # hält den Countdown-Kalender, steht auf der Waage, läuft durch den Schnee.
-AKTIONEN = ("lauf", "hantel", "kalender", "waage", "winter", "nudeln", "nacht")
+AKTIONEN = ("lauf", "boeden", "hantel", "kalender", "waage", "winter", "nudeln", "nacht")
 
 
 def sz_frage(t: float, dauer: float, p: dict | None = None) -> Image.Image:
@@ -561,6 +561,16 @@ def sz_frage(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     aktion = p.get("aktion", "lauf")
     if aktion == "lauf":
         img = tag(t)
+        aufkleben(img, lauf(t, hoehe=640), B / 2 - 40, 1404)
+    elif aktion == "boeden":                     # der Boden unter dem Läufer wechselt
+        img = tag(t)
+        arten = p.get("boeden", ["asphalt", "trail", "sand", "schotter", "tartan"])
+        sw, oben_ = 440, 1394
+        lauf_x = t * 620
+        for i in range(int(lauf_x // sw), int((lauf_x + B) // sw) + 1):
+            x = int(i * sw - lauf_x)
+            img.paste(_bahn_textur(arten[i % len(arten)], sw, H - oben_), (x, oben_))
+            ImageDraw.Draw(img).rectangle([x - 4, oben_, x + 4, H], fill=MIDNIGHT)
         aufkleben(img, lauf(t, hoehe=640), B / 2 - 40, 1404)
     elif aktion == "hantel":
         img = gym().copy()
@@ -610,11 +620,12 @@ def sz_frage(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     k = federn(t / 0.4)
     wackeln = 14 * math.sin(t * 3.4)
     r = 170 * k
-    mx, my = B / 2 + 250, 560 if aktion == "lauf" else 440
-    d.ellipse([mx - r - 12, my - r - 12, mx + r + 12, my + r + 12], fill=MIDNIGHT)
-    d.ellipse([mx - r, my - r, mx + r, my + r], fill=CORAL)
-    d.polygon([(mx - 130 * k, my + 90 * k), (mx - 50 * k, my + 150 * k), (mx - 200 * k, my + 240 * k)], fill=MIDNIGHT)
-    d.text((mx + wackeln * 0.3, my), p.get("symbol", "?"), font=schrift(min(280, 520 / len(p.get("symbol", "?")) + 20) * k), fill=CREME, anchor="mm")
+    mx, my = B / 2 + 250, 560 if aktion in ("lauf", "boeden") else 440
+    if p.get("symbol", "?"):                     # leeres Symbol: keine Sprechblase
+        d.ellipse([mx - r - 12, my - r - 12, mx + r + 12, my + r + 12], fill=MIDNIGHT)
+        d.ellipse([mx - r, my - r, mx + r, my + r], fill=CORAL)
+        d.polygon([(mx - 130 * k, my + 90 * k), (mx - 50 * k, my + 150 * k), (mx - 200 * k, my + 240 * k)], fill=MIDNIGHT)
+        d.text((mx + wackeln * 0.3, my), p.get("symbol", "?"), font=schrift(min(280, 520 / len(p.get("symbol", "?")) + 20) * k), fill=CREME, anchor="mm")
     pop(d, B / 2, 1490, p.get("zeile", "?"), p.get("g", 110), t - dauer * 0.5, fill=CORAL)
     return img
 
@@ -745,13 +756,14 @@ def sz_balken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+@lru_cache(maxsize=None)
 def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
     """Eine Bahn von oben: Asphalt, Rasen, Trail, Sand oder Schnee – gezeichnet, fest gewürfelt."""
     import random
     r = random.Random(art)
     grund = {"asphalt": (72, 78, 88), "rasen": (74, 150, 78), "trail": (136, 98, 66),
              "sand": (232, 204, 148), "schnee": (236, 242, 248), "tartan": (190, 72, 60),
-             "laufband": (34, 38, 46)}.get(art, (90, 96, 104))
+             "laufband": (34, 38, 46), "schotter": (150, 146, 136)}.get(art, (90, 96, 104))
     img = Image.new("RGB", (w, h), grund)
     d = ImageDraw.Draw(img)
     if art == "asphalt":
@@ -800,6 +812,12 @@ def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
         d.rectangle([w - 22, 0, w, h], fill=(150, 158, 170))
         for y in range(40, h, 170):
             d.polygon([(w / 2, y), (w / 2 - 26, y + 34), (w / 2 + 26, y + 34)], fill=(90, 98, 112))
+    elif art == "schotter":
+        for _ in range(900):
+            x, y = r.randrange(w), r.randrange(h)
+            g = r.choice([120, 136, 164, 184, 204])
+            a_, b_ = r.randrange(5, 13), r.randrange(4, 10)
+            d.ellipse([x, y, x + a_, y + b_], fill=(g, g - 4, g - 12))
     elif art == "schnee":
         for _ in range(240):
             x, y = r.randrange(w), r.randrange(h)

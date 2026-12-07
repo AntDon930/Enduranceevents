@@ -9,13 +9,14 @@
   "https://pubmed.ncbi.nlm.nih.gov/30487109/"
  ],
  "_quellen": {
-  "rasen": "Sassi A et al. (2011), J Strength Cond Res 25(3):606-11: acht Amateurfußballer, 8–12 km/h; Energiekosten des Laufens 4,02 J/kg/m auf Asphalt, 4,22 auf Naturrasen, 4,21 auf Kunstrasen – also rund +5 % (selbst gerechnet: 4,22/4,02).",
+  "rasen": "(nicht mehr im Reel, vom Nutzer am 07.12.2026: „Keiner läuft wirklich auf Rasen“) Sassi A et al. (2011), J Strength Cond Res 25(3):606-11: acht Amateurfußballer, 8–12 km/h; Energiekosten des Laufens 4,02 J/kg/m auf Asphalt, 4,22 auf Naturrasen, 4,21 auf Kunstrasen – also rund +5 % (selbst gerechnet: 4,22/4,02).",
   "trail": "Voloshina AS, Ferris DP (2015), J Exp Biol 218:711-9: zwölf Läufer bei 2,3 m/s auf einem Laufband mit unebener Fläche (bis 2,5 cm Höhenunterschied): Energieverbrauch +5 %. Laborband, kein echter Waldweg – steht für „uneben“, nicht für jeden Trail. Obergrenze „bis 20 %“ auf technischen Trails nach laufen-in-koeln.de (21.01.2026, vom Nutzer genannt), dort ohne Studienangabe.",
   "sand": "Lejeune TM, Willems PA, Heglund NC (1998), J Exp Biol 201:2071-80: Laufen auf Sand braucht bei gleichem Tempo 1,6-mal so viel Energie wie auf festem Boden (Gehen 2,1–2,7-mal); Ursache: Arbeit am Sand und schlechterer Wirkungsgrad von Muskeln und Sehnen. Pinnington & Dawson (2001), J Sci Med Sport 4(4):416-30: weicher trockener Strandsand gegen Rasen 1,5–1,6-mal. Gilt für weichen, trockenen Sand – nasser, fester Sand kostet weniger.",
   "faustregel": "„Auf weichem Boden nach Gefühl laufen, nicht nach Pace“ ist ein Rat, keine Aussage der Studien.",
   "tartan": "laufen-in-koeln.de (21.01.2026): Sauerstoffaufnahme auf Tartan bei gleichem Tempo „etwas niedriger“ als auf Asphalt – ohne Zahl, deshalb im Bild nur „leichter“.",
   "laufband": "Jones AM, Doust JH (1996), J Sports Sci 14(4):321-7: 1 % Steigung auf dem Laufband entspricht dem Energieaufwand draußen (fehlender Luftwiderstand). Im Bild nur „leichter“.",
-  "hinweis": "Vom Nutzer am 07.12.2026: keine Quellen mehr im Bild („Das ist Instagram und keine Wissenschaft“) – die Belege bleiben nur hier."
+  "hinweis": "Vom Nutzer am 07.12.2026: keine Quellen mehr im Bild („Das ist Instagram und keine Wissenschaft“) – die Belege bleiben nur hier.",
+  "schotter": "Keine Laufstudie mit einer Prozentzahl für Schotter gefunden (Websuche 07.12.2026). „Bis zu 10 %“ ist die Angabe für Naturboden/Waldboden aus laufen-in-koeln.de (21.01.2026), dort ohne Studienangabe; im Reel deshalb „Schotter und Waldwege“."
  },
  "cover": {
   "titel": [
@@ -36,15 +37,15 @@
  "szenen": [
   {
    "bild": "frage",
-   "aktion": "lauf",
-   "symbol": "+ %",
+   "aktion": "boeden",
+   "symbol": "",
    "zeile": "WAS KOSTET DICH DER UNTERGRUND?",
    "g": 64,
    "text": "Was kostet dich der Untergrund?",
    "teile": [
     [
      0.0,
-     1.68,
+     1.71,
      5
     ]
    ]
@@ -55,7 +56,7 @@
    "oben_g": 84,
    "ab": [
     0.1,
-    1.65,
+    1.7,
     6.9
    ],
    "bahnen": [
@@ -94,39 +95,34 @@
    "text": "Asphalt ist die Basis. Ein Trail kostet 5 bis 20 Prozent mehr Energie. Je technischer, desto teurer. Die Tartanbahn federt und gibt dir Energie zurück.",
    "teile": [
     [
-     1.83,
-     3.24,
+     1.84,
+     3.29,
      4
     ],
     [
-     3.43,
-     4.72,
+     3.44,
+     4.74,
      3
     ],
     [
-     4.8,
-     6.65,
+     4.81,
+     6.61,
      6
     ],
     [
-     6.82,
+     6.79,
      7.57,
      2
     ],
     [
-     7.74,
-     8.51,
+     7.7,
+     8.43,
      2
     ],
     [
-     8.65,
-     10.38,
-     5
-    ],
-    [
-     10.46,
-     11.4,
-     3
+     8.63,
+     11.48,
+     8
     ]
    ],
    "krone": 1
@@ -137,8 +133,8 @@
    "oben_g": 84,
    "ab": [
     0.1,
-    3.2,
-    5.3
+    3.4,
+    6.6
    ],
    "bahnen": [
     [
@@ -153,12 +149,13 @@
      ]
     ],
     [
-     "RASEN",
-     "rasen",
-     "+5 %",
+     "SCHOTTER",
+     "schotter",
+     "BIS +10 %",
      "gelb",
      [
-      "weich",
+      "auch Waldwege",
+      "weich & lose",
       "schluckt Energie"
      ]
     ],
@@ -166,44 +163,39 @@
      "SAND",
      "sand",
      "+60 %",
-     "coral",
+     "gelb",
      [
-      "Fuß sinkt ein",
-      "kaum Abdruck"
+      "weich & trocken",
+      "Fuß sinkt ein"
      ]
     ]
    ],
-   "text": "Auf dem Laufband fehlt der Gegenwind, das spart ein wenig. Rasen kostet 5 Prozent mehr. Und Sand? 60 Prozent mehr!",
+   "text": "Auf dem Laufband fehlt der Gegenwind, das spart ein wenig. Schotter und Waldwege kosten bis zu 10 Prozent mehr. Und weicher Sand kostet rund 60 Prozent mehr.",
    "teile": [
     [
-     11.6,
-     12.12,
+     11.68,
+     12.21,
      3
     ],
     [
-     12.19,
-     13.46,
+     12.28,
+     13.65,
      3
     ],
     [
-     13.63,
-     14.6,
+     13.79,
+     14.78,
      4
     ],
     [
-     14.71,
-     16.63,
-     5
+     14.95,
+     18.0,
+     9
     ],
     [
-     16.81,
-     17.32,
-     2
-    ],
-    [
-     17.5,
-     18.93,
-     3
+     18.17,
+     20.88,
+     8
     ]
    ]
   },
@@ -219,23 +211,28 @@
    "text": "Also: Auf weichem Boden nach Gefühl laufen, nicht nach Pace.",
    "teile": [
     [
-     19.13,
-     19.47,
+     21.08,
+     21.42,
      1
     ],
     [
-     19.68,
-     21.67,
+     21.61,
+     23.66,
      6
     ],
     [
-     21.87,
-     22.31,
-     2
+     23.86,
+     24.11,
+     1
     ],
     [
-     22.41,
-     22.8,
+     24.19,
+     24.35,
+     1
+    ],
+    [
+     24.47,
+     24.88,
      1
     ]
    ]
@@ -244,13 +241,13 @@
    "bild": "schluss",
    "frage": "WO LÄUFST DU AM LIEBSTEN?",
    "g": 84,
-   "blase": "ASPHALT, TRAIL, BAHN?",
-   "blase_g": 68,
+   "blase": "ASPHALT, TRAIL, SCHOTTER?",
+   "blase_g": 60,
    "text": "Wo läufst du am liebsten?",
    "teile": [
     [
-     22.99,
-     24.22,
+     25.08,
+     26.33,
      5
     ]
    ]
@@ -259,23 +256,23 @@
  "zeiten": [
   [
    0,
-   1.76
+   1.78
   ],
   [
-   1.76,
-   11.5
+   1.78,
+   11.58
   ],
   [
-   11.5,
-   19.03
+   11.58,
+   20.98
   ],
   [
-   19.03,
-   22.9
+   20.98,
+   24.98
   ],
   [
-   22.9,
-   24.45
+   24.98,
+   26.54
   ]
  ],
  "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,2 s, atempo 0,97) – untergrund.mp3 neben dieser Datei"
