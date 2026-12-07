@@ -659,8 +659,16 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: 0; }
   /* Tippflächen: 44 px (Apple) - die Navigation und DE/EN hatten 35,
      "Filter löschen" 30, die Links im Fuß 21 (gemessen 13.10.2026). */
   .nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+  /* Zweite Kopfzeile (Hell/Dunkel, DE/EN, Anmelden) links und flach (vom
+     Nutzer am 07.12.2026: „nicht so hoch … schmaler … nach links
+     schieben" - rechtsbündig und 44 px hoch wirkte sie fehl am Platz):
+     34 px statt 44, beginnt an der linken Kante unter der Marke. */
+  .top-actions { justify-content: flex-start; margin-left: 0; }
+  .icon-btn { width: 34px; height: 34px; }
   .lang-switch { padding: 2px; }
-  .lang-btn { min-height: 38px; padding: 7px 12px; }
+  .lang-btn { min-height: 28px; padding: 3px 10px; font-size: 0.8rem; }
+  #auth-mount .ee-auth-btn,
+  #auth-mount .ee-auth-user button { height: 34px; padding: 0 10px; }
   /* 360 px ist die häufigste Android-Breite (Samsung Galaxy A/S): Teilen,
      Hell/Dunkel, DE/EN und "Anmelden" brauchten 336 px, die Zeile hat 328
      - "Anmelden" rutschte in eine DRITTE Kopfzeile, die erste Veranstaltung
@@ -672,7 +680,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: 0; }
     .site-header { column-gap: 10px; }
     .site-nav { gap: 12px; }
     .top-actions { gap: 6px; }
-    .lang-btn { padding: 7px 10px; }
+    .lang-btn { padding: 3px 9px; }
   }
   /* Vier Menüpunkte (… – Blog, seit 04.11.2026): Bis 440 px rutschte die
      Navigation sonst in eine eigene Zeile, die Kopfzeile wurde 46 px

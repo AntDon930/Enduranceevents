@@ -748,7 +748,8 @@ def pruefe_startseite(ctx, basis):
             ziel: oben ? oben.getAttribute('href') : null,
             infoZiel: mitte ? mitte.getAttribute('href') : null,
             vorAnmelden: !!(oben && anmelden
-                && oben.getBoundingClientRect().left < anmelden.getBoundingClientRect().left),
+                && (oben.getBoundingClientRect().left < anmelden.getBoundingClientRect().left
+                    || oben.getBoundingClientRect().bottom <= anmelden.getBoundingClientRect().top)),
             zahlen: z,
             ziele: Array.from(document.querySelectorAll('.info')).map(a => a.dataset.ziel + '>' + a.getAttribute('href')),
             land: document.querySelectorAll('#streifen svg path[fill="#1e3558"]').length,
@@ -760,7 +761,7 @@ def pruefe_startseite(ctx, basis):
     pruefe(stand["ziel"] == stand["infoZiel"] == "events.html",
            "er führt zur Liste, wie die erste Info „… Events“ (%s / %s)"
            % (stand["ziel"], stand["infoZiel"]))
-    pruefe(stand["vorAnmelden"], "er steht links von der Anmeldung")
+    pruefe(stand["vorAnmelden"], "er steht vor der Anmeldung (links davon oder in der Zeile darüber)")
 
     # Die Zahlen: dieselben wie auf den Zielseiten
     with open(os.path.join(WURZEL, "events.json"), encoding="utf-8") as f:
