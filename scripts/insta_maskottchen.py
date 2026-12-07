@@ -93,6 +93,7 @@ POSEN: dict[str, dict] = {
     "brille": {"links": (20, 20), "rechts": (20, 20), "mund": "laecheln", "brille": True},
     "cool": {"links": (20, 20), "rechts": (110, 165), "mund": "lachen", "zubehoer": ["daumen"], "brille": True},
     "blinzeln": {"links": (20, 20), "rechts": (20, 20), "mund": "streng", "blinzeln": True},
+    "leiden": {"links": (20, 20), "rechts": (20, 20), "mund": "streng", "brille": True},
 }
 # Bizepscurl mit der Langhantel in fünf Stufen (curl0 = Arme unten,
 # curl4 = Hantel vor der Brust) – für Krafttraining-Szenen im Wechsel

@@ -47,6 +47,7 @@ HUEGEL_1, HUEGEL_2 = (132, 190, 208), (88, 156, 180)
 STRASSE = (20, 58, 82)
 GRUEN = (70, 170, 130)
 GELB = (250, 196, 84)
+HAUT_E, HAUT_SCHATTEN, HAAR_E = (240, 200, 166), (222, 176, 140), (64, 44, 34)
 ZEICHEN_JE_S = 16.5     # geschätztes Sprechtempo ohne Stimme
 PAUSE_S = 0.35
 # Untertitel einen Hauch vor dem Ton (30.11.2026, vom Nutzer: „Der Untertitel hinkt hinterher“):
@@ -231,6 +232,93 @@ def tag(t: float, tempo: float = 1.0) -> Image.Image:
         x = i * 300 - (t * 620 * tempo) % 300
         d.rounded_rectangle([x, 1590, x + 150, 1606], radius=8, fill=CREME)
     return img
+
+
+def _sonne(d, sx, sy, sr, t, strahlen=12):
+    """Sonne mit drehenden, abwechselnd langen und kurzen Strahlen."""
+    for k in range(strahlen * 2):
+        a_ = k * math.pi / strahlen + t * 0.5
+        lang = sr * (0.75 if k % 2 == 0 else 0.4)
+        d.line([(sx + (sr + 16) * math.cos(a_), sy + (sr + 16) * math.sin(a_)),
+                (sx + (sr + 16 + lang) * math.cos(a_), sy + (sr + 16 + lang) * math.sin(a_))], fill=GELB, width=max(6, int(sr * 0.16)))
+    d.ellipse([sx - sr - 8, sy - sr - 8, sx + sr + 8, sy + sr + 8], fill=MIDNIGHT)
+    d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=GELB)
+    d.ellipse([sx - sr * 0.62, sy - sr * 0.66, sx + sr * 0.2, sy + sr * 0.1], fill=(255, 220, 130))
+
+
+def sommertag(t: float, tempo: float = 1.0) -> Image.Image:
+    """Der Tag-Hintergrund als heißer Sommertag: große Sonne, Bäume und Laternen am Straßenrand,
+    Grasbüschel, Vögel, flirrende Luft über dem Asphalt."""
+    img = tag(t, tempo)
+    d = ImageDraw.Draw(img)
+    schein = Image.new("RGBA", (B, H), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(schein)
+    for r, a in ((330, 26), (250, 34), (180, 44)):
+        ds.ellipse([860 - r, 760 - r, 860 + r, 760 + r], fill=(255, 226, 130, a))
+    img.alpha_composite(schein)
+    d = ImageDraw.Draw(img)
+    _sonne(d, 860, 760, 96 + 4 * math.sin(t * 3), t)
+    for k in range(3):                                       # Vögel
+        x = (300 + k * 170 + t * 60 * tempo * 4) % (B + 200) - 100
+        y = 700 + k * 46 + 10 * math.sin(t * 3 + k)
+        fl = 12 * math.sin(t * 9 + k * 2)
+        d.line([(x - 24, y - fl), (x, y), (x + 24, y - fl)], fill=MIDNIGHT, width=6, joint="curve")
+    for i in range(-1, 4):                                   # Bäume am Straßenrand
+        x = i * 520 + 180 - (t * 300 * tempo) % 520
+        d.rounded_rectangle([x - 14, 1200, x + 14, 1384], radius=8, fill=(92, 66, 50), outline=MIDNIGHT, width=5)
+        for (dx, dy, r) in ((0, -150, 92), (-62, -84, 70), (62, -90, 74), (0, -60, 80)):
+            d.ellipse([x + dx - r - 5, 1200 + dy - r - 5, x + dx + r + 5, 1200 + dy + r + 5], fill=MIDNIGHT)
+        for (dx, dy, r, f) in ((0, -150, 92, (70, 150, 120)), (-62, -84, 70, (58, 136, 108)), (62, -90, 74, (58, 136, 108)), (0, -60, 80, (70, 150, 120))):
+            d.ellipse([x + dx - r, 1200 + dy - r, x + dx + r, 1200 + dy + r], fill=f)
+        d.arc([x - 50, 1010, x + 20, 1080], 190, 280, fill=(120, 190, 150), width=8)
+    for i in range(-1, 12):                                  # Grasbüschel an der Bordsteinkante
+        x = i * 110 - (t * 620 * tempo) % 110
+        for dx, hh in ((-10, 20), (0, 32), (10, 22)):
+            d.line([(x + dx, 1382), (x + dx * 1.6, 1382 - hh)], fill=(58, 136, 108), width=6)
+    for k in range(5):                                       # Hitzeflimmern
+        y = 1440 + k * 26
+        pts = [(x, y + 5 * math.sin(x / 60 + t * 6 + k)) for x in range(0, B + 40, 40)]
+        d.line(pts, fill=(40, 84, 110), width=4)
+    return img
+
+
+def _funkeln(d, x, y, r, t):
+    """Lichtblitz (vierzackiger Stern), pulsiert."""
+    k = 0.55 + 0.45 * abs(math.sin(t * 4))
+    r *= k
+    d.polygon([(x, y - r), (x + r * 0.22, y - r * 0.22), (x + r, y), (x + r * 0.22, y + r * 0.22),
+               (x, y + r), (x - r * 0.22, y + r * 0.22), (x - r, y), (x - r * 0.22, y - r * 0.22)], fill=WEISS)
+
+
+def _kopf_klein(d, cx, cy, r, laune: str, t: float = 0.0):
+    """Kleiner Kopf von vorn (Stil der Figur) mit Laune: laecheln, normal, stirn."""
+    d.ellipse([cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6], fill=MIDNIGHT)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=HAUT_E)
+    d.chord([cx - r - 2, cy - r - 4, cx + r + 2, cy + r * 0.5], 190, 350, fill=HAAR_E)
+    for sx in (-1, 1):
+        d.ellipse([cx + sx * r - 12, cy - 8, cx + sx * r + 12, cy + 20], fill=HAUT_E, outline=MIDNIGHT, width=5)
+        ax, ay = cx + sx * r * 0.36, cy + r * 0.06
+        if laune == "stirn":
+            d.line([(ax - 11, ay - 4), (ax, ay + 4), (ax + 11, ay - 4)], fill=MIDNIGHT, width=6, joint="curve")
+            d.line([(ax - sx * 14, ay - 24), (ax + sx * 12, ay - 14)], fill=HAAR_E, width=7)
+        else:
+            d.ellipse([ax - 7, ay - 9, ax + 7, ay + 9], fill=MIDNIGHT)
+            d.ellipse([ax - 1, ay - 7, ax + 4, ay - 2], fill=WEISS)
+            d.line([(ax - 12, ay - 22), (ax + 12, ay - 22 - (4 if laune == "laecheln" else 0))], fill=HAAR_E, width=6)
+    my = cy + r * 0.5
+    if laune == "laecheln":
+        d.chord([cx - 24, my - 22, cx + 24, my + 16], 10, 170, fill=MIDNIGHT)
+        d.chord([cx - 14, my + 2, cx + 14, my + 14], 10, 170, fill=CORAL)
+        for sx in (-1, 1):
+            d.ellipse([cx + sx * r * 0.62 - 12, my - 16, cx + sx * r * 0.62 + 12, my - 2], fill=(246, 172, 156))
+    elif laune == "normal":
+        d.line([(cx - 18, my), (cx + 18, my)], fill=MIDNIGHT, width=7)
+    else:
+        d.arc([cx - 22, my - 6, cx + 22, my + 26], 200, 340, fill=MIDNIGHT, width=7)
+        for k in range(2):
+            d.line([(cx - 16, cy - r * 0.52 - k * 11), (cx, cy - r * 0.46 - k * 11), (cx + 16, cy - r * 0.52 - k * 11)], fill=HAUT_SCHATTEN, width=4, joint="curve")
+        tr = (t * 60) % 40                                   # Schweißtropfen
+        d.ellipse([cx + r * 0.78, cy - r * 0.3 + tr, cx + r * 0.78 + 14, cy - r * 0.3 + tr + 20], fill=SOFT_BLUE, outline=MIDNIGHT, width=3)
 
 
 # --- Szenen: f(bild, t, dauer) ----------------------------------------------
@@ -436,10 +524,22 @@ def sz_gefuehl(t: float, dauer: float, p: dict | None = None) -> Image.Image:
 
 def sz_schluss(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     p = p or {}
-    img = tag(t * 0.4)
+    img = sommertag(t * 0.4) if p.get("grund") == "sommer" else tag(t * 0.4)
     d = ImageDraw.Draw(img)
     sprung = abs(math.sin(t * 5.2)) * 46
-    aufkleben(img, M.figur("jubeln", 650), B / 2, 1410 - sprung)
+    if p.get("paar"):                                        # zwei Figuren nebeneinander, hüpfen im Wechsel
+        for i, pose in enumerate(p["paar"][:2]):
+            sp = abs(math.sin(t * 5.2 + i * 1.6)) * 34
+            aufkleben(img, M.figur(pose, 640), B / 2 + (-230 if i == 0 else 230), 1410 - sp)
+        d = ImageDraw.Draw(img)
+        if p.get("paar_worte"):
+            for i, w in enumerate(p["paar_worte"][:2]):
+                x = B / 2 + (-230 if i == 0 else 230)
+                bw = schrift(60).getlength(w) / 2 + 30
+                d.rounded_rectangle([x - bw, 700, x + bw, 790], radius=45, fill=MIDNIGHT, outline=GRUEN if i == 0 else CORAL, width=6)
+                d.text((x, 745), w, font=schrift(60), fill=CREME, anchor="mm")
+    else:
+        aufkleben(img, M.figur("jubeln", 650), B / 2, 1410 - sprung)
     rng = random.Random(7)
     for i in range(46):
         x = rng.uniform(40, B - 40)
@@ -730,8 +830,15 @@ def sz_balken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     balken = p.get("balken", [])
     n = max(1, len(balken))
     hoechst = max([b[1] for b in balken] or [1])
-    boden, voll = 1280, 640
+    gesichter = p.get("gesichter")
+    boden, voll = 1280, 470 if gesichter else 640
     breite = min(220, (B - 200) / n - 40)
+    if p.get("raster"):                                      # Hilfslinien mit Achsenbeschriftung
+        for k, wort in enumerate(p["raster"]):
+            y = boden - voll * (k + 1) / len(p["raster"])
+            for x in range(110, B - 100, 44):
+                d.line([(x, y), (x + 22, y)], fill=(30, 84, 116), width=4)
+            d.text((104, y - 26), wort, font=schrift(34), fill=(90, 150, 180), anchor="lm")
     pop(d, B / 2, 480, p.get("oben", ""), p.get("oben_g", 96), t - 0.05, fill=CREME, kontur=None)
     d.rectangle([90, boden, B - 90, boden + 10], fill=CREME)
     farben = {"coral": CORAL, "blau": SOFT_BLUE, "gruen": GRUEN, "gelb": GELB}
@@ -746,7 +853,26 @@ def sz_balken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         farbe = farben.get(b[3] if len(b) > 3 else "blau", SOFT_BLUE)
         d.rounded_rectangle([cx - breite / 2 - 8, boden - h - 8, cx + breite / 2 + 8, boden], radius=26, fill=(0, 22, 36))
         d.rounded_rectangle([cx - breite / 2, boden - h, cx + breite / 2, boden], radius=20, fill=farbe)
-        if k > 0.95:
+        for q in range(3):                                   # Glanzstreifen und Skala am Balken
+            yy = boden - h * (q + 1) / 4
+            if h > 80:
+                d.line([(cx - breite / 2 + 14, yy), (cx - breite / 2 + 44, yy)], fill=tuple(max(0, c - 50) for c in farbe), width=5)
+        if h > 60:
+            d.rounded_rectangle([cx + breite / 2 - 44, boden - h + 18, cx + breite / 2 - 24, boden - 18], radius=10,
+                                fill=tuple(min(255, c + 34) for c in farbe))
+        if gesichter and i < len(gesichter):
+            _kopf_klein(d, cx, boden - h - 92, 70, gesichter[i], t)
+            if k > 0.95:
+                d.text((cx, boden - h - 222), b[2], font=schrift(80), fill=CREME, anchor="mm")
+            if gesichter[i] != "laecheln":                   # verbrauchter Sauerstoff steigt auf
+                for q in range(2 if gesichter[i] == "normal" else 4):
+                    ph = (t * 0.5 + q * 0.27 + i * 0.1) % 1
+                    bx = cx + (-1) ** q * (breite / 2 + 30 + 14 * math.sin(t * 3 + q))
+                    by = boden - 40 - ph * (h + 60)
+                    rr = 20 + 8 * (q % 2)
+                    d.ellipse([bx - rr, by - rr, bx + rr, by + rr], outline=SOFT_BLUE, width=5)
+                    d.text((bx, by), "O2", font=schrift(rr * 0.9), fill=SOFT_BLUE, anchor="mm")
+        elif k > 0.95:
             d.text((cx, boden - h - 60), b[2], font=schrift(84), fill=CREME, anchor="mm")
         d.text((cx, boden + 62), b[0], font=schrift(52), fill=SOFT_BLUE, anchor="mm")
     pop(d, B / 2, 1450, p.get("zeile", ""), p.get("g", 88), t - p.get("zeile_bei", dauer * 0.7), fill=GRUEN, kontur=None)
@@ -969,21 +1095,35 @@ def sz_gesicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     p = p or {}
     img = nacht().copy()
     fig = M.figur(p.get("pose", "blinzeln"), 1500, p.get("person", "er"))
-    zittern = int(3 * math.sin(t * 22)) if p.get("pose", "blinzeln") == "blinzeln" else 0
+    zittern = int(3 * math.sin(t * 22)) if p.get("pose", "blinzeln") in ("blinzeln", "leiden") else 0
     img.paste(fig, (B // 2 - int(fig.size[0] * 0.5) + zittern, 430), fig)
     d = ImageDraw.Draw(img)
+    brille_auf = M.POSEN.get(p.get("pose", "blinzeln"), {}).get("brille")
     if p.get("sonne", True):                                 # die Sonne blendet von oben rechts
-        sx, sy, sr = 930, 640, 62 + 5 * math.sin(t * 4)
-        for k in range(12):
-            a_ = k * math.pi / 6 + t * 0.6
-            d.line([(sx + (sr + 14) * math.cos(a_), sy + (sr + 14) * math.sin(a_)),
-                    (sx + (sr + 50) * math.cos(a_), sy + (sr + 50) * math.sin(a_))], fill=GELB, width=12)
-        d.ellipse([sx - sr - 8, sy - sr - 8, sx + sr + 8, sy + sr + 8], fill=MIDNIGHT)
-        d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=GELB)
-        for k in range(3):                                   # Blendstrahlen zum Gesicht
-            y0 = 700 + k * 46
-            d.line([(sx - sr - 30, sy + 30 + k * 26), (B / 2 + 170, y0 + 150)], fill=(250, 196, 84), width=6)
+        sx, sy, sr = 930, 650, 70 + 5 * math.sin(t * 4)
+        for k in range(4):                                   # Blendstrahlen zum Gesicht (prallen an der Brille ab)
+            ziel = (B / 2 + 150, 930 + k * 30)
+            lauf_ = (t * 1.6 + k * 0.25) % 1
+            x0, y0 = sx - 70, sy + 50 + k * 14
+            xa, ya = x0 + (ziel[0] - x0) * lauf_, y0 + (ziel[1] - y0) * lauf_
+            xb, yb = x0 + (ziel[0] - x0) * min(1, lauf_ + 0.3), y0 + (ziel[1] - y0) * min(1, lauf_ + 0.3)
+            d.line([(x0, y0), ziel], fill=(250, 196, 84, 255), width=3)
+            d.line([(xa, ya), (xb, yb)], fill=GELB, width=10)
+        _sonne(d, sx, sy, sr, t)
+        if brille_auf:
+            _funkeln(d, B / 2 + 190, 930, 90, t)
+            _funkeln(d, B / 2 - 110, 960, 46, t + 0.4)
+    if p.get("schweiss"):                                    # Schweißtropfen fliegen von der Stirn
+        for q in range(7):
+            ph = (t * 1.1 + q * 0.19) % 1
+            seite = -1 if q % 2 else 1
+            x = B / 2 + seite * (250 + 150 * ph + 16 * q)
+            y = 800 + q * 34 + 260 * ph * ph
+            r_ = 22 - 8 * ph
+            d.polygon([(x, y - r_ * 2.2), (x - r_, y), (x + r_, y)], fill=SOFT_BLUE)
+            d.ellipse([x - r_, y - r_, x + r_, y + r_], fill=SOFT_BLUE, outline=MIDNIGHT, width=4)
     pop(d, B / 2, 480, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
+    pf = {"gruen": GRUEN, "coral": CORAL, "blau": SOFT_BLUE}.get(p.get("farbe", "coral"), CORAL)
     hoehen = {"stirn": 815, "augen": 975, "kiefer": 1150, "nacken": 1290}
     for i, (wort, seite, wo) in enumerate(p.get("pfeile", [])):
         bei = p["bei"][i] if p.get("bei") else 0.6 + i * 0.6
@@ -993,17 +1133,17 @@ def sz_gesicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         y = hoehen.get(wo, 975)
         innen = {"stirn": 40, "augen": 215, "kiefer": 200, "nacken": 120}.get(wo, 200)
         if seite == "l":
-            _pfeil(d, 40, y, B / 2 - innen, y, CORAL, k)
+            _pfeil(d, 40, y, B / 2 - innen, y, pf, k)
             anker, tx = "lm", 44
         else:
-            _pfeil(d, B - 40, y, B / 2 + innen, y, CORAL, k)
+            _pfeil(d, B - 40, y, B / 2 + innen, y, pf, k)
             anker, tx = "rm", B - 44
         if k > 0.9:
             d.text((tx, y - 62), wort, font=schrift(60), fill=CREME, anchor=anker, stroke_width=6, stroke_fill=MIDNIGHT)
+    pop(d, B / 2, 1540, p.get("zeile", ""), p.get("g", 84), t - p.get("zeile_bei", dauer * 0.4), fill=CREME)
     return img
 
 
-HAUT_E, HAUT_SCHATTEN, HAAR_E = (240, 200, 166), (222, 176, 140), (64, 44, 34)
 
 
 def _seitenfigur(lunge: float, verkrampft: float, farbe, brille: bool) -> Image.Image:
@@ -1267,13 +1407,16 @@ def sz_schichten(t: float, dauer: float, p: dict | None = None) -> Image.Image:
 def sz_figur(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     """Die Figur in einer Pose, Titel oben, Sprechblasen nacheinander, Zeile unten."""
     p = p or {}
-    img = tag(t * 0.25) if p.get("grund", "tag") == "tag" else nacht().copy()
+    img = sommertag(t * 0.25) if p.get("grund") == "sommer" else tag(t * 0.25) if p.get("grund", "tag") == "tag" else nacht().copy()
     d = ImageDraw.Draw(img)
     atem = 1 + 0.012 * math.sin(t * 3.2)
     if p.get("pose") == "kampf":
         regenlauf(img, t, knie=p.get("knie", True))
     else:
         aufkleben(img, M.figur(p.get("pose", "zeigen"), int(800 * atem), p.get("person", "er")), B / 2 - 190, 1410)
+    if p.get("funkeln"):
+        d = ImageDraw.Draw(img)
+        _funkeln(d, B / 2 - 120, 772, 64, t)
     pop(d, B / 2, 500, p.get("titel", ""), p.get("titel_g", 130), t - dauer * 0.08, fill=CORAL)
     blasen = p.get("blasen", [])
     for i, w in enumerate(blasen):

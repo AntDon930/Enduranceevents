@@ -55,7 +55,9 @@
      3.49,
      5
     ]
-   ]
+   ],
+   "grund": "sommer",
+   "funkeln": true
   },
   {
    "bild": "gesicht",
@@ -156,19 +158,19 @@
    "balken": [
     [
      "LÄCHELN",
-     0.3,
+     0.25,
      "±0",
      "blau"
     ],
     [
      "NORMAL",
-     2.23,
+     2.2,
      "+2,2 %",
      "gelb"
     ],
     [
      "STIRNRUNZELN",
-     2.78,
+     2.8,
      "+2,8 %",
      "coral"
     ]
@@ -198,15 +200,46 @@
      16.71,
      7
     ]
+   ],
+   "gesichter": [
+    "laecheln",
+    "normal",
+    "stirn"
+   ],
+   "raster": [
+    "+1 %",
+    "+2 %",
+    "+3 %"
    ]
   },
   {
-   "bild": "figur",
-   "pose": "cool",
+   "bild": "gesicht",
+   "pose": "brille",
    "titel": "MIT BRILLE",
-   "blasen": [],
-   "zeile": "GESICHT BLEIBT LOCKER",
-   "g": 96,
+   "farbe": "gruen",
+   "pfeile": [
+    [
+     "STIRN LOCKER",
+     "r",
+     "stirn"
+    ],
+    [
+     "KIEFER LOCKER",
+     "r",
+     "kiefer"
+    ],
+    [
+     "NACKEN LOCKER",
+     "l",
+     "nacken"
+    ]
+   ],
+   "bei": [
+    0.35,
+    0.75,
+    1.1
+   ],
+   "zeile": "",
    "text": "Mit Brille bleibt dein Gesicht locker.",
    "teile": [
     [
@@ -236,18 +269,14 @@
    ]
   },
   {
-   "bild": "figur",
-   "pose": "brille",
+   "bild": "gesicht",
+   "pose": "leiden",
    "titel": "UND JA …",
-   "blasen": [
-    "Niemand sieht,",
-    "wie sehr du leidest"
-   ],
-   "blasen_bei": [
-    0.6,
-    1.2
-   ],
-   "zeile": "",
+   "schweiss": true,
+   "pfeile": [],
+   "zeile": "NIEMAND SIEHT, WIE DU LEIDEST",
+   "zeile_bei": 0.7,
+   "g": 76,
    "text": "Und ja: Niemand sieht, wie sehr du leidest.",
    "teile": [
     [
@@ -285,6 +314,15 @@
      25.71,
      1
     ]
+   ],
+   "grund": "sommer",
+   "paar": [
+    "cool",
+    "blinzeln"
+   ],
+   "paar_worte": [
+    "MIT",
+    "OHNE"
    ]
   }
  ],
