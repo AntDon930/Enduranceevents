@@ -565,15 +565,11 @@ def sz_frage(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     elif aktion == "boeden":                     # der Boden unter dem Läufer wechselt
         img = tag(t)
         arten = p.get("boeden", ["asphalt", "trail", "sand", "schotter", "tartan"])
-        sw, oben_, dick = 520, 1394, 52            # flacher Belag von der Seite, darunter Erde
+        sw, oben_, luft = 560, 1388, 40           # Boden im Schnitt: die Figur läuft auf der Oberfläche
         lauf_x = t * 620
-        d0 = ImageDraw.Draw(img)
-        d0.rectangle([0, oben_, B, H], fill=(58, 44, 36))
         for i in range(int(lauf_x // sw), int((lauf_x + B) // sw) + 1):
-            x = int(i * sw - lauf_x)
-            img.paste(_belag_seite(arten[i % len(arten)], sw, dick), (x, oben_))
-        d0.rectangle([0, oben_ + dick, B, oben_ + dick + 8], fill=MIDNIGHT)
-        d0.rectangle([0, 1380, B, oben_], fill=MIDNIGHT)
+            st = _belag_seite(arten[i % len(arten)], sw, H - oben_, luft)
+            img.paste(st, (int(i * sw - lauf_x), oben_ - luft), st)
         aufkleben(img, lauf(t, hoehe=640), B / 2 - 40, 1404)
     elif aktion == "hantel":
         img = gym().copy()
@@ -828,27 +824,63 @@ def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
     return img
 
 
+BELAG_NAME = {"asphalt": "ASPHALT", "trail": "TRAIL", "sand": "SAND", "schotter": "SCHOTTER", "tartan": "TARTAN",
+              "rasen": "RASEN", "schnee": "SCHNEE"}
+
+
 @lru_cache(maxsize=None)
-def _belag_seite(art: str, w: int, h: int) -> Image.Image:
-    """Ein Stück Belag von der Seite: flacher Streifen in der Farbe des Untergrunds, feine Körnung."""
+def _belag_seite(art: str, w: int, h: int, luft: int = 40) -> Image.Image:
+    """Ein Stück Boden im Schnitt, von der Seite: oben die Oberfläche, auf der die Figur läuft
+    (Trail bucklig mit Steinen, Wurzeln und Gras, Sand in Wellen, Schotter aus Kieseln, Tartan
+    mit weißer Linie), darunter das Material. `luft` Pixel über der Lauflinie bleiben frei."""
     r = random.Random("seite" + art)
     grund = {"asphalt": (72, 78, 88), "trail": (136, 98, 66), "sand": (232, 204, 148), "schotter": (150, 146, 136),
              "tartan": (190, 72, 60), "rasen": (74, 150, 78), "schnee": (236, 242, 248)}.get(art, (90, 96, 104))
-    img = Image.new("RGB", (w, h), grund)
+    hell = tuple(min(255, c + 28) for c in grund)
+    dunkel = tuple(max(0, c - 30) for c in grund)
+    img = Image.new("RGBA", (w, h + luft), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    hell = tuple(min(255, c + 26) for c in grund)
-    dunkel = tuple(max(0, c - 26) for c in grund)
-    for _ in range(int(w * h / 260)):
-        x, y = r.randrange(w), r.randrange(8, h)
-        g = r.randrange(3, 9 if art in ("schotter", "trail") else 5)
-        d.ellipse([x, y, x + g, y + g * 0.7], fill=r.choice([hell, dunkel]))
-    d.rectangle([0, 0, w, 10], fill=hell)                       # helle Oberkante
-    if art == "trail":
-        for _ in range(5):
-            x = r.randrange(20, w - 60)
-            d.ellipse([x, -14, x + r.randrange(34, 60), 22], fill=(150, 150, 150), outline=(84, 70, 60), width=3)
-    if art == "tartan":
-        d.rectangle([0, 0, w, 8], fill=(244, 240, 232))
+    welle = {"trail": 9, "sand": 12, "schotter": 4}.get(art, 0)
+    kante = [(x, luft + welle * (math.sin(x / 38 + len(art)) + 0.5 * math.sin(x / 15))) for x in range(0, w + 8, 8)]
+    kante[0] = (0, luft)
+    kante[-1] = (w, luft)                                          # Stücke schließen bündig an
+    d.polygon(kante + [(w, h + luft), (0, h + luft)], fill=grund)
+    d.rectangle([0, luft + h * 0.72, w, h + luft], fill=dunkel)      # nach unten dunkler
+    for _ in range(int(w * h / 420)):
+        x, y = r.randrange(w), r.randrange(luft + 26, h + luft)
+        g = r.randrange(4, 14 if art in ("schotter", "trail") else 7)
+        d.ellipse([x, y, x + g, y + g * 0.7], fill=r.choice([hell, dunkel, grund]))
+    d.line(kante, fill=hell, width=12)
+    if art == "asphalt":
+        d.rectangle([0, luft, w, luft + 16], fill=(52, 58, 68))
+        d.rectangle([0, luft + 16, w, luft + 22], fill=hell)
+    elif art == "tartan":
+        d.rectangle([0, luft, w, luft + 12], fill=(244, 240, 232))
+        d.rectangle([0, luft + 64, w, luft + 76], fill=(60, 64, 72))   # Gummibelag auf Asphalt
+        d.rectangle([0, luft + 76, w, h + luft], fill=(88, 94, 104))
+    elif art == "trail":
+        for _ in range(4):                                          # Steine, halb im Boden
+            x, b_ = r.randrange(20, w - 90), r.randrange(44, 84)
+            y = luft + welle * math.sin(x / 38 + len(art))
+            d.ellipse([x, y - b_ * 0.35, x + b_, y + b_ * 0.4], fill=(156, 156, 156), outline=(70, 62, 58), width=5)
+        for _ in range(3):                                          # Wurzeln
+            x = r.randrange(10, w - 120)
+            d.arc([x, luft - 20, x + 110, luft + 44], 180, 360, fill=(84, 58, 38), width=10)
+        for _ in range(9):                                          # Grasbüschel
+            x = r.randrange(w)
+            for n in (-10, 0, 10):
+                d.line([x, luft + 6, x + n, luft - r.randrange(16, 34)], fill=(74, 150, 78), width=5)
+    elif art == "sand":
+        for y in range(luft + 40, h + luft, 54):
+            d.line([(x, y + 8 * math.sin(x / 30 + y)) for x in range(0, w + 8, 8)], fill=(208, 178, 122), width=5)
+    elif art == "schotter":
+        for _ in range(60):                                         # Kiesel obenauf
+            x, g = r.randrange(w - 30), r.randrange(14, 30)
+            y = luft + r.randrange(-8, 22)
+            c = r.choice([120, 150, 176, 200])
+            d.ellipse([x, y, x + g, y + g * 0.7], fill=(c, c - 4, c - 12), outline=(84, 82, 78), width=3)
+    f = schrift(96)
+    d.text((w / 2, luft + h * 0.5), BELAG_NAME.get(art, art.upper()), font=f, fill=CREME if art != "sand" else (120, 92, 50), anchor="mm")
     return img
 
 
