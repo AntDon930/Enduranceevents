@@ -663,7 +663,10 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: 0; }
      Nutzer am 07.12.2026: „nicht so hoch … schmaler … nach links
      schieben" - rechtsbündig und 44 px hoch wirkte sie fehl am Platz):
      34 px statt 44, beginnt an der linken Kante unter der Marke. */
-  .top-actions { justify-content: flex-start; margin-left: 0; }
+  .top-actions { justify-content: flex-start; margin-left: 0; flex: 1 1 100%; }
+  /* „Anmelden" bleibt rechts (vom Nutzer am 07.12.2026: „das anmelden soll
+     rechts stehen") - nur Hell/Dunkel und DE/EN rücken nach links. */
+  .top-actions #auth-mount { margin-left: auto; }
   .icon-btn { width: 34px; height: 34px; }
   .lang-switch { padding: 2px; }
   .lang-btn { min-height: 28px; padding: 3px 10px; font-size: 0.8rem; }
