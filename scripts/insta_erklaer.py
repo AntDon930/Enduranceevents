@@ -88,6 +88,18 @@ def aufkleben(bild: Image.Image, teil: Image.Image, mx: float, unten: float) -> 
     bild.alpha_composite(teil, (int(mx - teil.width / 2), int(unten - teil.height)))
 
 
+def hinstellen(bild: Image.Image, teil: Image.Image, mx: float, boden: float = 1404) -> None:
+    """Stellt die Figur wirklich auf den Boden: Der weiche Rand unter den Schuhen zählt nicht mit,
+    darunter liegt ein Schatten auf der Straße."""
+    kasten = teil.getchannel("A").point(lambda v: 255 if v > 200 else 0).getbbox() or (0, 0, teil.width, teil.height)
+    cx = mx - teil.width / 2 + (kasten[0] + kasten[2]) / 2
+    br = (kasten[2] - kasten[0]) * 0.56
+    schatten = Image.new("RGBA", bild.size, (0, 0, 0, 0))
+    ImageDraw.Draw(schatten).ellipse([cx - br, boden - 16, cx + br, boden + 22], fill=(0, 20, 34, 150))
+    bild.alpha_composite(schatten)
+    bild.alpha_composite(teil, (int(mx - teil.width / 2), int(boden - kasten[3])))
+
+
 def blase(d, x, y, s, g, t, spitze_x: float | None = None) -> None:
     """Sprechblase (Creme, Midnight-Kontur), poppt ab t = 0 auf."""
     if t <= 0:
@@ -529,8 +541,8 @@ def sz_schluss(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     sprung = abs(math.sin(t * 5.2)) * 46
     if p.get("paar"):                                        # zwei Figuren nebeneinander, hüpfen im Wechsel
         for i, pose in enumerate(p["paar"][:2]):
-            sp = abs(math.sin(t * 5.2 + i * 1.6)) * 34
-            aufkleben(img, M.figur(pose, 640), B / 2 + (-230 if i == 0 else 230), 1410 - sp)
+            atem_ = 1 + 0.012 * math.sin(t * 3.2 + i * 1.6)
+            hinstellen(img, M.figur(pose, int(640 * atem_)), B / 2 + (-230 if i == 0 else 230))
         d = ImageDraw.Draw(img)
         if p.get("paar_worte"):
             for i, w in enumerate(p["paar_worte"][:2]):
@@ -1413,10 +1425,11 @@ def sz_figur(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     if p.get("pose") == "kampf":
         regenlauf(img, t, knie=p.get("knie", True))
     else:
-        aufkleben(img, M.figur(p.get("pose", "zeigen"), int(800 * atem), p.get("person", "er")), B / 2 - 190, 1410)
+        (hinstellen if p.get("grund") == "sommer" else aufkleben)(
+            img, M.figur(p.get("pose", "zeigen"), int(800 * atem), p.get("person", "er")), B / 2 - 190, 1404 if p.get("grund") == "sommer" else 1410)
     if p.get("funkeln"):
         d = ImageDraw.Draw(img)
-        _funkeln(d, B / 2 - 120, 772, 64, t)
+        _funkeln(d, B / 2 - 120, 818, 64, t)
     pop(d, B / 2, 500, p.get("titel", ""), p.get("titel_g", 130), t - dauer * 0.08, fill=CORAL)
     blasen = p.get("blasen", [])
     for i, w in enumerate(blasen):
