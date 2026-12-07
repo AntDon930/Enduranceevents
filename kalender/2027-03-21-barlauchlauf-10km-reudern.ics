@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-barlauchlauf-10km-reudern@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Bärlauchlauf
+LOCATION:Reudern\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.beuren.de
+ /freizeit-kultur/veranstaltungen/veranstaltungskalender-beuren/4419/29-ba
+ erlauchlauf
+TRANSP:TRANSPARENT
+URL:https://www.beuren.de/freizeit-kultur/veranstaltungen/veranstaltungska
+ lender-beuren/4419/29-baerlauchlauf
+END:VEVENT
+END:VCALENDAR

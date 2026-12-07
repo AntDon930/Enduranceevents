@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-uber-stockse-und-steinchen-70km-nienburg@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Über Stöckse und Steinchen – CTF 70 km
+LOCATION:Nienburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 70 km\nhttp://www.rsc
+ -nienburg.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsc-nienburg.de/
+END:VEVENT
+END:VCALENDAR

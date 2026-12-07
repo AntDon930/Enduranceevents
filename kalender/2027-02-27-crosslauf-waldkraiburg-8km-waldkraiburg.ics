@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-crosslauf-waldkraiburg-8km-waldkraiburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Crosslauf - Waldkraiburg
+LOCATION:Waldkraiburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://www.crosslauf-i
+ s.de/pages/archiv/ausschreibungen/2027/CRL01.php
+TRANSP:TRANSPARENT
+URL:https://www.crosslauf-is.de/pages/archiv/ausschreibungen/2027/CRL01.ph
+ p
+END:VEVENT
+END:VCALENDAR

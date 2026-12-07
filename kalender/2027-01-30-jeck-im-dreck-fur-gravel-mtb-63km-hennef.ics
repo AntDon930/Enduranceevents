@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-jeck-im-dreck-fur-gravel-mtb-63km-hennef@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Jeck im Dreck für Gravel & MTB – CTF 63 km
+LOCATION:Hennef\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 63 km\nhttp://www.rad
+ club-cito-hennef.de
+TRANSP:TRANSPARENT
+URL:http://www.radclub-cito-hennef.de
+END:VEVENT
+END:VCALENDAR

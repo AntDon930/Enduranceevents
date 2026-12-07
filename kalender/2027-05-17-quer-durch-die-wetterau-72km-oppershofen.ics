@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-quer-durch-die-wetterau-72km-oppershofen@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Quer durch die Wetterau – RTF 72 km
+LOCATION:Oppershofen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 72 km\nhttp://www.rsv-opper
+ shofen.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-oppershofen.de
+END:VEVENT
+END:VCALENDAR

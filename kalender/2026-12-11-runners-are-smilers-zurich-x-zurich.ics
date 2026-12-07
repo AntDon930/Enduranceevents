@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-runners-are-smilers-zurich-x-zurich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Runners Are Smilers Zürich
+LOCATION:Zürich\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://ch.srichinmoyrace
+ s.org/self-transcendence-testlaufe-zurich/
+TRANSP:TRANSPARENT
+URL:https://ch.srichinmoyraces.org/self-transcendence-testlaufe-zurich/
+END:VEVENT
+END:VCALENDAR

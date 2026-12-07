@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-lust-und-genuss-im-ahrtal-146km-bad-neuenahr-ahrweiler@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Lust und Genuss im Ahrtal – RTF 146 km
+LOCATION:Bad Neuenahr-Ahrweiler\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 146 km\nhttps://www.rsvstur
+ mvogel.de/rtf
+TRANSP:TRANSPARENT
+URL:https://www.rsvsturmvogel.de/rtf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-25-b2run-dusseldorf-6km-dusseldorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:B2Run Düsseldorf
+LOCATION:Düsseldorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.b2run.de/s
+ hop/modules/shop/2027/b2run-duesseldorf-2027
+TRANSP:TRANSPARENT
+URL:https://www.b2run.de/shop/modules/shop/2027/b2run-duesseldorf-2027
+END:VEVENT
+END:VCALENDAR

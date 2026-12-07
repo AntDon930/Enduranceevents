@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-swim-run-in-der-sudstadt-x-maria-enzersdorf@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:SWIM & RUN in der Südstadt
+LOCATION:Maria Enzersdorf\, Österreich
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: -\nhttps://www.time-now-
+ sports.at/swim-run-2027/
+TRANSP:TRANSPARENT
+URL:https://www.time-now-sports.at/swim-run-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-38-marktlauf-ybbsitz-moststrasse-laufcup-x-marktplatz@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:38. Marktlauf Ybbsitz (Moststraße-Laufcup)
+LOCATION:Marktplatz\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.ybbsitz.at
+TRANSP:TRANSPARENT
+URL:http://www.ybbsitz.at
+END:VEVENT
+END:VCALENDAR

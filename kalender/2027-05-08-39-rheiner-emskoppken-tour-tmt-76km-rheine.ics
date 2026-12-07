@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-39-rheiner-emskoppken-tour-tmt-76km-rheine@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:39. Rheiner Emsköppken-Tour - TMT – RTF 76 km
+LOCATION:Rheine\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 76 km\nhttps://www.emsstern
+ -rheine.de/
+TRANSP:TRANSPARENT
+URL:https://www.emsstern-rheine.de/
+END:VEVENT
+END:VCALENDAR

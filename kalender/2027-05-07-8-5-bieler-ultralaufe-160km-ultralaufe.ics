@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-07-8-5-bieler-ultralaufe-160km-ultralaufe@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:8. 5. Bieler Ultraläufe
+LOCATION:Ultraläufe\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 160 km\nhttps://www.ultrabie
+ lersee.ch
+TRANSP:TRANSPARENT
+URL:https://www.ultrabielersee.ch
+END:VEVENT
+END:VCALENDAR

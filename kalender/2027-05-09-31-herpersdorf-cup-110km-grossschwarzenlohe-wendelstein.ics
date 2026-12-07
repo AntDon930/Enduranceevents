@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-31-herpersdorf-cup-110km-grossschwarzenlohe-wendelstein@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:31. Herpersdorf-Cup – RTF 110 km
+LOCATION:Großschwarzenlohe-Wendelstein\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://rcherpersdo
+ rf.de
+TRANSP:TRANSPARENT
+URL:https://rcherpersdorf.de
+END:VEVENT
+END:VCALENDAR

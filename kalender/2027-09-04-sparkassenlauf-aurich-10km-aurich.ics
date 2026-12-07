@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-sparkassenlauf-aurich-10km-aurich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Sparkassenlauf Aurich – 10 km Stadtlauf (dreimaliger 3\,3 km Rundk
+ urs)
+LOCATION:Aurich\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.citylauf-
+ aurich.de
+TRANSP:TRANSPARENT
+URL:https://www.citylauf-aurich.de
+END:VEVENT
+END:VCALENDAR

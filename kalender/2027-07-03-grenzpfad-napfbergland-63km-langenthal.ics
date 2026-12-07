@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-grenzpfad-napfbergland-63km-langenthal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Grenzpfad Napfbergland
+LOCATION:Langenthal\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 63 km\nhttps://my.raceresult
+ .com/438155/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/438155/
+END:VEVENT
+END:VCALENDAR

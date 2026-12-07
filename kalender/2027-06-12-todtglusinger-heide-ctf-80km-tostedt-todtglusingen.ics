@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-todtglusinger-heide-ctf-80km-tostedt-todtglusingen@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Todtglüsinger Heide CTF – CTF 80 km
+LOCATION:Tostedt/Todtglüsingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 80 km\nhttps://www.to
+ dtgluesinger-sv.de
+TRANSP:TRANSPARENT
+URL:https://www.todtgluesinger-sv.de
+END:VEVENT
+END:VCALENDAR

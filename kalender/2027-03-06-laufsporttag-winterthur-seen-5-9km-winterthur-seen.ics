@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-laufsporttag-winterthur-seen-5-9km-winterthur-seen@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Laufsporttag Winterthur-Seen
+LOCATION:Winterthur-Seen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.9 km\nhttps://www.zuerilau
+ fcup.ch/12-laeufe/laufsporttag-winterthur
+TRANSP:TRANSPARENT
+URL:https://www.zuerilaufcup.ch/12-laeufe/laufsporttag-winterthur
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-rund-um-den-spiemont-33km-st-wendel-niederlinxweiler@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Rund um den Spiemont – CTF 33 km
+LOCATION:St. Wendel-Niederlinxweiler\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 33 km\nhttp://www.rsf
+ -niederlinxweiler.de
+TRANSP:TRANSPARENT
+URL:http://www.rsf-niederlinxweiler.de
+END:VEVENT
+END:VCALENDAR

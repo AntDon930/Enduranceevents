@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-rtf-leinebergland-50km-gronau-leine@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:RTF-Leinebergland – RTF 50 km
+LOCATION:Gronau (Leine)\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 50 km\nhttps://www.rsg-gron
+ au.de/rtf-leinebergland/
+TRANSP:TRANSPARENT
+URL:https://www.rsg-gronau.de/rtf-leinebergland/
+END:VEVENT
+END:VCALENDAR

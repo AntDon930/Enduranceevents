@@ -9,11 +9,12 @@ UID:2027-04-11-internationale-grawe-oichtentallauf-21-1km-nussdorf-am-haun
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Internationale Grawe Oichtentallauf
+SUMMARY:Internationale Grawe Oichtentallauf – 21\,1 km Halbmarathon = 6\,1
+  km + 3 x 5 km
 LOCATION:Nußdorf am Haunsberg\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.oichten
- tal-lauf.at
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://oichtental-
+ lauf.at/oichtental-lauf-ausschreibung-lauf/
 TRANSP:TRANSPARENT
-URL:https://www.oichtental-lauf.at
+URL:https://oichtental-lauf.at/oichtental-lauf-ausschreibung-lauf/
 END:VEVENT
 END:VCALENDAR

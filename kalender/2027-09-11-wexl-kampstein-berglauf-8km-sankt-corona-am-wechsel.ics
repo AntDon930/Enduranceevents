@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-wexl-kampstein-berglauf-8km-sankt-corona-am-wechsel@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Wexl-Kampstein Berglauf
+LOCATION:Sankt Corona am Wechsel\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://buckltour.at/ev
+ ents/wexl-kampsteinlauf
+TRANSP:TRANSPARENT
+URL:https://buckltour.at/events/wexl-kampsteinlauf
+END:VEVENT
+END:VCALENDAR

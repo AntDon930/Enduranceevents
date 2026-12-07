@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-sparkassen-munsterland-giro-jedermann-x-borken@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Sparkassen Münsterland Giro – Jedermann
+LOCATION:Borken\, Deutschland
+DESCRIPTION:Sportart: Fahrrad\nLänge: -\nhttps://muensterland-giro.de
+TRANSP:TRANSPARENT
+URL:https://muensterland-giro.de
+END:VEVENT
+END:VCALENDAR

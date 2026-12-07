@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-radsport-event-in-kuchen-71km-kuchen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Radsport-Event in Kuchen – Radmarathon 71 km
+LOCATION:Kuchen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 71 km\nhttps://www.ftsv.de/
+ abteilungen/stauferland-rtf/
+TRANSP:TRANSPARENT
+URL:https://www.ftsv.de/abteilungen/stauferland-rtf/
+END:VEVENT
+END:VCALENDAR

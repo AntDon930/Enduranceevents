@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-rund-um-die-goldstadt-95km-keltern-niebelsbach@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Rund um die Goldstadt – RTF 95 km
+LOCATION:Keltern-Niebelsbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 95 km\nhttp://www.rsv-ellme
+ ndingen.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsv-ellmendingen.de/
+END:VEVENT
+END:VCALENDAR

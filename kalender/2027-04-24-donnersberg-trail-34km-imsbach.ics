@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Donnersberg Trail
 LOCATION:Imsbach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 34 km\nhttps://my.raceresult.
- com/436137/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 34 km\nhttps://lc-donnersberg
+ .de/ausschreibung-trail/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/436137/
+URL:https://lc-donnersberg.de/ausschreibung-trail/
 END:VEVENT
 END:VCALENDAR
