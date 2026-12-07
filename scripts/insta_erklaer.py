@@ -750,7 +750,8 @@ def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
     import random
     r = random.Random(art)
     grund = {"asphalt": (72, 78, 88), "rasen": (74, 150, 78), "trail": (136, 98, 66),
-             "sand": (232, 204, 148), "schnee": (236, 242, 248)}.get(art, (90, 96, 104))
+             "sand": (232, 204, 148), "schnee": (236, 242, 248), "tartan": (190, 72, 60),
+             "laufband": (34, 38, 46)}.get(art, (90, 96, 104))
     img = Image.new("RGB", (w, h), grund)
     d = ImageDraw.Draw(img)
     if art == "asphalt":
@@ -784,6 +785,21 @@ def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
         for _ in range(300):
             x, y = r.randrange(w), r.randrange(h)
             d.ellipse([x, y, x + 3, y + 3], fill=r.choice([(196, 166, 110), (246, 226, 180)]))
+    elif art == "tartan":
+        img.paste((190, 72, 60), [0, 0, w, h])
+        for _ in range(700):
+            x, y = r.randrange(w), r.randrange(h)
+            d.ellipse([x, y, x + 3, y + 3], fill=r.choice([(168, 58, 48), (214, 96, 82)]))
+        for x in (w * 0.2, w * 0.8):
+            d.rectangle([x - 4, 0, x + 4, h], fill=(244, 240, 232))
+    elif art == "laufband":
+        img.paste((34, 38, 46), [0, 0, w, h])
+        for y in range(0, h, 26):
+            d.line([26, y, w - 26, y], fill=(52, 58, 68), width=3)
+        d.rectangle([0, 0, 22, h], fill=(150, 158, 170))
+        d.rectangle([w - 22, 0, w, h], fill=(150, 158, 170))
+        for y in range(40, h, 170):
+            d.polygon([(w / 2, y), (w / 2 - 26, y + 34), (w / 2 + 26, y + 34)], fill=(90, 98, 112))
     elif art == "schnee":
         for _ in range(240):
             x, y = r.randrange(w), r.randrange(h)
@@ -800,7 +816,8 @@ def sz_bahnen(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     bahnen = p.get("bahnen", [])
     n = max(1, len(bahnen))
     pop(d, B / 2, 480, p.get("oben", ""), p.get("oben_g", 96), t - 0.05, fill=CREME, kontur=None)
-    links, rechts, oben, unten, luecke = 70, B - 70, 600, 1370, 18
+    merk = any(len(x) > 4 for x in bahnen)                  # Merkmale als Punkte unter der Bahn
+    links, rechts, oben, unten, luecke = 70, B - 70, (570 if merk else 600), (1180 if merk else 1370), 18
     w = int((rechts - links - luecke * (n - 1)) / n)
     h = unten - oben
     farben = {"coral": CORAL, "blau": SOFT_BLUE, "gruen": GRUEN, "gelb": GELB, "creme": CREME}
@@ -831,7 +848,17 @@ def sz_bahnen(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             cy = oben + h * 0.55
             d.rounded_rectangle([x + 8, cy - 78, x + w - 8, cy + 78], radius=30, fill=MIDNIGHT, outline=farbe, width=7)
             d.text((x + w / 2, cy), b[2], font=schrift(g), fill=farbe, anchor="mm")
-    pop(d, B / 2, 1450, p.get("zeile", ""), p.get("g", 88), t - p.get("zeile_bei", dauer * 0.7), fill=GRUEN, kontur=None)
+            for j, punkt in enumerate(b[4] if len(b) > 4 else []):
+                if tt < 0.9 + j * 0.35:
+                    break
+                y = unten + 62 + j * 62
+                gp = 40
+                while gp > 26 and d.textlength(punkt, font=schrift(gp, False)) > w - 46:
+                    gp -= 2
+                d.ellipse([x + 8, y - 8, x + 24, y + 8], fill=farbe)
+                d.text((x + 38, y), punkt, font=schrift(gp, False), fill=CREME, anchor="lm")
+    if p.get("zeile"):
+        pop(d, B / 2, 1450, p["zeile"], p.get("g", 88), t - p.get("zeile_bei", dauer * 0.7), fill=GRUEN, kontur=None)
     if p.get("klein"):
         d.text((B / 2, 1530), p["klein"], font=schrift(34), fill=SOFT_BLUE, anchor="mm")
     return img
