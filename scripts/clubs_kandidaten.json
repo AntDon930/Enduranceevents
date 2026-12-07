@@ -236,17 +236,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:2122790",
-  "name": "Social Running Club Abensberg",
-  "stadt": "Abensberg",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/2122790",
-  "letzter_beleg": "2026-12-06",
-  "grund": "Strava beigetreten 05.12.2026: nur ein Einzeltermin (Nikolauslauf, 06.12.2026, 14:00, Freibadweg 2A, 2 × 5 km in 7:00 min/km); regelmäßiger Treff nicht belegt.",
-  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
-  "geprueft": "2026-12-05"
- },
- {
   "schluessel": "ig:edelstencyclingclub",
   "name": "Edelsten Cycling Club",
   "stadt": "Aschaffenburg",
@@ -3217,6 +3206,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:1983285",
+  "name": "SLOW CIRCLE RUN CLUB",
+  "stadt": "Hamburg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1983285",
+  "letzter_beleg": "2026-12-06",
+  "grund": "War bis 07.12.2026 Club mit Einzelterminen (Treffpunkt Kjeks am Stadtpark); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "ig:lecirqle",
   "name": "cirqle",
   "stadt": "Hannover",
@@ -3650,6 +3650,18 @@
   "hinweis": "aus clubs.json übernommen am 26.11.2026",
   "strava": "https://www.strava.com/clubs/260630",
   "webseite": "https://www.sportscheck.com/"
+ },
+ {
+  "schluessel": "strava:1263882",
+  "name": "Mühlen Freibier Cycling Club (MFCC)",
+  "stadt": "Köln",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1263882",
+  "letzter_beleg": "2026-12-06",
+  "grund": "War bis 07.12.2026 Club mit Einzelterminen (Treffpunkt Rathenauplatz); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers",
+  "geprueft": "2026-12-07",
+  "webseite": "https://muehlenkoelsch.de/friends-family/muehlen-freibier-cycling-club/"
  },
  {
   "schluessel": "strava:1438055",
@@ -4813,6 +4825,17 @@
   "webseite": "https://hochschulsport.uni-rostock.de/angebote/aktueller_zeitraum/_UniRunClub.html"
  },
  {
+  "schluessel": "strava:1927940",
+  "name": "COWO Run Club",
+  "stadt": "Saarbrücken",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1927940",
+  "letzter_beleg": "2026-12-03",
+  "grund": "War bis 07.12.2026 Club mit Einzelterminen (Treffpunkt Mainzer Straße 96); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "ig:bloom.running.club",
   "name": "BLOOM RUNNING CLUB",
   "stadt": "Salzburg",
@@ -5312,18 +5335,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:vicc",
-  "name": "VICC – Vienna International Cycle Club",
-  "stadt": "Wien",
-  "art": "Fahrrad",
-  "letzter_beleg": null,
-  "grund": "Sonntagsausfahrt 10:00 (Sep–Mai) / 9:00 (Jun–Aug) ab Steinitzsteg laut vicc.racing, 40/70 km; kein datierter Beleg ab 01.07.2026",
-  "strava": "https://www.strava.com/clubs/vicc",
-  "webseite": "https://vicc.racing/cyclinginvienna",
-  "instagram": "https://www.instagram.com/viccrd/",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "strava:viennacyclingcartel",
   "name": "Vienna Cycling Cartel",
   "stadt": "Wien",
@@ -5511,17 +5522,6 @@
   "grund": "Frauen-Rennradausfahrt Di 18:00 CycleLab Flüelastrasse 16 / 18:15 Café Thiwa (Triemli), April–Anfang Oktober, laut Strava/Suche; kein datierter Beleg aus Saison 2026",
   "strava": "https://www.strava.com/clubs/900211",
   "instagram": "https://www.instagram.com/freewheels.zrh/",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:klabhaus",
-  "name": "KLABHAUS Cycle Club Zürich",
-  "stadt": "Zürich",
-  "art": "Fahrrad",
-  "letzter_beleg": null,
-  "grund": "Strava lädt zu Ausfahrten ein, aber kein Wochentag/Treffpunkt und kein datierter Beleg gefunden",
-  "strava": "https://www.strava.com/clubs/klabhaus",
-  "instagram": "https://www.instagram.com/klabhaus/",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
