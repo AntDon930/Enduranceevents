@@ -951,6 +951,121 @@ def sz_bahnen(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def _pfeil(d, x0, y0, x1, y1, farbe, k=1.0, dick=34):
+    """Dicker Pfeil von (x0, y0) nach (x1, y1); `k` 0–1 lässt ihn wachsen."""
+    x1, y1 = x0 + (x1 - x0) * k, y0 + (y1 - y0) * k
+    l = math.hypot(x1 - x0, y1 - y0)
+    if l < 30:
+        return
+    ux, uy = (x1 - x0) / l, (y1 - y0) / l
+    bx, by = x1 - ux * 56, y1 - uy * 56
+    d.line([(x0, y0), (bx, by)], fill=farbe, width=dick)
+    d.polygon([(x1, y1), (bx - uy * 44, by + ux * 44), (bx + uy * 44, by - ux * 44)], fill=farbe)
+
+
+def sz_gesicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Das Gesicht groß: Pfeile zeigen nacheinander, wo die Anspannung sitzt.
+    `pfeile`: [[Wort, Seite (l/r), Höhe (stirn/augen/kiefer/nacken)], …], `bei` Sekunden je Pfeil."""
+    p = p or {}
+    img = nacht().copy()
+    fig = M.figur(p.get("pose", "blinzeln"), 1500, p.get("person", "er"))
+    zittern = int(3 * math.sin(t * 22)) if p.get("pose", "blinzeln") == "blinzeln" else 0
+    img.paste(fig, (B // 2 - int(fig.size[0] * 0.5) + zittern, 430), fig)
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 480, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
+    hoehen = {"stirn": 815, "augen": 975, "kiefer": 1150, "nacken": 1290}
+    for i, (wort, seite, wo) in enumerate(p.get("pfeile", [])):
+        bei = p["bei"][i] if p.get("bei") else 0.6 + i * 0.6
+        if t < bei:
+            continue
+        k = weich((t - bei) / 0.3)
+        y = hoehen.get(wo, 975)
+        innen = {"stirn": 40, "augen": 215, "kiefer": 200, "nacken": 120}.get(wo, 200)
+        if seite == "l":
+            _pfeil(d, 40, y, B / 2 - innen, y, CORAL, k)
+            anker, tx = "lm", 44
+        else:
+            _pfeil(d, B - 40, y, B / 2 + innen, y, CORAL, k)
+            anker, tx = "rm", B - 44
+        if k > 0.9:
+            d.text((tx, y - 62), wort, font=schrift(60), fill=CREME, anchor=anker, stroke_width=6, stroke_fill=MIDNIGHT)
+    return img
+
+
+def _seitenfigur(lunge: float, neigung: float, farbe) -> Image.Image:
+    """Oberkörper von der Seite als Umriss mit Lunge; `neigung` in Grad nach vorn."""
+    w, h = 820, 760
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    cx = 260
+    d.rounded_rectangle([cx - 105, 230, cx + 105, 740], radius=100, fill=CREME, outline=MIDNIGHT, width=12)
+    d.rounded_rectangle([cx - 34, 170, cx + 34, 260], radius=20, fill=CREME, outline=MIDNIGHT, width=12)
+    d.rectangle([cx - 22, 200, cx + 22, 262], fill=CREME)
+    d.ellipse([cx - 92, 20, cx + 92, 204], fill=CREME, outline=MIDNIGHT, width=12)
+    d.polygon([(cx + 84, 104), (cx + 122, 128), (cx + 84, 140)], fill=CREME, outline=MIDNIGHT)   # Nase: Blick nach rechts
+    lh = 300 * lunge
+    d.ellipse([cx - 70, 300, cx + 70, 300 + lh], fill=farbe, outline=MIDNIGHT, width=8)
+    d.arc([cx - 96, 300 + lh - 30, cx + 96, 300 + lh + 50], 200, 340, fill=(150, 70, 60), width=12)   # Zwerchfell
+    if lunge > 0.8:
+        d.text((cx, 300 + lh / 2), "LUNGE", font=schrift(40), fill=MIDNIGHT, anchor="mm")
+    return img.rotate(-neigung, resample=Image.BICUBIC, center=(cx, 720))
+
+
+def sz_haltung(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Zwei Oberkörper von der Seite: aufrecht mit voller Lunge, verkrampft mit weniger Platz zum Atmen."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 480, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
+    atem = 0.5 + 0.5 * math.sin(t * 3.0)
+    for i, (x, lunge, neigung, farbe, wort, gut) in enumerate((
+            (290, 0.86 + 0.14 * atem, 0, (150, 214, 190), p.get("links", "LOCKER"), True),
+            (740, 0.6 + 0.06 * atem, 16, (250, 150, 140), p.get("rechts", "VERKRAMPFT"), False))):
+        bei = p["bei"][i] if p.get("bei") else 0.2 + i * dauer * 0.35
+        if t < bei:
+            continue
+        k = weich((t - bei) / 0.4)
+        fig = _seitenfigur(lunge, neigung * k, farbe)
+        img.paste(fig, (int(x - 260), 600), fig)
+        d = ImageDraw.Draw(img)
+        if gut:
+            d.line([(x - 150, 640), (x - 110, 690), (x - 40, 590)], fill=GRUEN, width=26, joint="curve")
+        else:
+            d.line([(x - 150, 600), (x - 60, 690)], fill=CORAL, width=26)
+            d.line([(x - 60, 600), (x - 150, 690)], fill=CORAL, width=26)
+        d.text((x, 1400), wort, font=schrift(64), fill=GRUEN if gut else CORAL, anchor="mm")
+    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 84), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
+    return img
+
+
+def sz_flutlicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Abends im Stadion: ein Flutlicht strahlt, die Figur trägt trotzdem Sonnenbrille."""
+    p = p or {}
+    img = nacht().copy()
+    ebene = Image.new("RGBA", (B, H), (0, 0, 0, 0))
+    de = ImageDraw.Draw(ebene)
+    fx, fy = 760, 640
+    flackern = 0.85 + 0.15 * math.sin(t * 5)
+    de.polygon([(fx - 150, fy + 110), (fx + 150, fy + 110), (520, 1420), (60, 1420)], fill=(250, 214, 110, int(70 * flackern)))
+    img.alpha_composite(ebene)
+    d = ImageDraw.Draw(img)
+    d.line([(fx, fy + 120), (fx, 1420)], fill=(110, 122, 138), width=22)
+    d.rounded_rectangle([fx - 190, fy - 130, fx + 190, fy + 130], radius=18, fill=(110, 122, 138), outline=MIDNIGHT, width=10)
+    for i in range(4):
+        for j in range(3):
+            cx, cy = fx - 135 + i * 90, fy - 84 + j * 84
+            d.ellipse([cx - 34, cy - 34, cx + 34, cy + 34], fill=(255, 226, 120) if (i + j + int(t * 6)) % 7 else CREME, outline=MIDNIGHT, width=5)
+    d.rectangle([0, 1410, B, 1424], fill=CORAL)                    # Tartanbahn
+    d.rectangle([0, 1424, B, H], fill=(190, 72, 60))
+    for y in (1500, 1620, 1760):
+        d.line([(0, y), (B, y)], fill=CREME, width=8)
+    aufkleben(img, M.figur(p.get("pose", "cool"), 780, p.get("person", "er")), 330, 1420)
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 440, p.get("titel", ""), p.get("titel_g", 96), t - 0.1, fill=CORAL)
+    pop(d, B / 2, 1560, p.get("zeile", ""), p.get("g", 84), t - dauer * 0.45, fill=CREME)
+    return img
+
+
 def sz_schichten(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     """Das Zwiebelprinzip im Schnitt: unten die Haut, darüber drei Schichten, die
     nacheinander auftauchen – Schweiß wandert nach außen.
@@ -2097,7 +2212,7 @@ def sz_urteil(t: float, dauer: float, p: dict | None = None) -> Image.Image:
 
 
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
-          "balken": sz_balken, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
+          "balken": sz_balken, "gesicht": sz_gesicht, "haltung": sz_haltung, "flutlicht": sz_flutlicht, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
           "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe, "wahrheit": sz_wahrheit, "urteil": sz_urteil}

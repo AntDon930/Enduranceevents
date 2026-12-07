@@ -12,7 +12,8 @@
   "gesicht": "Brick NE, McElhinney MJ, Metcalfe RS (2018), Psychol Sport Exerc 34:20-28: 24 trainierte Läufer, vier 6-Minuten-Läufe bei 70 % der Geschwindigkeit an der VO2max; Sauerstoffverbrauch beim Lächeln 2,78 % niedriger als beim Stirnrunzeln und 2,23 % niedriger als in der Kontrolle (d = −0,23 / −0,19). Im Balkenbild umgekehrt als Mehrverbrauch gegenüber Lächeln gezeigt. GEMESSEN WURDE STIRNRUNZELN, NICHT BLINZELN – und keine Studie hat gemessen, dass eine Sonnenbrille die Laufökonomie verbessert. Die Brücke „Blinzeln → verkrampftes Gesicht → mehr Aufwand“ ist ein Schluss von uns, kein Studienergebnis; das Bild sagt es in der Quellenzeile. de Morree & Marcora (2012): Aktivität des Stirnrunzel-Muskels steigt mit der Belastung (Radfahren).",
   "uv": "Pratt H et al. (2017), PLoS One 12(10):e0185297: Augenlider werden beim Eincremen überproportional ausgelassen (Median 14 % der Lidregion gegen 7 % im übrigen Gesicht); im Text „10 % aller Hautkrebsfälle am Augenlid“, die Pressemitteilung der Universität Liverpool nennt 5–10 %; die Autoren empfehlen UV-Sonnenbrillen. WHO: Sonnenbrille mit 99–100 % UV-A/UV-B-Schutz, am besten seitlich geschlossen.",
   "wind": "Wind, Staub, Mücken: Erfahrungssatz, keine Studie.",
-  "witz": "„Niemand sieht, wie sehr du leidest“ ist ein Scherz."
+  "witz": "„Niemand sieht, wie sehr du leidest“ ist ein Scherz.",
+  "umbau": "Umbau 07.12.2026 nach einem Vorbild des Nutzers (englisches Reel): Die Kette Blinzeln → Anspannung in Stirn/Kiefer/Nacken → Haltung → flachere Atmung ist NICHT gemessen (plausible Erklärung, im Reel ohne Zahl); gemessen ist nur Stirnrunzeln gegen Lächeln (Brick 2018). „Profis tragen sie auch abends im Flutlicht“ ist eine Beobachtung aus Stadionrennen, keine Studie. UV, Wind/Staub/Mücken sind aus dem Reel heraus."
  },
  "cover": {
   "titel": [
@@ -45,46 +46,112 @@
    "text": "Warum tragen Läufer Sonnenbrille? Nicht nur wegen des Looks.",
    "teile": [
     [
-     0,
-     2.06,
+     0.0,
+     1.98,
      4
     ],
     [
-     2.27,
-     3.52,
+     2.19,
+     3.49,
      5
     ]
    ]
   },
   {
-   "bild": "figur",
+   "bild": "gesicht",
    "pose": "blinzeln",
-   "titel": "GRUND 1",
-   "blasen": [
-    "Die Sonne blendet"
+   "titel": "1 · BLINZELN",
+   "pfeile": [
+    [
+     "AUGEN",
+     "l",
+     "augen"
+    ],
+    [
+     "STIRN",
+     "r",
+     "stirn"
+    ],
+    [
+     "KIEFER",
+     "r",
+     "kiefer"
+    ],
+    [
+     "NACKEN",
+     "l",
+     "nacken"
+    ]
    ],
-   "blasen_bei": [
-    1.0
+   "bei": [
+    1.3,
+    2.9,
+    3.45,
+    3.9
    ],
-   "zeile": "DAS GESICHT VERKRAMPFT",
-   "g": 84,
-   "text": "Grund eins: Wer in die Sonne blinzelt, verkrampft das Gesicht.",
+   "text": "Ohne Brille kneifst du die Augen zusammen. Das spannt Stirn, Kiefer und Nacken an.",
    "teile": [
     [
-     3.68,
-     4.39,
+     3.67,
+     5.73,
+     7
+    ],
+    [
+     5.94,
+     6.13,
+     1
+    ],
+    [
+     6.2,
+     6.93,
      2
     ],
     [
-     4.56,
-     6.95,
+     7.02,
+     7.91,
+     3
+    ],
+    [
+     7.98,
+     8.36,
+     1
+    ]
+   ]
+  },
+  {
+   "bild": "haltung",
+   "titel": "2 · HALTUNG",
+   "links": "LOCKER",
+   "rechts": "VERKRAMPFT",
+   "bei": [
+    0.15,
+    0.9
+   ],
+   "zeile": "WENIGER PLATZ ZUM ATMEN",
+   "zeile_bei": 2.0,
+   "g": 80,
+   "text": "Die Anspannung zieht in die Haltung, und du atmest flacher.",
+   "teile": [
+    [
+     8.57,
+     8.87,
+     1
+    ],
+    [
+     8.95,
+     10.83,
      8
+    ],
+    [
+     10.9,
+     11.54,
+     1
     ]
    ]
   },
   {
    "bild": "balken",
-   "oben": "SAUERSTOFFVERBRAUCH",
+   "oben": "3 · MEHR SAUERSTOFF",
    "oben_g": 84,
    "balken": [
     [
@@ -109,105 +176,62 @@
    "ab": [
     0.2,
     1.0,
-    1.7
+    1.65
    ],
    "zeile": "GLEICHES TEMPO · 24 LÄUFER",
-   "zeile_bei": 3.2,
+   "zeile_bei": 3.0,
    "g": 72,
-   "text": "Und im Labor kostete ein Stirnrunzeln fast 3 Prozent mehr Sauerstoff als ein Lächeln.",
+   "text": "Im Labor kostete ein Stirnrunzeln fast 3 Prozent mehr Sauerstoff als ein Lächeln.",
    "teile": [
     [
-     7.02,
-     9.68,
-     6
+     11.76,
+     14.13,
+     5
     ],
     [
-     9.77,
-     12.11,
-     8
+     14.24,
+     14.49,
+     1
+    ],
+    [
+     14.59,
+     16.71,
+     7
     ]
    ]
   },
   {
    "bild": "figur",
    "pose": "cool",
-   "titel": "GRUND 2",
+   "titel": "MIT BRILLE",
    "blasen": [],
-   "zeile": "UV-SCHUTZ",
-   "g": 130,
-   "text": "Grund zwei: UV-Schutz.",
+   "zeile": "GESICHT BLEIBT LOCKER",
+   "g": 96,
+   "text": "Mit Brille bleibt dein Gesicht locker.",
    "teile": [
     [
-     12.33,
-     13.01,
-     2
-    ],
-    [
-     13.2,
-     14.01,
+     16.92,
+     17.05,
      1
+    ],
+    [
+     17.12,
+     18.68,
+     5
     ]
    ]
   },
   {
-   "bild": "zahl",
-   "zahl": 10,
-   "vor": "5–",
-   "nach": " %",
-   "oben": "ALLER HAUTKREBSFÄLLE",
-   "einheit": "SITZEN AM AUGENLID",
-   "zeile": "DORT FEHLT OFT DIE SONNENCREME",
-   "g": 64,
-   "zaehlen": 0.5,
-   "text": "5 bis 10 Prozent aller Hautkrebsfälle sitzen am Augenlid. Genau da, wo die Sonnencreme oft fehlt.",
+   "bild": "flutlicht",
+   "titel": "SOGAR IM FLUTLICHT",
+   "zeile": "PROFIS TRAGEN SIE AUCH ABENDS",
+   "g": 72,
+   "text": "Deshalb tragen Profis sie sogar abends im Flutlicht.",
    "teile": [
     [
-     14.17,
-     17.62,
-     9
-    ],
-    [
-     17.77,
-     19.82,
-     7
-    ]
-   ]
-  },
-  {
-   "bild": "hilft",
-   "titel": "GRUND 3: BLEIBT DRAUSSEN",
-   "titel_g": 80,
-   "eintraege": [
-    [
-     "WIND",
-     "nein"
-    ],
-    [
-     "STAUB",
-     "nein"
-    ],
-    [
-     "MÜCKEN",
-     "nein"
-    ]
-   ],
-   "bei": [
-    1.0,
-    1.5,
-    1.9
-   ],
-   "g": 110,
-   "text": "Grund drei: Wind, Staub und Mücken bleiben draußen.",
-   "teile": [
-    [
-     19.98,
-     20.61,
-     2
-    ],
-    [
-     20.83,
-     23.14,
-     6
+     18.88,
+     21.09,
+     8
     ]
    ]
   },
@@ -220,21 +244,26 @@
     "wie sehr du leidest"
    ],
    "blasen_bei": [
-    0.75,
-    1.3
+    0.6,
+    1.2
    ],
    "zeile": "",
    "text": "Und ja: Niemand sieht, wie sehr du leidest.",
    "teile": [
     [
-     23.36,
-     23.84,
+     21.19,
+     21.68,
      2
     ],
     [
-     24.04,
-     25.72,
-     6
+     21.77,
+     22.19,
+     2
+    ],
+    [
+     22.4,
+     23.21,
+     4
     ]
    ]
   },
@@ -244,17 +273,17 @@
    "g": 110,
    "blase": "SONNENBRILLE?",
    "blase_g": 80,
-   "text": "Läufst du mit oder ohne? Ab in die Kommentare!",
+   "text": "Läufst du mit oder ohne?",
    "teile": [
     [
-     25.8,
-     27.14,
-     5
+     23.28,
+     24.96,
+     4
     ],
     [
-     27.35,
-     28.43,
-     4
+     25.08,
+     25.71,
+     1
     ]
    ]
   }
@@ -262,35 +291,35 @@
  "zeiten": [
   [
    0,
-   3.6
+   3.58
   ],
   [
-   3.6,
-   6.98
+   3.58,
+   8.47
   ],
   [
-   6.98,
-   12.2
+   8.47,
+   11.65
   ],
   [
-   12.2,
-   14.08
+   11.65,
+   16.82
   ],
   [
-   14.08,
-   19.9
+   16.82,
+   18.78
   ],
   [
-   19.9,
+   18.78,
+   21.14
+  ],
+  [
+   21.14,
    23.25
   ],
   [
    23.25,
-   25.76
-  ],
-  [
-   25.76,
-   28.6
+   25.94
   ]
  ],
  "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,2 s, atempo 0,97) – sonnenbrille.mp3 neben dieser Datei"
