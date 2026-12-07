@@ -745,6 +745,98 @@ def sz_balken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
+def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
+    """Eine Bahn von oben: Asphalt, Rasen, Trail, Sand oder Schnee – gezeichnet, fest gewürfelt."""
+    import random
+    r = random.Random(art)
+    grund = {"asphalt": (72, 78, 88), "rasen": (74, 150, 78), "trail": (136, 98, 66),
+             "sand": (232, 204, 148), "schnee": (236, 242, 248)}.get(art, (90, 96, 104))
+    img = Image.new("RGB", (w, h), grund)
+    d = ImageDraw.Draw(img)
+    if art == "asphalt":
+        for _ in range(520):
+            x, y = r.randrange(w), r.randrange(h)
+            g = r.choice([58, 64, 90, 98])
+            d.ellipse([x, y, x + 3, y + 3], fill=(g, g + 5, g + 14))
+        for y in range(30, h, 150):
+            d.rounded_rectangle([w / 2 - 6, y, w / 2 + 6, y + 80], radius=6, fill=(236, 236, 228))
+    elif art == "rasen":
+        for y in range(0, h, 120):
+            d.rectangle([0, y, w, y + 60], fill=(84, 162, 86))
+        for _ in range(420):
+            x, y = r.randrange(w), r.randrange(h)
+            n = r.randrange(-5, 6)
+            d.line([x, y, x + n, y - r.randrange(10, 20)], fill=r.choice([(48, 118, 58), (120, 190, 110)]), width=3)
+    elif art == "trail":
+        for _ in range(260):
+            x, y = r.randrange(w), r.randrange(h)
+            d.ellipse([x, y, x + 4, y + 4], fill=r.choice([(112, 80, 54), (160, 122, 86)]))
+        for _ in range(16):
+            x, y, a, b = r.randrange(10, w - 50), r.randrange(10, h - 40), r.randrange(22, 46), r.randrange(16, 30)
+            d.ellipse([x, y, x + a, y + b], fill=(150, 150, 150), outline=(84, 70, 60), width=3)
+        for _ in range(7):
+            x, y = r.randrange(0, w - 90), r.randrange(20, h - 20)
+            d.line([x, y, x + 45, y - 12, x + 95, y + 6], fill=(84, 58, 38), width=7, joint="curve")
+    elif art == "sand":
+        for y in range(20, h, 46):
+            pts = [(x, y + 7 * math.sin(x / 26 + y)) for x in range(0, w + 8, 8)]
+            d.line(pts, fill=(208, 178, 122), width=4)
+        for _ in range(300):
+            x, y = r.randrange(w), r.randrange(h)
+            d.ellipse([x, y, x + 3, y + 3], fill=r.choice([(196, 166, 110), (246, 226, 180)]))
+    elif art == "schnee":
+        for _ in range(240):
+            x, y = r.randrange(w), r.randrange(h)
+            d.ellipse([x, y, x + 5, y + 5], fill=r.choice([(206, 220, 236), (255, 255, 255)]))
+    return img
+
+
+def sz_bahnen(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Untergründe als Bahnen nebeneinander, von oben gesehen, die Zahl steht in der Bahn:
+    `bahnen` [[Name, Art (asphalt/rasen/trail/sand/schnee), Text, Farbe], …], `ab` Sekunden je Bahn."""
+    p = p or {}
+    img = nacht().copy()
+    d = ImageDraw.Draw(img)
+    bahnen = p.get("bahnen", [])
+    n = max(1, len(bahnen))
+    pop(d, B / 2, 480, p.get("oben", ""), p.get("oben_g", 96), t - 0.05, fill=CREME, kontur=None)
+    links, rechts, oben, unten, luecke = 70, B - 70, 600, 1370, 18
+    w = int((rechts - links - luecke * (n - 1)) / n)
+    h = unten - oben
+    farben = {"coral": CORAL, "blau": SOFT_BLUE, "gruen": GRUEN, "gelb": GELB, "creme": CREME}
+    ab = p.get("ab")
+    for i, b in enumerate(bahnen):
+        x = int(links + i * (w + luecke))
+        tt = t - (ab[i] if ab and i < len(ab) else 0.3 + i * dauer * 0.16)
+        d.rounded_rectangle([x - 6, oben - 6, x + w + 6, unten + 6], radius=30, fill=(0, 22, 36))
+        if tt <= 0:
+            d.rounded_rectangle([x, oben, x + w, unten], radius=24, fill=(8, 46, 70))
+            continue
+        k = weich(tt / 0.6)
+        tex = _bahn_textur(b[1], w, h)
+        maske = Image.new("L", (w, h), 0)
+        sicht = int(h * k)                                   # die Bahn rollt von unten herein
+        ImageDraw.Draw(maske).rounded_rectangle([0, h - sicht, w, h], radius=24, fill=255)
+        img.paste(tex, (x, oben), maske)
+        d = ImageDraw.Draw(img)
+        if k > 0.95:
+            kk = weich((tt - 0.55) / 0.3)
+            farbe = farben.get(b[3] if len(b) > 3 else "creme", CREME)
+            d.rounded_rectangle([x + 12, oben + 22, x + w - 12, oben + 96], radius=22, fill=MIDNIGHT)
+            d.text((x + w / 2, oben + 59), b[0], font=schrift(50), fill=CREME, anchor="mm")
+            g = p.get("zahl_g", 92)
+            while g > 40 and d.textlength(b[2], font=schrift(g)) > w - 44:
+                g -= 4
+            g = int(g * (0.7 + 0.3 * kk))
+            cy = oben + h * 0.55
+            d.rounded_rectangle([x + 8, cy - 78, x + w - 8, cy + 78], radius=30, fill=MIDNIGHT, outline=farbe, width=7)
+            d.text((x + w / 2, cy), b[2], font=schrift(g), fill=farbe, anchor="mm")
+    pop(d, B / 2, 1450, p.get("zeile", ""), p.get("g", 88), t - p.get("zeile_bei", dauer * 0.7), fill=GRUEN, kontur=None)
+    if p.get("klein"):
+        d.text((B / 2, 1530), p["klein"], font=schrift(34), fill=SOFT_BLUE, anchor="mm")
+    return img
+
+
 def sz_schichten(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     """Das Zwiebelprinzip im Schnitt: unten die Haut, darüber drei Schichten, die
     nacheinander auftauchen – Schweiß wandert nach außen.
@@ -1891,7 +1983,7 @@ def sz_urteil(t: float, dauer: float, p: dict | None = None) -> Image.Image:
 
 
 SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
-          "balken": sz_balken, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
+          "balken": sz_balken, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
           "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe, "wahrheit": sz_wahrheit, "urteil": sz_urteil}

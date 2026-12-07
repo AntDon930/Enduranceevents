@@ -48,35 +48,9 @@
    ]
   },
   {
-   "bild": "balken",
+   "bild": "bahnen",
    "oben": "ENERGIE JE KILOMETER",
    "oben_g": 84,
-   "balken": [
-    [
-     "ASPHALT",
-     100,
-     "±0",
-     "blau"
-    ],
-    [
-     "RASEN",
-     105,
-     "+5 %",
-     "gelb"
-    ],
-    [
-     "TRAIL",
-     105,
-     "+5 %",
-     "gelb"
-    ],
-    [
-     "SAND",
-     160,
-     "+60 %",
-     "coral"
-    ]
-   ],
    "ab": [
     0.1,
     1.6,
@@ -128,6 +102,32 @@
      11.15,
      12.11,
      3
+    ]
+   ],
+   "bahnen": [
+    [
+     "ASPHALT",
+     "asphalt",
+     "±0",
+     "creme"
+    ],
+    [
+     "RASEN",
+     "rasen",
+     "+5 %",
+     "gelb"
+    ],
+    [
+     "TRAIL",
+     "trail",
+     "+5 %",
+     "gelb"
+    ],
+    [
+     "SAND",
+     "sand",
+     "+60 %",
+     "coral"
     ]
    ]
   },
