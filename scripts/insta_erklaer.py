@@ -565,12 +565,15 @@ def sz_frage(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     elif aktion == "boeden":                     # der Boden unter dem Läufer wechselt
         img = tag(t)
         arten = p.get("boeden", ["asphalt", "trail", "sand", "schotter", "tartan"])
-        sw, oben_ = 440, 1394
+        sw, oben_, dick = 520, 1394, 52            # flacher Belag von der Seite, darunter Erde
         lauf_x = t * 620
+        d0 = ImageDraw.Draw(img)
+        d0.rectangle([0, oben_, B, H], fill=(58, 44, 36))
         for i in range(int(lauf_x // sw), int((lauf_x + B) // sw) + 1):
             x = int(i * sw - lauf_x)
-            img.paste(_bahn_textur(arten[i % len(arten)], sw, H - oben_), (x, oben_))
-            ImageDraw.Draw(img).rectangle([x - 4, oben_, x + 4, H], fill=MIDNIGHT)
+            img.paste(_belag_seite(arten[i % len(arten)], sw, dick), (x, oben_))
+        d0.rectangle([0, oben_ + dick, B, oben_ + dick + 8], fill=MIDNIGHT)
+        d0.rectangle([0, 1380, B, oben_], fill=MIDNIGHT)
         aufkleben(img, lauf(t, hoehe=640), B / 2 - 40, 1404)
     elif aktion == "hantel":
         img = gym().copy()
@@ -822,6 +825,30 @@ def _bahn_textur(art: str, w: int, h: int) -> Image.Image:
         for _ in range(240):
             x, y = r.randrange(w), r.randrange(h)
             d.ellipse([x, y, x + 5, y + 5], fill=r.choice([(206, 220, 236), (255, 255, 255)]))
+    return img
+
+
+@lru_cache(maxsize=None)
+def _belag_seite(art: str, w: int, h: int) -> Image.Image:
+    """Ein Stück Belag von der Seite: flacher Streifen in der Farbe des Untergrunds, feine Körnung."""
+    r = random.Random("seite" + art)
+    grund = {"asphalt": (72, 78, 88), "trail": (136, 98, 66), "sand": (232, 204, 148), "schotter": (150, 146, 136),
+             "tartan": (190, 72, 60), "rasen": (74, 150, 78), "schnee": (236, 242, 248)}.get(art, (90, 96, 104))
+    img = Image.new("RGB", (w, h), grund)
+    d = ImageDraw.Draw(img)
+    hell = tuple(min(255, c + 26) for c in grund)
+    dunkel = tuple(max(0, c - 26) for c in grund)
+    for _ in range(int(w * h / 260)):
+        x, y = r.randrange(w), r.randrange(8, h)
+        g = r.randrange(3, 9 if art in ("schotter", "trail") else 5)
+        d.ellipse([x, y, x + g, y + g * 0.7], fill=r.choice([hell, dunkel]))
+    d.rectangle([0, 0, w, 10], fill=hell)                       # helle Oberkante
+    if art == "trail":
+        for _ in range(5):
+            x = r.randrange(20, w - 60)
+            d.ellipse([x, -14, x + r.randrange(34, 60), 22], fill=(150, 150, 150), outline=(84, 70, 60), width=3)
+    if art == "tartan":
+        d.rectangle([0, 0, w, 8], fill=(244, 240, 232))
     return img
 
 
