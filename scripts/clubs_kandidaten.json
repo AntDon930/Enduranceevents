@@ -1519,6 +1519,28 @@
   "hinweis": "Websuche 01.12.2026"
  },
  {
+  "schluessel": "strava:1115943",
+  "name": "straede Crew Berlin",
+  "stadt": "Berlin",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1115943",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "strava:307572",
+  "name": "nanobike – #fridayafterworkTOUR",
+  "stadt": "Berlin",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/307572",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "ig:saneclub",
   "name": "Community Club in Bern, Biel, (Basel), Thun & Zurich",
   "stadt": "Bern",
@@ -1579,6 +1601,17 @@
   "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
   "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "strava:737738",
+  "name": "INTERSPORT RUN CLUB",
+  "stadt": "Bern",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/737738",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "strava:biel-bienne",
@@ -2518,6 +2551,17 @@
   "hinweis": "Monatssuche 12/2026, https://www.grouprides.cc/rides/ccdonnerstag-2027-02-04; Strava-Link clubs/2214 entfernt (30.11./01.12.2026: führt zu einem fremden „Deals“-Club, kein Sport)"
  },
  {
+  "schluessel": "strava:686420",
+  "name": "run.dus.crew",
+  "stadt": "Düsseldorf",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/686420",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "web:parkrun-elsenzufer",
   "name": "Elsenzufer parkrun",
   "stadt": "Eppingen",
@@ -2672,6 +2716,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:429006",
+  "name": "Radsport Frankfurt",
+  "stadt": "Frankfurt am Main",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/429006",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "ig:bravacyclingclub",
   "name": "Brava Cycling Club",
   "stadt": "Freiburg im Breisgau",
@@ -2742,6 +2797,17 @@
   "grund": "Collective Run Freiburg #11 am 24.11.2026 war der letzte Termin; am 29.11. nur ein Gear-Test im Münstertal. Der Collective Run findet am letzten Dienstag im Monat statt (Startort wechselt) – wieder anlegen, sobald der nächste angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 26.11.2026",
   "strava": "https://www.strava.com/clubs/1228075"
+ },
+ {
+  "schluessel": "strava:2253647",
+  "name": "CitySport Freiburg Run Club",
+  "stadt": "Freiburg im Breisgau",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/2253647",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "web:genf-hash-house-harriers",
@@ -3664,6 +3730,17 @@
   "webseite": "https://muehlenkoelsch.de/friends-family/muehlen-freibier-cycling-club/"
  },
  {
+  "schluessel": "strava:336793",
+  "name": "aktiv Laufen",
+  "stadt": "Köln",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/336793",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "strava:1438055",
   "name": "gruppetto südpfalz",
   "stadt": "Landau in der Pfalz",
@@ -4156,6 +4233,17 @@
   "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
   "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "strava:283327",
+  "name": "Trailrunning Rhein Main Taunus",
+  "stadt": "Mainz",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/283327",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "strava:bregenzerwaldcyclingclub",
@@ -4752,16 +4840,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "ig:fryday.running",
-  "name": "FRYDAY Running",
-  "stadt": "Nürnberg",
-  "art": "Laufen",
-  "instagram": "https://www.instagram.com/fryday.running/",
-  "letzter_beleg": null,
-  "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "ig:nurembergtc",
   "name": "Nuremberg Track Club (NTC)",
   "stadt": "Nürnberg",
@@ -4823,6 +4901,28 @@
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/hochschulsportrostock/",
   "webseite": "https://hochschulsport.uni-rostock.de/angebote/aktueller_zeitraum/_UniRunClub.html"
+ },
+ {
+  "schluessel": "strava:1115946",
+  "name": "straede Crew Rostock",
+  "stadt": "Rostock",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1115946",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "strava:254325",
+  "name": "Gravel Grinder Rostock und MV",
+  "stadt": "Rostock",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/254325",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "strava:1927940",
@@ -4938,6 +5038,17 @@
   "webseite": "https://www.trail.community/"
  },
  {
+  "schluessel": "strava:148376",
+  "name": "(Trail)running Land Salzburg und Umgebung",
+  "stadt": "Salzburg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/148376",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
+ },
+ {
   "schluessel": "strava:579604",
   "name": "Radsportfreunde Spiez RSF",
   "stadt": "Spiez",
@@ -4955,8 +5066,9 @@
   "art": "Laufen",
   "strava": "https://www.strava.com/clubs/916130",
   "letzter_beleg": null,
-  "grund": "Strava-Community für die Ostschweiz; ob es einen festen Treff gibt, nach Beitritt prüfen",
-  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)"
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Websuche 30.11.2026 (Strava-Clubseite)",
+  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "web:st-gilgen-winterschwimmen-wolfgangsee",
@@ -5110,6 +5222,17 @@
   "letzter_beleg": null,
   "grund": "Rad-Gruppe der US-Militärgemeinde Stuttgart; Strava 403, Offenheit und Termine unklar",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "strava:204309",
+  "name": "Ulmer Läufer",
+  "stadt": "Ulm",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/204309",
+  "letzter_beleg": null,
+  "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
+  "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
+  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "web:wachenheim-palz-pacers",

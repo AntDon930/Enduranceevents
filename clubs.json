@@ -1924,7 +1924,8 @@
    {
     "rhythmus": "woechentlich",
     "wochentag": 2,
-    "uhrzeit": "19:00"
+    "uhrzeit": "18:50",
+    "bezeichnung": "Crew Run: Treffen 18:50–19:00 am Löwen, Start 19:00, meist 5:15–6:00 min/km, niemand wird zurückgelassen"
    }
   ],
   "instagram": "https://www.instagram.com/pacekillers/",
@@ -1933,14 +1934,16 @@
   "quelle": [
    "https://socialrunclubs.de/dresden/pace-killers/",
    "https://www.run-clubs.eu/cities/dresden",
-   "https://mister-matthew.de/laufen-verbindet-die-12-coolsten-social-run-clubs-in-dresden/"
+   "https://mister-matthew.de/laufen-verbindet-die-12-coolsten-social-run-clubs-in-dresden/",
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Deutschland",
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-07",
   "merkmale": [
    "no_drop"
   ],
-  "strava": "https://www.strava.com/clubs/269559"
+  "strava": "https://www.strava.com/clubs/269559",
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "id": "dresden-lauf-dich-raus",
@@ -8740,7 +8743,8 @@
    "https://trail-maniacs.ch/crew/zuerich-track/"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "luzern-the-runners-club",
@@ -9032,7 +9036,8 @@
    "https://trail-maniacs.ch/bern-trail/"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "st-gallen-runday-monday",
@@ -9211,7 +9216,8 @@
    "https://www.sport.stadt.sg.ch/home/sport-im-freien/laufen.html/"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-10-19"
+  "geprueft": "2026-10-19",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "winterthur-trail-maniacs",
@@ -9255,7 +9261,8 @@
   "pruefung_offen": true,
   "pruefung_grund": "Crew-Seite (Abruf 20.10.2026): jeden Donnerstag Eschenberg, 10–15 km, bis 500 hm, Treffpunkt „in der Breite“, Runde wird auf WhatsApp angesagt – Uhrzeit nirgends genannt (18:30 angenommen)",
   "land": "Schweiz",
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-10-20",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "zug-trail-maniacs",
@@ -9296,7 +9303,8 @@
   "pruefung_offen": true,
   "pruefung_grund": "Crew-Seite und Startseite trail-maniacs.ch: Montag abends ab Talstation Zugerbergbahn (Schönegg), 10–15 km; Uhrzeit nirgends genannt (18:30 angenommen); Koordinaten = Quartier Schönegg",
   "land": "Schweiz",
-  "geprueft": "2026-10-20"
+  "geprueft": "2026-10-20",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "geneve-not-so-fast-run-club",
@@ -9804,6 +9812,12 @@
     "rhythmus": "woechentlich",
     "wochentag": 5,
     "uhrzeit": "05:15"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-09",
+    "uhrzeit": "18:00",
+    "bezeichnung": "O&G x VITO Night Bites: Treffen ab 17:45, Abfahrt 18:00, Licht vorn und hinten ist Pflicht"
    }
   ],
   "strava": "https://www.strava.com/clubs/8561",
@@ -21722,7 +21736,8 @@
   "geprueft": "2026-10-20",
   "pruefung_offen": true,
   "pruefung_grund": "Mo 18:30 ab Saalsporthalle (Giesshübelstrasse 41) nur auf runningcrews.com (15.04.2026); die eigene Crew-Seite nennt Montagabend am Uetliberg ohne Uhrzeit und Treffpunkt (Kontakt zuri@trail-maniacs.ch)",
-  "dauer_min": 90
+  "dauer_min": 90,
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "zuerich-trail-maniacs-sisters",
@@ -21761,7 +21776,8 @@
   ],
   "geprueft": "2026-10-20",
   "pruefung_offen": true,
-  "pruefung_grund": "Seite nennt donnerstags am Üetli, keine Uhrzeit (18:30 angenommen) und keinen Treffpunkt; Koordinaten = Bahnhof Uetliberg"
+  "pruefung_grund": "Seite nennt donnerstags am Üetli, keine Uhrzeit (18:30 angenommen) und keinen Treffpunkt; Koordinaten = Bahnhof Uetliberg",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "luzern-trail-maniacs-trail",
@@ -21798,7 +21814,8 @@
   ],
   "geprueft": "2026-10-20",
   "pruefung_offen": true,
-  "pruefung_grund": "Donnerstag 18:30 belegt, Treffpunkt wechselt (WhatsApp); Koordinaten = Bahnhof Luzern"
+  "pruefung_grund": "Donnerstag 18:30 belegt, Treffpunkt wechselt (WhatsApp); Koordinaten = Bahnhof Luzern",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "winterthur-trail-maniacs-track",
@@ -21835,7 +21852,8 @@
   ],
   "geprueft": "2026-10-20",
   "pruefung_offen": true,
-  "pruefung_grund": "Dienstag an der Bahn Deutweg belegt, Uhrzeit fehlt (18:30 angenommen); Koordinaten aus Nominatim (Talgut, neben der Bahn) prüfen"
+  "pruefung_grund": "Dienstag an der Bahn Deutweg belegt, Uhrzeit fehlt (18:30 angenommen); Koordinaten aus Nominatim (Talgut, neben der Bahn) prüfen",
+  "strava": "https://www.strava.com/clubs/trail-maniacs-running-38949"
  },
  {
   "id": "bern-hash-house-harriers",
@@ -21903,6 +21921,12 @@
     "ab": "2026-11-22",
     "uhrzeit": "10:30",
     "bezeichnung": "Sunday Social Run ab 7shotscoffee, 6 km (6:00–6:30 min/km)"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-13",
+    "uhrzeit": "10:30",
+    "bezeichnung": "CRC Christmas Run und Get-together im studio kuu., Könneritzstraße 24; Details folgen im Strava-Club"
    }
   ],
   "distanz_km": [
@@ -21937,10 +21961,10 @@
    "https://rausgegangen.de/en/events/cozyrunclub-socialrun-soulmate-cafe-3/",
    "https://www.instagram.com/cozy.runclub/",
    "https://www.strava.com/clubs/1423896",
-   "Strava-Club-Termine, abgerufen am 18.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-18",
-  "zuletzt_aktiv": "2026-11-18"
+  "geprueft": "2026-12-07",
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "id": "regensburg-runningclub-easy5",
@@ -25097,12 +25121,12 @@
    "https://www.eventbrite.de/e/dusseldorf-sunday-running-club-tickets-1979300247321",
    "https://socialrunclubs.de/duesseldorf/another-cotton/",
    "https://www.strava.com/clubs/1249640",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
+  "geprueft": "2026-12-07",
   "webseite": "https://www.eventbrite.de/e/dusseldorf-sunday-running-club-tickets-1979300247321",
   "anmeldung_ueber": "Eventbrite",
-  "zuletzt_aktiv": "2026-11-12"
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "id": "koeln-sunday-running-club",
@@ -25157,16 +25181,16 @@
    "https://rausgegangen.de/en/events/sunday-running-club-x-koln-12/",
    "https://rausgegangen.de/en/events/sunday-running-club-x-koln-7/",
    "https://www.strava.com/clubs/1249640",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
+  "geprueft": "2026-12-07",
   "pace": {
    "von": "6:30",
    "bis": "6:30"
   },
   "anmeldung_ueber": "Eventbrite",
   "webseite": "https://www.eventbrite.de/e/koln-sunday-running-club-tickets-1989918854862",
-  "zuletzt_aktiv": "2026-11-12"
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "id": "berlin-neighborhood-run-skechers",
@@ -25501,10 +25525,10 @@
    "https://www.eventbrite.de/e/munchen-sunday-running-club-tickets-1987830529625",
    "https://www.eventbrite.com/b/germany--m%C3%BCnchen/sports-and-fitness/running/",
    "https://www.strava.com/clubs/1249640",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
-  "zuletzt_aktiv": "2026-11-12"
+  "geprueft": "2026-12-07",
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "id": "berlin-female-run-club-mitte-after-work",
@@ -25703,10 +25727,10 @@
    "https://www.eventbrite.de/e/hamburg-sunday-running-club-tickets-1987825039203",
    "https://www.eventbrite.com/b/germany--hamburg/sports-and-fitness/running/",
    "https://www.strava.com/clubs/1249640",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
-  "zuletzt_aktiv": "2026-11-12"
+  "geprueft": "2026-12-07",
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "id": "hamburg-lululemon-run-club",
@@ -29220,6 +29244,12 @@
     "rhythmus": "woechentlich",
     "wochentag": 5,
     "uhrzeit": "06:30"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-12",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Christmas Community Run: Treffpunkt vor dem Café Brandhorst, Warm-up, 5–6 km durch den Englischen Garten in jedem Tempo, danach Kaffee; Taschenabgabe möglich"
    }
   ],
   "anmeldung": "nein",
@@ -29236,10 +29266,10 @@
   "beschreibung_en": "Fridays at 6:30 am interval session at Nymphenburg Palace with warm-up, running drills and cool-down, sometimes coffee and cake afterwards – open to everyone.",
   "quelle": [
    "https://www.strava.com/clubs/1215180",
-   "Strava-Club-Termine, abgerufen am 09.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-09",
-  "zuletzt_aktiv": "2026-11-09"
+  "geprueft": "2026-12-07",
+  "zuletzt_aktiv": "2026-12-07"
  },
  {
   "land": "Deutschland",
@@ -32441,5 +32471,84 @@
   ],
   "geprueft": "2026-12-07",
   "zuletzt_aktiv": "2026-12-07"
+ },
+ {
+  "id": "st-gallen-roadrunners-lauftreff",
+  "name": "Roadrunners Lauftreff St. Gallen",
+  "art": "Laufen",
+  "stadt": "St. Gallen",
+  "land": "Schweiz",
+  "treffpunkt": "vor der Militärkantine, Kreuzbleicheweg 2, 9000 St. Gallen",
+  "lat": 47.42068,
+  "lon": 9.36011,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "19:00",
+    "bezeichnung": "ca. 10 km in etwa einer Stunde, je nach Teilnehmerzahl Gruppen von 4:30 bis 6:30 min/km, Routen abseits des Verkehrs (z. B. Drei Weieren – Notkersegg)"
+   }
+  ],
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "anmeldung": "nein",
+  "strava": "https://www.strava.com/clubs/333828",
+  "beschreibung_de": "Offener Lauftreff in St. Gallen, jeden Donnerstagabend ab der Militärkantine: rund 10 km auf wechselnden Routen abseits des Strassenverkehrs. Bei genügend Teilnehmenden gibt es mehrere Tempogruppen; man entscheidet jede Woche spontan, ob man dabei ist.",
+  "beschreibung_en": "Open running meet-up in St. Gallen every Thursday evening from the Militärkantine: about 10 km on changing routes away from traffic. With enough runners there are several pace groups; just decide each week whether to join.",
+  "quelle": [
+   "https://www.strava.com/clubs/333828",
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-07",
+  "zuletzt_aktiv": "2026-12-07",
+  "distanz_km": [
+   10,
+   10
+  ],
+  "pace": {
+   "von": "4:30",
+   "bis": "6:30"
+  },
+  "merkmale": [
+   "mehrere_gruppen"
+  ]
+ },
+ {
+  "id": "nuernberg-fryday-team-run",
+  "name": "FRYDAY Running – Team Run (Beginner)",
+  "art": "Laufen",
+  "stadt": "Nürnberg",
+  "land": "Deutschland",
+  "treffpunkt": "FRYDAY (Laden)",
+  "lat": 49.46068,
+  "lon": 11.02935,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 1,
+    "uhrzeit": "18:30",
+    "bezeichnung": "Beginner Team Run: Tempo richtet sich nach den Langsamsten, kurze Distanzen, Lauf-ABC"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/457159",
+  "instagram": "https://www.instagram.com/fryday.running/",
+  "beschreibung_de": "Einsteigergruppe von FRYDAY Running in Nürnberg: für alle, die mit dem Laufen beginnen oder nach einer Pause wieder einsteigen. Ein Probelauf ist nach vorheriger Nachricht möglich.",
+  "beschreibung_en": "Beginner group of FRYDAY Running in Nuremberg, for anyone starting to run or returning after a break. A trial run is possible if you message the team beforehand.",
+  "quelle": [
+   "https://www.strava.com/clubs/457159",
+   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-07",
+  "zuletzt_aktiv": "2026-12-07",
+  "merkmale": [
+   "anfaengerfreundlich",
+   "no_drop"
+  ],
+  "anmeldung": "pflicht",
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava (07.12.2026): „Ein Proberun mit unserem Team ist immer möglich“ nach Nachricht/Anruf – das klingt nach festem Team mit Mitgliedschaft; Kosten und genaue Adresse des Treffpunkts prüfen"
  }
 ]
