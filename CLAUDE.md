@@ -6004,6 +6004,12 @@ möglich, alles selber bauen". Ausführlich im README („Instagram").
   Erklärungen (z. B. Blinzeln → Anspannung → flachere Atmung) dürfen ohne Studie hinein, und der Nutzer will nicht bei
   jeder Fassung darauf hingewiesen werden. Zahlen werden weiterhin nicht erfunden; die Belege bleiben still in
   `_quellen` der Vorlage. Titelbilder im Raster in der Reihenfolge Navy – Coral – Blau (drei Spalten, je Spalte eine Farbe).
+- **Zeichnungen detailliert** (07.12.2026, vom Nutzer nach dem Sonnenbrillen-Reel: „kann man bitte noch mehr Arbeit in
+  die Zeichnungen stecken. Die sollen in Zukunft bitte besser werden und Detailierter“): Jede Szene bekommt eine echte
+  Kulisse und Einzelheiten statt Symbolen auf leerem Grund – Vorbild `sz_flutlicht` (Tribüne mit Publikum, Masten,
+  Sterne, Tartanbahn mit Nummern), `_seitenfigur` (Profil-Oberkörper mit Lunge, Bronchien, Rippen, Zwerchfell, Arm),
+  `sz_gesicht` (Sonne mit Blendstrahlen). Formen doppelt groß zeichnen und verkleinern, Ecken glätten, vor dem
+  Rendern ein Standbild je Szene ansehen.
 - **TikTok-Konto `ausdauermaschine` (seit 06.12.2026, vom Nutzer angelegt)**: gleiches Profilbild
   (`marketing/instagram/profil/profilbild.png`), Bio „Läufe, Radrennen, Triathlons & Schwimm-Events in
   DE · AT · CH · Südtirol 🏃🚴🏊“ (160 Zeichen erlaubt), Link

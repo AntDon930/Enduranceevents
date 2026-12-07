@@ -972,6 +972,17 @@ def sz_gesicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     zittern = int(3 * math.sin(t * 22)) if p.get("pose", "blinzeln") == "blinzeln" else 0
     img.paste(fig, (B // 2 - int(fig.size[0] * 0.5) + zittern, 430), fig)
     d = ImageDraw.Draw(img)
+    if p.get("sonne", True):                                 # die Sonne blendet von oben rechts
+        sx, sy, sr = 930, 640, 62 + 5 * math.sin(t * 4)
+        for k in range(12):
+            a_ = k * math.pi / 6 + t * 0.6
+            d.line([(sx + (sr + 14) * math.cos(a_), sy + (sr + 14) * math.sin(a_)),
+                    (sx + (sr + 50) * math.cos(a_), sy + (sr + 50) * math.sin(a_))], fill=GELB, width=12)
+        d.ellipse([sx - sr - 8, sy - sr - 8, sx + sr + 8, sy + sr + 8], fill=MIDNIGHT)
+        d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=GELB)
+        for k in range(3):                                   # Blendstrahlen zum Gesicht
+            y0 = 700 + k * 46
+            d.line([(sx - sr - 30, sy + 30 + k * 26), (B / 2 + 170, y0 + 150)], fill=(250, 196, 84), width=6)
     pop(d, B / 2, 480, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
     hoehen = {"stirn": 815, "augen": 975, "kiefer": 1150, "nacken": 1290}
     for i, (wort, seite, wo) in enumerate(p.get("pfeile", [])):
@@ -992,77 +1003,198 @@ def sz_gesicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
-def _seitenfigur(lunge: float, neigung: float, farbe) -> Image.Image:
-    """Oberkörper von der Seite als Umriss mit Lunge; `neigung` in Grad nach vorn."""
-    w, h = 820, 760
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+HAUT_E, HAUT_SCHATTEN, HAAR_E = (240, 200, 166), (222, 176, 140), (64, 44, 34)
+
+
+def _seitenfigur(lunge: float, verkrampft: float, farbe, brille: bool) -> Image.Image:
+    """Oberkörper im Profil (Blick nach rechts) mit Blick ins Innere: Luftröhre, Lunge mit
+    Bronchien, Rippen und Zwerchfell. `verkrampft` 0–1: Schultern hoch, Rücken rund, Kopf
+    vorgeschoben, Augen zugekniffen. Doppelt so groß gezeichnet und verkleinert."""
+    S = 2
+    w, h = 620, 860
+    img = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    cx = 260
-    d.rounded_rectangle([cx - 105, 230, cx + 105, 740], radius=100, fill=CREME, outline=MIDNIGHT, width=12)
-    d.rounded_rectangle([cx - 34, 170, cx + 34, 260], radius=20, fill=CREME, outline=MIDNIGHT, width=12)
-    d.rectangle([cx - 22, 200, cx + 22, 262], fill=CREME)
-    d.ellipse([cx - 92, 20, cx + 92, 204], fill=CREME, outline=MIDNIGHT, width=12)
-    d.polygon([(cx + 84, 104), (cx + 122, 128), (cx + 84, 140)], fill=CREME, outline=MIDNIGHT)   # Nase: Blick nach rechts
-    lh = 300 * lunge
-    d.ellipse([cx - 70, 300, cx + 70, 300 + lh], fill=farbe, outline=MIDNIGHT, width=8)
-    d.arc([cx - 96, 300 + lh - 30, cx + 96, 300 + lh + 50], 200, 340, fill=(150, 70, 60), width=12)   # Zwerchfell
-    if lunge > 0.8:
-        d.text((cx, 300 + lh / 2), "LUNGE", font=schrift(40), fill=MIDNIGHT, anchor="mm")
-    return img.rotate(-neigung, resample=Image.BICUBIC, center=(cx, 720))
+    v = verkrampft
+
+    def P(pts, dx=0.0, dy=0.0):
+        return [((x + dx) * S, (y + dy) * S) for x, y in pts]
+
+    def form(pts, fill, rand=MIDNIGHT, breite=10):
+        d.polygon(P(pts), fill=fill)
+        d.line(P(pts + pts[:1]), fill=rand, width=breite * S, joint="curve")
+
+    def glatt(pts, n=2):                                     # Ecken abrunden (Chaikin)
+        for _ in range(n):
+            neu = []
+            for k in range(len(pts)):
+                a, b = pts[k], pts[(k + 1) % len(pts)]
+                neu += [(a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25),
+                        (a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75)]
+            pts = neu
+        return pts
+
+    # Rumpf: verkrampft wölbt sich der obere Rücken, die Brust sinkt ein
+    ru = 34 * v                                              # Rundrücken
+    eb = 30 * v                                              # eingefallene Brust
+    sh = 22 * v                                              # hochgezogene Schulter
+    # hinterer Arm, nach hinten geschwungen (liegt hinter dem Rumpf)
+    arm = [(178 - ru * 0.6, 400 - sh), (96 - ru, 548 - sh), (168 - ru, 640 - sh)]
+    d.line(P(arm), fill=MIDNIGHT, width=58 * S, joint="curve")
+    d.line(P(arm), fill=HAUT_E, width=40 * S, joint="curve")
+    d.ellipse([(168 - ru - 34) * S, (640 - sh - 34) * S, (168 - ru + 34) * S, (640 - sh + 34) * S], fill=HAUT_E, outline=MIDNIGHT, width=9 * S)
+    rumpf = glatt([(178, 850), (166, 700), (150 - ru * 0.3, 580), (138 - ru, 470), (146 - ru, 392 - sh),
+                   (180 - ru * 0.5, 346 - sh), (262 + 8 * v, 340 - sh * 0.5), (318 + 8 * v, 362), (368 - eb * 0.6, 430),
+                   (384 - eb, 520), (372 - eb * 0.7, 630), (350, 740), (342, 850)])
+    form(rumpf, (250, 240, 226))
+    d.line(P([(150 - ru, 430 - sh), (176 - ru, 452 - sh)]), fill=SOFT_BLUE, width=8 * S)   # Ärmelkante
+    # Laufshirt als Saum und Ärmelkante – der Körper bleibt „durchsichtig“
+    d.line(P([(176, 800), (344, 800)]), fill=SOFT_BLUE, width=8 * S)
+    # Rippen (hinter der Lunge angedeutet)
+    for k in range(5):
+        y = 440 + k * 42
+        d.arc([(160 - ru * 0.5) * S, (y - 30) * S, (372 - eb) * S, (y + 46) * S], 200, 340, fill=(226, 208, 188), width=5 * S)
+    # Luftröhre
+    form([(232 + 10 * v, 300), (252 + 10 * v, 300), (252 + 6 * v, 404), (232 + 6 * v, 404)], (236, 170, 160), breite=6)
+    # Lunge: Spitze oben, unten breit – unten vom Zwerchfell begrenzt
+    oben, unten = 396, 396 + 236 * lunge
+    lu = glatt([(240 + 4 * v, oben - 6), (300 - eb * 0.4, oben + 30), (346 - eb, oben + (unten - oben) * 0.5),
+                (352 - eb, unten - 6), (256, unten + 10), (176 - ru * 0.3, unten - 6),
+                (164 - ru * 0.5, oben + (unten - oben) * 0.5), (188 - ru * 0.4, oben + 26)], 2)
+    form(lu, farbe, breite=8)
+    dunkel = tuple(max(0, c - 60) for c in farbe)
+    mitte_y = oben + (unten - oben) * 0.42
+    for (x0, y0, x1, y1) in ((242, oben + 10, 242, mitte_y), (242, mitte_y, 290 - eb * 0.6, mitte_y + 44 * lunge),
+                             (242, mitte_y, 196, mitte_y + 50 * lunge), (242, oben + 44, 276 - eb * 0.4, oben + 76),
+                             (242, oben + 50, 206, oben + 84), (290 - eb * 0.6, mitte_y + 44 * lunge, 300 - eb, unten - 44),
+                             (196, mitte_y + 50 * lunge, 190, unten - 40)):
+        d.line(P([(x0, y0), (x1, y1)]), fill=dunkel, width=6 * S)
+    # Zwerchfell: Kuppel unter der Lunge
+    d.arc([(152 - ru * 0.3) * S, (unten - 30) * S, (372 - eb) * S, (unten + 74) * S], 198, 342, fill=(150, 70, 60), width=13 * S)
+    # Hals und Kopf: verkrampft nach vorn geschoben und gesenkt
+    kopf = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+    dk = ImageDraw.Draw(kopf)
+
+    def K(pts):
+        return [(x * S, y * S) for x, y in pts]
+    dk.polygon(K([(200, 348), (262, 348), (270, 262), (206, 250)]), fill=HAUT_SCHATTEN)
+    dk.line(K([(200, 348), (206, 250)]), fill=MIDNIGHT, width=9 * S)
+    dk.line(K([(262, 348), (270, 268)]), fill=MIDNIGHT, width=9 * S)
+    dk.ellipse([156 * S, 84 * S, 330 * S, 280 * S], fill=HAUT_E, outline=MIDNIGHT, width=10 * S)
+    dk.polygon(K([(322, 168), (356, 200), (322, 212)]), fill=HAUT_E)                       # Nase
+    dk.line(K([(322, 166), (356, 200), (324, 212)]), fill=MIDNIGHT, width=9 * S, joint="curve")
+    dk.pieslice([150 * S, 76 * S, 334 * S, 262 * S], 172, 318, fill=HAAR_E, outline=MIDNIGHT, width=9 * S)  # Haare
+    dk.ellipse([212 * S, 166 * S, 250 * S, 216 * S], fill=HAUT_SCHATTEN, outline=MIDNIGHT, width=7 * S)     # Ohr
+    if brille:
+        dk.rounded_rectangle([268 * S, 150 * S, 332 * S, 192 * S], radius=14 * S, fill=MIDNIGHT)
+        dk.line(K([(270, 164), (236, 176)]), fill=MIDNIGHT, width=8 * S)
+        dk.line(K([(282, 160), (300, 182)]), fill=SOFT_BLUE, width=5 * S)
+        dk.arc([266 * S, 206 * S, 316 * S, 246 * S], 20, 150, fill=MIDNIGHT, width=8 * S)   # Lächeln
+    else:
+        dk.line(K([(278, 172), (312, 178)]), fill=MIDNIGHT, width=9 * S)                    # zugekniffenes Auge
+        dk.line(K([(270, 150), (318, 160)]), fill=HAAR_E, width=10 * S)                     # Braue
+        for yy in (120, 134):
+            dk.line(K([(282, yy), (314, yy + 4)]), fill=HAUT_SCHATTEN, width=5 * S)          # Stirnfalten
+        dk.line(K([(286, 236), (318, 232)]), fill=MIDNIGHT, width=8 * S)                    # Mund, zusammengepresst
+    kopf = kopf.rotate(-14 * v, resample=Image.BICUBIC, center=(232 * S, 340 * S))
+    img.alpha_composite(kopf, (int(40 * v * S), int(8 * v * S)))
+    d = ImageDraw.Draw(img)
+    if v > 0.6:                                              # Anspannung: Zacken an Nacken und Schulter
+        for (x, y) in ((150, 300), (128, 380), (300, 330)):
+            d.line(P([(x, y), (x + 14, y - 16), (x + 22, y + 4), (x + 38, y - 14)]), fill=CORAL, width=7 * S, joint="curve")
+    return img.resize((w, h), Image.LANCZOS)
 
 
 def sz_haltung(t: float, dauer: float, p: dict | None = None) -> Image.Image:
-    """Zwei Oberkörper von der Seite: aufrecht mit voller Lunge, verkrampft mit weniger Platz zum Atmen."""
+    """Zwei Oberkörper im Profil: locker mit Brille und voller Lunge, verkrampft mit Rundrücken
+    und weniger Platz zum Atmen. Die Lungen atmen, Luftpfeile zeigen, wie viel hineingeht."""
     p = p or {}
     img = nacht().copy()
     d = ImageDraw.Draw(img)
     pop(d, B / 2, 480, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=CORAL)
     atem = 0.5 + 0.5 * math.sin(t * 3.0)
-    for i, (x, lunge, neigung, farbe, wort, gut) in enumerate((
-            (290, 0.86 + 0.14 * atem, 0, (150, 214, 190), p.get("links", "LOCKER"), True),
-            (740, 0.6 + 0.06 * atem, 16, (250, 150, 140), p.get("rechts", "VERKRAMPFT"), False))):
+    for i, (x, lunge, v, farbe, wort, gut) in enumerate((
+            (250, 0.84 + 0.16 * atem, 0.0, (150, 214, 190), p.get("links", "LOCKER"), True),
+            (740, 0.56 + 0.07 * atem, 1.0, (250, 150, 140), p.get("rechts", "VERKRAMPFT"), False))):
         bei = p["bei"][i] if p.get("bei") else 0.2 + i * dauer * 0.35
         if t < bei:
             continue
-        k = weich((t - bei) / 0.4)
-        fig = _seitenfigur(lunge, neigung * k, farbe)
-        img.paste(fig, (int(x - 260), 600), fig)
+        k = weich((t - bei) / 0.5)
+        fig = _seitenfigur(round(lunge, 2), round(v * k, 2), farbe, gut)
+        img.alpha_composite(fig, (int(x - 250), 540))
         d = ImageDraw.Draw(img)
+        # Luft: Pfeil vor dem Mund, groß bei voller Lunge, klein bei flacher Atmung
+        mx = x + (126 if gut else 168)
+        laenge = (110 if gut else 50) * (0.6 + 0.4 * atem)
+        _pfeil(d, mx + laenge, 790 if gut else 806, mx, 790 if gut else 806, SOFT_BLUE, 1.0, dick=22 if gut else 14)
         if gut:
-            d.line([(x - 150, 640), (x - 110, 690), (x - 40, 590)], fill=GRUEN, width=26, joint="curve")
+            d.line([(x - 216, 600), (x - 180, 644), (x - 116, 556)], fill=GRUEN, width=24, joint="curve")
         else:
-            d.line([(x - 150, 600), (x - 60, 690)], fill=CORAL, width=26)
-            d.line([(x - 60, 600), (x - 150, 690)], fill=CORAL, width=26)
-        d.text((x, 1400), wort, font=schrift(64), fill=GRUEN if gut else CORAL, anchor="mm")
-    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 84), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
+            d.line([(x - 220, 560), (x - 140, 640)], fill=CORAL, width=24)
+            d.line([(x - 140, 560), (x - 220, 640)], fill=CORAL, width=24)
+        d.text((x, 1420), wort, font=schrift(64), fill=GRUEN if gut else CORAL, anchor="mm")
+    pop(d, B / 2, 1500, p.get("zeile", ""), p.get("g", 84), t - p.get("zeile_bei", dauer * 0.6), fill=CREME, kontur=None)
     return img
 
 
 def sz_flutlicht(t: float, dauer: float, p: dict | None = None) -> Image.Image:
-    """Abends im Stadion: ein Flutlicht strahlt, die Figur trägt trotzdem Sonnenbrille."""
+    """Abends im Stadion: Tribüne mit Publikum, zwei Flutlichtmasten, Lichtkegel, Tartanbahn –
+    die Figur trägt trotzdem Sonnenbrille."""
     p = p or {}
-    img = nacht().copy()
+    img = Image.new("RGBA", (B, H), (6, 24, 44, 255))
+    d = ImageDraw.Draw(img)
+    rng = random.Random(21)
+    for _ in range(70):                                      # Sterne, funkelnd
+        x, y = rng.uniform(0, B), rng.uniform(120, 900)
+        r0 = 2 + 2.5 * (0.5 + 0.5 * math.sin(t * 2.4 + x))
+        d.ellipse([x - r0, y - r0, x + r0, y + r0], fill=CREME)
+    # Tribüne mit Dach und Publikum
+    d.polygon([(0, 1010), (B, 930), (B, 1410), (0, 1410)], fill=(14, 40, 66))
+    d.polygon([(0, 960), (B, 880), (B, 916), (0, 1000)], fill=(30, 62, 92))
+    for reihe in range(7):
+        for k in range(30):
+            x = 18 + k * 36 + (reihe % 2) * 18
+            y = 1048 + reihe * 50 - x * 0.074
+            wippen = 4 * math.sin(t * 5 + k * 1.7 + reihe)
+            farbe = rng.choice([(250, 150, 140), SOFT_BLUE, CREME, (250, 196, 84), (150, 214, 190)])
+            d.ellipse([x - 10, y - 10 + wippen, x + 10, y + 10 + wippen], fill=farbe)
+            d.rounded_rectangle([x - 12, y + 10 + wippen, x + 12, y + 34 + wippen], radius=6, fill=tuple(int(c * 0.55) for c in farbe))
+    d.rectangle([0, 1380, B, 1412], fill=(22, 52, 80))        # Bande
     ebene = Image.new("RGBA", (B, H), (0, 0, 0, 0))
     de = ImageDraw.Draw(ebene)
-    fx, fy = 760, 640
-    flackern = 0.85 + 0.15 * math.sin(t * 5)
-    de.polygon([(fx - 150, fy + 110), (fx + 150, fy + 110), (520, 1420), (60, 1420)], fill=(250, 214, 110, int(70 * flackern)))
+    flackern = 0.88 + 0.12 * math.sin(t * 5)
+    for (fx, fy, gr) in ((800, 600, 1.0), (150, 700, 0.62)):
+        de.polygon([(fx - 170 * gr, fy + 100 * gr), (fx + 170 * gr, fy + 100 * gr), (B / 2 + 330, 1560), (B / 2 - 380, 1560)],
+                   fill=(255, 226, 130, int(46 * flackern)))
     img.alpha_composite(ebene)
     d = ImageDraw.Draw(img)
-    d.line([(fx, fy + 120), (fx, 1420)], fill=(110, 122, 138), width=22)
-    d.rounded_rectangle([fx - 190, fy - 130, fx + 190, fy + 130], radius=18, fill=(110, 122, 138), outline=MIDNIGHT, width=10)
-    for i in range(4):
-        for j in range(3):
-            cx, cy = fx - 135 + i * 90, fy - 84 + j * 84
-            d.ellipse([cx - 34, cy - 34, cx + 34, cy + 34], fill=(255, 226, 120) if (i + j + int(t * 6)) % 7 else CREME, outline=MIDNIGHT, width=5)
-    d.rectangle([0, 1410, B, 1424], fill=CORAL)                    # Tartanbahn
-    d.rectangle([0, 1424, B, H], fill=(190, 72, 60))
-    for y in (1500, 1620, 1760):
+    for (fx, fy, gr) in ((800, 600, 1.0), (150, 700, 0.62)):
+        d.line([(fx, fy + 110 * gr), (fx, 1400)], fill=(120, 132, 148), width=int(22 * gr))
+        for k in range(4):                                   # Gitterstreben am Mast
+            y0 = fy + 160 * gr + k * 130 * gr
+            d.line([(fx - 22 * gr, y0), (fx + 22 * gr, y0 + 90 * gr)], fill=(84, 96, 112), width=int(6 * gr))
+        d.rounded_rectangle([fx - 190 * gr, fy - 130 * gr, fx + 190 * gr, fy + 130 * gr], radius=int(18 * gr),
+                            fill=(120, 132, 148), outline=MIDNIGHT, width=int(10 * gr))
+        for a in range(4):
+            for b in range(3):
+                cx, cy = fx + (-135 + a * 90) * gr, fy + (-84 + b * 84) * gr
+                hell = (a + b + int(t * 6)) % 7 == 0
+                d.ellipse([cx - 44 * gr, cy - 44 * gr, cx + 44 * gr, cy + 44 * gr], fill=(255, 240, 180) if not hell else (255, 250, 220))
+                d.ellipse([cx - 32 * gr, cy - 32 * gr, cx + 32 * gr, cy + 32 * gr], fill=(255, 226, 120) if not hell else CREME,
+                          outline=MIDNIGHT, width=max(2, int(5 * gr)))
+    # Tartanbahn mit Linien, Nummern und Körnung
+    d.rectangle([0, 1410, B, H], fill=(190, 72, 60))
+    for _ in range(500):
+        x, y = rng.uniform(0, B), rng.uniform(1414, H)
+        d.ellipse([x, y, x + 4, y + 3], fill=rng.choice([(168, 58, 48), (214, 96, 82)]))
+    for k, y in enumerate((1412, 1530, 1660, 1800)):
         d.line([(0, y), (B, y)], fill=CREME, width=8)
-    aufkleben(img, M.figur(p.get("pose", "cool"), 780, p.get("person", "er")), 330, 1420)
+        if k < 3:
+            d.text((70, y + 60), str(k + 1), font=schrift(64), fill=CREME, anchor="mm")
+    d.ellipse([200, 1400, 480, 1446], fill=(120, 40, 34))     # Schatten der Figur
+    aufkleben(img, M.figur(p.get("pose", "cool"), 780, p.get("person", "er")), 340, 1424)
     d = ImageDraw.Draw(img)
     pop(d, B / 2, 440, p.get("titel", ""), p.get("titel_g", 96), t - 0.1, fill=CORAL)
-    pop(d, B / 2, 1560, p.get("zeile", ""), p.get("g", 84), t - dauer * 0.45, fill=CREME)
+    pop(d, B / 2, 1590, p.get("zeile", ""), p.get("g", 84), t - dauer * 0.45, fill=CREME)
     return img
 
 
