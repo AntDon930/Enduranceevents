@@ -815,7 +815,7 @@ def sz_bahnen(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     d = ImageDraw.Draw(img)
     bahnen = p.get("bahnen", [])
     n = max(1, len(bahnen))
-    pop(d, B / 2, 480, p.get("oben", ""), p.get("oben_g", 96), t - 0.05, fill=CREME, kontur=None)
+    pop(d, B / 2, 455 if "krone" in p else 480, p.get("oben", ""), p.get("oben_g", 96), t - 0.05, fill=CREME, kontur=None)
     merk = any(len(x) > 4 for x in bahnen)                  # Merkmale als Punkte unter der Bahn
     links, rechts, oben, unten, luecke = 70, B - 70, (570 if merk else 600), (1180 if merk else 1370), 18
     w = int((rechts - links - luecke * (n - 1)) / n)
@@ -848,6 +848,16 @@ def sz_bahnen(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             cy = oben + h * 0.55
             d.rounded_rectangle([x + 8, cy - 78, x + w - 8, cy + 78], radius=30, fill=MIDNIGHT, outline=farbe, width=7)
             d.text((x + w / 2, cy), b[2], font=schrift(g), fill=farbe, anchor="mm")
+            if p.get("krone") == i:                           # die anspruchsvollste Bahn trägt eine Krone
+                kr = weich((tt - 0.7) / 0.35)
+                if kr > 0:
+                    cx, fuss, kb, kh = x + w / 2, oben + 6, 66 * kr, 62 * kr
+                    zacken = [(cx - kb, fuss), (cx - kb - 8, fuss - kh), (cx - kb / 2, fuss - kh * 0.45),
+                              (cx, fuss - kh - 14), (cx + kb / 2, fuss - kh * 0.45), (cx + kb + 8, fuss - kh),
+                              (cx + kb, fuss)]
+                    d.polygon(zacken, fill=GELB, outline=MIDNIGHT, width=6)
+                    for zx, zy in (zacken[1], zacken[3], zacken[5]):
+                        d.ellipse([zx - 11, zy - 11, zx + 11, zy + 11], fill=CORAL, outline=MIDNIGHT, width=5)
             for j, punkt in enumerate(b[4] if len(b) > 4 else []):
                 if tt < 0.9 + j * 0.35:
                     break
