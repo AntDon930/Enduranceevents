@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-1-has-igel-radmarathon-202km-buxtehude@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:1. Has & Igel Radmarathon – Radmarathon 202 km
+LOCATION:Buxtehude\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 202 km\nhttp://www.radsport
+ -buxtehude.de
+TRANSP:TRANSPARENT
+URL:http://www.radsport-buxtehude.de
+END:VEVENT
+END:VCALENDAR

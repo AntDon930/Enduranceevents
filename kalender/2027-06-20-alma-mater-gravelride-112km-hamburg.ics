@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-alma-mater-gravelride-112km-hamburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Alma Mater Gravelride – Gravel Ride 112 km
+LOCATION:Hamburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 112 km\nhttps://www.rg-uni-
+ hamburg.de
+TRANSP:TRANSPARENT
+URL:https://www.rg-uni-hamburg.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-42-ortenauer-radtourenfahrt-90km-hohberg-niederschopfheim@a
+ ntdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:42. Ortenauer Radtourenfahrt – RTF 90 km
+LOCATION:Hohberg-Niederschopfheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 90 km\nhttp://www.rmsv-nied
+ erschopfheim.de
+TRANSP:TRANSPARENT
+URL:http://www.rmsv-niederschopfheim.de
+END:VEVENT
+END:VCALENDAR

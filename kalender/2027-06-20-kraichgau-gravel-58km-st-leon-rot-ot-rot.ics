@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-kraichgau-gravel-58km-st-leon-rot-ot-rot@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Kraichgau Gravel – Gravel Ride 58 km
+LOCATION:St. Leon-Rot OT Rot\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 58 km\nhttp://www.rsv-rot.d
+ e
+TRANSP:TRANSPARENT
+URL:http://www.rsv-rot.de
+END:VEVENT
+END:VCALENDAR

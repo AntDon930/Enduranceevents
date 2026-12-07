@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-24-weihnachtsride-2026-25km-magdeburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:WeihnachtsRide 2026 🎄🎅🏻🎉🥶🎄🚀🎅 – Gravel Ride 25 km
+LOCATION:Magdeburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 25 km\nhttps://radsport-eve
+ nts.de/events/28164
+TRANSP:TRANSPARENT
+URL:https://radsport-events.de/events/28164
+END:VEVENT
+END:VCALENDAR

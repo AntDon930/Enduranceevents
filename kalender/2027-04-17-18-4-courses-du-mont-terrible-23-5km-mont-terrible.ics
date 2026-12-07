@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-18-4-courses-du-mont-terrible-23-5km-mont-terrible@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:18. 4. Courses du Mont-Terrible
+LOCATION:Mont-Terrible\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 23.5 km\nhttps://www.mont-te
+ rrible.ch
+TRANSP:TRANSPARENT
+URL:https://www.mont-terrible.ch
+END:VEVENT
+END:VCALENDAR

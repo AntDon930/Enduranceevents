@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Duathlon Krailling
 LOCATION:Krailling\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: -\nhttps://www.zeitgema
- ess.info/event.php?ACCESSCODE=202705021
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: -\nhttps://www.tv-plane
+ gg-krailling.de/event/duathlon
 TRANSP:TRANSPARENT
-URL:https://www.zeitgemaess.info/event.php?ACCESSCODE=202705021
+URL:https://www.tv-planegg-krailling.de/event/duathlon
 END:VEVENT
 END:VCALENDAR

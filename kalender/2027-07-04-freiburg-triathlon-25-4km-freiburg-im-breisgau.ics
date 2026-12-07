@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-freiburg-triathlon-25-4km-freiburg-im-breisgau@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Freiburg-Triathlon – Jedermann-Distanz
+LOCATION:Freiburg im Breisgau\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.4 km\nhttps://www.trit
+ eamfreiburg.de/anmeldung-infos
+TRANSP:TRANSPARENT
+URL:https://www.triteamfreiburg.de/anmeldung-infos
+END:VEVENT
+END:VCALENDAR

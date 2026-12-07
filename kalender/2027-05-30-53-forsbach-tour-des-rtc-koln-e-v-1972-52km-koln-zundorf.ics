@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-53-forsbach-tour-des-rtc-koln-e-v-1972-52km-koln-zundorf@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:53. Forsbach-Tour des Rtc Köln e.V 1972 – Radmarathon 52 km
+LOCATION:Köln Zündorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 52 km\nhttps://www.rtc-koel
+ n.de/#/events/tours/rtfs
+TRANSP:TRANSPARENT
+URL:https://www.rtc-koeln.de/#/events/tours/rtfs
+END:VEVENT
+END:VCALENDAR

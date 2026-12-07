@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-37-triathlon-brettmuhlenteich-31-5km-zschorna-thiendorf@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:37. Triathlon Brettmühlenteich – Sprintdistanz 31.5 km
+LOCATION:Zschorna (Thiendorf)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 31.5 km\nhttp://www.sv-mo
+ tor-grossenhain.de
+TRANSP:TRANSPARENT
+URL:http://www.sv-motor-grossenhain.de
+END:VEVENT
+END:VCALENDAR

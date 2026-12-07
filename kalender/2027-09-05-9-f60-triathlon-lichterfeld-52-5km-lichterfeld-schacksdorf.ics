@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:9. F60-Triathlon Lichterfeld – F60 Klassik Einzel
 LOCATION:Lichterfeld-Schacksdorf\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 52.5 km\nhttps://baer-ser
- vice.de/veranstaltung/F60/
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 52.5 km\nhttps://www.f60t
+ riathlon.de/
 TRANSP:TRANSPARENT
-URL:https://baer-service.de/veranstaltung/F60/
+URL:https://www.f60triathlon.de/
 END:VEVENT
 END:VCALENDAR

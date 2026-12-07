@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-bundner-fruhlingslauf-domat-ems-21-1km-domat-ems@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Bündner Frühlingslauf Domat/Ems
+LOCATION:Domat/Ems\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.fruehli
+ ngslauf.ch
+TRANSP:TRANSPARENT
+URL:https://www.fruehlingslauf.ch
+END:VEVENT
+END:VCALENDAR

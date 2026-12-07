@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-course-de-noel-sion-5km-sion@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Course de Noël - Sion – 5 km \, Course Dames (Volkslauf)
+LOCATION:Sion\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://datasport.com/
+ de/events/course-de-noel-et-trail-des-chateaux-2026-sion
+TRANSP:TRANSPARENT
+URL:https://datasport.com/de/events/course-de-noel-et-trail-des-chateaux-2
+ 026-sion
+END:VEVENT
+END:VCALENDAR

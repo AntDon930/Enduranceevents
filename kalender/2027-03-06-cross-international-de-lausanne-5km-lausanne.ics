@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-cross-international-de-lausanne-5km-lausanne@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Cross International de Lausanne
+LOCATION:Lausanne\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.cross-lausa
+ nne.ch
+TRANSP:TRANSPARENT
+URL:https://www.cross-lausanne.ch
+END:VEVENT
+END:VCALENDAR

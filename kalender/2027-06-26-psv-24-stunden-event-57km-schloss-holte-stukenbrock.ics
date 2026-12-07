@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-psv-24-stunden-event-57km-schloss-holte-stukenbrock@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:PSV 24 Stunden Event – Radmarathon 57 km
+LOCATION:Schloß Holte-Stukenbrock\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 57 km\nhttps://www.psv-stuk
+ enbrock-senne.de
+TRANSP:TRANSPARENT
+URL:https://www.psv-stukenbrock-senne.de
+END:VEVENT
+END:VCALENDAR

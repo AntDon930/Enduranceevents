@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-47-rtf-rund-um-wuppertal-41km-wuppertal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:47. RTF Rund um Wuppertal – RTF 41 km
+LOCATION:Wuppertal\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 41 km\nhttp://www.rc-musket
+ ier.de
+TRANSP:TRANSPARENT
+URL:http://www.rc-musketier.de
+END:VEVENT
+END:VCALENDAR

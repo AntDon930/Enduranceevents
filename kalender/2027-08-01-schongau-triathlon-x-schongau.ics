@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Schongau Triathlon
 LOCATION:Schongau\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://my.raceresult.
- com/437460/
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.schongau-t
+ riathlon.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/437460/
+URL:https://www.schongau-triathlon.de/
 END:VEVENT
 END:VCALENDAR

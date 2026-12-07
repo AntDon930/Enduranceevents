@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-03-fruhlingslauf-payerbach-21-1km-payerbach@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Frühlingslauf Payerbach – Halbmarathon
+LOCATION:Payerbach\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://fruehlingsl
+ auf.jts-events.com/
+TRANSP:TRANSPARENT
+URL:https://fruehlingslauf.jts-events.com/
+END:VEVENT
+END:VCALENDAR

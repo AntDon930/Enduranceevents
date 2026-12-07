@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-21-no-frauenlauf-9-8km-sankt-polten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:21. NÖ Frauenlauf – 9\,8 km große Runde entlang der Traisenpromena
+ de
+LOCATION:Sankt Pölten\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9.8 km\nhttps://www.noe-frau
+ enlauf.at/
+TRANSP:TRANSPARENT
+URL:https://www.noe-frauenlauf.at/
+END:VEVENT
+END:VCALENDAR

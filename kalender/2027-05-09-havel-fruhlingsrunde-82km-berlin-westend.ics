@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-havel-fruhlingsrunde-82km-berlin-westend@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Havel-Frühlingsrunde – RTF 82 km
+LOCATION:Berlin-Westend\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 82 km\nhttps://www.brv-brei
+ tensport.de
+TRANSP:TRANSPARENT
+URL:https://www.brv-breitensport.de
+END:VEVENT
+END:VCALENDAR

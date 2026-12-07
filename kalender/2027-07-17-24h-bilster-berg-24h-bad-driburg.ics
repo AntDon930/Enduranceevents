@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-24h-bilster-berg-24h-bad-driburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:24h Bilster Berg – 24-Stunden-Rennen 24 h
+LOCATION:Bad Driburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 24 h\nhttps://bilsterberg24
+ h.de/
+TRANSP:TRANSPARENT
+URL:https://bilsterberg24h.de/
+END:VEVENT
+END:VCALENDAR

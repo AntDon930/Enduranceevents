@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-25-stafflauf-lauf-auf-den-staff-traisentaler-ber-x-st-veit@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:25. Stafflauf - Lauf auf den Staff (Traisentaler Berglauf Cup)
+LOCATION:St.Veit\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttp://www.naturfreunde-st
+ veit.at
+TRANSP:TRANSPARENT
+URL:http://www.naturfreunde-stveit.at
+END:VEVENT
+END:VCALENDAR

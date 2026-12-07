@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-rund-um-die-melanchthonstadt-bretten-100km-bretten@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Rund um die Melanchthonstadt Bretten – RTF 100 km
+LOCATION:Bretten\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 100 km\nhttps://www.rsc-bre
+ tten.de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-bretten.de
+END:VEVENT
+END:VCALENDAR

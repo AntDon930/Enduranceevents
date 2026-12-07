@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-07-swim-run-swim-langsee-2-5km-sankt-georgen-am-langsee@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Swim Run Swim Längsee
+LOCATION:Sankt Georgen am Längsee\, Österreich
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 2.5 km\nhttps://www.alpe
+ nadriaswimcup.at/l%C3%A4ngsee
+TRANSP:TRANSPARENT
+URL:https://www.alpenadriaswimcup.at/l%C3%A4ngsee
+END:VEVENT
+END:VCALENDAR

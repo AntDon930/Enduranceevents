@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-07-schweizer-firmenlauf-st-gallen-6-2km-st-gallen@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Schweizer Firmenlauf St. Gallen
+LOCATION:St. Gallen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6.2 km\nhttps://www.b2run.ch
+ /stgallen
+TRANSP:TRANSPARENT
+URL:https://www.b2run.ch/stgallen
+END:VEVENT
+END:VCALENDAR

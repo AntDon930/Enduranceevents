@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-salventrail-itter-x-talstation-salvistabahn-und-kraftalm@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Salventrail Itter
+LOCATION:Talstation Salvistabahn und Kraftalm\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.lg-itter.com/v
+ eranstaltungen.html
+TRANSP:TRANSPARENT
+URL:https://www.lg-itter.com/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

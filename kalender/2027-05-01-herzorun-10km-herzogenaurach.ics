@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-herzorun-10km-herzogenaurach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HerzoRun – 10 km Straßenlauf
+LOCATION:Herzogenaurach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ladv.de/aussc
+ hreibung/detail/50038/9.-HerzoRun-2027-Herzogenaurach.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50038/9.-HerzoRun-2027-Herzogenau
+ rach.htm
+END:VEVENT
+END:VCALENDAR

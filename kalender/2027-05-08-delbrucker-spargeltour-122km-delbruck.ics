@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-delbrucker-spargeltour-122km-delbruck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Delbrücker Spargeltour – RTF 122 km
+LOCATION:Delbrück\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 122 km\nhttps://www.vereino
+ nline.org/Radsportgemeinschaft_RSG_Delbrueck_e_V/
+TRANSP:TRANSPARENT
+URL:https://www.vereinonline.org/Radsportgemeinschaft_RSG_Delbrueck_e_V/
+END:VEVENT
+END:VCALENDAR
