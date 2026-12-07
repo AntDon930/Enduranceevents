@@ -5998,6 +5998,12 @@ möglich, alles selber bauen". Ausführlich im README („Instagram").
   Titel und Einblendungen auf Deutsch, Untertitel 0,2 s vor dem Ton (`UNTERTITEL_VORLAUF`) –
   und die `teile` jeder Szene an den Sprechpausen der Aufnahme prüfen (`silencedetect`), die
   Automatik verrutscht am Szenenwechsel.
+- **Reels: keine Quellen im Bild, nicht jede Aussage muss gemessen sein** (07.12.2026, vom Nutzer: „wir müssen
+  auch keine Quellen mehr aufführen. Das ist Instagram und keine Wissenschaft“ und „Es muss auch nicht alles immer
+  messbar sein. Manche Sachen müssen wir einfach so hinnehmen“): keine Quellen- oder Studienzeilen im Video, plausible
+  Erklärungen (z. B. Blinzeln → Anspannung → flachere Atmung) dürfen ohne Studie hinein, und der Nutzer will nicht bei
+  jeder Fassung darauf hingewiesen werden. Zahlen werden weiterhin nicht erfunden; die Belege bleiben still in
+  `_quellen` der Vorlage. Titelbilder im Raster in der Reihenfolge Navy – Coral – Blau (drei Spalten, je Spalte eine Farbe).
 - **TikTok-Konto `ausdauermaschine` (seit 06.12.2026, vom Nutzer angelegt)**: gleiches Profilbild
   (`marketing/instagram/profil/profilbild.png`), Bio „Läufe, Radrennen, Triathlons & Schwimm-Events in
   DE · AT · CH · Südtirol 🏃🚴🏊“ (160 Zeichen erlaubt), Link
