@@ -68,7 +68,55 @@ wollen – kein Schulaufsatz, keine Vorlesung.
    lesen: Lernt jemand, der seit zwei Jahren läuft oder fährt, etwas Neues?
    Ist jede Zahl belegt? Stünde der Absatz so in einem Fachmagazin? Welche
    Sätze kann man streichen, ohne dass etwas fehlt – streichen und durch
-   Substanz ersetzen. Die englische Fassung hält denselben Anspruch.
+   Substanz ersetzen. Liest es sich flüssig (Punkt 8)? Die englische Fassung
+   hält denselben Anspruch.
+8. **Flüssig lesbar – fundiert heißt nicht schwer** (vom Nutzer am
+   07.12.2026: „Die Blogs müssen bisschen flüssiger geschrieben werden. Ich
+   finde die lesen sich noch zu schwer“). An den Beiträgen vom 23.11. bis
+   07.12.2026 gemessen: Die Sätze sind nicht zu lang (im Schnitt 13–15
+   Wörter). Schwer macht sie der **Berichtston** – fast jeder Absatz beginnt
+   mit der Quelle statt mit der Sache („Die amerikanischen Fachgesellschaften
+   für Schlafmedizin und Schlafforschung empfehlen …“, „Ein internationales
+   Expertengremium hält …“, „Die Zielsetzungsforschung von Edwin Locke und
+   Gary Latham kommt nach 35 Jahren …“, „Fachleute nennen das …“). Deshalb:
+   - **Die Sache zuerst, die Quelle in die Fußnote.** „Sieben Stunden Schlaf
+     sollten es mindestens sein¹“ statt „Die Fachgesellschaften X und Y
+     empfehlen Erwachsenen, regelmäßig mindestens sieben Stunden …¹“. Wer
+     etwas gesagt hat, steht nur im Satz, wenn es dem Leser etwas sagt (WHO,
+     der Verband, der die Regeln macht) – nicht Gremium, Fachgesellschaft,
+     Autorennamen oder die Zahl der ausgewerteten Studien.
+   - **Höchstens eine, zwei Studien als kleine Geschichte** (was gemacht
+     wurde, was herauskam) – die, die am meisten überrascht. Alles andere
+     ist eine Aussage mit Fußnote. In der Serie Wissenschaft dürfen es mehr
+     sein, aber auch dort beginnt der Absatz mit dem Mechanismus, nicht mit
+     der Studie.
+   - **Vom Leser aus erzählen**: Absätze beginnen mit einer Situation aus
+     dem Training, einer Frage oder der Folge für ihn – nicht mit „Die
+     Sportwissenschaft …“, „Eine Übersichtsarbeit …“, „In einer Studie …“.
+   - **Verben statt Substantivketten**: „wenn du dich erholst“ statt „in der
+     Erholungsphase“, „steigerst du den Umfang“ statt „die Steigerung des
+     Wochenumfangs“.
+   - **Ein Gedanke je Satz**: kein Satz mit Doppelpunkt UND Gedankenstrich
+     UND Einschub; ab etwa 25 Wörtern teilen; kurze und längere Sätze
+     abwechseln.
+   - **Höchstens zwei Zahlen je Absatz** – mehr gehören in eine Tabelle.
+   - **Keine Gerüst-Floskeln** als Satzanfang: „Die praktische Folge:“,
+     „Eine verbreitete Erklärung unter Trainern:“, „Dazu kommt …“, „Wie viel
+     davon abhängt, zeigen …“.
+   - **Vorlesetest**: Jeden Absatz im Kopf laut lesen. Klingt er nach
+     Bericht und nicht nach einem Trainer, der es nach dem Lauf erzählt,
+     umschreiben – ohne Inhalt oder Belege zu verlieren. Für die englische
+     Fassung gilt dasselbe.
+
+   Ein Beispiel aus dem Beitrag „Regeneration“: *vorher* „Die amerikanischen
+   Fachgesellschaften für Schlafmedizin und Schlafforschung empfehlen
+   Erwachsenen, regelmäßig mindestens sieben Stunden pro Nacht zu schlafen.
+   Ausgerechnet Sportlerinnen und Sportler erreichen das oft nicht: Frühe
+   Einheiten, späte Trainingszeiten, Reisen und Wettkampfnervosität drücken
+   die Schlafdauer häufig unter diese Marke.“ – *nachher* „Sieben Stunden
+   Schlaf sollten es mindestens sein¹. Genau daran scheitern viele Sportler:
+   Das Training liegt früh am Morgen oder spät am Abend, und vor einem Rennen
+   schläft kaum jemand gut¹.“
 
 `test_blog` prüft für jeden Beitrag ab dem 21.11.2026 Mindest- und
 Höchstlänge, Quellenzahl, Lesezeit und die Länge der englischen Fassung – erfüllt ein
@@ -93,7 +141,8 @@ Beitrag das nicht, ist der Test rot und der Beitrag geht nicht live.
   Titel und in der Übersicht den Filter „Wissenschaft“. Hier darf und soll
   es genau werden: was in Muskel, Herz, Blut, Stoffwechsel und Nervensystem
   passiert, Schritt für Schritt; Fachbegriffe mit Erklärung; Größenordnungen
-  mit Einheit; wichtige Studien beim Namen (wer, wann, was gemessen wurde);
+  mit Einheit; die ein, zwei wichtigsten Studien beim Namen (wer, wann, was
+  gemessen wurde) – der Rest als Aussage mit Fußnote (Punkt 8);
   was gesichert ist und was diskutiert wird. Geschrieben für interessierte
   Laien, nicht für Fachkollegen – am Ende ein Abschnitt „Was das für dein
   Training heißt“ (EN „What it means for your training“). 1.300–1.600
