@@ -1070,36 +1070,50 @@ def _seitenfigur(lunge: float, verkrampft: float, farbe, brille: bool) -> Image.
         d.line(P([(x0, y0), (x1, y1)]), fill=dunkel, width=6 * S)
     # Zwerchfell: Kuppel unter der Lunge
     d.arc([(152 - ru * 0.3) * S, (unten - 30) * S, (372 - eb) * S, (unten + 74) * S], 198, 342, fill=(150, 70, 60), width=13 * S)
-    # Hals und Kopf: verkrampft nach vorn geschoben und gesenkt
-    kopf = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
-    dk = ImageDraw.Draw(kopf)
+    # Hals und Kopf: verkrampft nach vorn geschoben und gesenkt. Alles um die Kopfmitte gedreht
+    # gerechnet, damit der Hals sauber im Rumpf sitzt.
+    hx, hy = 268 + 52 * v, 196 + 30 * v
+    wk = math.radians(14 * v)
+    cw, sw = math.cos(wk), math.sin(wk)
 
-    def K(pts):
-        return [(x * S, y * S) for x, y in pts]
-    dk.polygon(K([(200, 348), (262, 348), (270, 262), (206, 250)]), fill=HAUT_SCHATTEN)
-    dk.line(K([(200, 348), (206, 250)]), fill=MIDNIGHT, width=9 * S)
-    dk.line(K([(262, 348), (270, 268)]), fill=MIDNIGHT, width=9 * S)
-    dk.ellipse([156 * S, 84 * S, 330 * S, 280 * S], fill=HAUT_E, outline=MIDNIGHT, width=10 * S)
-    dk.polygon(K([(322, 168), (356, 200), (322, 212)]), fill=HAUT_E)                       # Nase
-    dk.line(K([(322, 166), (356, 200), (324, 212)]), fill=MIDNIGHT, width=9 * S, joint="curve")
-    dk.pieslice([150 * S, 76 * S, 334 * S, 262 * S], 172, 318, fill=HAAR_E, outline=MIDNIGHT, width=9 * S)  # Haare
-    dk.ellipse([212 * S, 166 * S, 250 * S, 216 * S], fill=HAUT_SCHATTEN, outline=MIDNIGHT, width=7 * S)     # Ohr
+    def R(dx, dy):
+        return (hx + dx * cw - dy * sw, hy + dx * sw + dy * cw)
+
+    hals = [(236 + 4 * v, 372 - sh * 0.5), R(-22, 86)]
+    d.line(P(hals), fill=MIDNIGHT, width=84 * S)
+    d.line(P(hals), fill=HAUT_SCHATTEN, width=64 * S)
+    d.line(P([(196, 350 - sh * 0.6), (236, 372 - sh * 0.4), (286 + 6 * v, 352 - sh * 0.3)]), fill=SOFT_BLUE, width=12 * S, joint="curve")  # Kragen
+    rx, ry = 112, 116
+    kreis = [R(rx * math.cos(math.radians(a)), ry * math.sin(math.radians(a))) for a in range(0, 360, 6)]
+    form(kreis, HAUT_E)
+    form(glatt([R(100, -6), R(134, 26), R(128, 40), R(98, 44)], 1), HAUT_E, breite=9)      # Nase
+    d.line(P([R(98, 0), R(98, 40)]), fill=HAUT_E, width=12 * S)
+    # Haare: Kappe von hinten unten über den Scheitel bis zur Stirn, mit Pony und Koteletten
+    aussen = [R((rx + 6) * math.cos(math.radians(a)), (ry + 6) * math.sin(math.radians(a))) for a in range(158, 312, 6)]
+    innen = [R(86, -62), R(52, -50), R(18, -58), R(-20, -44), R(-44, -8), R(-40, 30), R(-66, 34), R(-80, 4)]
+    form(aussen + innen, HAAR_E, breite=9)
+    for (a0, a1) in ((-70, -96), (-30, -100), (8, -92)):                                    # Strähnen
+        d.line(P([R(a0, a1), R(a0 + 26, a1 + 30)]), fill=(92, 66, 50), width=6 * S)
+    form(glatt([R(-34, -8), R(-10, -4), R(-6, 28), R(-24, 44), R(-40, 30)], 2), HAUT_SCHATTEN, breite=7)  # Ohr
+    d.arc([(R(-24, 16)[0] - 12) * S, (R(-24, 16)[1] - 14) * S, (R(-24, 16)[0] + 12) * S, (R(-24, 16)[1] + 14) * S], 200, 60, fill=MIDNIGHT, width=5 * S)
     if brille:
-        dk.rounded_rectangle([268 * S, 150 * S, 332 * S, 192 * S], radius=14 * S, fill=MIDNIGHT)
-        dk.line(K([(270, 164), (236, 176)]), fill=MIDNIGHT, width=8 * S)
-        dk.line(K([(282, 160), (300, 182)]), fill=SOFT_BLUE, width=5 * S)
-        dk.arc([266 * S, 206 * S, 316 * S, 246 * S], 20, 150, fill=MIDNIGHT, width=8 * S)   # Lächeln
+        form(glatt([R(34, -40), R(104, -36), R(108, -4), R(88, 14), R(46, 12), R(30, -8)], 2), MIDNIGHT, breite=6)
+        d.line(P([R(34, -26), R(-14, -10)]), fill=MIDNIGHT, width=9 * S)                     # Bügel
+        d.line(P([R(52, -28), R(70, -4)]), fill=SOFT_BLUE, width=6 * S)                      # Glanz
+        d.line(P([R(66, -30), R(78, -14)]), fill=SOFT_BLUE, width=4 * S)
+        d.line(P(glatt([R(52, 58), R(70, 72), R(92, 68), R(102, 54)], 1)[1:-1]), fill=MIDNIGHT, width=8 * S, joint="curve")  # Lächeln
+        d.ellipse([(R(40, 40)[0] - 16) * S, (R(40, 40)[1] - 10) * S, (R(40, 40)[0] + 16) * S, (R(40, 40)[1] + 10) * S], fill=(246, 172, 156))
     else:
-        dk.line(K([(278, 172), (312, 178)]), fill=MIDNIGHT, width=9 * S)                    # zugekniffenes Auge
-        dk.line(K([(270, 150), (318, 160)]), fill=HAAR_E, width=10 * S)                     # Braue
-        for yy in (120, 134):
-            dk.line(K([(282, yy), (314, yy + 4)]), fill=HAUT_SCHATTEN, width=5 * S)          # Stirnfalten
-        dk.line(K([(286, 236), (318, 232)]), fill=MIDNIGHT, width=8 * S)                    # Mund, zusammengepresst
-    kopf = kopf.rotate(-14 * v, resample=Image.BICUBIC, center=(232 * S, 340 * S))
-    img.alpha_composite(kopf, (int(40 * v * S), int(8 * v * S)))
-    d = ImageDraw.Draw(img)
+        d.line(P([R(52, -22), R(88, -6), R(54, 4)]), fill=MIDNIGHT, width=9 * S, joint="curve")   # zugekniffenes Auge
+        d.line(P([R(40, -52), R(100, -30)]), fill=HAAR_E, width=12 * S)                      # Braue, zusammengezogen
+        for k in range(2):
+            d.line(P([R(46, -78 - k * 16), R(66, -72 - k * 16), R(88, -78 - k * 16)]), fill=HAUT_SCHATTEN, width=5 * S, joint="curve")
+        d.line(P([R(30, 18), R(44, 30)]), fill=HAUT_SCHATTEN, width=5 * S)                   # Fältchen am Auge
+        d.line(P([R(22, 4), R(38, 4)]), fill=HAUT_SCHATTEN, width=5 * S)
+        d.line(P([R(60, 68), R(100, 62)]), fill=MIDNIGHT, width=9 * S)                       # Mund, zusammengepresst
+        d.line(P([R(56, 60), R(58, 76)]), fill=MIDNIGHT, width=6 * S)
     if v > 0.6:                                              # Anspannung: Zacken an Nacken und Schulter
-        for (x, y) in ((150, 300), (128, 380), (300, 330)):
+        for (x, y) in ((176, 268), (108, 356), (330, 372)):
             d.line(P([(x, y), (x + 14, y - 16), (x + 22, y + 4), (x + 38, y - 14)]), fill=CORAL, width=7 * S, joint="curve")
     return img.resize((w, h), Image.LANCZOS)
 
@@ -1123,9 +1137,9 @@ def sz_haltung(t: float, dauer: float, p: dict | None = None) -> Image.Image:
         img.alpha_composite(fig, (int(x - 250), 540))
         d = ImageDraw.Draw(img)
         # Luft: Pfeil vor dem Mund, groß bei voller Lunge, klein bei flacher Atmung
-        mx = x + (126 if gut else 168)
+        mx = x + (170 if gut else 196)
         laenge = (110 if gut else 50) * (0.6 + 0.4 * atem)
-        _pfeil(d, mx + laenge, 790 if gut else 806, mx, 790 if gut else 806, SOFT_BLUE, 1.0, dick=22 if gut else 14)
+        _pfeil(d, mx + laenge, 800 if gut else 836, mx, 800 if gut else 836, SOFT_BLUE, 1.0, dick=22 if gut else 14)
         if gut:
             d.line([(x - 216, 600), (x - 180, 644), (x - 116, 556)], fill=GRUEN, width=24, joint="curve")
         else:
