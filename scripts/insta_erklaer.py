@@ -3144,46 +3144,45 @@ def _wahrzeichen(d, art: str, x: float, y: float, farbe) -> None:
 
 
 def sz_staedte(t: float, dauer: float, p: dict | None = None) -> Image.Image:
-    """Feinstaub im Jahresmittel: drei Städte nebeneinander, je eine Luftsäule voller Partikel."""
+    """Feinstaub im Jahresmittel: je Stadt ein Balken voller Partikel, unten die Stadtansichten."""
     p = p or {}
     img = _verlauf_bild((176, 196, 204), (226, 208, 180), 0, 1380)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 1380, B, H], fill=STRASSE)
     d.rectangle([0, 1380, B, 1394], fill=MIDNIGHT)
-    staedte = p.get("staedte", [["MÜNCHEN", 9, "muenchen"], ["DELHI", 82, "delhi"], ["LAHORE", 89, "lahore"]])
-    bei = _zeitpunkte(p, len(staedte), dauer, 0.1, 0.8)
-    groesster = max(s[1] for s in staedte)
-    boden, voll = 1150, 440
-    for i, (name, wert, art) in enumerate(staedte):
-        x = 200 + i * 340
-        tt = t - bei[i]
+    for art, x in (("muenchen", 200), ("delhi", 540), ("lahore", 880)):
         _wahrzeichen(d, art, x, 1380, (120, 132, 142))
+    staedte = p.get("staedte", [["MÜNCHEN", 9], ["DELHI", 82], ["LAHORE", 89]])
+    n = len(staedte)
+    bei = _zeitpunkte(p, n, dauer, 0.1, 0.8)
+    groesster = max(s[1] for s in staedte)
+    oben, zh = 590, min(92, 560 / n)
+    x0, voll = 380, 500
+    d.rounded_rectangle([40, oben - 24, B - 40, oben + n * zh + 16], radius=34, fill=MIDNIGHT, outline=CREME, width=6)
+    wx = x0 + voll * 5 / groesster                          # WHO-Richtwert
+    for i, (name, wert) in enumerate(staedte):
+        y = oben + zh * (i + 0.5)
+        tt = t - bei[i]
         if tt <= 0:
             continue
-        a = weich(tt / 0.6)
-        hh = max(34, voll * wert / groesster) * a
-        farbe = GRUEN if wert < 15 else CORAL
-        saeule = Image.new("RGBA", img.size, (0, 0, 0, 0))
-        ds = ImageDraw.Draw(saeule)
-        ds.rounded_rectangle([x - 110, boden - hh, x + 110, boden], radius=22, fill=(150, 110, 70, 200) if wert >= 15 else (200, 232, 222, 220),
-                             outline=MIDNIGHT + (255,), width=7)
+        a_ = weich(tt / 0.5)
+        hoch = wert >= 15
+        farbe = CORAL if hoch else GRUEN
+        d.text((x0 - 26, y), name, font=schrift(54), fill=CREME, anchor="rm")
+        br = max(16, voll * wert / groesster * a_)
+        d.rounded_rectangle([x0, y - zh * 0.34, x0 + br, y + zh * 0.34], radius=14, fill=(150, 110, 70) if hoch else (120, 200, 170))
         rz = random.Random(i)
-        for _ in range(int(wert * 1.6)):
-            px, py = rz.uniform(x - 94, x + 94), rz.uniform(0, 1)
-            yy = boden - 14 - py * (hh - 28) + 5 * math.sin(t * 1.5 + px)
-            if hh > 40:
-                ds.ellipse([px - 5, yy - 5, px + 5, yy + 5], fill=(84, 62, 46, 255))
-        img.alpha_composite(saeule)
-        d = ImageDraw.Draw(img)
-        d.text((x, boden - hh - 70), f"{wert * a:.0f}", font=schrift(130), fill=farbe, anchor="mm", stroke_width=10, stroke_fill=MIDNIGHT)
-        _pille(d, x, 1446, name, 60, tt, fill=MIDNIGHT, rand=farbe)
-    wy = boden - voll * 5 / groesster                       # WHO-Richtwert
-    for xx in range(60, B - 60, 40):
-        d.line([(xx, wy), (xx + 20, wy)], fill=MIDNIGHT, width=5)
-    d.text((B - 60, wy - 34), p.get("who", "WHO-RICHTWERT: 5"), font=schrift(40), fill=MIDNIGHT, anchor="rm", stroke_width=5, stroke_fill=CREME)
+        for _ in range(int(wert * 0.7)):
+            px = x0 + 8 + rz.random() * max(1, br - 16)
+            py = y + rz.uniform(-zh * 0.24, zh * 0.24) + 3 * math.sin(t * 1.5 + px)
+            d.ellipse([px - 4, py - 4, px + 4, py + 4], fill=(70, 50, 38))
+        d.text((x0 + br + 22, y), f"{wert * a_:.0f}", font=schrift(70), fill=farbe, anchor="lm")
+    for yy in range(int(oben - 10), int(oben + n * zh), 24):
+        d.line([(wx, yy), (wx, yy + 12)], fill=CREME, width=4)
     pop(d, B / 2, 440, p.get("titel", "FEINSTAUB"), p.get("titel_g", 124), t - 0.05, fill=CREME)
-    d.text((B / 2, 530), p.get("unter", "JAHRESMITTEL IN µg/m³"), font=schrift(50), fill=MIDNIGHT, anchor="mm", stroke_width=6, stroke_fill=CREME)
-    _pille(d, B / 2, 1570, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.85), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    d.text((B / 2, 528), p.get("unter", "JAHRESMITTEL IN µg/m³"), font=schrift(50), fill=MIDNIGHT, anchor="mm", stroke_width=6, stroke_fill=CREME)
+    if t < p.get("zeile_bis", dauer):
+        _pille(d, B / 2, 1500, p.get("zeile", ""), p.get("g", 76), t - p.get("zeile_bei", dauer * 0.85), fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
     return img
 
 

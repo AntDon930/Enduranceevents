@@ -7,7 +7,10 @@
   "https://hero.epa.gov/reference/41553",
   "https://www.umweltbundesamt.de/themen/bei-intensiver-sonne-sport-vermeiden",
   "https://www.iqair.com/world-air-quality-report",
-  "https://www.lfu.bayern.de/luft/immissionsmessungen/lufthygienische_berichte/doc/jahreskurzberichte/jk24_vorlaeufig.pdf"
+  "https://www.lfu.bayern.de/luft/immissionsmessungen/lufthygienische_berichte/doc/jahreskurzberichte/jk24_vorlaeufig.pdf",
+  "https://www.wien.gv.at/spezial/luftguetebericht/ergebnisse-kontinuierlicher-messungen/feinstaub-pm25/",
+  "https://statista.com/statistics/1309406/pm25-emissions-selected-cities-in-germany",
+  "https://statista.com/statistics/1029122/mexico-air-pollution-city"
  ],
  "_quellen": {
   "smog": "Fleury ES et al. (2024), „Running on Fumes“, Sports Med: neun große US-Marathons 2003–2019; je 1 µg/m³ mehr PM2,5 im Mittel 32 s (Männer, 95 %-KI 30–33) bzw. 25 s (Frauen, 23–27) langsamer. Im Reel „rund dreißig Sekunden“.",
@@ -18,7 +21,7 @@
   "strasse": "Zhu Y et al. (2002), J Air Waste Manag Assoc 52:1032-1042 und Atmos Environ 36:4323-4335: an Autobahnen in Los Angeles ultrafeine Partikel bis rund 25-mal über dem Hintergrund, exponentieller Abfall, 300 m in Windrichtung nicht mehr vom Hintergrund zu unterscheiden. Gemessen an AUTOBAHNEN – im Reel „große Straße“.",
   "ozon": "Umweltbundesamt: höchste Ozonwerte an Sommertagen zwischen 14 und 17 Uhr, morgens am niedrigsten; Sport in die frühen Morgenstunden legen. Die Kurve im Bild ist schematisch. Hinweis des UBA: Im Wald/außerhalb der Innenstadt ist Ozon oft höher – „weg von der Straße“ gilt für Partikel, nicht für Ozon.",
   "ausbau": "Am 08.12.2026 auf Wunsch des Nutzers ausgebaut („mehr ins Detail … Smog, Gym und was dir noch einfällt“): Atemmenge, Straße, Ozon dazu; der Satz „zehn Mikrogramm = über fünf Minuten“ ist wieder heraus.",
-  "staedte": "IQAir World Air Quality Report 2025 (Jahresmittel PM2,5): Lahore 88,9 µg/m³ (zweitschmutzigste Großstadt), Neu-Delhi 82,2 µg/m³ (schmutzigste Hauptstadt; eine andere Stadtliste desselben Berichts nennt für Delhi 99,6). München: Bayerisches Landesamt für Umwelt, vorläufige Werte 2024, je nach Messstation 8–10 µg/m³ – im Reel „im Schnitt neun“. WHO-Richtwert 5 µg/m³. Die Messweisen (IQAir-Netz gegen amtliche Stationen) sind nicht ganz vergleichbar.",
+  "staedte": "IQAir World Air Quality Report 2025 (Jahresmittel PM2,5): Lahore 88,9 µg/m³ (zweitschmutzigste Großstadt), Neu-Delhi 82,2 µg/m³ (schmutzigste Hauptstadt; eine andere Stadtliste desselben Berichts nennt für Delhi 99,6). München: Bayerisches Landesamt für Umwelt, vorläufige Werte 2024, je nach Messstation 8–10 µg/m³ – im Reel „im Schnitt neun“. WHO-Richtwert 5 µg/m³. Die Messweisen (IQAir-Netz gegen amtliche Stationen) sind nicht ganz vergleichbar. Ergänzt am 08.12.2026 (Nutzer: deutsche/österreichische Städte, „kein erheblicher Unterschied“, dagegen Delhi, Mexiko-Stadt): Berlin 10,5 und Hamburg 8,6 µg/m³ (IQAir 2023, über Statista), Wien 9–11 µg/m³ je Messstelle (Luftgütebericht 2024), Mexiko-Stadt 22,3 µg/m³ (IQAir 2023, über Statista). Verschiedene Jahre und Messnetze – als Größenordnung gemeint; „kaum ein Unterschied“ bezieht sich auf die vier Städte untereinander. Für Zürich fand sich kein Stadtwert (alle Schweizer NABEL-Stationen 2024 unter 10).",
   "tempo": "08.12.2026, vom Nutzer: „Bisschen schneller“, Städtebeispiele und Schlussfrage „Hat deine Hausrunde gute Luft?“ – Text gestrafft, Pausen 0,15 s, atempo 1,06."
  },
  "cover": {
@@ -80,13 +83,13 @@
    "text": "Beim Laufen atmest du bis zu zehnmal so viel Luft wie in Ruhe, und damit zehnmal so viel Dreck.",
    "teile": [
     [
-     1.81,
-     5.04,
+     1.83,
+     5.06,
      13
     ],
     [
-     5.18,
-     6.95,
+     5.22,
+     7.04,
      6
     ]
    ]
@@ -100,20 +103,15 @@
    "wert2": "+30 SEK.",
    "bei": [
     0.5,
-    2.2
+    2.3
    ],
    "zeile": "",
    "text": "Ein Mikrogramm mehr Feinstaub kostet im Marathon rund dreißig Sekunden.",
    "teile": [
     [
-     7.08,
-     8.63,
-     4
-    ],
-    [
-     8.71,
-     10.83,
-     6
+     7.17,
+     10.92,
+     10
     ]
    ]
   },
@@ -124,37 +122,71 @@
    "staedte": [
     [
      "MÜNCHEN",
-     9,
-     "muenchen"
+     9
+    ],
+    [
+     "HAMBURG",
+     9
+    ],
+    [
+     "BERLIN",
+     10
+    ],
+    [
+     "WIEN",
+     10
+    ],
+    [
+     "MEXIKO-STADT",
+     22
     ],
     [
      "DELHI",
-     82,
-     "delhi"
+     82
     ],
     [
      "LAHORE",
-     89,
-     "lahore"
+     89
     ]
    ],
    "bei": [
-    0.4,
-    2.1,
-    3.2
+    0.5,
+    0.9,
+    1.3,
+    1.8,
+    6.2,
+    8.3,
+    9.8
    ],
-   "zeile": "",
-   "text": "München hat im Schnitt neun Mikrogramm. Delhi zweiundachtzig. Lahore neunundachtzig.",
+   "zeile": "HIER: KAUM UNTERSCHIED",
+   "zeile_bei": 4.3,
+   "zeile_bis": 6.1,
+   "text": "In München, Hamburg, Berlin oder Wien liegt er bei rund zehn Mikrogramm. Da macht die Stadt kaum einen Unterschied. In Mexiko-Stadt sind es zweiundzwanzig, in Delhi zweiundachtzig, in Lahore neunundachtzig.",
    "teile": [
     [
-     10.93,
-     12.9,
-     6
+     11.09,
+     14.99,
+     12
     ],
     [
-     13.04,
-     15.54,
-     4
+     15.13,
+     16.74,
+     7
+    ],
+    [
+     16.85,
+     19.05,
+     5
+    ],
+    [
+     19.13,
+     20.66,
+     3
+    ],
+    [
+     20.73,
+     21.9,
+     3
     ]
    ]
   },
@@ -168,18 +200,18 @@
    "kurve_dauer": 6.0,
    "bei": [
     2.2,
-    5.6
+    5.5
    ],
    "text": "An einer großen Straße schweben bis zu fünfundzwanzigmal so viele ultrafeine Partikel. Dreihundert Meter weiter ist die Luft wieder normal.",
    "teile": [
     [
-     15.62,
-     20.49,
+     22.0,
+     26.75,
      12
     ],
     [
-     20.64,
-     22.87,
+     26.87,
+     29.08,
      8
     ]
    ]
@@ -192,19 +224,19 @@
    "kurve_bei": 0.3,
    "kurve_dauer": 2.4,
    "bei": [
-    2.4,
-    3.4
+    2.3,
+    3.3
    ],
    "text": "Im Sommer kommt Ozon dazu, am höchsten zwischen vierzehn und siebzehn Uhr.",
    "teile": [
     [
-     23.0,
-     24.59,
+     29.23,
+     30.71,
      5
     ],
     [
-     24.74,
-     26.94,
+     30.83,
+     33.06,
      7
     ]
    ]
@@ -222,13 +254,13 @@
    "text": "Im vollen Fitnessstudio steigt das CO2 oft über tausend ppm. Das macht müde.",
    "teile": [
     [
-     27.09,
-     31.03,
+     33.2,
+     37.07,
      10
     ],
     [
-     31.16,
-     31.96,
+     37.2,
+     38.09,
      3
     ]
    ]
@@ -250,23 +282,23 @@
    "text": "Merk dir: Früh laufen. Weg von der Straße. Fenster auf.",
    "teile": [
     [
-     32.11,
-     32.6,
+     38.21,
+     38.68,
      2
     ],
     [
-     32.75,
-     33.43,
+     38.84,
+     39.5,
      2
     ],
     [
-     33.56,
-     34.55,
+     39.66,
+     40.62,
      4
     ],
     [
-     34.66,
-     35.16,
+     40.77,
+     41.31,
      2
     ]
    ]
@@ -280,8 +312,8 @@
    "text": "Hat deine Hausrunde gute Luft?",
    "teile": [
     [
-     35.3,
-     36.65,
+     41.44,
+     42.71,
      5
     ]
    ]
@@ -290,39 +322,39 @@
  "zeiten": [
   [
    0,
-   1.77
+   1.78
   ],
   [
-   1.77,
-   7.02
+   1.78,
+   7.1
   ],
   [
-   7.02,
-   10.88
+   7.1,
+   11.0
   ],
   [
-   10.88,
-   15.58
+   11.0,
+   21.95
   ],
   [
-   15.58,
-   22.93
+   21.95,
+   29.15
   ],
   [
-   22.93,
-   27.01
+   29.15,
+   33.13
   ],
   [
-   27.01,
-   32.03
+   33.13,
+   38.15
   ],
   [
-   32.03,
-   35.23
+   38.15,
+   41.38
   ],
   [
-   35.23,
-   37.83
+   41.38,
+   43.89
   ]
  ],
  "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,15 s, atempo 1,06, 1 s Stille am Ende) – schmutzigeluft.mp3 neben dieser Datei"
