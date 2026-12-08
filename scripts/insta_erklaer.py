@@ -2952,18 +2952,174 @@ def sz_luftmerk(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     """Faustregel: Der Läufer läuft durch klare Luft, darüber zwei Merk-Schilder."""
     p = p or {}
     img = sommertag(t * 0.6)
-    aufkleben(img, lauf(t, tempo=1.5, hoehe=520), B / 2 - 40, 1404)
+    aufkleben(img, lauf(t, tempo=1.5, hoehe=520 if len(p.get("eintraege", [])) < 3 else 400), B / 2 - 40, 1404)
     d = ImageDraw.Draw(img)
     pop(d, B / 2, 450, p.get("titel", "MERK DIR"), p.get("titel_g", 130), t - 0.05, fill=CORAL)
-    bei = _zeitpunkte(p, 2, dauer, 0.15, 0.9)
     eintraege = p.get("eintraege", ["", ""])
-    _pille(d, B / 2, 640, eintraege[0], p.get("g", 96), t - bei[0], fill=MIDNIGHT, rand=CORAL)
-    if len(eintraege) > 1:
-        _pille(d, B / 2, 810, eintraege[1], p.get("g", 96), t - bei[1], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    bei = _zeitpunkte(p, len(eintraege), dauer, 0.15, 0.9)
+    abstand = 170 if len(eintraege) < 3 else 140
+    for i, w in enumerate(eintraege[:3]):
+        if i == 0:
+            _pille(d, B / 2, 640, w, p.get("g", 96), t - bei[0], fill=MIDNIGHT, rand=CORAL)
+        else:
+            _pille(d, B / 2, 640 + i * abstand, w, p.get("g", 96), t - bei[i], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
     return img
 
 
-SZENEN = {"luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
+def sz_atmung(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Ruhe gegen Laufen: links eine Luftblase, rechts zehn – mit dem Dreck darin."""
+    p = p or {}
+    img = tag(t * 0.3)
+    d = ImageDraw.Draw(img)
+    d.line([(B / 2, 560), (B / 2, 1360)], fill=MIDNIGHT, width=6)
+    # Bank links
+    d.rounded_rectangle([110, 1250, 430, 1276], radius=10, fill=(150, 104, 70), outline=MIDNIGHT, width=6)
+    d.rounded_rectangle([110, 1150, 430, 1176], radius=10, fill=(150, 104, 70), outline=MIDNIGHT, width=6)
+    for bx in (140, 400):
+        d.rectangle([bx - 8, 1150, bx + 8, 1384], fill=MIDNIGHT)
+    hinstellen(img, M.figur("stehen", int(430 * (1 + 0.012 * math.sin(t * 2.2)))), 270, 1400)
+    aufkleben(img, lauf(t, tempo=1.7, hoehe=400), 800, 1404)
+    d = ImageDraw.Draw(img)
+    bei = _zeitpunkte(p, 2, dauer, 0.15, 0.5)
+    n_rechts = int(p.get("faktor", 10))
+
+    def luftblase(x, y, r, k):
+        r *= k
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(232, 246, 252), outline=MIDNIGHT, width=6)
+        rz = random.Random(int(x * 7 + y))
+        for _ in range(5):
+            a_, rr = rz.uniform(0, 6.28), rz.uniform(0, r * 0.7)
+            d.ellipse([x + rr * math.cos(a_) - 5, y + rr * math.sin(a_) - 5, x + rr * math.cos(a_) + 5, y + rr * math.sin(a_) + 5], fill=(96, 78, 62))
+        d.arc([x - r * 0.7, y - r * 0.7, x + r * 0.7, y + r * 0.7], 200, 250, fill=WEISS, width=7)
+
+    tt = t - bei[0]
+    if tt > 0:
+        _pille(d, 270, 640, p.get("links", "RUHE"), 72, tt)
+        luftblase(270, 800, 62, federn((tt - 0.2) / 0.3) if tt > 0.2 else 0)
+        pop(d, 270, 920, "1×", 96, tt - 0.4, fill=CREME)
+    tt = t - bei[1]
+    if tt > 0:
+        _pille(d, 810, 640, p.get("rechts", "LAUFEN"), 72, tt, rand=CORAL)
+        for i in range(n_rechts):
+            ti = tt - 0.25 - i * p.get("takt", 0.16)
+            if ti > 0:
+                luftblase(640 + (i % 5) * 86, 760 + (i // 5) * 92, 40, federn(ti / 0.25))
+        pop(d, 940, 990, f"{n_rechts}×", 120, tt - 0.25 - n_rechts * p.get("takt", 0.16), fill=CORAL)
+    pop(d, B / 2, 460, p.get("titel", "WIE VIEL LUFT?"), p.get("titel_g", 120), t - 0.05, fill=CREME)
+    _pille(d, B / 2, 1500, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.75), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+def sz_strasse(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Schnitt von der Hauptstraße in den Park: Die Partikel werden mit jedem Meter weniger."""
+    p = p or {}
+    img = _verlauf_bild((170, 206, 226), HIMMEL, 0, 1380)
+    d = ImageDraw.Draw(img)
+    _wolke(d, (700 - t * 10) % 1500 - 100, 640, 90)
+    # links Häuser an der Straße
+    for bx, bw, bh, farbe in ((-20, 150, 420, (78, 88, 100)), (140, 170, 330, (64, 78, 92)), (316, 90, 250, (96, 104, 116))):
+        d.rectangle([bx, 1380 - bh, bx + bw, 1380], fill=farbe, outline=MIDNIGHT, width=5)
+        for fy in range(1380 - bh + 30, 1340, 50):
+            for fx in range(bx + 20, bx + bw - 26, 40):
+                d.rectangle([fx, fy, fx + 20, fy + 28], fill=GELB if (fx + fy) % 3 == 0 else (130, 150, 162))
+    # links Straße mit Autos, rechts Park (der Park deckt die Autos am Rand ab)
+    d.rectangle([0, 1380, 430, H], fill=STRASSE)
+    for i in range(-1, 3):
+        x = i * 300 - (t * 300) % 300
+        d.rounded_rectangle([x, 1640, x + 150, 1656], radius=8, fill=CREME)
+    _auto(d, 430 - (t * 240) % 760, 1580, CORAL, t)
+    _auto(d, 760 - (t * 180) % 1100, 1790, (90, 120, 140), t)
+    d.rectangle([430, 1380, B, H], fill=(92, 176, 132))
+    d.rectangle([0, 1380, B, 1394], fill=MIDNIGHT)
+    for tx, th in ((520, 250), (720, 330), (1010, 300)):
+        d.rectangle([tx - 12, 1380 - th * 0.5, tx + 12, 1384], fill=(92, 64, 44), outline=MIDNIGHT, width=4)
+        for dx, dy, r in ((0, -0.78, 0.3), (-0.2, -0.6, 0.24), (0.2, -0.6, 0.24)):
+            d.ellipse([tx + dx * th - r * th, 1380 + dy * th - r * th, tx + dx * th + r * th, 1380 + dy * th + r * th],
+                      fill=(70, 150, 110), outline=MIDNIGHT, width=5)
+    rg = random.Random(8)
+    for _ in range(26):
+        gx, gy = rg.uniform(450, B - 10), rg.uniform(1420, 1700)
+        d.line([(gx, gy), (gx - 6, gy - 20)], fill=(60, 140, 104), width=5)
+    # Partikel: dicht an der Straße, nach rechts immer weniger
+    rng = random.Random(13)
+    for _ in range(260):
+        x = rng.expovariate(1 / 190)
+        if x > B:
+            continue
+        y = rng.uniform(900, 1370) - 30 * math.exp(-x / 300) + 10 * math.sin(t * 1.3 + x * 0.03)
+        xx = x + 8 * math.sin(t * 0.9 + y * 0.05)
+        r = rng.choice((4, 5, 6))
+        d.ellipse([xx - r, y - r, xx + r, y + r], fill=(96, 78, 62))
+    aufkleben(img, lauf(t, tempo=1.5, hoehe=330), 880, 1400)
+    d = ImageDraw.Draw(img)
+    # Entfernungsmarken
+    for x, name in ((430, "0 M"), (640, "100 M"), (1000, "300 M")):
+        d.line([(x, 1394), (x, 1470)], fill=MIDNIGHT, width=8)
+        d.rounded_rectangle([x - 78, 1470, x + 78, 1536], radius=30, fill=MIDNIGHT)
+        d.text((x, 1503), name, font=schrift(48), fill=CREME, anchor="mm")
+    # Kurve: Partikelzahl gegen Entfernung
+    a = weich((t - p.get("kurve_bei", dauer * 0.15)) / max(0.6, p.get("kurve_dauer", dauer * 0.5)))
+    kx0, kx1, ky0, ky1 = 430, 1000, 620, 860
+    pts = []
+    for i in range(61):
+        f = i / 60
+        if f > a:
+            break
+        pts.append((kx0 + (kx1 - kx0) * f, ky1 - (ky1 - ky0) * math.exp(-f * 4.2)))
+    if len(pts) > 1:
+        d.line(pts, fill=MIDNIGHT, width=22, joint="curve")
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            f = (x0 - kx0) / (kx1 - kx0)
+            farbe = tuple(int(c + (g - c) * min(1, f * 1.6)) for c, g in zip(CORAL, GRUEN))
+            d.line([(x0, y0), (x1, y1)], fill=farbe, width=12)
+        d.ellipse([pts[-1][0] - 16, pts[-1][1] - 16, pts[-1][0] + 16, pts[-1][1] + 16], fill=CREME, outline=MIDNIGHT, width=6)
+    bei = _zeitpunkte(p, 2, dauer, 0.2, 0.8)
+    _pille(d, 300, 640, p.get("nah", "BIS 25×"), 92, t - bei[0], fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    if t - bei[0] > 0.2:
+        d.text((300, 740), p.get("nah_unter", "ULTRAFEINE PARTIKEL"), font=schrift(44), fill=MIDNIGHT, anchor="mm", stroke_width=6, stroke_fill=CREME)
+    _pille(d, 860, 960, p.get("fern", "WIEDER NORMAL"), 64, t - bei[1], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    pop(d, B / 2, 460, p.get("titel", "HAUPTSTRASSE"), p.get("titel_g", 120), t - 0.05, fill=CREME)
+    return img
+
+
+def sz_ozon(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Tagesgang des Ozons: Kurve über die Uhrzeit, der Nachmittag rot, der frühe Morgen grün."""
+    p = p or {}
+    img = sommertag(t * 0.5)
+    aufkleben(img, lauf(t, tempo=1.4, hoehe=250), 300, 1402)
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = 70, 580, 1010, 1130
+    d.rounded_rectangle([x0, y0, x1, y1], radius=40, fill=MIDNIGHT, outline=CREME, width=8)
+    ax0, ax1, ay0, ay1 = x0 + 70, x1 - 50, y1 - 110, y0 + 110
+    xu = lambda h: ax0 + (ax1 - ax0) * (h - 6) / 16
+    wert = lambda h: 0.16 + 0.84 * math.exp(-((h - 15.5) / 3.4) ** 2)
+    d.text(((x0 + x1) / 2, y0 + 52), p.get("achse", "OZON ÜBER DEN TAG"), font=schrift(46), fill=SOFT_BLUE, anchor="mm")
+    bei = _zeitpunkte(p, 2, dauer, 0.45, 0.8)
+    if t > bei[0]:                                         # roter Bereich 14–17 Uhr
+        k = weich((t - bei[0]) / 0.3)
+        d.rounded_rectangle([xu(14), ay1 - 20, xu(17), ay0], radius=14, fill=(110, 44, 60))
+        d.text(((xu(14) + xu(17)) / 2, ay1 + 14), p.get("spitze", "14–17 UHR"), font=schrift(50 * k), fill=CORAL, anchor="mm")
+    if t > bei[1]:                                         # grüner Bereich früh
+        d.rounded_rectangle([xu(6), ay1 + 60, xu(9), ay0], radius=14, fill=(24, 86, 84))
+    d.line([(ax0, ay0), (ax1, ay0)], fill=SOFT_BLUE, width=6)
+    for h in range(6, 23, 4):
+        d.line([(xu(h), ay0), (xu(h), ay0 + 14)], fill=SOFT_BLUE, width=5)
+        d.text((xu(h), ay0 + 50), f"{h} UHR", font=schrift(40), fill=CREME, anchor="mm")
+    a = weich((t - p.get("kurve_bei", 0.3)) / max(0.6, p.get("kurve_dauer", dauer * 0.45)))
+    pts = [(xu(6 + 16 * i / 80), ay0 - (ay0 - ay1 - 20) * wert(6 + 16 * i / 80) * 0.92) for i in range(81) if i / 80 <= a]
+    for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+        w = (ay0 - ya) / (ay0 - ay1)
+        d.line([(xa, ya), (xb, yb)], fill=CORAL if w > 0.62 else GELB if w > 0.36 else GRUEN, width=14)
+    if pts:
+        sx, sy = pts[-1]
+        _sonne(d, sx, sy - 6, 22, t, strahlen=8)
+    if t > bei[1]:
+        _pille(d, xu(7.5) + 60, ay1 + 20, p.get("frueh", "FRÜH LAUFEN"), 56, t - bei[1], fill=GRUEN, rand=CREME, farbe=WEISS)
+    pop(d, B / 2, 460, p.get("titel", "OZON IM SOMMER"), p.get("titel_g", 118), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    return img
+
+
+SZENEN = {"atmung": sz_atmung, "strasse": sz_strasse, "ozon": sz_ozon, "luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "gesicht": sz_gesicht, "haltung": sz_haltung, "flutlicht": sz_flutlicht, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,

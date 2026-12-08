@@ -1,15 +1,21 @@
 {
- "thema": "Was kostet dich schmutzige Luft? Feinstaub und CO2 im Gym",
+ "thema": "Was kostet dich schmutzige Luft? Atemmenge, Feinstaub, Straße, Ozon, CO2 im Gym",
  "seed": 54,
  "quellen": [
   "https://doi.org/10.1007/s40279-024-02160-8",
-  "https://www.redalyc.org/journal/3072/307259135019/html"
+  "https://www.redalyc.org/journal/3072/307259135019/html",
+  "https://hero.epa.gov/reference/41553",
+  "https://www.umweltbundesamt.de/themen/bei-intensiver-sonne-sport-vermeiden"
  ],
  "_quellen": {
-  "smog": "Fleury ES et al. (2024), „Running on Fumes“, Sports Med: neun große US-Marathons 2003–2019; je 1 µg/m³ mehr PM2,5 im Mittel 32 s (Männer, 95 %-KI 30–33) bzw. 25 s (Frauen, 23–27) langsamer. Im Reel „rund dreißig Sekunden“. „Zehn Mikrogramm = über fünf Minuten“ ist daraus gerechnet (10 × 32 s = 320 s), nicht eigens gemessen.",
+  "smog": "Fleury ES et al. (2024), „Running on Fumes“, Sports Med: neun große US-Marathons 2003–2019; je 1 µg/m³ mehr PM2,5 im Mittel 32 s (Männer, 95 %-KI 30–33) bzw. 25 s (Frauen, 23–27) langsamer. Im Reel „rund dreißig Sekunden“.",
   "gym": "Andrade A et al. (2018), Acta Sci Health Sci: drei Fitnessstudios in Florianópolis, CO2 im Mittel bis 3.752 ppm, alle über dem Richtwert; Richtwert 1.000 ppm (ASHRAE, Brasilien, Frankreich). Polnisches Sportzentrum: 800–2.198 ppm. „Du wirst müde“ ist eine plausible Erklärung, keine gemessene Leistungszahl. Die Anzeige 1.400 ppm ist ein Beispielwert.",
   "faustregel": "„Saubere Luft ist kostenloses Tempo“ ist eine Zuspitzung.",
-  "teilung": "Am 08.12.2026 auf Wunsch des Nutzers aus dem Reel „Was kostet dich die Luft?“ herausgeteilt (erster Teil: hoehe)."
+  "teilung": "Am 08.12.2026 auf Wunsch des Nutzers aus dem Reel „Was kostet dich die Luft?“ herausgeteilt (erster Teil: hoehe).",
+  "atmung": "Atemminutenvolumen in Ruhe rund 6–10 l/min, beim Laufen 60–100 l/min und mehr (Lehrbuchwissen, keine einzelne Studie; die Websuche dazu schlug am 08.12.2026 fehl). „Bis zu zehnmal“ ist vorsichtig gewählt; „zehnmal so viel Dreck“ ist die plausible Folge, nicht gemessen.",
+  "strasse": "Zhu Y et al. (2002), J Air Waste Manag Assoc 52:1032-1042 und Atmos Environ 36:4323-4335: an Autobahnen in Los Angeles ultrafeine Partikel bis rund 25-mal über dem Hintergrund, exponentieller Abfall, 300 m in Windrichtung nicht mehr vom Hintergrund zu unterscheiden. Gemessen an AUTOBAHNEN – im Reel „große Straße“.",
+  "ozon": "Umweltbundesamt: höchste Ozonwerte an Sommertagen zwischen 14 und 17 Uhr, morgens am niedrigsten; Sport in die frühen Morgenstunden legen. Die Kurve im Bild ist schematisch. Hinweis des UBA: Im Wald/außerhalb der Innenstadt ist Ozon oft höher – „weg von der Straße“ gilt für Partikel, nicht für Ozon.",
+  "ausbau": "Am 08.12.2026 auf Wunsch des Nutzers ausgebaut („mehr ins Detail … Smog, Gym und was dir noch einfällt“): Atemmenge, Straße, Ozon dazu; der Satz „zehn Mikrogramm = über fünf Minuten“ ist wieder heraus."
  },
  "cover": {
   "titel": [
@@ -49,8 +55,35 @@
    "teile": [
     [
      0.0,
-     1.94,
+     1.95,
      5
+    ]
+   ]
+  },
+  {
+   "bild": "atmung",
+   "titel": "WIE VIEL LUFT?",
+   "links": "RUHE",
+   "rechts": "LAUFEN",
+   "faktor": 10,
+   "takt": 0.12,
+   "bei": [
+    0.5,
+    1.6
+   ],
+   "zeile": "10× LUFT = 10× DRECK",
+   "zeile_bei": 4.4,
+   "text": "Beim Laufen atmest du bis zu zehnmal so viel Luft wie in Ruhe. Und damit auch zehnmal so viel Dreck.",
+   "teile": [
+    [
+     2.12,
+     5.62,
+     13
+    ],
+    [
+     5.82,
+     7.69,
+     7
     ]
    ]
   },
@@ -63,27 +96,76 @@
    "wert2": "+30 SEK.",
    "bei": [
     2.9,
-    5.9
+    5.6
    ],
-   "zeile": "+10 µg/m³ = ÜBER 5 MIN.",
-   "zeile_bei": 8.4,
-   "g": 84,
-   "text": "In der Großstadt bremst dich der Feinstaub. Schon ein Mikrogramm mehr pro Kubikmeter kostet im Marathon rund dreißig Sekunden. Bei zehn Mikrogramm sind das über fünf Minuten.",
+   "zeile": "",
+   "text": "In der Großstadt bremst dich der Feinstaub. Schon ein Mikrogramm mehr pro Kubikmeter kostet im Marathon rund dreißig Sekunden.",
    "teile": [
     [
-     2.09,
-     4.31,
+     7.88,
+     9.97,
      7
     ],
     [
-     4.53,
-     9.44,
+     10.18,
+     15.01,
      12
+    ]
+   ]
+  },
+  {
+   "bild": "strasse",
+   "titel": "GROSSE STRASSE",
+   "nah": "BIS 25×",
+   "nah_unter": "ULTRAFEINE PARTIKEL",
+   "fern": "WIEDER NORMAL",
+   "kurve_bei": 0.5,
+   "kurve_dauer": 6.5,
+   "bei": [
+    2.4,
+    6.6
+   ],
+   "text": "Direkt an einer großen Straße schweben bis zu fünfundzwanzigmal so viele ultrafeine Partikel. Dreihundert Meter weiter ist die Luft wieder normal.",
+   "teile": [
+    [
+     15.2,
+     20.58,
+     13
     ],
     [
-     9.66,
-     12.59,
+     20.78,
+     23.08,
      8
+    ]
+   ]
+  },
+  {
+   "bild": "ozon",
+   "titel": "OZON IM SOMMER",
+   "spitze": "14–17 UHR",
+   "frueh": "FRÜH LAUFEN",
+   "kurve_bei": 0.3,
+   "kurve_dauer": 3.0,
+   "bei": [
+    3.3,
+    5.1
+   ],
+   "text": "Im Sommer kommt Ozon dazu. Am höchsten ist es zwischen vierzehn und siebzehn Uhr. Also: früh laufen.",
+   "teile": [
+    [
+     23.28,
+     24.97,
+     5
+    ],
+    [
+     25.15,
+     27.93,
+     9
+    ],
+    [
+     28.14,
+     29.46,
+     3
     ]
    ]
   },
@@ -91,32 +173,32 @@
    "bild": "gymluft",
    "titel": "VOLLES STUDIO",
    "ppm": 1400,
-   "steig_bei": 1.7,
-   "steig_dauer": 2.4,
+   "steig_bei": 1.8,
+   "steig_dauer": 2.6,
    "muede": "MÜDE …",
-   "muede_bei": 4.6,
-   "auf_bei": 7.7,
+   "muede_bei": 5.2,
+   "auf_bei": 7.9,
    "zeile": "FENSTER AUF!",
    "text": "Und im vollen Fitnessstudio? Da steigt das CO2 oft über tausend ppm. Du wirst müde, obwohl du kaum etwas getan hast. Also: Fenster auf.",
    "teile": [
     [
-     12.8,
-     14.17,
+     29.67,
+     31.11,
      4
     ],
     [
-     14.38,
-     17.03,
+     31.31,
+     34.37,
      8
     ],
     [
-     17.1,
-     20.22,
+     34.57,
+     37.28,
      9
     ],
     [
-     20.3,
-     21.59,
+     37.41,
+     38.67,
      3
     ]
    ]
@@ -125,25 +207,37 @@
    "bild": "luftmerk",
    "titel": "MERK DIR",
    "eintraege": [
-    "1 µg/m³ = 30 SEK.",
-    "SAUBERE LUFT = TEMPO"
+    "FRÜH LAUFEN",
+    "WEG VON DER STRASSE",
+    "FENSTER AUF"
    ],
-   "g": 92,
+   "g": 88,
    "bei": [
-    0.6,
-    3.4
+    0.85,
+    1.75,
+    3.1
    ],
-   "text": "Merk dir: Ein Mikrogramm kostet dreißig Sekunden. Und saubere Luft ist kostenloses Tempo.",
+   "text": "Merk dir: Früh laufen. Weg von der Straße. Fenster auf.",
    "teile": [
     [
-     21.77,
-     24.85,
-     7
+     38.84,
+     39.37,
+     2
     ],
     [
-     25.07,
-     27.5,
-     6
+     39.58,
+     40.28,
+     2
+    ],
+    [
+     40.49,
+     41.63,
+     4
+    ],
+    [
+     41.82,
+     42.43,
+     2
     ]
    ]
   },
@@ -156,8 +250,8 @@
    "text": "Wo ist deine Luft am besten?",
    "teile": [
     [
-     27.68,
-     28.98,
+     42.61,
+     44.14,
      6
     ]
    ]
@@ -166,23 +260,35 @@
  "zeiten": [
   [
    0,
-   2.0
+   2.03
   ],
   [
-   2.0,
-   12.7
+   2.03,
+   7.78
   ],
   [
-   12.7,
-   21.68
+   7.78,
+   15.1
   ],
   [
-   21.68,
-   27.59
+   15.1,
+   23.18
   ],
   [
-   27.59,
-   30.2
+   23.18,
+   29.56
+  ],
+  [
+   29.56,
+   38.75
+  ],
+  [
+   38.75,
+   42.52
+  ],
+  [
+   42.52,
+   45.37
   ]
  ],
  "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,2 s, atempo 0,97, 1 s Stille am Ende) – schmutzigeluft.mp3 neben dieser Datei"
