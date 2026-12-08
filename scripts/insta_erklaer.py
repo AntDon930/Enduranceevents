@@ -2513,7 +2513,452 @@ def sz_urteil(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
-SZENEN = {"frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
+# --- Reel „Was kostet dich die Luft?“ (08.12.2026): Höhe, Höhentraining, Smog, Gym ----------
+
+def _pille(d, x, y, s, g, t, fill=MIDNIGHT, rand=CORAL, farbe=CREME) -> None:
+    """Beschriftete Pille, poppt ab t = 0 auf."""
+    if t <= 0:
+        return
+    k = federn(t / 0.3)
+    f = schrift(g * k)
+    w, h = f.getlength(s) / 2 + 34 * k, (g * 0.6 + 18) * k
+    d.rounded_rectangle([x - w, y - h, x + w, y + h], radius=int(h), fill=fill, outline=rand, width=6)
+    d.text((x, y), s, font=f, fill=farbe, anchor="mm")
+
+
+def _tanne(d, x, y, h, farbe=(52, 120, 100)) -> None:
+    d.rectangle([x - h * 0.05, y - h * 0.18, x + h * 0.05, y], fill=(92, 64, 44))
+    for k in range(3):
+        b = h * (0.34 - k * 0.07)
+        yy = y - h * (0.14 + k * 0.26)
+        d.polygon([(x - b, yy), (x, yy - h * 0.36), (x + b, yy)], fill=farbe, outline=MIDNIGHT)
+
+
+def _wolke(d, x, y, r, farbe=CREME) -> None:
+    for dx, dr in ((0, 0), (r * 0.7, -r * 0.2), (-r * 0.7, -r * 0.27)):
+        d.ellipse([x + dx - r - dr, y - (r + dr) * 0.55, x + dx + r + dr, y + (r + dr) * 0.55], fill=farbe)
+
+
+def _verlauf_bild(oben, unten, von=0, bis=H) -> Image.Image:
+    img = Image.new("RGBA", (B, H), tuple(unten) + (255,))
+    d = ImageDraw.Draw(img)
+    for y in range(von, bis, 6):
+        a = (y - von) / max(1, bis - von)
+        d.rectangle([0, y, B, y + 6], fill=tuple(int(o + (u - o) * a) for o, u in zip(oben, unten)))
+    return img
+
+
+def sz_lufthook(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Hook: Der Läufer atmet sichtbar, darüber die Frage und drei Kacheln (Höhe, Smog, Gym)."""
+    p = p or {}
+    img = tag(t)
+    aufkleben(img, lauf(t, hoehe=500), B / 2 - 60, 1404)
+    d = ImageDraw.Draw(img)
+    for i in range(4):                                    # Atemwölkchen vor dem Mund
+        ph = (t * 0.9 + i * 0.25) % 1
+        r = 14 + 34 * ph
+        ebene = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(ebene).ellipse([620 + 150 * ph - r, 1010 - 70 * ph - r, 620 + 150 * ph + r, 1010 - 70 * ph + r],
+                                      fill=CREME + (int(210 * (1 - ph)),))
+        img.alpha_composite(ebene)
+    d = ImageDraw.Draw(img)
+    zeilen = p.get("zeilen", ["WAS KOSTET DICH", "DIE LUFT?"])
+    pop(d, B / 2, 430, zeilen[0], 110, t - 0.05, fill=CREME)
+    pop(d, B / 2, 540, zeilen[1], 140, t - 0.3, fill=CORAL)
+    bei = _zeitpunkte(p, 3, dauer, 0.35, 0.95)
+    for i, (x, name) in enumerate(zip((220, 540, 860), p.get("kacheln", ["HÖHE", "SMOG", "GYM"]))):
+        tt = t - bei[i]
+        if tt <= 0:
+            continue
+        k = federn(tt / 0.3)
+        s = 110 * k
+        y = 740
+        d.rounded_rectangle([x - s, y - s, x + s, y + s], radius=int(34 * k), fill=MIDNIGHT, outline=CORAL, width=7)
+        if k > 0.9:
+            if i == 0:                                    # Berg mit Schneekappe
+                d.polygon([(x - 96, y + 70), (x - 10, y - 74), (x + 44, y + 4), (x + 66, y - 26), (x + 100, y + 70)], fill=SOFT_BLUE)
+                d.polygon([(x - 34, y - 34), (x - 10, y - 74), (x + 14, y - 38), (x - 4, y - 22), (x - 14, y - 38)], fill=CREME)
+            elif i == 1:                                  # Skyline im Dunst
+                for bx, bh in ((-84, 90), (-44, 140), (0, 70), (40, 120), (78, 96)):
+                    d.rectangle([x + bx - 17, y + 72 - bh, x + bx + 17, y + 72], fill=SOFT_BLUE)
+                for wy in (-50, -14, 22):
+                    d.rounded_rectangle([x - 100, y + wy, x + 100, y + wy + 16], radius=8, fill=(190, 160, 120))
+            else:                                         # Hantel
+                d.rounded_rectangle([x - 70, y - 10, x + 70, y + 10], radius=8, fill=METALL_E)
+                for dx in (-78, -52, 52, 78):
+                    hh = 62 if abs(dx) == 52 else 44
+                    d.rounded_rectangle([x + dx - 12, y - hh, x + dx + 12, y + hh], radius=8, fill=CORAL)
+            d.text((x, y + 150), name, font=schrift(60), fill=MIDNIGHT, anchor="mm", stroke_width=6, stroke_fill=CREME)
+    return img
+
+
+def sz_hoehe(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Ein Berg mit Höhenmarken: Der Läufer steigt, die Sauerstoff-Anzeige fällt (6 % je 1.000 m)."""
+    p = p or {}
+    img = _verlauf_bild((84, 150, 196), HIMMEL, 0, 1300)
+    d = ImageDraw.Draw(img)
+    for x0, y0, r in ((230, 700, 90), (900, 560, 110), (1250, 820, 80)):
+        _wolke(d, (x0 - t * 12) % 1500 - 200, y0, r)
+    # ferne Kette
+    d.polygon([(-40, 1260), (120, 1010), (260, 1120), (420, 930), (560, 1090), (1120, 1260)], fill=HUEGEL_1)
+    d.polygon([(700, 1260), (880, 980), (980, 1060), (1120, 900), (1120, 1260)], fill=HUEGEL_1)
+    # Hauptberg: Grat links, Gipfel, Schattenflanke rechts
+    grat = [(-40, 1420), (130, 1400), (280, 1262), (430, 1147), (540, 1010), (610, 893), (700, 760), (780, 640)]
+    rechts = [(860, 800), (960, 930), (1120, 1090)]
+    d.polygon(grat + rechts + [(1120, 1500), (-40, 1500)], fill=HUEGEL_2)
+    d.polygon([(780, 640)] + rechts + [(1120, 1500), (840, 1500), (760, 1100)], fill=(64, 128, 152))
+    d.polygon([(700, 760), (780, 640), (860, 800), (820, 770), (790, 830), (752, 770), (722, 812)], fill=CREME)
+    d.line(grat + rechts, fill=MIDNIGHT, width=12, joint="curve")
+    for fx, fy in ((640, 1180), (520, 1300), (700, 1330), (380, 1380)):       # Felsbänder
+        d.line([(fx - 70, fy + 14), (fx, fy), (fx + 80, fy + 22)], fill=HUEGEL_1, width=7)
+    d.rectangle([776, 560, 784, 644], fill=MIDNIGHT)                            # Gipfelfahne
+    d.polygon([(784, 562), (848 + 8 * math.sin(t * 5), 584), (784, 606)], fill=CORAL)
+    d.rectangle([0, 1420, B, H], fill=(70, 150, 120))
+    d.rectangle([0, 1420, B, 1432], fill=MIDNIGHT)
+    for tx, th in ((60, 150), (170, 110), (930, 170), (1030, 120), (840, 110)):
+        _tanne(d, tx, 1426, th)
+    # Sauerstoff: Punkte, nach oben immer dünner
+    rng = random.Random(11)
+    for _ in range(150):
+        x, hh = rng.uniform(20, B - 20), rng.random()
+        if rng.random() > (1 - hh) ** 1.6 + 0.08:
+            continue
+        y = 1400 - hh * 800 + 10 * math.sin(t * 1.4 + x)
+        if 640 < x < 1050 and 1120 < y < 1420:
+            continue
+        d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=WEISS, outline=(60, 130, 180), width=3)
+    # Höhenmarken
+    y_von = lambda m: 1400 - m / 1000 * 253.5
+    f = weich((t - dauer * 0.06) / max(0.5, dauer * 0.8))
+    hoehe_m = 2000 * f
+    for m, name in ((0, "0 M"), (1000, "1.000 M"), (2000, "2.000 M")):
+        yy = y_von(m)
+        for x in range(0, B, 44):
+            d.line([(x, yy), (x + 22, yy)], fill=MIDNIGHT if hoehe_m >= m - 1 else (90, 130, 160), width=5)
+        d.rounded_rectangle([20, yy - 34, 230, yy + 34], radius=30, fill=MIDNIGHT)
+        d.text((125, yy), name, font=schrift(52), fill=CREME, anchor="mm")
+    # Läufer auf dem Grat
+    weg = grat[1:6]
+    laengen = [math.dist(a, b) for a, b in zip(weg, weg[1:])]
+    s = f * sum(laengen)
+    for (a, b), l in zip(zip(weg, weg[1:]), laengen):
+        if s <= l:
+            break
+        s -= l
+    k = min(1.0, s / l)
+    lx, ly = a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k
+    winkel = math.degrees(math.atan2(a[1] - b[1], b[0] - a[0])) * 0.55
+    fig = lauf(t, tempo=1.5 - 0.5 * f, hoehe=250, mund="angestrengt" if f > 0.45 else "laecheln").rotate(
+        winkel, resample=Image.BICUBIC, expand=True)
+    kasten = fig.getchannel("A").point(lambda v: 255 if v > 200 else 0).getbbox() or (0, 0, fig.width, fig.height)
+    img.alpha_composite(fig, (int(lx - 34 - (kasten[0] + kasten[2]) / 2), int(ly + 8 - kasten[3])))
+    d = ImageDraw.Draw(img)
+    for m, wort in ((1000, "−6 %"), (2000, "−12 %")):
+        if hoehe_m >= m - 5:
+            seit = (hoehe_m - m + 5) / 2000 * dauer * 0.8 if m < 2000 else (t - dauer * 0.86)
+            _pille(d, 350 if m == 1000 else 380, y_von(m) - 2, wort, 64, max(0.01, seit + 0.3), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    # Anzeige: maximale Sauerstoffaufnahme
+    wert = 100 - 6 * hoehe_m / 1000
+    d.rounded_rectangle([630, 1130, 1050, 1410], radius=36, fill=MIDNIGHT, outline=CORAL, width=8)
+    d.text((840, 1176), "SAUERSTOFF-AUFNAHME", font=schrift(40), fill=SOFT_BLUE, anchor="mm")
+    d.text((840, 1262), f"{wert:.0f} %", font=schrift(124), fill=CORAL if wert < 99.5 else CREME, anchor="mm")
+    d.rounded_rectangle([670, 1338, 1010, 1378], radius=20, fill=(20, 60, 84))
+    d.rounded_rectangle([670, 1338, 670 + 340 * wert / 100, 1378], radius=20, fill=GRUEN if wert > 93 else GELB if wert > 89 else CORAL)
+    for m in (94, 88):
+        d.line([(670 + 340 * m / 100, 1330), (670 + 340 * m / 100, 1386)], fill=CREME, width=4)
+    pop(d, B / 2, 460, p.get("titel", "DÜNNE LUFT"), p.get("titel_g", 124), t - 0.05, fill=CREME)
+    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 84), t - p.get("zeile_bei", dauer * 0.55), fill=CREME)
+    return img
+
+
+def _blutzelle(d, x, y, r, w) -> None:
+    b = r * (0.55 + 0.45 * abs(math.cos(w)))
+    d.ellipse([x - r, y - b, x + r, y + b], fill=(214, 60, 60), outline=(120, 20, 30), width=4)
+    d.ellipse([x - r * 0.45, y - b * 0.45, x + r * 0.45, y + b * 0.45], fill=(176, 36, 44))
+
+
+def sz_hoehenlager(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Hütte auf der Alm, daneben der Blick ins Blut: Die roten Blutkörperchen werden mehr."""
+    p = p or {}
+    img = _verlauf_bild((120, 180, 216), HIMMEL, 0, 1100)
+    d = ImageDraw.Draw(img)
+    _sonne(d, 960, 620, 48, t)
+    for x0, y0, r in ((260, 760, 80), (1200, 700, 70)):
+        _wolke(d, (x0 - t * 10) % 1500 - 200, y0, r)
+    for pts, schnee in (([(-40, 1180), (150, 820), (330, 1180)], (150, 820)), ([(180, 1180), (430, 700), (700, 1180)], (430, 700)),
+                        ([(560, 1180), (820, 860), (1120, 1180)], (820, 860))):
+        d.polygon(pts, fill=HUEGEL_1, outline=MIDNIGHT)
+        sx, sy = schnee
+        d.polygon([(sx - 52, sy + 100), (sx, sy), (sx + 54, sy + 100), (sx + 24, sy + 78), (sx, sy + 112), (sx - 24, sy + 80)], fill=CREME)
+    # Alm
+    d.pieslice([-300, 1090, 1380, 1900], 180, 360, fill=(92, 176, 132))
+    d.rectangle([0, 1480, B, H], fill=(92, 176, 132))
+    d.arc([-300, 1090, 1380, 1900], 180, 360, fill=MIDNIGHT, width=10)
+    rng = random.Random(5)
+    for _ in range(40):
+        gx, gy = rng.uniform(20, B - 20), rng.uniform(1290, 1700)
+        d.line([(gx, gy), (gx - 6, gy - 20)], fill=(60, 140, 104), width=5)
+        d.line([(gx + 8, gy), (gx + 14, gy - 16)], fill=(60, 140, 104), width=5)
+    for bx, by, farbe in ((600, 1330, CORAL), (700, 1420, GELB), (90, 1400, CREME), (960, 1380, CORAL)):
+        d.ellipse([bx - 9, by - 9, bx + 9, by + 9], fill=farbe, outline=MIDNIGHT, width=3)
+    _tanne(d, 560, 1240, 210)
+    _tanne(d, 40, 1260, 170)
+    # Hütte
+    hx, hy = 70, 1000
+    d.rectangle([hx, hy, hx + 380, hy + 250], fill=(150, 104, 70), outline=MIDNIGHT, width=8)
+    for yy in range(hy + 42, hy + 250, 42):
+        d.line([(hx + 6, yy), (hx + 374, yy)], fill=(120, 80, 54), width=5)
+    d.rectangle([hx - 16, hy + 244, hx + 396, hy + 268], fill=(120, 126, 134), outline=MIDNIGHT, width=6)
+    d.rectangle([hx + 290, hy - 150, hx + 330, hy - 60], fill=(120, 126, 134), outline=MIDNIGHT, width=6)
+    d.polygon([(hx - 40, hy + 6), (hx + 190, hy - 150), (hx + 420, hy + 6)], fill=(96, 52, 44), outline=MIDNIGHT)
+    d.line([(hx - 40, hy + 6), (hx + 190, hy - 150), (hx + 420, hy + 6)], fill=MIDNIGHT, width=10)
+    d.polygon([(hx - 20, hy - 6), (hx + 190, hy - 146), (hx + 400, hy - 6), (hx + 360, hy - 14), (hx + 190, hy - 122), (hx + 20, hy - 14)], fill=CREME)
+    for i in range(4):
+        ph = (t * 0.35 + i * 0.25) % 1
+        r = 16 + 30 * ph
+        d.ellipse([hx + 310 + 30 * ph - r, hy - 170 - 150 * ph - r, hx + 310 + 30 * ph + r, hy - 170 - 150 * ph + r], fill=CREME)
+    d.rounded_rectangle([hx + 150, hy + 110, hx + 230, hy + 246], radius=8, fill=(96, 52, 44), outline=MIDNIGHT, width=6)
+    d.ellipse([hx + 210, hy + 176, hx + 222, hy + 188], fill=GELB)
+    for fx in (hx + 40, hx + 268):
+        d.rectangle([fx, hy + 70, fx + 76, hy + 150], fill=GELB, outline=MIDNIGHT, width=6)
+        d.line([(fx + 38, hy + 70), (fx + 38, hy + 150)], fill=MIDNIGHT, width=5)
+        d.line([(fx, hy + 110), (fx + 76, hy + 110)], fill=MIDNIGHT, width=5)
+        d.rectangle([fx - 6, hy + 150, fx + 82, hy + 166], fill=CORAL, outline=MIDNIGHT, width=4)
+    # Höhenschild
+    d.rectangle([648, 1260, 662, 1420], fill=(92, 64, 44), outline=MIDNIGHT, width=4)
+    d.polygon([(560, 1236), (740, 1236), (772, 1274), (740, 1312), (560, 1312)], fill=GELB, outline=MIDNIGHT)
+    d.line([(560, 1236), (740, 1236), (772, 1274), (740, 1312), (560, 1312), (560, 1236)], fill=MIDNIGHT, width=6)
+    d.text((656, 1274), p.get("schild", "2.300 M"), font=schrift(52), fill=MIDNIGHT, anchor="mm")
+    hinstellen(img, M.figur(p.get("pose", "daumen"), int(400 * (1 + 0.012 * math.sin(t * 3.2)))), 330, 1420)
+    d = ImageDraw.Draw(img)
+    bei = _zeitpunkte(p, 3, dauer, 0.2, 0.95)
+    _pille(d, 300, 640, p.get("wochen", "3–4 WOCHEN"), 76, t - bei[0], fill=MIDNIGHT, rand=CORAL)
+    # Lupe: Blick ins Blut
+    tt = t - bei[1]
+    if tt > 0:
+        k = federn(tt / 0.35)
+        cx, cy, r = 810, 900, 190 * k
+        d.line([(cx - r * 0.7, cy + r * 0.7), (cx - r * 1.25, cy + r * 1.25)], fill=MIDNIGHT, width=int(34 * k))
+        d.ellipse([cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14], fill=MIDNIGHT)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(250, 214, 206))
+        if k > 0.95:
+            n = 6 + int(9 * weich(tt / max(1.0, dauer - bei[1] - 0.6)))
+            rz = random.Random(3)
+            for i in range(15):
+                a_, rr = rz.uniform(0, 6.28), rz.uniform(0, 150) ** 0.5 * 12.2
+                zx = cx + rr * math.cos(a_ + t * 0.25) * 1.0
+                zy = cy + rr * math.sin(a_ + t * 0.25)
+                if i < n:
+                    _blutzelle(d, zx, zy, 34, t * 1.3 + i)
+            d.arc([cx - r + 16, cy - r + 16, cx + r - 16, cy + r - 16], 200, 250, fill=WEISS, width=12)
+            d.text((cx, cy + r + 56), "ROTE BLUTKÖRPERCHEN", font=schrift(46), fill=MIDNIGHT, anchor="mm", stroke_width=6, stroke_fill=CREME)
+            d.text((cx + 150, cy - r + 6), "+", font=schrift(150), fill=GRUEN, anchor="mm", stroke_width=8, stroke_fill=MIDNIGHT)
+    pop(d, B / 2, 460, p.get("titel", "HÖHENTRAINING"), p.get("titel_g", 118), t - 0.05, fill=CREME)
+    _pille(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 76), t - bei[2], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+@lru_cache(maxsize=None)
+def _skyline() -> Image.Image:
+    img = _verlauf_bild((150, 150, 140), (214, 186, 150), 0, 1380)
+    d = ImageDraw.Draw(img)
+    d.ellipse([760, 520, 900, 660], fill=(244, 214, 160))
+    rng = random.Random(21)
+    x = -20
+    while x < B:                                           # hintere Reihe, im Dunst
+        w, h = rng.randint(70, 130), rng.randint(260, 520)
+        d.rectangle([x, 1380 - h, x + w, 1380], fill=(150, 146, 140))
+        x += w + rng.randint(0, 16)
+    d.polygon([(596, 1380), (604, 760), (612, 1380)], fill=(128, 126, 124))       # Fernsehturm
+    d.ellipse([570, 880, 638, 930], fill=(128, 126, 124))
+    d.line([(604, 760), (604, 660)], fill=(128, 126, 124), width=5)
+    x = -30
+    while x < B:                                           # vordere Reihe mit Fenstern
+        w, h = rng.randint(110, 190), rng.randint(180, 400)
+        if 380 < x < 520:
+            h = 150
+        farbe = rng.choice(((64, 78, 92), (78, 88, 100), (52, 66, 82)))
+        d.rectangle([x, 1380 - h, x + w, 1380], fill=farbe, outline=MIDNIGHT, width=5)
+        d.rectangle([x - 6, 1380 - h - 12, x + w + 6, 1380 - h + 4], fill=MIDNIGHT)
+        if rng.random() < 0.4:
+            d.rectangle([x + w * 0.3, 1380 - h - 50, x + w * 0.3 + 10, 1380 - h - 12], fill=MIDNIGHT)
+        for fy in range(1380 - h + 30, 1350, 46):
+            for fx in range(int(x) + 18, int(x + w) - 26, 36):
+                d.rectangle([fx, fy, fx + 18, fy + 26], fill=GELB if rng.random() < 0.3 else (120, 140, 152))
+        x += w + rng.randint(4, 20)
+    for sx in (60, 132):                                   # Fabrikschlote
+        d.polygon([(sx - 22, 1380), (sx - 15, 880), (sx + 15, 880), (sx + 22, 1380)], fill=(120, 80, 70), outline=MIDNIGHT)
+        d.rectangle([sx - 18, 900, sx + 18, 930], fill=CREME, outline=MIDNIGHT)
+    d.rectangle([0, 1380, B, H], fill=STRASSE)
+    d.rectangle([0, 1380, B, 1394], fill=MIDNIGHT)
+    return img
+
+
+def _auto(d, x, y, farbe, t) -> None:
+    d.rounded_rectangle([x, y - 62, x + 230, y - 8], radius=18, fill=farbe, outline=MIDNIGHT, width=6)
+    d.polygon([(x + 44, y - 62), (x + 70, y - 112), (x + 160, y - 112), (x + 190, y - 62)], fill=farbe, outline=MIDNIGHT)
+    d.polygon([(x + 58, y - 66), (x + 76, y - 102), (x + 112, y - 102), (x + 112, y - 66)], fill=SOFT_BLUE)
+    d.polygon([(x + 122, y - 66), (x + 122, y - 102), (x + 154, y - 102), (x + 176, y - 66)], fill=SOFT_BLUE)
+    for rx in (x + 52, x + 178):
+        d.ellipse([rx - 26, y - 34, rx + 26, y + 18], fill=MIDNIGHT)
+        d.ellipse([rx - 10, y - 18, rx + 10, y + 2], fill=METALL_E)
+    for i in range(3):                                     # Abgas hinter dem Auto (fährt nach links)
+        ph = (t * 1.2 + i / 3) % 1
+        r = 12 + 26 * ph
+        d.ellipse([x + 240 + 70 * ph - r, y - 26 - 30 * ph - r, x + 240 + 70 * ph + r, y - 26 - 30 * ph + r], fill=(120, 110, 100))
+
+
+def sz_smog(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Großstadt im Dunst: Schlote, Autos, Feinstaub – und was er im Marathon kostet."""
+    p = p or {}
+    img = _skyline().copy()
+    d = ImageDraw.Draw(img)
+    for sx in (60, 132):
+        for i in range(5):
+            ph = (t * 0.22 + i / 5 + sx * 0.01) % 1
+            r = 22 + 60 * ph
+            d.ellipse([sx + 120 * ph - r, 870 - 260 * ph - r, sx + 120 * ph + r, 870 - 260 * ph + r], fill=(118, 108, 100))
+    for i in range(-1, 6):
+        x = i * 300 - (t * 420) % 300
+        d.rounded_rectangle([x, 1640, x + 150, 1656], radius=8, fill=CREME)
+    _auto(d, B + 260 - (t * 260) % (B + 700), 1560, CORAL, t)
+    _auto(d, B + 900 - (t * 200) % (B + 1300), 1760, (90, 120, 140), t)
+    # Dunstglocke
+    dunst = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    dd = ImageDraw.Draw(dunst)
+    for y in range(400, 1500, 8):
+        a_ = int(120 * math.sin(math.pi * (y - 400) / 1100) ** 0.8)
+        dd.rectangle([0, y, B, y + 8], fill=(170, 136, 96, a_))
+    img.alpha_composite(dunst)
+    d = ImageDraw.Draw(img)
+    rng = random.Random(9)
+    for _ in range(90):                                    # Feinstaub
+        x = (rng.uniform(0, B) - t * rng.uniform(20, 60)) % B
+        y = rng.uniform(640, 1500) + 12 * math.sin(t * 1.2 + x * 0.02)
+        r = rng.choice((4, 5, 7))
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(96, 78, 62))
+    aufkleben(img, lauf(t, tempo=1.25, hoehe=520, mund="angestrengt"), 300, 1404)
+    d = ImageDraw.Draw(img)
+    for i in range(3):                                     # Husten-Wölkchen
+        ph = (t * 0.8 + i / 3) % 1
+        r = 10 + 22 * ph
+        d.ellipse([430 + 110 * ph - r, 1010 - 40 * ph - r, 430 + 110 * ph + r, 1010 - 40 * ph + r], fill=(150, 136, 120))
+    bei = _zeitpunkte(p, 2, dauer, 0.3, 0.9)
+    for i, (oben, gross, farbe) in enumerate(((p.get("oben1", "FEINSTAUB"), p.get("wert1", "+1 µg/m³"), SOFT_BLUE),
+                                               (p.get("oben2", "IM MARATHON"), p.get("wert2", "+30 SEK."), CORAL))):
+        tt = t - bei[i]
+        if tt <= 0:
+            continue
+        k = federn(tt / 0.3)
+        cx, cy = 770, 700 + i * 300
+        w, h = 270 * k, 120 * k
+        d.rounded_rectangle([cx - w, cy - h, cx + w, cy + h], radius=int(36 * k), fill=MIDNIGHT, outline=farbe, width=8)
+        d.text((cx, cy - 62 * k), oben, font=schrift(48 * k), fill=SOFT_BLUE, anchor="mm")
+        d.text((cx, cy + 26 * k), gross, font=schrift(112 * k), fill=farbe if i else CREME, anchor="mm")
+        if i == 1 and k > 0.9:
+            _pfeil(d, 770, 832, 770, 872, CORAL, 1.0, 22)
+    pop(d, B / 2, 460, p.get("titel", "GROSSSTADT-LUFT"), p.get("titel_g", 118), t - 0.05, fill=CREME)
+    pop(d, B / 2, 1490, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.8), fill=CREME)
+    return img
+
+
+def sz_gymluft(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Volles Studio: Die CO2-Anzeige steigt, die Luft wird trüb – dann geht das Fenster auf."""
+    p = p or {}
+    img = gym().copy()
+    d = ImageDraw.Draw(img)
+    auf_bei = p.get("auf_bei", dauer * 0.78)
+    offen = weich((t - auf_bei) / 0.5)
+    steig = weich((t - p.get("steig_bei", dauer * 0.2)) / max(0.6, p.get("steig_dauer", dauer * 0.3)))
+    ppm = 600 + (float(p.get("ppm", 1400)) - 600) * steig - 700 * weich((t - auf_bei - 0.2) / 1.2)
+    ppm = max(480, ppm)
+    # Spiegel an der Wand
+    d.rounded_rectangle([420, 560, 640, 840], radius=12, fill=(226, 242, 248), outline=MIDNIGHT, width=8)
+    d.line([(450, 800), (560, 590)], fill=WEISS, width=10)
+    d.line([(500, 810), (590, 640)], fill=WEISS, width=6)
+    # Fenster rechts
+    fx0, fy0, fx1, fy1 = 700, 540, 1010, 810
+    d.rectangle([fx0 - 12, fy0 - 12, fx1 + 12, fy1 + 12], fill=MIDNIGHT)
+    d.rectangle([fx0, fy0, fx1, fy1], fill=(150, 210, 236))
+    _wolke(d, 800, 620, 40)
+    d.polygon([(fx0, fy1), (780, 700), (860, 760), (940, 680), (fx1, fy1)], fill=(92, 176, 132))
+    if offen < 1:                                          # geschlossene, beschlagene Scheibe
+        scheibe = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ds = ImageDraw.Draw(scheibe)
+        bw = (fx1 - fx0) * (1 - offen)
+        ds.rectangle([fx0, fy0, fx0 + bw, fy1], fill=(214, 224, 228, 215))
+        ds.line([(fx0 + bw * 0.5, fy0), (fx0 + bw * 0.5, fy1)], fill=MIDNIGHT + (255,), width=8)
+        ds.line([(fx0, (fy0 + fy1) / 2), (fx0 + bw, (fy0 + fy1) / 2)], fill=MIDNIGHT + (255,), width=8)
+        ds.rectangle([fx0 + bw - 8, fy0, fx0 + bw, fy1], fill=MIDNIGHT + (255,))
+        img.alpha_composite(scheibe)
+        d = ImageDraw.Draw(img)
+    d.rectangle([fx0 - 24, fy1 + 10, fx1 + 24, fy1 + 30], fill=CREME, outline=MIDNIGHT, width=5)
+    # Wanduhr
+    d.ellipse([318, 420, 398, 500], fill=CREME, outline=MIDNIGHT, width=7)
+    d.line([(358, 460), (358, 436)], fill=MIDNIGHT, width=5)
+    d.line([(358, 460), (376, 468)], fill=MIDNIGHT, width=5)
+    # CO2-Messgerät
+    farbe = GRUEN if ppm < 800 else GELB if ppm < 1000 else CORAL
+    d.rounded_rectangle([50, 700, 400, 960], radius=30, fill=CREME, outline=MIDNIGHT, width=8)
+    d.rounded_rectangle([74, 760, 376, 890], radius=18, fill=MIDNIGHT)
+    d.text((110, 730), "CO2", font=schrift(44), fill=MIDNIGHT, anchor="lm")
+    d.text((360, 730), "ppm", font=schrift(40), fill=MIDNIGHT, anchor="rm")
+    d.text((225, 826), f"{int(round(ppm, -1)):,}".replace(",", "."), font=schrift(108), fill=farbe, anchor="mm")
+    for i, lf in enumerate((GRUEN, GELB, CORAL)):
+        an = lf == farbe
+        d.ellipse([150 + i * 60, 906, 190 + i * 60, 946], fill=lf if an else (200, 204, 206), outline=MIDNIGHT, width=5)
+    # Laufband mit Läufer
+    tempo = 1.7 - 0.6 * steig + 0.5 * offen
+    laufband(d, t, tempo, f"{8 + 4 * (1 - steig) + 3 * offen:.0f}")
+    aufkleben(img, lauf(t, tempo, hoehe=520, mund="angestrengt" if steig > 0.5 and offen < 0.6 else "laecheln"), 470, 1420)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([930, 1300, 980, 1392], radius=12, fill=SOFT_BLUE, outline=MIDNIGHT, width=6)     # Trinkflasche
+    d.rectangle([942, 1280, 968, 1302], fill=CORAL, outline=MIDNIGHT, width=5)
+    # verbrauchte Luft
+    truebe = steig * (1 - offen)
+    if truebe > 0.02:
+        ebene = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        de = ImageDraw.Draw(ebene)
+        de.rectangle([0, 0, B, 1380], fill=(150, 150, 130, int(70 * truebe)))
+        rng = random.Random(4)
+        for i in range(9):
+            ph = (t * 0.25 + i / 9) % 1
+            x = rng.uniform(460, B - 80) + 30 * math.sin(t + i)
+            y = 1250 - 700 * ph
+            r = 46 + 30 * math.sin(i)
+            de.ellipse([x - r, y - r * 0.7, x + r, y + r * 0.7], fill=(120, 124, 110, int(150 * truebe * math.sin(math.pi * ph))))
+            de.text((x, y), "CO2", font=schrift(40), fill=(255, 249, 238, int(230 * truebe * math.sin(math.pi * ph))), anchor="mm")
+        img.alpha_composite(ebene)
+        d = ImageDraw.Draw(img)
+    if offen > 0.05:                                       # frische Luft strömt herein
+        for i in range(3):
+            ph = (t * 0.9 + i / 3) % 1
+            x1 = 720 - 260 * ph
+            y = 620 + i * 70 + 14 * math.sin(t * 3 + i)
+            _pfeil(d, x1 + 110, y, x1, y + 30, GRUEN, offen, 20)
+    pop(d, B / 2, 450, p.get("titel", "VOLLES STUDIO"), p.get("titel_g", 110), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    wort = p.get("muede", "MÜDE")
+    if wort and steig > 0.9 and offen < 0.3:
+        blase(d, 300, 1040, wort, 72, t - p.get("muede_bei", dauer * 0.55), spitze_x=400)
+    _pille(d, B / 2, 1500, p.get("zeile", "FENSTER AUF!"), p.get("g", 84), t - auf_bei, fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+def sz_luftmerk(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Faustregel: Der Läufer läuft durch klare Luft, darüber zwei Merk-Schilder."""
+    p = p or {}
+    img = sommertag(t * 0.6)
+    aufkleben(img, lauf(t, tempo=1.5, hoehe=520), B / 2 - 40, 1404)
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 450, p.get("titel", "MERK DIR"), p.get("titel_g", 130), t - 0.05, fill=CORAL)
+    bei = _zeitpunkte(p, 2, dauer, 0.15, 0.9)
+    eintraege = p.get("eintraege", ["", ""])
+    _pille(d, B / 2, 640, eintraege[0], p.get("g", 96), t - bei[0], fill=MIDNIGHT, rand=CORAL)
+    _pille(d, B / 2, 810, eintraege[1], p.get("g", 96), t - bei[1], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+SZENEN = {"luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "gesicht": sz_gesicht, "haltung": sz_haltung, "flutlicht": sz_flutlicht, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
