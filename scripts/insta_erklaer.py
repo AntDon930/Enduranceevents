@@ -2517,7 +2517,7 @@ def sz_urteil(t: float, dauer: float, p: dict | None = None) -> Image.Image:
 
 def _pille(d, x, y, s, g, t, fill=MIDNIGHT, rand=CORAL, farbe=CREME) -> None:
     """Beschriftete Pille, poppt ab t = 0 auf."""
-    if t <= 0:
+    if t <= 0 or not s:
         return
     k = federn(t / 0.3)
     f = schrift(g * k)
@@ -3119,7 +3119,75 @@ def sz_ozon(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
-SZENEN = {"atmung": sz_atmung, "strasse": sz_strasse, "ozon": sz_ozon, "luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
+def _wahrzeichen(d, art: str, x: float, y: float, farbe) -> None:
+    """Kleine Stadtansicht mit einem Wahrzeichen, Unterkante y."""
+    for bx, bw, bh in ((-130, 50, 70), (-76, 44, 110), (74, 48, 90), (124, 40, 60)):
+        d.rectangle([x + bx, y - bh, x + bx + bw, y], fill=farbe, outline=MIDNIGHT, width=4)
+    if art == "muenchen":                                  # zwei Türme mit Hauben
+        for tx in (-22, 22):
+            d.rectangle([x + tx - 15, y - 150, x + tx + 15, y], fill=farbe, outline=MIDNIGHT, width=4)
+            d.pieslice([x + tx - 19, y - 186, x + tx + 19, y - 130], 180, 360, fill=(70, 150, 110), outline=MIDNIGHT, width=4)
+            d.line([(x + tx, y - 186), (x + tx, y - 200)], fill=MIDNIGHT, width=4)
+        d.polygon([(x - 8, y - 70), (x + 60, y - 70), (x + 26, y - 104)], fill=farbe, outline=MIDNIGHT)
+    elif art == "delhi":                                   # Torbogen
+        d.rectangle([x - 46, y - 150, x + 46, y], fill=farbe, outline=MIDNIGHT, width=4)
+        d.rectangle([x - 56, y - 164, x + 56, y - 146], fill=farbe, outline=MIDNIGHT, width=4)
+        d.pieslice([x - 22, y - 110, x + 22, y - 66], 180, 360, fill=MIDNIGHT)
+        d.rectangle([x - 22, y - 88, x + 22, y], fill=MIDNIGHT)
+    else:                                                  # Kuppel mit Minaretten
+        d.rectangle([x - 44, y - 84, x + 44, y], fill=farbe, outline=MIDNIGHT, width=4)
+        d.pieslice([x - 40, y - 140, x + 40, y - 40], 180, 360, fill=farbe, outline=MIDNIGHT, width=4)
+        d.line([(x, y - 140), (x, y - 160)], fill=MIDNIGHT, width=4)
+        for tx in (-62, 62):
+            d.rectangle([x + tx - 7, y - 170, x + tx + 7, y], fill=farbe, outline=MIDNIGHT, width=4)
+            d.ellipse([x + tx - 11, y - 186, x + tx + 11, y - 164], fill=farbe, outline=MIDNIGHT, width=4)
+
+
+def sz_staedte(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Feinstaub im Jahresmittel: drei Städte nebeneinander, je eine Luftsäule voller Partikel."""
+    p = p or {}
+    img = _verlauf_bild((176, 196, 204), (226, 208, 180), 0, 1380)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1380, B, H], fill=STRASSE)
+    d.rectangle([0, 1380, B, 1394], fill=MIDNIGHT)
+    staedte = p.get("staedte", [["MÜNCHEN", 9, "muenchen"], ["DELHI", 82, "delhi"], ["LAHORE", 89, "lahore"]])
+    bei = _zeitpunkte(p, len(staedte), dauer, 0.1, 0.8)
+    groesster = max(s[1] for s in staedte)
+    boden, voll = 1150, 440
+    for i, (name, wert, art) in enumerate(staedte):
+        x = 200 + i * 340
+        tt = t - bei[i]
+        _wahrzeichen(d, art, x, 1380, (120, 132, 142))
+        if tt <= 0:
+            continue
+        a = weich(tt / 0.6)
+        hh = max(34, voll * wert / groesster) * a
+        farbe = GRUEN if wert < 15 else CORAL
+        saeule = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ds = ImageDraw.Draw(saeule)
+        ds.rounded_rectangle([x - 110, boden - hh, x + 110, boden], radius=22, fill=(150, 110, 70, 200) if wert >= 15 else (200, 232, 222, 220),
+                             outline=MIDNIGHT + (255,), width=7)
+        rz = random.Random(i)
+        for _ in range(int(wert * 1.6)):
+            px, py = rz.uniform(x - 94, x + 94), rz.uniform(0, 1)
+            yy = boden - 14 - py * (hh - 28) + 5 * math.sin(t * 1.5 + px)
+            if hh > 40:
+                ds.ellipse([px - 5, yy - 5, px + 5, yy + 5], fill=(84, 62, 46, 255))
+        img.alpha_composite(saeule)
+        d = ImageDraw.Draw(img)
+        d.text((x, boden - hh - 70), f"{wert * a:.0f}", font=schrift(130), fill=farbe, anchor="mm", stroke_width=10, stroke_fill=MIDNIGHT)
+        _pille(d, x, 1446, name, 60, tt, fill=MIDNIGHT, rand=farbe)
+    wy = boden - voll * 5 / groesster                       # WHO-Richtwert
+    for xx in range(60, B - 60, 40):
+        d.line([(xx, wy), (xx + 20, wy)], fill=MIDNIGHT, width=5)
+    d.text((B - 60, wy - 34), p.get("who", "WHO-RICHTWERT: 5"), font=schrift(40), fill=MIDNIGHT, anchor="rm", stroke_width=5, stroke_fill=CREME)
+    pop(d, B / 2, 440, p.get("titel", "FEINSTAUB"), p.get("titel_g", 124), t - 0.05, fill=CREME)
+    d.text((B / 2, 530), p.get("unter", "JAHRESMITTEL IN µg/m³"), font=schrift(50), fill=MIDNIGHT, anchor="mm", stroke_width=6, stroke_fill=CREME)
+    _pille(d, B / 2, 1570, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.85), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+SZENEN = {"staedte": sz_staedte, "atmung": sz_atmung, "strasse": sz_strasse, "ozon": sz_ozon, "luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "gesicht": sz_gesicht, "haltung": sz_haltung, "flutlicht": sz_flutlicht, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
