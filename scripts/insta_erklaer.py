@@ -2566,8 +2566,12 @@ def sz_lufthook(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     pop(d, B / 2, 430, zeilen[0], 110, t - 0.05, fill=CREME)
     pop(d, B / 2, 540, zeilen[1], 140, t - 0.3, fill=CORAL)
     bei = _zeitpunkte(p, 3, dauer, 0.35, 0.95)
-    for i, (x, name) in enumerate(zip((220, 540, 860), p.get("kacheln", ["HÖHE", "SMOG", "GYM"]))):
-        tt = t - bei[i]
+    namen = p.get("kacheln", ["HÖHE", "SMOG", "GYM"])
+    symbole = p.get("symbole", list(range(len(namen))))
+    xs = {1: (540,), 2: (360, 720)}.get(len(namen), (220, 540, 860))
+    for nr, (x, name) in enumerate(zip(xs, namen)):
+        i = symbole[nr]
+        tt = t - bei[nr]
         if tt <= 0:
             continue
         k = federn(tt / 0.3)
@@ -2954,7 +2958,8 @@ def sz_luftmerk(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     bei = _zeitpunkte(p, 2, dauer, 0.15, 0.9)
     eintraege = p.get("eintraege", ["", ""])
     _pille(d, B / 2, 640, eintraege[0], p.get("g", 96), t - bei[0], fill=MIDNIGHT, rand=CORAL)
-    _pille(d, B / 2, 810, eintraege[1], p.get("g", 96), t - bei[1], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    if len(eintraege) > 1:
+        _pille(d, B / 2, 810, eintraege[1], p.get("g", 96), t - bei[1], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
     return img
 
 

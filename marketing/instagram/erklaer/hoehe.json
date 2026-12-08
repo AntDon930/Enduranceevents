@@ -1,0 +1,193 @@
+{
+ "thema": "Was kostet dich die Höhe? Sauerstoffaufnahme und Höhentraining",
+ "seed": 53,
+ "quellen": [
+  "https://link.springer.com/doi/10.1007/s00421-005-0081-9",
+  "https://pubmed.ncbi.nlm.nih.gov/9216951/"
+ ],
+ "_quellen": {
+  "hoehe": "Wehrlin JP, Hallén J (2006), Eur J Appl Physiol 96:404-412: bei Ausdauersportlern sinkt die VO2max linear um 6,3 % je 1.000 m (Spanne 4,6–7,5 %), gemessen von 300 bis 2.800 m. Im Reel gerundet „rund sechs Prozent“; 12 % auf 2.000 m ist daraus gerechnet.",
+  "hoehentraining": "Levine BD, Stray-Gundersen J (1997), J Appl Physiol 83:102-112: vier Wochen „oben wohnen, unten trainieren“ (2.500 m / 1.250 m), 5.000-m-Zeit danach um rund 13 s (gut 1 %) besser. Gore et al. (2013), Br J Sports Med: Hämoglobinmasse rund +1 % je 100 Stunden Höhe. Die Zahlen 13 s und 1,1 %/100 h stammen aus dem Gedächtnis, die Websuche am 08.12.2026 hat sie nicht bestätigt – im Reel deshalb nur „rund ein Prozent“ und „mehr rote Blutkörperchen“. Das Schild „2.300 m“ ist ein Beispiel.",
+  "teilung": "Am 08.12.2026 auf Wunsch des Nutzers aus dem Reel „Was kostet dich die Luft?“ herausgeteilt (zweiter Teil: schmutzigeluft)."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "DICH",
+   "DIE HÖHE?"
+  ],
+  "hervor": 2,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Was kostet dich die Höhe? 🏔️",
+  "Warst du schon mal im Höhentraining? 👇",
+  "#laufen #lauftraining #höhentraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "lufthook",
+   "zeilen": [
+    "WAS KOSTET DICH",
+    "DIE HÖHE?"
+   ],
+   "kacheln": [
+    "HÖHE"
+   ],
+   "symbole": [
+    0
+   ],
+   "bei": [
+    0.6
+   ],
+   "text": "Was kostet dich die Höhe?",
+   "teile": [
+    [
+     0.0,
+     1.47,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "hoehe",
+   "titel": "DÜNNE LUFT",
+   "zeile": "JE 1.000 M: 6 % WENIGER",
+   "zeile_bei": 3.3,
+   "text": "Pro tausend Meter verlierst du rund sechs Prozent deiner maximalen Sauerstoffaufnahme. Auf zweitausend Metern fehlen dir also schon zwölf Prozent.",
+   "teile": [
+    [
+     1.67,
+     6.32,
+     11
+    ],
+    [
+     6.52,
+     9.2,
+     9
+    ]
+   ]
+  },
+  {
+   "bild": "hoehenlager",
+   "titel": "HÖHENTRAINING",
+   "schild": "2.300 M",
+   "wochen": "3–4 WOCHEN",
+   "bei": [
+    1.4,
+    4.3,
+    7.8
+   ],
+   "zeile": "IM TAL: RUND 1 % SCHNELLER",
+   "text": "Genau das nutzen Profis. Drei bis vier Wochen in der Höhe, und der Körper baut mehr rote Blutkörperchen. Zurück im Tal bist du rund ein Prozent schneller.",
+   "teile": [
+    [
+     9.34,
+     9.78,
+     1
+    ],
+    [
+     9.94,
+     10.37,
+     1
+    ],
+    [
+     10.46,
+     11.66,
+     4
+    ],
+    [
+     11.84,
+     13.38,
+     5
+    ],
+    [
+     13.55,
+     14.42,
+     3
+    ],
+    [
+     14.5,
+     15.87,
+     4
+    ],
+    [
+     16.04,
+     18.56,
+     9
+    ]
+   ]
+  },
+  {
+   "bild": "luftmerk",
+   "titel": "MERK DIR",
+   "eintraege": [
+    "1.000 M HÖHE = −6 %",
+    "WOCHEN OBEN = SCHNELLER"
+   ],
+   "g": 88,
+   "bei": [
+    0.9,
+    3.1
+   ],
+   "text": "Merk dir: Tausend Meter kosten sechs Prozent. Und ein paar Wochen oben machen dich schneller.",
+   "teile": [
+    [
+     18.76,
+     19.16,
+     2
+    ],
+    [
+     19.38,
+     21.5,
+     5
+    ],
+    [
+     21.7,
+     23.66,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "SCHON MAL OBEN?",
+   "g": 118,
+   "blase": "HÖHENTRAINING?",
+   "blase_g": 80,
+   "text": "Warst du schon mal im Höhentraining?",
+   "teile": [
+    [
+     23.87,
+     25.29,
+     6
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   1.57
+  ],
+  [
+   1.57,
+   9.27
+  ],
+  [
+   9.27,
+   18.66
+  ],
+  [
+   18.66,
+   23.76
+  ],
+  [
+   23.76,
+   26.51
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,2 s, atempo 0,97, 1 s Stille am Ende) – hoehe.mp3 neben dieser Datei"
+}

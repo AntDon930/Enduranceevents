@@ -1,0 +1,189 @@
+{
+ "thema": "Was kostet dich schmutzige Luft? Feinstaub und CO2 im Gym",
+ "seed": 54,
+ "quellen": [
+  "https://doi.org/10.1007/s40279-024-02160-8",
+  "https://www.redalyc.org/journal/3072/307259135019/html"
+ ],
+ "_quellen": {
+  "smog": "Fleury ES et al. (2024), „Running on Fumes“, Sports Med: neun große US-Marathons 2003–2019; je 1 µg/m³ mehr PM2,5 im Mittel 32 s (Männer, 95 %-KI 30–33) bzw. 25 s (Frauen, 23–27) langsamer. Im Reel „rund dreißig Sekunden“. „Zehn Mikrogramm = über fünf Minuten“ ist daraus gerechnet (10 × 32 s = 320 s), nicht eigens gemessen.",
+  "gym": "Andrade A et al. (2018), Acta Sci Health Sci: drei Fitnessstudios in Florianópolis, CO2 im Mittel bis 3.752 ppm, alle über dem Richtwert; Richtwert 1.000 ppm (ASHRAE, Brasilien, Frankreich). Polnisches Sportzentrum: 800–2.198 ppm. „Du wirst müde“ ist eine plausible Erklärung, keine gemessene Leistungszahl. Die Anzeige 1.400 ppm ist ein Beispielwert.",
+  "faustregel": "„Saubere Luft ist kostenloses Tempo“ ist eine Zuspitzung.",
+  "teilung": "Am 08.12.2026 auf Wunsch des Nutzers aus dem Reel „Was kostet dich die Luft?“ herausgeteilt (erster Teil: hoehe)."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET DICH",
+   "SCHMUTZIGE",
+   "LUFT?"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "stopp"
+ },
+ "caption": [
+  "Was kostet dich schmutzige Luft? 🌫️",
+  "Wo ist deine Luft am besten? 👇",
+  "#laufen #lauftraining #feinstaub #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "lufthook",
+   "zeilen": [
+    "WAS KOSTET DICH",
+    "SCHMUTZIGE LUFT?"
+   ],
+   "kacheln": [
+    "SMOG",
+    "GYM"
+   ],
+   "symbole": [
+    1,
+    2
+   ],
+   "bei": [
+    0.8,
+    1.2
+   ],
+   "text": "Was kostet dich schmutzige Luft?",
+   "teile": [
+    [
+     0.0,
+     1.94,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "smog",
+   "titel": "GROSSSTADT-LUFT",
+   "oben1": "FEINSTAUB",
+   "wert1": "+1 µg/m³",
+   "oben2": "IM MARATHON",
+   "wert2": "+30 SEK.",
+   "bei": [
+    2.9,
+    5.9
+   ],
+   "zeile": "+10 µg/m³ = ÜBER 5 MIN.",
+   "zeile_bei": 8.4,
+   "g": 84,
+   "text": "In der Großstadt bremst dich der Feinstaub. Schon ein Mikrogramm mehr pro Kubikmeter kostet im Marathon rund dreißig Sekunden. Bei zehn Mikrogramm sind das über fünf Minuten.",
+   "teile": [
+    [
+     2.09,
+     4.31,
+     7
+    ],
+    [
+     4.53,
+     9.44,
+     12
+    ],
+    [
+     9.66,
+     12.59,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "gymluft",
+   "titel": "VOLLES STUDIO",
+   "ppm": 1400,
+   "steig_bei": 1.7,
+   "steig_dauer": 2.4,
+   "muede": "MÜDE …",
+   "muede_bei": 4.6,
+   "auf_bei": 7.7,
+   "zeile": "FENSTER AUF!",
+   "text": "Und im vollen Fitnessstudio? Da steigt das CO2 oft über tausend ppm. Du wirst müde, obwohl du kaum etwas getan hast. Also: Fenster auf.",
+   "teile": [
+    [
+     12.8,
+     14.17,
+     4
+    ],
+    [
+     14.38,
+     17.03,
+     8
+    ],
+    [
+     17.1,
+     20.22,
+     9
+    ],
+    [
+     20.3,
+     21.59,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "luftmerk",
+   "titel": "MERK DIR",
+   "eintraege": [
+    "1 µg/m³ = 30 SEK.",
+    "SAUBERE LUFT = TEMPO"
+   ],
+   "g": 92,
+   "bei": [
+    0.6,
+    3.4
+   ],
+   "text": "Merk dir: Ein Mikrogramm kostet dreißig Sekunden. Und saubere Luft ist kostenloses Tempo.",
+   "teile": [
+    [
+     21.77,
+     24.85,
+     7
+    ],
+    [
+     25.07,
+     27.5,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "UND DEINE LUFT?",
+   "g": 118,
+   "blase": "STADT, LAND ODER GYM?",
+   "blase_g": 72,
+   "text": "Wo ist deine Luft am besten?",
+   "teile": [
+    [
+     27.68,
+     28.98,
+     6
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   2.0
+  ],
+  [
+   2.0,
+   12.7
+  ],
+  [
+   12.7,
+   21.68
+  ],
+  [
+   21.68,
+   27.59
+  ],
+  [
+   27.59,
+   30.2
+  ]
+ ],
+ "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,2 s, atempo 0,97, 1 s Stille am Ende) – schmutzigeluft.mp3 neben dieser Datei"
+}
