@@ -1599,6 +1599,22 @@ def titelbild(spec: dict) -> Image.Image:
     aufkleben(img, fig, B / 2 + c.get("dx", 0), unten)
     d = ImageDraw.Draw(img)
     oben_fig = unten - fig.height
+    if c.get("deko") == "partikel":              # Schwebeteilchen und ein Atemzug – dezent
+        rng = random.Random(11)
+        ebene = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        de = ImageDraw.Draw(ebene)
+        for _ in range(46):
+            x0, y0 = rng.uniform(50, B - 50), rng.uniform(titel_unten + 20, unten - 40)
+            rr = rng.uniform(5, 15)
+            ton = rng.choice(((172, 160, 138), (140, 134, 120), (196, 184, 160)))
+            de.ellipse([x0 - rr, y0 - rr, x0 + rr, y0 + rr], fill=ton + (rng.randint(120, 215),))
+        mx, my = B / 2 + c.get("dx", 0) + c.get("atem_dx", 150), oben_fig + c.get("atem_dy", 190)
+        for i in range(3):                       # Atemwölkchen vor dem Mund
+            rr = 34 + i * 16
+            de.ellipse([mx + i * 70 - rr, my - i * 26 - rr * 0.8, mx + i * 70 + rr, my - i * 26 + rr * 0.8],
+                       fill=(255, 249, 238, 200 - i * 45))
+        img.alpha_composite(ebene)
+        d = ImageDraw.Draw(img)
     if c.get("deko") == "tacho":                 # Tacho, Nadel genau an der Grenze zum roten Bereich
         mx, my, r = B / 2 + 250, oben_fig + 230, 165
         d.pieslice([mx - r - 10, my - r - 10, mx + r + 10, my + r + 10], 180, 360, fill=MIDNIGHT)
@@ -2941,6 +2957,10 @@ def sz_gymluft(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             y = 620 + i * 70 + 14 * math.sin(t * 3 + i)
             _pfeil(d, x1 + 110, y, x1, y + 30, GRUEN, offen, 20)
     pop(d, B / 2, 450, p.get("titel", "VOLLES STUDIO"), p.get("titel_g", 110), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    for i, (w, wb) in enumerate(p.get("wirkungen", [])[:5]):   # was die Luft mit dem Körper macht
+        if t < auf_bei + 0.3:
+            _pille(d, 826, 880 + i * 94, w, p.get("wirkung_g", 54), t - wb,
+                   fill=CORAL if i < 3 else MIDNIGHT, rand=MIDNIGHT if i < 3 else CORAL, farbe=WEISS if i < 3 else CREME)
     wort = p.get("muede", "MÜDE")
     if wort and steig > 0.9 and offen < 0.3:
         blase(d, 300, 1040, wort, 72, t - p.get("muede_bei", dauer * 0.55), spitze_x=400)

@@ -1,5 +1,5 @@
 {
- "thema": "Was kostet dich schmutzige Luft? Atemmenge, Feinstaub, Straße, Ozon, CO2 im Gym",
+ "thema": "Wie beeinflusst dich schmutzige Luft? Atemmenge, Feinstaub, Straße, Ozon, CO2 im Gym",
  "seed": 54,
  "quellen": [
   "https://doi.org/10.1007/s40279-024-02160-8",
@@ -14,7 +14,7 @@
  ],
  "_quellen": {
   "smog": "Fleury ES et al. (2024), „Running on Fumes“, Sports Med: neun große US-Marathons 2003–2019; je 1 µg/m³ mehr PM2,5 im Mittel 32 s (Männer, 95 %-KI 30–33) bzw. 25 s (Frauen, 23–27) langsamer. Im Reel „rund dreißig Sekunden“.",
-  "gym": "Andrade A et al. (2018), Acta Sci Health Sci: drei Fitnessstudios in Florianópolis, CO2 im Mittel bis 3.752 ppm, alle über dem Richtwert; Richtwert 1.000 ppm (ASHRAE, Brasilien, Frankreich). Polnisches Sportzentrum: 800–2.198 ppm. „Du wirst müde“ ist eine plausible Erklärung, keine gemessene Leistungszahl. Die Anzeige 1.400 ppm ist ein Beispielwert.",
+  "gym": "Andrade A et al. (2018), Acta Sci Health Sci: drei Fitnessstudios in Florianópolis, CO2 im Mittel bis 3.752 ppm, alle über dem Richtwert; Richtwert 1.000 ppm (ASHRAE, Brasilien, Frankreich). Polnisches Sportzentrum: 800–2.198 ppm. „Du wirst müde“ ist eine plausible Erklärung, keine gemessene Leistungszahl. Die Anzeige 1.400 ppm ist ein Beispielwert. Ergänzt am 09.12.2026 (Nutzer: mehr zum Fitnessstudio, „was es mit deinem Körper macht“): müde, unkonzentriert, Kopfdruck sind die bekannten Beschwerden bei hohem CO2 in Innenräumen (u. a. Satish 2012, Allen 2016 – aus dem Gedächtnis, nicht neu abgerufen); „warm und feucht, Körper kühlt schlechter, Puls steigt“ ist die plausible Folge schlechter Lüftung, keine Messung.",
   "faustregel": "„Saubere Luft ist kostenloses Tempo“ ist eine Zuspitzung.",
   "teilung": "Am 08.12.2026 auf Wunsch des Nutzers aus dem Reel „Was kostet dich die Luft?“ herausgeteilt (erster Teil: hoehe).",
   "atmung": "Atemminutenvolumen in Ruhe rund 6–10 l/min, beim Laufen 60–100 l/min und mehr (Lehrbuchwissen, keine einzelne Studie; die Websuche dazu schlug am 08.12.2026 fehl). „Bis zu zehnmal“ ist vorsichtig gewählt; „zehnmal so viel Dreck“ ist die plausible Folge, nicht gemessen.",
@@ -22,20 +22,22 @@
   "ozon": "Umweltbundesamt: höchste Ozonwerte an Sommertagen zwischen 14 und 17 Uhr, morgens am niedrigsten; Sport in die frühen Morgenstunden legen. Die Kurve im Bild ist schematisch. Hinweis des UBA: Im Wald/außerhalb der Innenstadt ist Ozon oft höher – „weg von der Straße“ gilt für Partikel, nicht für Ozon.",
   "ausbau": "Am 08.12.2026 auf Wunsch des Nutzers ausgebaut („mehr ins Detail … Smog, Gym und was dir noch einfällt“): Atemmenge, Straße, Ozon dazu; der Satz „zehn Mikrogramm = über fünf Minuten“ ist wieder heraus.",
   "staedte": "IQAir World Air Quality Report 2025 (Jahresmittel PM2,5): Lahore 88,9 µg/m³ (zweitschmutzigste Großstadt), Neu-Delhi 82,2 µg/m³ (schmutzigste Hauptstadt; eine andere Stadtliste desselben Berichts nennt für Delhi 99,6). München: Bayerisches Landesamt für Umwelt, vorläufige Werte 2024, je nach Messstation 8–10 µg/m³ – im Reel „im Schnitt neun“. WHO-Richtwert 5 µg/m³. Die Messweisen (IQAir-Netz gegen amtliche Stationen) sind nicht ganz vergleichbar. Ergänzt am 08.12.2026 (Nutzer: deutsche/österreichische Städte, „kein erheblicher Unterschied“, dagegen Delhi, Mexiko-Stadt): Berlin 10,5 und Hamburg 8,6 µg/m³ (IQAir 2023, über Statista), Wien 9–11 µg/m³ je Messstelle (Luftgütebericht 2024), Mexiko-Stadt 22,3 µg/m³ (IQAir 2023, über Statista). Verschiedene Jahre und Messnetze – als Größenordnung gemeint; „kaum ein Unterschied“ bezieht sich auf die vier Städte untereinander. Für Zürich fand sich kein Stadtwert (alle Schweizer NABEL-Stationen 2024 unter 10).",
-  "tempo": "08.12.2026, vom Nutzer: „Bisschen schneller“, Städtebeispiele und Schlussfrage „Hat deine Hausrunde gute Luft?“ – Text gestrafft, Pausen 0,15 s, atempo 1,06."
+  "tempo": "08.12.2026, vom Nutzer: „Bisschen schneller“, Städtebeispiele und Schlussfrage „Hat deine Hausrunde gute Luft?“ – Text gestrafft, Pausen 0,15 s, atempo 1,06.",
+  "titel": "09.12.2026, vom Nutzer: Titel „Wie beeinflusst dich schmutzige Luft“ statt „Was kostet dich …“; Titelbild mit atmendem Läufer und dezenten Schwebeteilchen; „Fenster auf“ in der Studio-Szene, Merksatz drei: „Drinnen lüften“."
  },
  "cover": {
   "titel": [
-   "WAS KOSTET DICH",
-   "SCHMUTZIGE",
+   "WIE BEEINFLUSST",
+   "DICH SCHMUTZIGE",
    "LUFT?"
   ],
-  "hervor": 1,
+  "hervor": 2,
   "farbe": "navy",
-  "figur": "stopp"
+  "figur": "laeufer",
+  "deko": "partikel"
  },
  "caption": [
-  "Was kostet dich schmutzige Luft? 🌫️",
+  "Wie beeinflusst dich schmutzige Luft? 🌫️",
   "Hat deine Hausrunde gute Luft? 👇",
   "#laufen #lauftraining #feinstaub #laufwissen #marathon"
  ],
@@ -43,7 +45,7 @@
   {
    "bild": "lufthook",
    "zeilen": [
-    "WAS KOSTET DICH",
+    "WIE BEEINFLUSST DICH",
     "SCHMUTZIGE LUFT?"
    ],
    "kacheln": [
@@ -58,11 +60,11 @@
     0.6,
     0.9
    ],
-   "text": "Was kostet dich schmutzige Luft?",
+   "text": "Wie beeinflusst dich schmutzige Luft?",
    "teile": [
     [
      0.0,
-     1.72,
+     1.95,
      5
     ]
    ]
@@ -76,21 +78,31 @@
    "takt": 0.1,
    "bei": [
     0.3,
-    1.3
+    1.2
    ],
    "zeile": "10× LUFT = 10× DRECK",
-   "zeile_bei": 3.7,
+   "zeile_bei": 3.6,
    "text": "Beim Laufen atmest du bis zu zehnmal so viel Luft wie in Ruhe, und damit zehnmal so viel Dreck.",
    "teile": [
     [
-     1.83,
-     5.06,
-     13
+     2.04,
+     4.57,
+     10
     ],
     [
-     5.22,
-     7.04,
-     6
+     4.66,
+     5.25,
+     3
+    ],
+    [
+     5.4,
+     5.85,
+     2
+    ],
+    [
+     5.95,
+     7.06,
+     4
     ]
    ]
   },
@@ -102,16 +114,26 @@
    "oben2": "IM MARATHON",
    "wert2": "+30 SEK.",
    "bei": [
-    0.5,
-    2.3
+    0.4,
+    2.5
    ],
    "zeile": "",
    "text": "Ein Mikrogramm mehr Feinstaub kostet im Marathon rund dreißig Sekunden.",
    "teile": [
     [
      7.17,
-     10.92,
-     10
+     8.73,
+     4
+    ],
+    [
+     8.8,
+     9.95,
+     3
+    ],
+    [
+     10.04,
+     11.01,
+     3
     ]
    ]
   },
@@ -150,42 +172,57 @@
     ]
    ],
    "bei": [
-    0.5,
-    0.9,
-    1.3,
-    1.8,
+    0.3,
+    0.7,
+    1.5,
+    2.0,
     6.2,
-    8.3,
-    9.8
+    8.6,
+    10.3
    ],
    "zeile": "HIER: KAUM UNTERSCHIED",
-   "zeile_bei": 4.3,
-   "zeile_bis": 6.1,
+   "zeile_bei": 4.2,
+   "zeile_bis": 5.7,
    "text": "In München, Hamburg, Berlin oder Wien liegt er bei rund zehn Mikrogramm. Da macht die Stadt kaum einen Unterschied. In Mexiko-Stadt sind es zweiundzwanzig, in Delhi zweiundachtzig, in Lahore neunundachtzig.",
    "teile": [
     [
-     11.09,
-     14.99,
-     12
-    ],
-    [
-     15.13,
-     16.74,
-     7
-    ],
-    [
-     16.85,
-     19.05,
-     5
-    ],
-    [
-     19.13,
-     20.66,
+     11.13,
+     12.32,
      3
     ],
     [
-     20.73,
-     21.9,
+     12.42,
+     13.31,
+     3
+    ],
+    [
+     13.46,
+     15.0,
+     6
+    ],
+    [
+     15.16,
+     16.7,
+     7
+    ],
+    [
+     16.8,
+     17.92,
+     2
+    ],
+    [
+     18.01,
+     18.93,
+     3
+    ],
+    [
+     19.01,
+     20.37,
+     3
+    ],
+    [
+     20.52,
+     21.67,
      3
     ]
    ]
@@ -197,21 +234,26 @@
    "nah_unter": "ULTRAFEINE PARTIKEL",
    "fern": "WIEDER NORMAL",
    "kurve_bei": 0.3,
-   "kurve_dauer": 6.0,
+   "kurve_dauer": 5.8,
    "bei": [
-    2.2,
-    5.5
+    2.4,
+    5.3
    ],
    "text": "An einer großen Straße schweben bis zu fünfundzwanzigmal so viele ultrafeine Partikel. Dreihundert Meter weiter ist die Luft wieder normal.",
    "teile": [
     [
-     22.0,
-     26.75,
-     12
+     22.05,
+     23.88,
+     5
     ],
     [
-     26.87,
-     29.08,
+     24.01,
+     26.62,
+     7
+    ],
+    [
+     26.74,
+     28.84,
      8
     ]
    ]
@@ -225,18 +267,18 @@
    "kurve_dauer": 2.4,
    "bei": [
     2.3,
-    3.3
+    3.2
    ],
    "text": "Im Sommer kommt Ozon dazu, am höchsten zwischen vierzehn und siebzehn Uhr.",
    "teile": [
     [
-     29.23,
-     30.71,
+     28.99,
+     30.46,
      5
     ],
     [
-     30.83,
-     33.06,
+     30.6,
+     32.77,
      7
     ]
    ]
@@ -246,22 +288,78 @@
    "titel": "VOLLES STUDIO",
    "ppm": 1400,
    "steig_bei": 0.8,
-   "steig_dauer": 2.2,
-   "muede": "MÜDE …",
-   "muede_bei": 4.1,
-   "auf_bei": 99,
-   "zeile": "",
-   "text": "Im vollen Fitnessstudio steigt das CO2 oft über tausend ppm. Das macht müde.",
+   "steig_dauer": 2.4,
+   "muede": "",
+   "auf_bei": 11.55,
+   "zeile": "FENSTER AUF!",
+   "text": "Im vollen Fitnessstudio steigt das CO2 oft über tausend ppm. Du wirst müde und unkonzentriert, der Kopf drückt. Die Luft wird warm und feucht, dein Körper kühlt schlechter, und der Puls steigt. Also: Fenster auf!",
    "teile": [
     [
-     33.2,
-     37.07,
-     10
+     32.92,
+     34.52,
+     3
     ],
     [
-     37.2,
-     38.09,
+     34.59,
+     35.75,
      3
+    ],
+    [
+     35.82,
+     36.9,
+     4
+    ],
+    [
+     37.03,
+     38.95,
+     5
+    ],
+    [
+     39.21,
+     39.86,
+     3
+    ],
+    [
+     39.95,
+     41.52,
+     6
+    ],
+    [
+     41.64,
+     42.87,
+     4
+    ],
+    [
+     43.02,
+     44.28,
+     4
+    ],
+    [
+     44.4,
+     45.37,
+     3
+    ]
+   ],
+   "wirkungen": [
+    [
+     "MÜDE",
+     4.5
+    ],
+    [
+     "UNKONZENTRIERT",
+     5.0
+    ],
+    [
+     "KOPFDRUCK",
+     6.4
+    ],
+    [
+     "WARM + FEUCHT",
+     7.5
+    ],
+    [
+     "PULS STEIGT",
+     10.4
     ]
    ]
   },
@@ -271,34 +369,34 @@
    "eintraege": [
     "FRÜH LAUFEN",
     "WEG VON DER STRASSE",
-    "FENSTER AUF"
+    "DRINNEN LÜFTEN"
    ],
    "g": 88,
    "bei": [
-    0.7,
-    1.5,
-    2.6
+    0.4,
+    1.2,
+    2.4
    ],
-   "text": "Merk dir: Früh laufen. Weg von der Straße. Fenster auf.",
+   "text": "Merk dir: Früh laufen. Weg von der Straße. Drinnen lüften.",
    "teile": [
     [
-     38.21,
-     38.68,
+     45.44,
+     45.65,
      2
     ],
     [
-     38.84,
-     39.5,
+     45.81,
+     46.49,
      2
     ],
     [
-     39.66,
-     40.62,
+     46.6,
+     47.65,
      4
     ],
     [
-     40.77,
-     41.31,
+     47.8,
+     48.54,
      2
     ]
    ]
@@ -312,8 +410,8 @@
    "text": "Hat deine Hausrunde gute Luft?",
    "teile": [
     [
-     41.44,
-     42.71,
+     48.68,
+     50.1,
      5
     ]
    ]
@@ -322,39 +420,39 @@
  "zeiten": [
   [
    0,
-   1.78
+   2.0
   ],
   [
-   1.78,
-   7.1
+   2.0,
+   7.11
   ],
   [
-   7.1,
-   11.0
+   7.11,
+   11.07
   ],
   [
-   11.0,
-   21.95
+   11.07,
+   21.85
   ],
   [
-   21.95,
-   29.15
+   21.85,
+   28.9
   ],
   [
-   29.15,
-   33.13
+   28.9,
+   32.85
   ],
   [
-   33.13,
-   38.15
+   32.85,
+   45.4
   ],
   [
-   38.15,
-   41.38
+   45.4,
+   48.6
   ],
   [
-   41.38,
-   43.89
+   48.6,
+   51.15
   ]
  ],
  "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,15 s, atempo 1,06, 1 s Stille am Ende) – schmutzigeluft.mp3 neben dieser Datei"
