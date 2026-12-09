@@ -3025,7 +3025,13 @@ def sz_atmung(t: float, dauer: float, p: dict | None = None) -> Image.Image:
             if ti > 0:
                 luftblase(640 + (i % 5) * 86, 760 + (i // 5) * 92, 40, federn(ti / 0.25))
         pop(d, 940, 990, f"{n_rechts}×", 120, tt - 0.25 - n_rechts * p.get("takt", 0.16), fill=CORAL)
-    pop(d, B / 2, 460, p.get("titel", "WIE VIEL LUFT?"), p.get("titel_g", 120), t - 0.05, fill=CREME)
+    t2 = p.get("titel2_bei", dauer + 1)
+    if p.get("titel2") and t >= t2:                        # die Frage des Reels löst den Titel ab
+        for i, z in enumerate(p["titel2"][:2]):
+            pop(d, B / 2, 420 + i * 92, z, p.get("titel2_g", 86), t - t2 - i * 0.12,
+                fill=CORAL if i else CREME)
+    else:
+        pop(d, B / 2, 460, p.get("titel", "WIE VIEL LUFT?"), p.get("titel_g", 120), t - 0.05, fill=CREME)
     _pille(d, B / 2, 1500, p.get("zeile", ""), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.75), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
     return img
 

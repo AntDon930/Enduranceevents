@@ -23,7 +23,8 @@
   "ausbau": "Am 08.12.2026 auf Wunsch des Nutzers ausgebaut („mehr ins Detail … Smog, Gym und was dir noch einfällt“): Atemmenge, Straße, Ozon dazu; der Satz „zehn Mikrogramm = über fünf Minuten“ ist wieder heraus.",
   "staedte": "IQAir World Air Quality Report 2025 (Jahresmittel PM2,5): Lahore 88,9 µg/m³ (zweitschmutzigste Großstadt), Neu-Delhi 82,2 µg/m³ (schmutzigste Hauptstadt; eine andere Stadtliste desselben Berichts nennt für Delhi 99,6). München: Bayerisches Landesamt für Umwelt, vorläufige Werte 2024, je nach Messstation 8–10 µg/m³ – im Reel „im Schnitt neun“. WHO-Richtwert 5 µg/m³. Die Messweisen (IQAir-Netz gegen amtliche Stationen) sind nicht ganz vergleichbar. Ergänzt am 08.12.2026 (Nutzer: deutsche/österreichische Städte, „kein erheblicher Unterschied“, dagegen Delhi, Mexiko-Stadt): Berlin 10,5 und Hamburg 8,6 µg/m³ (IQAir 2023, über Statista), Wien 9–11 µg/m³ je Messstelle (Luftgütebericht 2024), Mexiko-Stadt 22,3 µg/m³ (IQAir 2023, über Statista). Verschiedene Jahre und Messnetze – als Größenordnung gemeint; „kaum ein Unterschied“ bezieht sich auf die vier Städte untereinander. Für Zürich fand sich kein Stadtwert (alle Schweizer NABEL-Stationen 2024 unter 10).",
   "tempo": "08.12.2026, vom Nutzer: „Bisschen schneller“, Städtebeispiele und Schlussfrage „Hat deine Hausrunde gute Luft?“ – Text gestrafft, Pausen 0,15 s, atempo 1,06.",
-  "titel": "09.12.2026, vom Nutzer: Titel „Wie beeinflusst dich schmutzige Luft“ statt „Was kostet dich …“; Titelbild mit atmendem Läufer und dezenten Schwebeteilchen; „Fenster auf“ in der Studio-Szene, Merksatz drei: „Drinnen lüften“."
+  "titel": "09.12.2026, vom Nutzer: Titel „Wie beeinflusst dich schmutzige Luft“ statt „Was kostet dich …“; Titelbild mit atmendem Läufer und dezenten Schwebeteilchen; „Fenster auf“ in der Studio-Szene, Merksatz drei: „Drinnen lüften“.",
+  "einstieg": "09.12.2026, vom Nutzer: ohne Intro-Szene, direkt mit dem Fakt (zehnmal so viel Luft) einsteigen, die Frage danach. Ton aus derselben Aufnahme umgestellt (Frage hinter den ersten Satz geschnitten)."
  },
  "cover": {
   "titel": [
@@ -43,33 +44,6 @@
  ],
  "szenen": [
   {
-   "bild": "lufthook",
-   "zeilen": [
-    "WIE BEEINFLUSST DICH",
-    "SCHMUTZIGE LUFT?"
-   ],
-   "kacheln": [
-    "SMOG",
-    "GYM"
-   ],
-   "symbole": [
-    1,
-    2
-   ],
-   "bei": [
-    0.6,
-    0.9
-   ],
-   "text": "Wie beeinflusst dich schmutzige Luft?",
-   "teile": [
-    [
-     0.0,
-     1.95,
-     5
-    ]
-   ]
-  },
-  {
    "bild": "atmung",
    "titel": "WIE VIEL LUFT?",
    "links": "RUHE",
@@ -82,29 +56,39 @@
    ],
    "zeile": "10× LUFT = 10× DRECK",
    "zeile_bei": 3.6,
-   "text": "Beim Laufen atmest du bis zu zehnmal so viel Luft wie in Ruhe, und damit zehnmal so viel Dreck.",
+   "text": "Beim Laufen atmest du bis zu zehnmal so viel Luft wie in Ruhe, und damit zehnmal so viel Dreck. Wie beeinflusst dich schmutzige Luft?",
    "teile": [
     [
-     2.04,
-     4.57,
+     0.04,
+     2.57,
      10
     ],
     [
-     4.66,
-     5.25,
+     2.66,
+     3.25,
      3
     ],
     [
-     5.4,
-     5.85,
+     3.4,
+     3.85,
      2
     ],
     [
-     5.95,
-     7.06,
+     3.95,
+     5.06,
      4
+    ],
+    [
+     5.11,
+     7.06,
+     5
     ]
-   ]
+   ],
+   "titel2": [
+    "WIE BEEINFLUSST DICH",
+    "SCHMUTZIGE LUFT?"
+   ],
+   "titel2_bei": 5.1
   },
   {
    "bild": "smog",
@@ -420,10 +404,6 @@
  "zeiten": [
   [
    0,
-   2.0
-  ],
-  [
-   2.0,
    7.11
   ],
   [
