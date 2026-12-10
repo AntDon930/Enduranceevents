@@ -2737,17 +2737,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "strava:dc-cycling-club",
-  "name": "DCCC – Dos Caballos Cycling Club",
-  "stadt": "Freiburg im Breisgau",
-  "art": "Fahrrad",
-  "webseite": "https://www.dos-caballos.com/cycling-club",
-  "strava": "https://www.strava.com/clubs/dc-cycling-club",
-  "letzter_beleg": null,
-  "grund": "Webseite nennt Ausfahrt-Levels und Mitgliedschaft, aber keine Wochentage/Treffpunkte/Daten; Strava 403",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
   "schluessel": "ig:droste.running.team",
   "name": "Droste Running Team",
   "stadt": "Freiburg im Breisgau",
@@ -3015,18 +3004,6 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:cozysports",
-  "name": "Cozy Sports Club",
-  "stadt": "Hamburg",
-  "art": "Laufen",
-  "instagram": "https://www.instagram.com/cozysports.cc/",
-  "strava": "https://www.strava.com/clubs/cozysports",
-  "letzter_beleg": null,
-  "grund": "Nur Strava/Instagram (Lauf und Rad), kein Treff/Termin auffindbar; Strava-Mitglied seit 30.11.2026, dort kein Termin angekündigt",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
-  "geprueft": "2026-11-30"
  },
  {
   "schluessel": "strava:1356197",
@@ -4244,6 +4221,16 @@
   "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
   "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "club:mattsee-rerun-laufshop",
+  "name": "Re:RUN Laufshop Salzburg – Lauf um den Mattsee",
+  "stadt": "Mattsee",
+  "art": "Laufen",
+  "letzter_beleg": "2026-12-08",
+  "grund": "War bis 10.12.2026 Club mit Einzelterminen (Treffpunkt Parkplatz beim Strandbad Mattsee); nach dem letzten Termin kein kommender Termin. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-10",
+  "strava": "https://www.strava.com/clubs/2115669"
  },
  {
   "schluessel": "strava:bregenzerwaldcyclingclub",
