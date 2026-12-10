@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-bo-ride-110km-bochum@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Bo-Ride – RTF 110 km
+LOCATION:Bochum\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://www.rsf-boc
+ hum.de
+TRANSP:TRANSPARENT
+URL:https://www.rsf-bochum.de
+END:VEVENT
+END:VCALENDAR

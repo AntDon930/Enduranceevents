@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-christmas-challenge-run-st-margarethen-5km-sankt-margarethe
+ n-bei-knittelfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Christmas Challenge Run - St. Margarethen
+LOCATION:Sankt Margarethen bei Knittelfeld\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.evendz.at/
+ christmas-challenge/christmas-challenge-2026/christmas-challenge-run-2026
+ /
+TRANSP:TRANSPARENT
+URL:https://www.evendz.at/christmas-challenge/christmas-challenge-2026/chr
+ istmas-challenge-run-2026/
+END:VEVENT
+END:VCALENDAR

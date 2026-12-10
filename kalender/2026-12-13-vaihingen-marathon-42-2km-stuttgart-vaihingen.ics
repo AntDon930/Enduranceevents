@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-vaihingen-marathon-42-2km-stuttgart-vaihingen@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Vaihingen Marathon
+LOCATION:Stuttgart-Vaihingen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.100-mar
+ athon-club.de/de/node/2259
+TRANSP:TRANSPARENT
+URL:https://www.100-marathon-club.de/de/node/2259
+END:VEVENT
+END:VCALENDAR

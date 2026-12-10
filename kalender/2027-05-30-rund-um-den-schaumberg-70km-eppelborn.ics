@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-rund-um-den-schaumberg-70km-eppelborn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Rund um den Schaumberg – RTF 70 km
+LOCATION:Eppelborn\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 70 km\nhttps://rvs-eppelbor
+ n.de/rtf-rund-um-den-schaumberg/
+TRANSP:TRANSPARENT
+URL:https://rvs-eppelborn.de/rtf-rund-um-den-schaumberg/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-rtf-toller-bomberg-147km-munster@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:RTF 'Toller Bomberg' – RTF 147 km
+LOCATION:Münster\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 147 km\nhttp://www.radsport
+ freunde-muenster.de/toller-bomberg/
+TRANSP:TRANSPARENT
+URL:http://www.radsportfreunde-muenster.de/toller-bomberg/
+END:VEVENT
+END:VCALENDAR

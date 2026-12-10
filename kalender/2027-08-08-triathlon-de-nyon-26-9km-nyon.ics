@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-triathlon-de-nyon-26-9km-nyon@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Triathlon de Nyon – Short Distance Dimanche 26.9 km (0.5 km Schwim
+ men / 21.3 km Rad / 5.1 km Laufen)
+LOCATION:Nyon\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 26.9 km\nhttps://www.trin
+ yon.ch/
+TRANSP:TRANSPARENT
+URL:https://www.trinyon.ch/
+END:VEVENT
+END:VCALENDAR

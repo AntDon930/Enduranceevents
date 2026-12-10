@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-rund-um-erftstadt-208km-erftstadt-lechenich@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Rund um Erftstadt – Radmarathon 208 km
+LOCATION:Erftstadt-Lechenich\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 208 km\nhttps://rsc-erftsta
+ dt.de/rtf-radmarathon
+TRANSP:TRANSPARENT
+URL:https://rsc-erftstadt.de/rtf-radmarathon
+END:VEVENT
+END:VCALENDAR

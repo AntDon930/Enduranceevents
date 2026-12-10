@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-hochsauerlandklassiker-90km-eslohe@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Hochsauerlandklassiker – Gravel Ride 90 km
+LOCATION:Eslohe\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 90 km\nhttps://www.rsc-hoch
+ sauerland.de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-hochsauerland.de
+END:VEVENT
+END:VCALENDAR

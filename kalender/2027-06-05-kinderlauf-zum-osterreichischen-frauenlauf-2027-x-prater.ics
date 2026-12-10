@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-kinderlauf-zum-osterreichischen-frauenlauf-2027-x-prater@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Kinderlauf zum Österreichischen Frauenlauf 2027
+LOCATION:Prater\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.kinderlauf.at
+TRANSP:TRANSPARENT
+URL:http://www.kinderlauf.at
+END:VEVENT
+END:VCALENDAR

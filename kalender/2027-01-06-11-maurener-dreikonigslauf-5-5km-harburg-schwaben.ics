@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-11-maurener-dreikonigslauf-5-5km-harburg-schwaben@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:11. Maurener Dreikönigslauf – 5\,5 km Nordic Walkingstrecke / Hobb
+ ylauf
+LOCATION:Harburg (Schwaben)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.5 km\nhttps://my.raceresul
+ t.com/438173/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/438173/
+END:VEVENT
+END:VCALENDAR

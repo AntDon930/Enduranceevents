@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-linneser-backschiesser-rtf-100km-giessen-kleinlinden@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Linneser Backschießer RTF – RTF 100 km
+LOCATION:Gießen-Kleinlinden\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 100 km\nhttps://www.rv-klei
+ nlinden.de/linneser-backschiesser/
+TRANSP:TRANSPARENT
+URL:https://www.rv-kleinlinden.de/linneser-backschiesser/
+END:VEVENT
+END:VCALENDAR

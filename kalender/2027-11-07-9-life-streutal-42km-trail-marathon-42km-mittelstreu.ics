@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-07-9-life-streutal-42km-trail-marathon-42km-mittelstreu@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:9. LIFE! Streutal 42km Trail-Marathon
+LOCATION:Mittelstreu\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 42 km\nhttps://streutaltrail.
+ de
+TRANSP:TRANSPARENT
+URL:https://streutaltrail.de
+END:VEVENT
+END:VCALENDAR

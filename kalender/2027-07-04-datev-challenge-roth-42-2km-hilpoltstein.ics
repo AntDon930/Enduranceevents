@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-datev-challenge-roth-42-2km-hilpoltstein@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:DATEV Challenge Roth – Triathlon
+LOCATION:Hilpoltstein\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 42.2 km\nhttps://www.chal
+ lenge-roth.com
+TRANSP:TRANSPARENT
+URL:https://www.challenge-roth.com
+END:VEVENT
+END:VCALENDAR

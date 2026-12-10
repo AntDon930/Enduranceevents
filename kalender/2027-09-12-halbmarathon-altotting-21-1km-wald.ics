@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-halbmarathon-altotting-21-1km-wald@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Halbmarathon Altötting
+LOCATION:Wald\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttp://www.halbmara
+ thon.de
+TRANSP:TRANSPARENT
+URL:http://www.halbmarathon.de
+END:VEVENT
+END:VCALENDAR

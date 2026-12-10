@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-wilde-geest-5-0-38km-wildeshausen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Wilde Geest 5.0 – Gravel Ride 38 km
+LOCATION:Wildeshausen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 38 km\nhttps://www.instagra
+ m.com/wilde.geest
+TRANSP:TRANSPARENT
+URL:https://www.instagram.com/wilde.geest
+END:VEVENT
+END:VCALENDAR

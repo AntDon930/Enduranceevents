@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-citytriathlon-backnang-25-6km-backnang@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Citytriathlon Backnang – Sprintdistanz 25.6 km
+LOCATION:Backnang\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.6 km\nhttp://citytriat
+ hlonbacknang.de
+TRANSP:TRANSPARENT
+URL:http://citytriathlonbacknang.de
+END:VEVENT
+END:VCALENDAR

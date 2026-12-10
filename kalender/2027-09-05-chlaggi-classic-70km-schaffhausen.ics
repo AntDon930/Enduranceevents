@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-chlaggi-classic-70km-schaffhausen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Chläggi Classic – Vintage-Tour 70 km
+LOCATION:Schaffhausen\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 70 km\nhttps://www.chlaeggi
+ -classic.ch/
+TRANSP:TRANSPARENT
+URL:https://www.chlaeggi-classic.ch/
+END:VEVENT
+END:VCALENDAR

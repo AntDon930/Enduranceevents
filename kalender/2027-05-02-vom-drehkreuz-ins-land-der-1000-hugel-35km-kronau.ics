@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-vom-drehkreuz-ins-land-der-1000-hugel-35km-kronau@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Vom Drehkreuz ins Land der 1000 Hügel – Gravel Ride 35 km
+LOCATION:Kronau\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 35 km\nhttp://www.rsv-krona
+ u.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsv-kronau.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-20-brucker-businesslauf-5km-bruck-an-der-mur@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Brucker Businesslauf
+LOCATION:Bruck an der Mur\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://businesslauf-b
+ ruckmur.at/
+TRANSP:TRANSPARENT
+URL:https://businesslauf-bruckmur.at/
+END:VEVENT
+END:VCALENDAR

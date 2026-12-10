@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-04-st-margarethener-sommernachtslauf-5-2km-landschach@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:St. Margarethener Sommernachtslauf – 5\,2 km Lauf (inkl. 3er Team 
+ Wertung)
+LOCATION:Landschach\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.2 km\nhttps://www.evendz.a
+ t/events/sommernachtslauf-st-margarethen/sommernachtslauf-2027/
+TRANSP:TRANSPARENT
+URL:https://www.evendz.at/events/sommernachtslauf-st-margarethen/sommernac
+ htslauf-2027/
+END:VEVENT
+END:VCALENDAR

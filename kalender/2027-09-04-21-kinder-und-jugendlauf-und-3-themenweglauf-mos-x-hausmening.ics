@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-21-kinder-und-jugendlauf-und-3-themenweglauf-mos-x-hausmeni
+ ng@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:21. Kinder- und Jugendlauf und 3. Themenweglauf (Moststraße-Laufcu
+ p)
+LOCATION:Hausmening\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://laufclub-neufurth.
+ at/
+TRANSP:TRANSPARENT
+URL:http://laufclub-neufurth.at/
+END:VEVENT
+END:VCALENDAR

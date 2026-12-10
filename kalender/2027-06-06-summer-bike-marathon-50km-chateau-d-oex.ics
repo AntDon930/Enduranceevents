@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-summer-bike-marathon-50km-chateau-d-oex@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Summer Bike Marathon – MTB-Marathon 50 km
+LOCATION:Château-d'Oex\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 50 km\nhttps://www.su
+ mmerbike.ch/
+TRANSP:TRANSPARENT
+URL:https://www.summerbike.ch/
+END:VEVENT
+END:VCALENDAR

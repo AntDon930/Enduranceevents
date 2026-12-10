@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-rtf-rund-um-nienhagen-63km-nienhagen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:RTF Rund um Nienhagen – RTF 63 km
+LOCATION:Nienhagen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 63 km\nhttps://sv-nienhagen
+ .de/2026/11/16/gemeinsam-rad-fahren-gemeinsam-feiern-radmarathon-cup-komm
+ t-2027-nach-nienhagen/
+TRANSP:TRANSPARENT
+URL:https://sv-nienhagen.de/2026/11/16/gemeinsam-rad-fahren-gemeinsam-feie
+ rn-radmarathon-cup-kommt-2027-nach-nienhagen/
+END:VEVENT
+END:VCALENDAR

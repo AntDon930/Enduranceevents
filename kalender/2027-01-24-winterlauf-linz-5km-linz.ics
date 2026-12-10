@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-winterlauf-linz-5km-linz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Winterlauf Linz
+LOCATION:Linz\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://alohasport.at/
+ event/winterlauf-linz/bewerb_detail/aloha-winterlauf-jaenner-2027-5km-10k
+ m-15km
+TRANSP:TRANSPARENT
+URL:https://alohasport.at/event/winterlauf-linz/bewerb_detail/aloha-winter
+ lauf-jaenner-2027-5km-10km-15km
+END:VEVENT
+END:VCALENDAR

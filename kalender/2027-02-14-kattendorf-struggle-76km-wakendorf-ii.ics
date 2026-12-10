@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-kattendorf-struggle-76km-wakendorf-ii@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Kattendorf Struggle – CTF 76 km
+LOCATION:Wakendorf II\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 76 km\nhttps://www.RS
+ C-Kattenberg.de
+TRANSP:TRANSPARENT
+URL:https://www.RSC-Kattenberg.de
+END:VEVENT
+END:VCALENDAR

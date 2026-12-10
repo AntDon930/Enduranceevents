@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-lauf-um-die-romerschanze-14-9km-rangsdorf@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Lauf um die Römerschanze – 14\,9 km \, 4 Runden
+LOCATION:Rangsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 14.9 km\nhttp://www.tlv-rang
+ sdorf.de/wordpress/52-lauf-um-die-roemerschanze-sonnabend-02-mai-2026
+TRANSP:TRANSPARENT
+URL:http://www.tlv-rangsdorf.de/wordpress/52-lauf-um-die-roemerschanze-son
+ nabend-02-mai-2026
+END:VEVENT
+END:VCALENDAR

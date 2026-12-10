@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-le-laufevent-osterr-volkslaufcup-steira-strassen-x-und-inne
+ nstadt-von-leoben@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:LE-LAUFEVENT (Österr. Volkslaufcup\, Steira Straßenlaufcup)
+LOCATION:und Innenstadt von LEOBEN\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.le-laufevent.a
+ t
+TRANSP:TRANSPARENT
+URL:http://www.le-laufevent.at
+END:VEVENT
+END:VCALENDAR

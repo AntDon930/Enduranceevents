@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-lauf-um-den-senftenberger-see-5-4km-senftenberg@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Lauf um den Senftenberger See – 5\,4 km - Jahrgänge 1927–2007\; St
+ artgeld 9\,50 € / 11\,50 €
+LOCATION:Senftenberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.4 km\nhttps://myracepartne
+ r.com/veranstaltung/?event-id=683266
+TRANSP:TRANSPARENT
+URL:https://myracepartner.com/veranstaltung/?event-id=683266
+END:VEVENT
+END:VCALENDAR

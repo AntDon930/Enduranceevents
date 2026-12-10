@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-cycling-for-charity-radmarathon-45km-bensheim@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Cycling for Charity - Radmarathon – Radmarathon 45 km
+LOCATION:Bensheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel · Charity\nLänge: 45 km\nhttps://ww
+ w.cycling-for-charity.de
+TRANSP:TRANSPARENT
+URL:https://www.cycling-for-charity.de
+END:VEVENT
+END:VCALENDAR

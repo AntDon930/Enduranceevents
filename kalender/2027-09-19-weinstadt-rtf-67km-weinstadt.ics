@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-weinstadt-rtf-67km-weinstadt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Weinstadt RTF – RTF 67 km
+LOCATION:Weinstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 67 km\nhttps://www.rtc84-we
+ instadt.de/rtf/
+TRANSP:TRANSPARENT
+URL:https://www.rtc84-weinstadt.de/rtf/
+END:VEVENT
+END:VCALENDAR

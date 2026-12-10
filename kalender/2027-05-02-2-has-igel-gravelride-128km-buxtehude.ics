@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-2-has-igel-gravelride-128km-buxtehude@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:2. Has´& Igel Gravelride – Gravel Ride 128 km
+LOCATION:Buxtehude\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 128 km\nhttps://www.radspor
+ t-buxtehude.de
+TRANSP:TRANSPARENT
+URL:https://www.radsport-buxtehude.de
+END:VEVENT
+END:VCALENDAR

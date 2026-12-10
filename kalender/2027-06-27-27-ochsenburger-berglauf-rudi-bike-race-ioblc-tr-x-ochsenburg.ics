@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-27-ochsenburger-berglauf-rudi-bike-race-ioblc-tr-x-ochsenbu
+ rg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:27. Ochsenburger Berglauf & „Rudi Bike Race“ (IÖBLC\, Traisentaler
+  Berglaufcup)
+LOCATION:Ochsenburg\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttp://www.stgo.or.at
+TRANSP:TRANSPARENT
+URL:http://www.stgo.or.at
+END:VEVENT
+END:VCALENDAR

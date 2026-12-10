@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-durch-das-vorder-land-77km-bremervorde@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Durch das Vörder Land – RTF 77 km
+LOCATION:Bremervörde\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 77 km\nhttp://www.tsvbremer
+ voerde.de
+TRANSP:TRANSPARENT
+URL:http://www.tsvbremervoerde.de
+END:VEVENT
+END:VCALENDAR

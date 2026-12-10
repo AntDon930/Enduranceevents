@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-salzgitter-triathlon-5-4km-salzgitter@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Salzgitter Triathlon – 5\,4 km Laufen
+LOCATION:Salzgitter\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 5.4 km\nhttps://www.salzg
+ ittersee-triathlon.de/
+TRANSP:TRANSPARENT
+URL:https://www.salzgittersee-triathlon.de/
+END:VEVENT
+END:VCALENDAR

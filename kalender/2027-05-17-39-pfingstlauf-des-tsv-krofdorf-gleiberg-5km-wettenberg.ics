@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-39-pfingstlauf-des-tsv-krofdorf-gleiberg-5km-wettenberg@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:39. Pfingstlauf des TSV Krofdorf-Gleiberg
+LOCATION:Wettenberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
+ com/434605/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/434605/
+END:VEVENT
+END:VCALENDAR

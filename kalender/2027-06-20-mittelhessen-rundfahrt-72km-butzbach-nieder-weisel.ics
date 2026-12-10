@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-mittelhessen-rundfahrt-72km-butzbach-nieder-weisel@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Mittelhessen Rundfahrt – RTF 72 km
+LOCATION:Butzbach Nieder-Weisel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 72 km\nhttp://www.rv-nieder
+ -weisel.de
+TRANSP:TRANSPARENT
+URL:http://www.rv-nieder-weisel.de
+END:VEVENT
+END:VCALENDAR

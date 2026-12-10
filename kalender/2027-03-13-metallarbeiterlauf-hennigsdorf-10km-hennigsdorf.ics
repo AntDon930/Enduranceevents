@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-metallarbeiterlauf-hennigsdorf-10km-hennigsdorf@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Metallarbeiterlauf - Hennigsdorf
+LOCATION:Hennigsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://myracepartner
+ .com/veranstaltung/?event-id=671747
+TRANSP:TRANSPARENT
+URL:https://myracepartner.com/veranstaltung/?event-id=671747
+END:VEVENT
+END:VCALENDAR

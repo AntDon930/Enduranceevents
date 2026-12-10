@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-rtf-des-tv-ronkhausen-167km-ronkhausen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:RTF des TV Rönkhausen
+LOCATION:Rönkhausen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 167 km\nhttps://www.tvroenk
+ hausen.de/die-abteilungen/die-abteilungen-des-tv-roenkhausen/abteilung-ra
+ dsport/rtf-2026.html
+TRANSP:TRANSPARENT
+URL:https://www.tvroenkhausen.de/die-abteilungen/die-abteilungen-des-tv-ro
+ enkhausen/abteilung-radsport/rtf-2026.html
+END:VEVENT
+END:VCALENDAR

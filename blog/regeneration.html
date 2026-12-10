@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tdm-reservation" content="1">
+<!-- Erzeugt von scripts/build_blog.py aus blog.json und scripts/blog_texte/regeneration.html – nicht von Hand ändern. -->
+<title>Regeneration: Schlaf, Muskelkater und lockere Tage richtig nutzen – Endurance Events</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://endurance-events.de/blog/regeneration.html">
+<link rel="alternate" hreflang="de" href="https://endurance-events.de/blog/regeneration.html">
+<link rel="alternate" hreflang="en" href="https://endurance-events.de/blog/en/regeneration.html">
+<link rel="alternate" hreflang="x-default" href="https://endurance-events.de/blog/regeneration.html">
+<meta name="theme-color" content="#0b1220">
+<!-- Gewählte Sprache EN: gleich zur anderen Fassung (build_blog.py). -->
+<script>try { if (localStorage.getItem('endurance-lang') === 'en') { window.EE_UMLEITUNG = true; location.replace('en/regeneration.html' + location.hash); } } catch (e) { /* ignorieren */ }</script>
+<!-- Wartungsmodus: wortgleich wie in Startseite, Liste und Karte (test_wartung). -->
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('https://firestore.googleapis.com/v1/projects/endurance-5177a/databases/(default)/documents/config/wartung', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var f = d && d.fields && d.fields.aktiv;
+      if (f && f.booleanValue === true) location.replace('../wartung.html');
+    })
+    .catch(function () { /* ohne Antwort läuft die Seite normal */ });
+})();
+</script>
+<!-- Farbschema hell/dunkel: wortgleich wie in den anderen Seiten (test_farbschema_skript). -->
+<script>
+(function () {
+  var wahl = null;
+  try { wahl = localStorage.getItem('endurance-theme'); } catch (e) { /* privater Modus */ }
+  var hell = wahl ? wahl === 'light'
+    : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  var setze = function (h) {
+    document.documentElement.setAttribute('data-theme', h ? 'light' : 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', h ? '#ffffff' : '#0b1220');
+  };
+  setze(hell);
+  document.addEventListener('DOMContentLoaded', function () {
+    var knopf = document.querySelector('.theme-btn');
+    if (!knopf) return;
+    knopf.addEventListener('click', function () {
+      hell = document.documentElement.getAttribute('data-theme') !== 'light';
+      setze(hell);
+      try { localStorage.setItem('endurance-theme', hell ? 'light' : 'dark'); } catch (e) { /* ignorieren */ }
+    });
+  });
+})();
+</script>
+<meta name="description" content="Warum du in der Pause besser wirst, wie viel Schlaf Ausdauersportler brauchen, was gegen Muskelkater wirklich hilft – und weshalb lockere Tage locker bleiben müssen.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Endurance Events">
+<meta property="og:title" content="Regeneration: Schlaf, Muskelkater und lockere Tage richtig nutzen">
+<meta property="og:description" content="Warum du in der Pause besser wirst, wie viel Schlaf Ausdauersportler brauchen, was gegen Muskelkater wirklich hilft – und weshalb lockere Tage locker bleiben müssen.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://endurance-events.de/blog/regeneration.html">
+<meta property="og:image" content="https://endurance-events.de/bilder/blog/regeneration.webp">
+<meta property="article:published_time" content="2026-11-23">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Regeneration: Schlaf, Muskelkater und lockere Tage richtig nutzen", "description": "Warum du in der Pause besser wirst, wie viel Schlaf Ausdauersportler brauchen, was gegen Muskelkater wirklich hilft – und weshalb lockere Tage locker bleiben müssen.", "datePublished": "2026-11-23", "inLanguage": "de", "image": "https://endurance-events.de/bilder/blog/regeneration.webp", "mainEntityOfPage": "https://endurance-events.de/blog/regeneration.html", "publisher": {"@type": "Organization", "name": "Endurance Events", "url": "https://endurance-events.de"}}</script>
+<link rel="stylesheet" href="../vendor/fonts/barlow.css">
+<link rel="stylesheet" href="../site.css?v=8c4c26ed">
+<link rel="stylesheet" href="../blog.css?v=e51de366">
+</head>
+<body>
+
+<!-- Dieselbe Kopfzeile wie Liste und Karte (site.css). -->
+<header class="site-header top-bar">
+  <a class="brand" href="../index.html">
+    <span class="brand-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 46 L26 20 L38 34 L51 17"/><circle cx="51" cy="17" r="5" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <h1 class="brand-name" id="page-title">Endurance Events</h1>
+  </a>
+  <nav class="site-nav" aria-label="Seiten">
+    <a class="nav-link" href="../events.html" id="nav-events">Events</a>
+    <a class="nav-link nav-neu" href="../clubs.html" id="nav-clubs">Clubs<span class="nav-neu-text">new</span></a>
+    <a class="nav-link" href="../karte.html" id="nav-map">Karte</a>
+    <a class="nav-link active" href="../blog.html" id="nav-blog" aria-current="page">Blog</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn theme-btn" id="theme-btn" aria-label="Hell / Dunkel – Light / Dark" title="Hell / Dunkel – Light / Dark">
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div id="auth-mount"></div>
+  </div>
+</header>
+
+
+<div class="lese-fortschritt" aria-hidden="true"><span id="lese-balken"></span></div>
+<main class="blog-main">
+<article class="beitrag">
+  <a class="beitrag-zurueck" href="../blog.html" id="blog-zurueck">← Alle Beiträge</a>
+  <header class="beitrag-hero">
+    <img class="beitrag-hero-bild" src="../bilder/blog/regeneration.webp" srcset="../bilder/blog/regeneration-480.webp 480w, ../bilder/blog/regeneration.webp 960w" sizes="(max-width: 1120px) 100vw, 1120px" alt="Radfahrerfeld auf einer von Bäumen gesäumten Straße, am Rand Zuschauer" width="960" height="640" fetchpriority="high">
+    <div class="beitrag-hero-text">
+      <div class="blog-meta">
+        <span>23. November 2026</span><span aria-hidden="true">·</span><span>7 Min. Lesezeit</span>
+      </div>
+      <h1>Regeneration: Schlaf, Muskelkater und lockere Tage richtig nutzen</h1>
+    </div>
+  </header>
+  <p class="beitrag-nachweis">Tour de France 2017 in Düsseldorf. Foto: Dronepicr, <a href="https://commons.wikimedia.org/wiki/File:Tour_De_France_2017_Deutschland_Peloton_(218348847).jpeg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a></p>
+  <div class="beitrag-spalte">
+  <nav class="beitrag-inhalt" aria-labelledby="inhalt-titel">
+    <h2 id="inhalt-titel">Inhalt</h2>
+    <ol><li><a href="#belastung-plus-erholung-ergibt-fortschritt">Belastung plus Erholung ergibt Fortschritt</a></li><li><a href="#schlaf-das-wirksamste-erholungsmittel">Schlaf: das wirksamste Erholungsmittel</a></li><li><a href="#muskelkater-was-dahintersteckt">Muskelkater: was dahintersteckt</a></li><li><a href="#was-gegen-muskelkater-wirklich-hilft">Was gegen Muskelkater wirklich hilft</a></li><li><a href="#lockere-tage-sind-training">Lockere Tage sind Training</a></li><li><a href="#essen-nach-dem-training">Essen nach dem Training</a></li><li><a href="#woran-du-merkst-dass-dir-erholung-fehlt">Woran du merkst, dass dir Erholung fehlt</a></li><li><a href="#fazit">Fazit</a></li></ol>
+  </nav>
+<p class="beitrag-lead">Besser wirst du nicht während der harten Einheit, sondern in den Stunden und Tagen danach. Wer das verinnerlicht, plant Schlaf, lockere Tage und das Essen nach dem Training genauso bewusst wie Intervalle und lange Läufe.</p>
+
+<div class="beitrag-text">
+
+<h2 id="belastung-plus-erholung-ergibt-fortschritt">Belastung plus Erholung ergibt Fortschritt</h2>
+<p>Jede harte Einheit bringt deinen Körper erst einmal aus dem Gleichgewicht. Die Energiespeicher leeren sich, in den Muskelfasern entstehen winzige Schäden, das Nervensystem ermüdet. Erst danach, wenn du dich erholst, repariert der Körper die Schäden und passt sich an. Bei der nächsten ähnlichen Einheit bist du dann besser gewappnet. Leistung entsteht also aus beidem: aus Belastung und aus Erholung<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>. Zur Belastung zählt dabei nicht nur der Sport. Auch Arbeit, Familie und Stress gehen aufs selbe Konto<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>.</p>
+<p>Ein paar Tage, an denen du dich nach einem harten Trainingsblock müde und etwas langsamer fühlst, sind kein Problem. Gönnst du dir danach genug Ruhe, folgt ein Leistungssprung. Das nennt man <em>funktionelles Overreaching</em>. Fehlt die Erholung über Wochen, kippt es ins <em>nicht-funktionelle Overreaching</em>: Die Leistung stagniert oder sinkt, im schlimmsten Fall entsteht ein Übertrainingssyndrom<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Erholung ist also kein Luxus. Sie ist der Teil des Trainings, in dem du besser wirst.</p>
+
+<h2 id="schlaf-das-wirksamste-erholungsmittel">Schlaf: das wirksamste Erholungsmittel</h2>
+<p>Sieben Stunden Schlaf sollten es mindestens sein<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>. Genau daran scheitern viele Sportler: Das Training liegt früh am Morgen oder spät am Abend, und vor einem Rennen schläft kaum jemand gut<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>. Sieben bis neun Stunden sind allerdings ein Richtwert, kein Gesetz. Wie viel Schlaf du brauchst, ist individuell – und wie du dich am Morgen fühlst, ist ein guter Ratgeber<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>.</p>
+<p>Wenig Schlaf macht anfällig. In einem Versuch in den USA kamen gesunde Erwachsene gezielt mit Erkältungsviren in Kontakt. Wer in der Woche davor weniger als sechs Stunden pro Nacht geschlafen hatte, wurde etwa viermal so oft krank wie jemand mit mehr als sieben Stunden<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>. Und im Winter kostet jede Erkältung schnell eine Trainingswoche.</p>
+<p>Umgekehrt macht viel Schlaf schneller. An der Universität Stanford lagen Basketballspieler mehrere Wochen lang jede Nacht möglichst zehn Stunden im Bett. Danach sprinteten sie schneller, trafen besser und fühlten sich wacher und besser gelaunt<sup class="q"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>.</p>
+<p>Im Alltag helfen feste Zeiten fürs Zubettgehen und Aufstehen mehr als einzelne lange Nächte. Nach einer Woche mit vielen Kilometern oder nach einem Rennen darf es ruhig eine Stunde mehr sein. Und wer abends hart trainiert, plant danach Zeit zum Runterkommen ein, bevor das Licht ausgeht. So halten es viele Trainer.</p>
+
+<h2 id="muskelkater-was-dahintersteckt">Muskelkater: was dahintersteckt</h2>
+<p>Nach dem ersten Trailrun der Saison tut der zweite Tag oft mehr weh als der erste. Das ist typisch: Am stärksten schmerzt Muskelkater meist 48 bis 72 Stunden nach der Belastung<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>. Mit Milchsäure hat er nichts zu tun, auch wenn man das lange geglaubt hat. Ursache sind feine Schäden in der Muskelfaser, auf die der Körper mit einer örtlichen Entzündung antwortet<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>.</p>
+<p>Besonders oft kommt er nach ungewohnten Belastungen und nach Bewegungen, bei denen der Muskel bremst, während er gedehnt wird. Für Läufer ist das klassische Beispiel ein langer Bergablauf. Im Fachjargon heißt das exzentrische Belastung, und der Muskelkater DOMS (<em>delayed onset muscle soreness</em>).</p>
+<p>Muskelkater ist mehr als ein unangenehmes Gefühl. Solange er anhält, bist du weniger beweglich, der Muskel federt Stöße schlechter ab und bringt weniger Kraft. Viele weichen dann unbewusst in andere Bewegungsmuster aus, und das belastet Sehnen und Bänder stärker<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>. Am häufigsten trifft es einen zu Saisonbeginn, wenn nach einer ruhigen Phase wieder voll trainiert wird<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>.</p>
+<p>Die gute Nachricht: Der Muskel lernt schnell. Schon eine einzige ungewohnte Belastung schützt ihn beim nächsten Mal vor einem Großteil der Schäden. Das nennt man <em>Repeated Bout Effect</em><sup class="q"><a href="#q9" aria-label="Quelle 9">[9]</a></sup>. Führst du neue Reize wie Bergabläufe oder Krafttraining in kleinen Dosen ein, bleibt der Muskelkater deshalb klein. Passende Übungen und wie du sie dosierst, stehen in <a href="krafttraining-fuer-laeufer.html">„Krafttraining für Läufer“</a>.</p>
+
+<h2 id="was-gegen-muskelkater-wirklich-hilft">Was gegen Muskelkater wirklich hilft</h2>
+<p>Am zuverlässigsten hilft lockere Bewegung – allerdings nur, solange du dich bewegst<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>. Ein ruhiger Lauf oder eine entspannte Runde auf dem Rad fühlt sich am Tag danach deshalb meist besser an als komplettes Ausruhen. Dehnen dagegen ändert am Muskelkater nichts Messbares<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>.</p>
+<p>Von den gängigen Erholungsmethoden wirkt Massage am besten. Sie lindert Muskelkater und Müdigkeit am deutlichsten<sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup>. Kompressionskleidung, Wasseranwendungen und aktive Erholung helfen weniger, aber messbar<sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup>. Eine Faszienrolle ist eine Art Selbstmassage. Wer sie mag, kann sie nutzen – ein Muss ist sie nicht.</p>
+<p>Bei Eisbädern lohnt sich Vorsicht, zumindest als tägliche Gewohnheit. Kälte lindert zwar die Beschwerden. Sie dämpft aber offenbar auch die Signale, mit denen der Muskel auf das Training reagiert. In einer Studie bauten Sportler über zwölf Wochen Krafttraining deutlich weniger Kraft und Muskelmasse auf, wenn sie nach jeder Einheit ins kalte Wasser stiegen, als mit lockerer Bewegung danach<sup class="q"><a href="#q11" aria-label="Quelle 11">[11]</a></sup>. Für das Ausdauertraining ist die Lage weniger eindeutig. Nimm Kälte deshalb für die Tage, an denen du schnell wieder fit sein musst, etwa zwischen zwei Wettkampftagen – und nicht nach jedem normalen Training.</p>
+
+<h2 id="lockere-tage-sind-training">Lockere Tage sind Training</h2>
+<p>Viele ambitionierte Hobbysportler trainieren nicht zu wenig, sondern zu viel mittelhart. Die lockeren Einheiten werden zu schnell, und die harten sind dadurch nicht mehr richtig hart. Erfolgreiche Ausdauersportler machen es anders, und zwar auffallend einheitlich: Rund 80 Prozent ihrer Einheiten sind wirklich locker, nur etwa 20 Prozent enthalten harte Abschnitte wie Intervalle<sup class="q"><a href="#q12" aria-label="Quelle 12">[12]</a></sup>.</p>
+<p>Locker heißt: Du kannst dich in ganzen Sätzen unterhalten und hättest am Ende das Gefühl, noch deutlich länger weitermachen zu können. Die meisten Trainer raten Hobbysportlern außerdem zu einem Ruhetag pro Woche, in stressigen Arbeitswochen auch zu einem zweiten. Stress zählt schließlich mit zur Belastung<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>. Nach einem harten Rennen darf die Pause länger sein. Wie du den Umfang vor einem wichtigen Wettkampf gezielt zurückfährst, steht in <a href="tapering.html">„Tapering: Warum weniger Training vor dem Rennen dich schneller macht“</a>.</p>
+
+<div class="beitrag-tabelle-huelle">
+<table class="zweispaltig">
+  <thead><tr><th>Beispielwoche</th><th>Einheit</th></tr></thead>
+  <tbody>
+    <tr><td>Montag</td><td>Ruhetag oder 30 Minuten Spaziergang</td></tr>
+    <tr><td>Dienstag</td><td>Intervalle oder Tempolauf – die harte Einheit der Woche</td></tr>
+    <tr><td>Mittwoch</td><td>Locker, 40 bis 60 Minuten im Plaudertempo</td></tr>
+    <tr><td>Donnerstag</td><td>Locker oder Krafttraining</td></tr>
+    <tr><td>Freitag</td><td>Ruhetag</td></tr>
+    <tr><td>Samstag</td><td>Kurz und locker, gern in der Gruppe</td></tr>
+    <tr><td>Sonntag</td><td>Langer, ruhiger Lauf oder lange Ausfahrt</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="beitrag-stand">Die Woche ist ein Beispiel, kein Plan für alle. Sie folgt dem Muster aus der Trainingsforschung: wenige harte Reize, viel lockere Ausdauer<sup class="q"><a href="#q12" aria-label="Quelle 12">[12]</a></sup>.</p>
+
+<h2 id="essen-nach-dem-training">Essen nach dem Training</h2>
+<p>Nach einer langen oder harten Einheit sind die Kohlenhydratspeicher deiner Muskeln, das Glykogen, teilweise leer. Trainierst du schon am Abend oder am nächsten Morgen wieder, fang möglichst bald mit dem Auffüllen an. Liegen weniger als acht Stunden bis zur nächsten Einheit, am besten sofort<sup class="q"><a href="#q13" aria-label="Quelle 13">[13]</a></sup>. Hast du einen ganzen Tag Zeit, reichen deine normalen Mahlzeiten. Wie du die Speicher vor einem Rennen gezielt füllst, steht in <a href="carboloading.html">„Carboloading“</a>.</p>
+<p>Für die Reparatur der Muskeln braucht der Körper Eiweiß, und zwar über den Tag verteilt: etwa 20 bis 40 Gramm pro Mahlzeit, alle drei bis vier Stunden<sup class="q"><a href="#q14" aria-label="Quelle 14">[14]</a></sup>. Insgesamt kommen so 1,4 bis 2,0 Gramm pro Kilogramm Körpergewicht am Tag zusammen<sup class="q"><a href="#q14" aria-label="Quelle 14">[14]</a></sup>. Das klingt nach viel, ist mit normalen Mahlzeiten aber gut zu schaffen: ein Joghurt mit Haferflocken nach dem Lauf, mittags Linsen oder Fisch, abends Ei, Tofu oder Käse. Spezielle Präparate brauchst du dafür nicht.</p>
+
+<h2 id="woran-du-merkst-dass-dir-erholung-fehlt">Woran du merkst, dass dir Erholung fehlt</h2>
+<p>Fehlende Erholung kündigt sich leise an, deshalb wird sie oft übersehen. Die Beine bleiben über Tage schwer, gewohnte Strecken fühlen sich anstrengender an, die Zeiten werden trotz Training schlechter, und die Laune leidet<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Oft kommen schlechter Schlaf und eine Erkältung nach der anderen dazu. Einen Laborwert, der Übertraining sicher anzeigt, gibt es bislang nicht<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Am verlässlichsten ist, dich selbst über ein paar Wochen ehrlich zu beobachten.</p>
+<p>Kommen mehrere dieser Zeichen zusammen, hilft meist schon eine Woche mit deutlich weniger Umfang und ohne harte Einheiten. Bleibt die Leistung danach im Keller, geh zum Arzt. Auch Eisenmangel oder ein verschleppter Infekt können dahinterstecken<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>.</p>
+
+<h2 id="fazit">Fazit</h2>
+<p>Drei Dinge bringen bei der Erholung am meisten. Erstens: Nimm den Schlaf ernst und schlaf in harten Trainingsphasen eher mehr als weniger. Zweitens: Halte die lockeren Tage wirklich locker, damit die harten Einheiten wirken. Drittens: Steigere neue Reize wie Berge oder Krafttraining langsam. Dann bleibt der Muskelkater klein, und du bist am nächsten Tag schon wieder einsatzbereit.</p>
+
+<section class="beitrag-cta">
+  <h2>Locker laufen in der Gruppe</h2>
+  <p>Viele Lauftreffs laufen im Plaudertempo – ideal für deine lockeren Tage. Und wenn die Form stimmt: Events für dein nächstes Ziel.</p>
+  <div class="cta-knoepfe">
+    <a class="cta-knopf" href="../clubs.html">Treff in deiner Nähe finden</a>
+    <a class="cta-knopf leise" href="../events.html">Events ansehen</a>
+  </div>
+</section>
+
+<section class="beitrag-quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Quellen</h2>
+  <ol>
+    <li id="q1">Kellmann M. et al.: Recovery and Performance in Sport: Consensus Statement. Int J Sports Physiol Perform 2018;13:240–245. <a href="https://doi.org/10.1123/ijspp.2017-0759" rel="noopener">doi:10.1123/ijspp.2017-0759</a></li>
+    <li id="q2">Meeusen R. et al.: Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. Med Sci Sports Exerc 2013;45:186–205. <a href="https://doi.org/10.1249/MSS.0b013e318279a10a" rel="noopener">doi:10.1249/MSS.0b013e318279a10a</a></li>
+    <li id="q3">Watson N. F. et al.: Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep 2015;38:843–844. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/" rel="noopener">PMC4434546</a></li>
+    <li id="q4">Walsh N. P. et al.: Sleep and the athlete: narrative review and 2021 expert consensus recommendations. Br J Sports Med 2021;55:356–368. <a href="https://doi.org/10.1136/bjsports-2020-102025" rel="noopener">doi:10.1136/bjsports-2020-102025</a></li>
+    <li id="q5">Prather A. A., Janicki-Deverts D., Hall M. H., Cohen S.: Behaviorally Assessed Sleep and Susceptibility to the Common Cold. Sleep 2015;38:1353–1359. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4531403/" rel="noopener">PMC4531403</a></li>
+    <li id="q6">Mah C. D., Mah K. E., Kezirian E. J., Dement W. C.: The effects of sleep extension on the athletic performance of collegiate basketball players. Sleep 2011;34:943–950. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3119836/" rel="noopener">PMC3119836</a></li>
+    <li id="q7">Hotfiel T. et al.: Advances in Delayed-Onset Muscle Soreness (DOMS): Part I: Pathogenesis and Diagnostics. Sportverletz Sportschaden 2018;32:243–250. <a href="https://doi.org/10.1055/a-0753-1884" rel="noopener">doi:10.1055/a-0753-1884</a></li>
+    <li id="q8">Cheung K., Hume P., Maxwell L.: Delayed onset muscle soreness: treatment strategies and performance factors. Sports Med 2003;33:145–164. <a href="https://doi.org/10.2165/00007256-200333020-00005" rel="noopener">doi:10.2165/00007256-200333020-00005</a></li>
+    <li id="q9">McHugh M. P.: Recent advances in the understanding of the repeated bout effect: the protective effect against muscle damage from a single bout of eccentric exercise. Scand J Med Sci Sports 2003;13:88–97. <a href="https://doi.org/10.1034/j.1600-0838.2003.02477.x" rel="noopener">doi:10.1034/j.1600-0838.2003.02477.x</a></li>
+    <li id="q10">Dupuy O., Douzi W., Theurot D., Bosquet L., Dugué B.: An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis. Front Physiol 2018;9:403. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411/" rel="noopener">PMC5932411</a></li>
+    <li id="q11">Roberts L. A. et al.: Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training. J Physiol 2015;593:4285–4301. <a href="https://doi.org/10.1113/JP270570" rel="noopener">doi:10.1113/JP270570</a></li>
+    <li id="q12">Seiler S.: What is best practice for training intensity and duration distribution in endurance athletes? Int J Sports Physiol Perform 2010;5:276–291. <a href="https://doi.org/10.1123/ijspp.5.3.276" rel="noopener">doi:10.1123/ijspp.5.3.276</a></li>
+    <li id="q13">Burke L. M., Kiens B., Ivy J. L.: Carbohydrates and fat for training and recovery. J Sports Sci 2004;22:15–30. <a href="https://doi.org/10.1080/0264041031000140527" rel="noopener">doi:10.1080/0264041031000140527</a></li>
+    <li id="q14">Jäger R. et al.: International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr 2017;14:20. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/" rel="noopener">PMC5477153</a></li>
+  </ol>
+  <p>Alle Quellen abgerufen am 23. November 2026. Die Beispielwoche und die Hinweise zum Schlafen nach Abendtraining sind Erfahrungswissen aus der Trainingspraxis.</p>
+</section>
+
+</div>
+  <div class="beitrag-teilen">
+    <span id="teilen-text">Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.</span>
+    <button type="button" class="cta-knopf leise" id="teilen-knopf">Beitrag teilen</button>
+  </div>
+  </div>
+  <section class="beitrag-weitere" aria-labelledby="weitere-titel">
+    <h2 id="weitere-titel">Weitere Beiträge</h2>
+    <ul class="blog-liste">
+    <li class="blog-karte"><a href="saisonplanung.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/saisonplanung-480.webp" alt="Hunderte Schwimmer im Morgenlicht kurz nach dem Start eines Triathlons, von oben gesehen, dahinter Begleitboote" loading="lazy" width="480" height="320"><span class="blog-tags"></span></div>
+      <div class="blog-karte-text"><h3>Saisonplanung 2027: So findest du deine Ziele für das neue Jahr</h3><div class="blog-meta"><span>10. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="geschenkideen-startnummer.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/geschenkideen-startnummer-480.webp" alt="Triathleten laufen beim Start gemeinsam ins Meer, im Hintergrund ein Begleitboot und Berge" loading="lazy" width="480" height="320"><span class="blog-tags"></span></div>
+      <div class="blog-karte-text"><h3>Geschenkideen für Ausdauersportler: Eine Startnummer statt Socken</h3><div class="blog-meta"><span>7. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="mitochondrien-kapillaren.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/mitochondrien-kapillaren-480.webp" alt="Große Menschenmenge am Seeufer vor dem Schwimmstart eines Triathlons in der Morgendämmerung" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag serie-wissenschaft">Wissenschaft</span></span></div>
+      <div class="blog-karte-text"><h3>Mitochondrien und Kapillaren: Was im Muskel passiert, wenn du Ausdauer trainierst</h3><div class="blog-meta"><span>3. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="seiten-footer">
+    <a id="footer-impressum" href="../impressum.html">Impressum</a>
+    <a id="footer-datenschutz" href="../datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script defer src="../vendor/firebase-10.14.1/firebase-app-compat.js"></script>
+<script defer src="../vendor/firebase-10.14.1/firebase-auth-compat.js"></script>
+<script defer src="../firebase-config.js"></script>
+<script defer src="../auth.js"></script>
+<script defer src="../stats.js?v=8b948eef"></script>
+<script>
+(function () {
+  // Diese Seite ist deutsch. Gibt es die andere Fassung, wechselt DE/EN
+  // dorthin; sonst schaltet DE/EN nur die Bedienung um.
+  if (window.EE_UMLEITUNG) return;
+  var SEITE = 'de', ANDERE = 'en/regeneration.html';
+  var T = {
+    de: { events: 'Events', clubs: 'Clubs', map: 'Karte', blog: 'Blog', back: '← Alle Beiträge', share: 'Beitrag teilen', share_text: 'Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.', copied: 'Link kopiert', imprint: 'Impressum', privacy: 'Datenschutz' },
+    en: { events: 'Events', clubs: 'Clubs', map: 'Map', blog: 'Blog', back: '← All articles', share: 'Share article', share_text: 'Found this helpful? Share it with your training partners.', copied: 'Link copied', imprint: 'Legal notice', privacy: 'Privacy' }
+  };
+  function setze(lang) {
+    try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+    var t = T[lang];
+    document.getElementById('nav-events').textContent = t.events;
+    // Nur den Text setzen – das Schildchen „new“ bleibt stehen.
+    document.getElementById('nav-clubs').firstChild.nodeValue = t.clubs;
+    document.getElementById('nav-map').textContent = t.map;
+    document.getElementById('nav-blog').textContent = t.blog;
+    document.getElementById('blog-zurueck').textContent = t.back;
+    document.getElementById('teilen-knopf').textContent = t.share;
+    document.getElementById('teilen-text').textContent = t.share_text;
+    document.getElementById('footer-impressum').textContent = t.imprint;
+    document.getElementById('footer-datenschutz').textContent = t.privacy;
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  var lang = SEITE;
+  if (!ANDERE) {
+    try { var s = localStorage.getItem('endurance-lang'); if (s === 'de' || s === 'en') lang = s; } catch (e) { /* ignorieren */ }
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () {
+    lang = b.dataset.lang;
+    if (ANDERE && lang !== SEITE) {
+      try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+      location.href = ANDERE;
+      return;
+    }
+    setze(lang);
+  }); });
+  setze(lang);
+  // Teilen: Teilen-Dialog des Geräts, sonst den Link kopieren.
+  var knopf = document.getElementById('teilen-knopf');
+  knopf.addEventListener('click', function () {
+    var daten = { title: document.title, url: location.href.split('#')[0] };
+    if (navigator.share) { navigator.share(daten).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(daten.url).then(function () {
+      knopf.textContent = T[lang].copied;
+      setTimeout(function () { knopf.textContent = T[lang].share; }, 2000);
+    }).catch(function () {});
+  });
+  // Lesefortschritt oben am Rand – nur Anzeige, nichts wird gespeichert.
+  var balken = document.getElementById('lese-balken');
+  var artikel = document.querySelector('.beitrag-spalte');
+  var geplant = false;
+  function fortschritt() {
+    geplant = false;
+    var r = artikel.getBoundingClientRect();
+    var weg = Math.min(Math.max(-r.top / Math.max(r.height - innerHeight, 1), 0), 1);
+    balken.style.transform = 'scaleX(' + weg.toFixed(3) + ')';
+  }
+  addEventListener('scroll', function () { if (!geplant) { geplant = true; requestAnimationFrame(fortschritt); } }, { passive: true });
+  fortschritt();
+})();
+</script>
+
+</body>
+</html>

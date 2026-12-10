@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-25-aok-firmenlauf-bielefeld-6km-bielefeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:AOK Firmenlauf Bielefeld
+LOCATION:Bielefeld\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.firmenlauf
+ -bielefeld.com/
+TRANSP:TRANSPARENT
+URL:https://www.firmenlauf-bielefeld.com/
+END:VEVENT
+END:VCALENDAR

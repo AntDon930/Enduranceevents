@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-ostsee-touch-650km-kaltenkirchen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Ostsee-Touch
+LOCATION:Kaltenkirchen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 650 km\nhttp://audax-sh.de
+TRANSP:TRANSPARENT
+URL:http://audax-sh.de
+END:VEVENT
+END:VCALENDAR

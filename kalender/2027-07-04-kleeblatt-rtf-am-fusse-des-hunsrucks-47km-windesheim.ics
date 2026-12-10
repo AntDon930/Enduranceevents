@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-kleeblatt-rtf-am-fusse-des-hunsrucks-47km-windesheim@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Kleeblatt RTF am Fuße des Hunsrücks – RTF 47 km
+LOCATION:Windesheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 47 km\nhttp://www.rc-michel
+ in.de
+TRANSP:TRANSPARENT
+URL:http://www.rc-michelin.de
+END:VEVENT
+END:VCALENDAR

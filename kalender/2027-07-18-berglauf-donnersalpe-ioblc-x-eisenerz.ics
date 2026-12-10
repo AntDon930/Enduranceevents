@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-berglauf-donnersalpe-ioblc-x-eisenerz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Berglauf Donnersalpe (IÖBLC)
+LOCATION:Eisenerz\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.lca-hochschwab
+ .at/
+TRANSP:TRANSPARENT
+URL:https://www.lca-hochschwab.at/
+END:VEVENT
+END:VCALENDAR

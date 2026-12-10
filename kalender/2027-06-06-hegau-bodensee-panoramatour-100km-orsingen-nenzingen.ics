@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-hegau-bodensee-panoramatour-100km-orsingen-nenzingen@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Hegau-Bodensee-Panoramatour – Radmarathon 100 km
+LOCATION:Orsingen-Nenzingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 100 km\nhttps://www.rmsv-or
+ singen.de
+TRANSP:TRANSPARENT
+URL:https://www.rmsv-orsingen.de
+END:VEVENT
+END:VCALENDAR

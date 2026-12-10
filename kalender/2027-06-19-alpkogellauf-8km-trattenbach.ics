@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-alpkogellauf-8km-trattenbach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Alpkogellauf
+LOCATION:Trattenbach\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://buckltour.at/e
+ vents/alpkogellauf
+TRANSP:TRANSPARENT
+URL:https://buckltour.at/events/alpkogellauf
+END:VEVENT
+END:VCALENDAR

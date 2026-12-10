@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-tubinger-rtf-zollernblick-134km-tubingen@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Tübinger RTF Zollernblick – Radmarathon 134 km
+LOCATION:Tübingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 134 km\nhttps://www.rvpfeil
+ -tuebingen.de/rtf/tuebinger-rtf.html
+TRANSP:TRANSPARENT
+URL:https://www.rvpfeil-tuebingen.de/rtf/tuebinger-rtf.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-brawo-triathlon-salzgitter-25-8km-salzgitter@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:BraWo Triathlon Salzgitter – Sprintdistanz 25.8 km
+LOCATION:Salzgitter\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.8 km\nhttps://www.tria
+ thlon-salzgitter.de/
+TRANSP:TRANSPARENT
+URL:https://www.triathlon-salzgitter.de/
+END:VEVENT
+END:VCALENDAR
