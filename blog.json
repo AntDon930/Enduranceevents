@@ -1,5 +1,21 @@
 [
  {
+  "slug": "saisonplanung",
+  "titel": "Saisonplanung 2027: So findest du deine Ziele für das neue Jahr",
+  "titel_en": "Plan your 2027 season: one peak, a few tune-ups and room to breathe",
+  "teaser": "Ein Höhepunkt statt zwölf, rückwärts vom Renntag geplant und mit Pausen von Anfang an: wie aus guten Vorsätzen ein Saisonplan wird – und wann 2027 die meisten Rennen stattfinden.",
+  "teaser_en": "One peak instead of twelve, planned backwards from race day with breaks built in: how good intentions become a season plan – and when most races take place in 2027.",
+  "datum": "2026-12-10",
+  "kategorie": "Training",
+  "lesezeit_min": 7,
+  "bild": "bilder/blog/saisonplanung.webp",
+  "bild_klein": "bilder/blog/saisonplanung-480.webp",
+  "bild_alt": "Hunderte Schwimmer im Morgenlicht kurz nach dem Start eines Triathlons, von oben gesehen, dahinter Begleitboote",
+  "bild_alt_en": "Hundreds of swimmers in morning light just after a triathlon start, seen from above, with support boats behind",
+  "bild_nachweis": "Schwimmstart beim Ironman Wisconsin 2009. Foto: John Trainor, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_Start_of_Ironman_Wisconsin_2009-4.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>",
+  "bild_nachweis_en": "Swim start at Ironman Wisconsin 2009. Photo: John Trainor, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_Start_of_Ironman_Wisconsin_2009-4.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>"
+ },
+ {
   "slug": "geschenkideen-startnummer",
   "titel": "Geschenkideen für Ausdauersportler: Eine Startnummer statt Socken",
   "titel_en": "Skip the socks: why a race entry is the best gift for an endurance athlete",

@@ -191,7 +191,7 @@ Beitrag das nicht, ist der Test rot und der Beitrag geht nicht live.
 | Mo 30.11.2026 | [x] `erster-10-km-lauf` (30.11.) | L | Laufen | Dein erster 10-km-Lauf: Vom Einsteiger zur ersten Startnummer |
 | Do 03.12.2026 | [x] `mitochondrien-kapillaren` (03.12.) | W | alle | Mitochondrien und Kapillaren: Was im Muskel passiert, wenn du Grundlagenausdauer trainierst (folgt auf den Zone-2-Beitrag; Kapillarisierung, Mitochondrienbiogenese, Fett- und Kohlenhydratverbrennung, wie schnell Anpassungen kommen und gehen) |
 | Mo 07.12.2026 | [x] `geschenkideen-startnummer` (07.12.) | E | alle | Geschenkideen für Ausdauersportler: Eine Startnummer statt Socken |
-| Do 10.12.2026 | [ ] | L | alle | Saisonplanung 2027: So findest du deine Ziele für das neue Jahr |
+| Do 10.12.2026 | [x] `saisonplanung` (10.12.) | L | alle | Saisonplanung 2027: So findest du deine Ziele für das neue Jahr |
 | Mo 14.12.2026 | [ ] | E | Laufen | Neujahrsläufe 2027: Mit Schwung ins neue Jahr |
 | Do 17.12.2026 | [ ] | W | alle | Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist (Laktat-Shuttle nach Brooks, Laktatschwelle, warum Laktat nicht den Muskelkater macht, wie Schwellen gemessen werden) |
 | Mo 21.12.2026 | [ ] | Q | Triathlon | Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen |
