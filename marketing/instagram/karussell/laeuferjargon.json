@@ -81,5 +81,7 @@
  "ohne_ausruf": true,
  "mittig": true,
  "schlicht": true,
- "einfarbig": true
+ "einfarbig": true,
+ "ohne_figur": true,
+ "ohne_nummer": true
 }

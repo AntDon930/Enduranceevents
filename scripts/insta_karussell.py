@@ -222,6 +222,8 @@ _PERSON = {"wer": "er"}
 
 
 def _figur_einsetzen(img: Image.Image, pose: str, hoehe: int, x_rechts: int, y_unten: int) -> tuple[int, int]:
+    if _PERSON.get("ohne_figur"):   # Feld "ohne_figur": nur Text
+        return B, H
     fig = maskottchen.figur(pose, hoehe, _PERSON["wer"])
     x = x_rechts - fig.width
     y = y_unten - fig.height
@@ -237,6 +239,8 @@ def titelseite(daten: dict, gesamt: int) -> Image.Image:
     _kopfzeile(d, 1, gesamt, True)
     mittig = bool(daten.get("mittig"))   # Titel und Figur zentriert, Titel etwas tiefer
     y = 250 if mittig else 180
+    if mittig and _PERSON.get("ohne_figur"):
+        y = 470
     g, zeilen = _gross(daten["titel"].upper() + ("" if daten.get("ohne_ausruf") else "!"), B - 2 * RAND, 230, 2)
     for z in zeilen:
         x = (B - breite(kondensiert(g), z)) // 2 if mittig else RAND - 6
@@ -287,12 +291,16 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
     _kopfzeile(d, nr, gesamt, hell)
     # Nummer im Kreis + Überschrift
     y = 168
-    d.ellipse([RAND, y, RAND + 78, y + 78], fill=CORAL)
-    d.text((RAND + 39, y + 40), str(thema_nr), font=kondensiert(52), fill=WEISS, anchor="mm")
+    if _PERSON.get("ohne_figur"):   # nur Text: zur Mitte hin
+        y += 250
+    nummer = not _PERSON.get("ohne_nummer")   # Feld "ohne_nummer": keine Durchzählung
+    if nummer:
+        d.ellipse([RAND, y, RAND + 78, y + 78], fill=CORAL)
+        d.text((RAND + 39, y + 40), str(thema_nr), font=kondensiert(52), fill=WEISS, anchor="mm")
     marke = {"do": "DO'S", "dont": "DON'TS"}.get(seite.get("art"), "")
     if marke and seite["titel"].upper().replace("’", "'") != marke:
         _pille(d, RAND + 100, y + 14, marke, 32, MIDNIGHT if not hell else WEISS, WEISS if not hell else MIDNIGHT)
-    y += 110
+    y += 110 if nummer else 40
     g, zeilen = _gross(seite["titel"].upper(), B - 2 * RAND, 136, 2)
     for z in zeilen:
         d.text((RAND - 4, y), z, font=kondensiert(g), fill=text)
@@ -352,6 +360,8 @@ def schlussseite(daten: dict, nr: int, gesamt: int) -> Image.Image:
     s = daten["schluss"]
     fig_x, fig_y = _figur_einsetzen(img, s.get("figur", "winken"), 520, B - 40, H - 96)
     y = 190
+    if _PERSON.get("ohne_figur"):   # nur Text: zur Mitte hin
+        y += 250
     g, zeilen = _gross(s["titel"].upper(), B - 2 * RAND, 150, 3)
     for z in zeilen:
         d.text((RAND - 4, y), z, font=kondensiert(g), fill=text)
@@ -383,6 +393,8 @@ def seiten(daten: dict) -> list[Image.Image]:
     _PERSON["wer"] = person_fuer(daten)
     _PERSON["schlicht"] = bool(daten.get("schlicht"))
     _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
+    _PERSON["ohne_figur"] = bool(daten.get("ohne_figur"))
+    _PERSON["ohne_nummer"] = bool(daten.get("ohne_nummer"))
     bilder = [titelseite(daten, gesamt)]
     for i, s in enumerate(daten["seiten"]):
         bilder.append(themenseite(s, i + 2, gesamt, i + 1))
@@ -423,6 +435,8 @@ def reel_bilder(daten: dict) -> list[tuple[Image.Image, float, bool]]:
     _PERSON["wer"] = person_fuer(daten)
     _PERSON["schlicht"] = bool(daten.get("schlicht"))
     _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
+    _PERSON["ohne_figur"] = bool(daten.get("ohne_figur"))
+    _PERSON["ohne_nummer"] = bool(daten.get("ohne_nummer"))
     _PERSON["reel"] = True
     try:
         aus = [(_hochkant(titelseite(daten, gesamt), True, 0), TITEL_S, True)]
