@@ -7784,7 +7784,7 @@ def test_insta_karussell() -> None:
     check("mindestens ein Karussell", len(dateien) >= 1, True)
     for f in dateien:
         daten = K.lade(f.stem)
-        check(f"{f.stem}: Blogbeitrag vorhanden", daten["blog"] in blog, True)
+        check(f"{f.stem}: Blogbeitrag vorhanden (oder ohne_blog)", daten["blog"] in blog or bool(daten.get("ohne_blog")), True)
         check(f"{f.stem}: Caption einfach (höchstens 5 Hashtags, kein Link-Absatz)", (K.caption(daten).count("#") <= 5, "Link in der Bio" in K.caption(daten)), (True, False))
     daten = K.lade(dateien[0].stem)
     bilder = K.seiten(daten)

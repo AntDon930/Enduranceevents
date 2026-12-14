@@ -279,7 +279,7 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
     minimal = bool(seite.get("satz")) and not seite.get("punkte")
     if minimal:
         seite = {**seite, "punkte": [{"zeichen": "info", "text": seite["satz"]}]}
-    hell = nr % 2 == 1
+    hell = nr % 2 == 1 or bool(_PERSON.get("einfarbig"))   # Feld "einfarbig": alle Seiten hell
     grund = SOFT_BLUE if hell else MIDNIGHT
     img = _grund(grund, nr)
     d = ImageDraw.Draw(img)
@@ -344,7 +344,7 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
 
 
 def schlussseite(daten: dict, nr: int, gesamt: int) -> Image.Image:
-    hell = nr % 2 == 1
+    hell = nr % 2 == 1 or bool(_PERSON.get("einfarbig"))
     img = _grund(SOFT_BLUE if hell else MIDNIGHT, nr)
     d = ImageDraw.Draw(img)
     text = MIDNIGHT if hell else WEISS
@@ -382,6 +382,7 @@ def seiten(daten: dict) -> list[Image.Image]:
     gesamt = len(daten["seiten"]) + 2
     _PERSON["wer"] = person_fuer(daten)
     _PERSON["schlicht"] = bool(daten.get("schlicht"))
+    _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
     bilder = [titelseite(daten, gesamt)]
     for i, s in enumerate(daten["seiten"]):
         bilder.append(themenseite(s, i + 2, gesamt, i + 1))
@@ -421,12 +422,13 @@ def reel_bilder(daten: dict) -> list[tuple[Image.Image, float, bool]]:
     gesamt = len(daten["seiten"]) + 2
     _PERSON["wer"] = person_fuer(daten)
     _PERSON["schlicht"] = bool(daten.get("schlicht"))
+    _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
     _PERSON["reel"] = True
     try:
         aus = [(_hochkant(titelseite(daten, gesamt), True, 0), TITEL_S, True)]
         for i, s in enumerate(daten["seiten"]):
             nr = i + 2
-            hell = nr % 2 == 1
+            hell = nr % 2 == 1 or bool(_PERSON.get("einfarbig"))
             aus.append((_hochkant(themenseite(s, nr, gesamt, i + 1, 0), hell, nr), UEBERSCHRIFT_S, True))
             for k, p in enumerate((s.get("punkte") or [{"text": s.get("satz", "")}]), 1):
                 aus.append((_hochkant(themenseite(s, nr, gesamt, i + 1, k), hell, nr), lesezeit(p), False))

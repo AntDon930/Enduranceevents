@@ -1,0 +1,85 @@
+{
+ "_note": "Bilderreihe ohne Blogbeitrag (14.12.2026): Begriffe der Läufersprache, je Seite EIN Satz. Nur Definitionen, keine Studienzahlen.",
+ "blog": "laeuferjargon",
+ "ohne_blog": true,
+ "person": "er",
+ "titel": "Läuferjargon",
+ "untertitel": "erklärt",
+ "figur": "denken",
+ "seiten": [
+  {
+   "titel": "DNF / DNS",
+   "figur": "stopp",
+   "satz": "Did Not Finish: gestartet, aber nicht im Ziel. Did Not Start: gar nicht erst gestartet."
+  },
+  {
+   "titel": "Negativer Split",
+   "figur": "daumen",
+   "satz": "Die zweite Hälfte des Rennens schneller laufen als die erste."
+  },
+  {
+   "titel": "Laktatschwelle",
+   "figur": "zeigen",
+   "satz": "Das höchste Tempo, bei dem dein Körper Laktat noch so schnell abbaut, wie es entsteht."
+  },
+  {
+   "titel": "Fartlek",
+   "figur": "jubeln",
+   "satz": "Schwedisch für Fahrtspiel: Tempowechsel nach Gefühl, ohne festen Plan."
+  },
+  {
+   "titel": "Pronation",
+   "figur": "stehen",
+   "satz": "Das natürliche Einwärtsknicken des Fußes nach dem Aufsetzen. Es dämpft den Stoß."
+  },
+  {
+   "titel": "Bonk",
+   "figur": "banane",
+   "satz": "Der plötzliche Einbruch, wenn deine Kohlenhydratspeicher leer sind. Auch: der Mann mit dem Hammer."
+  },
+  {
+   "titel": "Superkompensation",
+   "figur": "daumen",
+   "satz": "Nach Belastung und Erholung ist dein Körper für kurze Zeit leistungsfähiger als vorher."
+  },
+  {
+   "titel": "Steigerungen",
+   "figur": "zeigen",
+   "satz": "Kurze Läufe über 80 bis 100 Meter, bei denen du immer schneller wirst."
+  },
+  {
+   "titel": "Koppellauf",
+   "figur": "jubeln",
+   "satz": "Laufen direkt nach dem Radfahren. So übst du den Wechsel im Triathlon."
+  },
+  {
+   "titel": "Netto / Brutto",
+   "figur": "kalender",
+   "satz": "Bruttozeit: ab dem Startschuss. Nettozeit: ab deinem Schritt über die Startlinie."
+  },
+  {
+   "titel": "Saltin-Diät",
+   "figur": "nudeln",
+   "satz": "Extremes Carboloading: Speicher erst leeren, dann mit vielen Kohlenhydraten überfüllen."
+  },
+  {
+   "titel": "Kadenz",
+   "figur": "stehen",
+   "satz": "Deine Schrittfrequenz: die Zahl der Schritte pro Minute."
+  }
+ ],
+ "schluss": {
+  "titel": "Welchen kanntest du nicht?",
+  "text": "Schreib ihn in die Kommentare.",
+  "figur": "winken"
+ },
+ "caption": [
+  "Läuferjargon: 12 Begriffe einfach erklärt 🏃",
+  "Welchen kanntest du nicht? 👇",
+  "#laufen #lauftraining #laufwissen #marathon #triathlon"
+ ],
+ "ohne_ausruf": true,
+ "mittig": true,
+ "schlicht": true,
+ "einfarbig": true
+}
