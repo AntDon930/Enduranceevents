@@ -1615,6 +1615,9 @@ def titelbild(spec: dict) -> Image.Image:
                        fill=(255, 249, 238, 200 - i * 45))
         img.alpha_composite(ebene)
         d = ImageDraw.Draw(img)
+    if c.get("deko") == "schuh":                 # großer Laufschuh neben der Figur
+        aufkleben(img, schuh(int(c.get("schuh_b", 520)), platt=float(c.get("platt", 0.5))), B / 2 + c.get("schuh_dx", 220), unten - 10)
+        d = ImageDraw.Draw(img)
     if c.get("deko") == "tacho":                 # Tacho, Nadel genau an der Grenze zum roten Bereich
         mx, my, r = B / 2 + 250, oben_fig + 230, 165
         d.pieslice([mx - r - 10, my - r - 10, mx + r + 10, my + r + 10], 180, 360, fill=MIDNIGHT)
@@ -3212,7 +3215,234 @@ def sz_staedte(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     return img
 
 
-SZENEN = {"staedte": sz_staedte, "atmung": sz_atmung, "strasse": sz_strasse, "ozon": sz_ozon, "luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
+# --- Laufschuhe (14.12.2026): Prüfstand, Kilometerzähler, weich gegen hart ------
+
+def _schaum(d, x0, y0, x1, y1, druck: float, farbe=SOFT_BLUE, seed: int = 3) -> None:
+    """Schaum im Querschnitt: Bläschen, die unter Druck (0–1) flach werden."""
+    d.rounded_rectangle([x0, y0, x1, y1], radius=int(min(22, (y1 - y0) / 2)), fill=farbe, outline=MIDNIGHT, width=6)
+    rng = random.Random(seed)
+    h = y1 - y0
+    for _ in range(int((x1 - x0) / 16)):
+        cx, cy = rng.uniform(x0 + 18, x1 - 18), rng.uniform(y0 + 12, y1 - 12)
+        r = rng.uniform(6, 13)
+        ry = max(2.0, min(r, h / 4) * (1 - 0.75 * druck))
+        d.ellipse([cx - r, cy - ry, cx + r, cy + ry], fill=WEISS, outline=(120, 176, 198), width=2)
+
+
+def schuh(breite: int = 440, platt: float = 0.0, farbe=CORAL, sohle=SOFT_BLUE, hart: bool = False) -> Image.Image:
+    """Laufschuh von der Seite. `platt` 0–1 drückt die Zwischensohle zusammen."""
+    k = 2 * breite / 440                       # doppelt groß zeichnen, dann verkleinern
+    img = Image.new("RGBA", (int(480 * k), int(300 * k)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    hs = (64 if not hart else 34) * (1 - 0.5 * platt)
+    by = 280                                   # Boden
+    ty = by - 12 - hs                          # Oberkante der Zwischensohle
+    P = lambda pts: [((x + 20) * k, y * k) for x, y in pts]
+    r = MIDNIGHT
+    # Schaft
+    schaft = [(8, ty), (0, ty - 104), (14, ty - 150), (64, ty - 152), (92, ty - 124), (150, ty - 130),
+              (176, ty - 170), (206, ty - 156), (300, ty - 70), (384, ty - 46), (428, ty - 12), (424, ty)]
+    d.polygon(P(schaft), fill=farbe)
+    d.line(P(schaft + [schaft[0]]), fill=r, width=int(7 * k), joint="curve")
+    d.polygon(P([(0, ty - 104), (14, ty - 150), (64, ty - 152), (58, ty - 96)]), fill=MIDNIGHT)          # Fersenkappe
+    d.polygon(P([(330, ty - 58), (384, ty - 46), (428, ty - 12), (424, ty), (336, ty)]), fill=CREME)   # Zehenkappe
+    d.line(P([(330, ty - 58), (336, ty)]), fill=r, width=int(5 * k))
+    for i in range(2):                                                                                  # Streifen
+        d.line(P([(120 + i * 44, ty - 6), (176 + i * 44, ty - 96 + i * 16)]), fill=CREME, width=int(16 * k))
+    for i in range(4):                                                                                  # Schnürung
+        x = 196 + i * 28
+        y = ty - 150 + i * 26
+        d.line(P([(x - 16, y + 24), (x + 16, y - 2)]), fill=WEISS, width=int(8 * k))
+    # Zwischensohle
+    zw = [(-6, ty), (432, ty - 4), (444, ty + hs * 0.35), (404, ty + hs - 10), (340, ty + hs), (0, ty + hs), (-10, ty + hs * 0.5)]
+    d.polygon(P(zw), fill=sohle if not hart else (176, 188, 202))
+    d.line(P(zw + [zw[0]]), fill=r, width=int(7 * k), joint="curve")
+    if not hart:
+        rng = random.Random(5)
+        for _ in range(26):
+            cx, cy = rng.uniform(14, 400), rng.uniform(ty + 12, ty + hs - 10)
+            rr = rng.uniform(5, 9)
+            ry = max(1.5, rr * (1 - 0.8 * platt))
+            d.ellipse([(cx - rr + 20) * k, (cy - ry) * k, (cx + rr + 20) * k, (cy + ry) * k], fill=WEISS)
+    d.rounded_rectangle([(20 - 8) * k, (ty + hs) * k, (20 + 342) * k, by * k], radius=int(5 * k), fill=MIDNIGHT)   # Laufsohle
+    d.polygon(P([(340, ty + hs), (404, ty + hs - 10), (444, ty + hs * 0.35), (446, ty + hs * 0.35 + 12), (408, ty + hs + 2), (342, by)]), fill=MIDNIGHT)
+    return img.resize((img.width // 2, img.height // 2), Image.LANCZOS)
+
+
+@lru_cache(maxsize=None)
+def labor() -> Image.Image:
+    """Prüflabor: geflieste Wand, Regal mit Schuhkartons, Werkbank."""
+    img = Image.new("RGBA", (B, H), (226, 238, 242, 255))
+    d = ImageDraw.Draw(img)
+    for x in range(0, B, 120):
+        d.line([(x, 0), (x, 1380)], fill=(208, 224, 230), width=4)
+    for y in range(0, 1380, 120):
+        d.line([(0, y), (B, y)], fill=(208, 224, 230), width=4)
+    d.rectangle([0, 1380, B, H], fill=(38, 52, 66))
+    d.rectangle([0, 1380, B, 1394], fill=MIDNIGHT)
+    for x in range(0, B, 180):
+        d.line([(x, 1394), (x - 120, H)], fill=(52, 68, 84), width=6)
+    d.rounded_rectangle([40, 1200, B - 40, 1240], radius=10, fill=(150, 112, 84), outline=MIDNIGHT, width=6)    # Werkbank
+    for x in (90, B - 110):
+        d.rectangle([x, 1240, x + 26, 1384], fill=MIDNIGHT)
+    return img
+
+
+def _anzeige(d, x0, y0, x1, y1, oben: str, wert: str, farbe=CREME, g: float = 120) -> None:
+    d.rounded_rectangle([x0, y0, x1, y1], radius=26, fill=MIDNIGHT, outline=CREME, width=6)
+    d.text(((x0 + x1) / 2, y0 + 40), oben, font=schrift(40), fill=SOFT_BLUE, anchor="mm")
+    d.text(((x0 + x1) / 2, (y0 + y1) / 2 + 22), wert, font=schrift(g), fill=farbe, anchor="mm")
+
+
+def _daempfbalken(d, x0, y, x1, anteil: float, t_auf: float) -> None:
+    """Balken „Dämpfung“: Blau solange voll, Coral sobald er sinkt."""
+    if t_auf <= 0:
+        return
+    farbe = SOFT_BLUE if anteil > 0.97 else CORAL
+    d.rounded_rectangle([x0, y - 26, x1, y + 26], radius=26, fill=(24, 62, 84), outline=CREME, width=5)
+    d.rounded_rectangle([x0 + 6, y - 20, x0 + 6 + (x1 - x0 - 12) * anteil, y + 20], radius=20, fill=farbe)
+
+
+def sz_pruefstand(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Maschinentest: Ein Stempel drückt auf die Ferse, Kilometer laufen hoch, die Dämpfung sinkt."""
+    p = p or {}
+    img = labor().copy()
+    d = ImageDraw.Draw(img)
+    lauf_k = weich((t - p.get("start_bei", 0.3)) / max(0.5, p.get("lauf_dauer", dauer * 0.5)))
+    km = float(p.get("km", 80)) * lauf_k
+    rest = 1 - (1 - float(p.get("rest", 0.75))) * lauf_k
+    schlag = abs(math.sin(t * 9)) if lauf_k < 1 else 0.0
+    # Maschine
+    d.rounded_rectangle([150, 560, 930, 620], radius=14, fill=METALL_E, outline=MIDNIGHT, width=7)
+    for x in (170, 880):
+        d.rectangle([x, 620, x + 34, 1204], fill=METALL_E, outline=MIDNIGHT, width=6)
+    d.rounded_rectangle([110, 1160, 970, 1206], radius=12, fill=METALL_E, outline=MIDNIGHT, width=7)
+    d.rounded_rectangle([540, 640, 820, 700], radius=10, fill=MIDNIGHT)
+    d.text((680, 670), p.get("schild", "PRÜFSTAND"), font=schrift(40), fill=CREME, anchor="mm")
+    sy = 810 + 58 * schlag                                      # Stempel
+    d.rectangle([336, 620, 364, sy - 40], fill=CREME, outline=MIDNIGHT, width=5)
+    d.rounded_rectangle([280, sy - 44, 420, sy + 6], radius=12, fill=CORAL, outline=MIDNIGHT, width=7)
+    sch = schuh(520, platt=(1 - rest) * 1.6 + 0.25 * schlag)
+    aufkleben(img, sch, 560, 1166)
+    d = ImageDraw.Draw(img)
+    if schlag > 0.7:                                            # kleine Stoßlinien
+        for dx in (-110, 110):
+            d.line([(400 + dx, 1100), (400 + dx * 1.3, 1080)], fill=MIDNIGHT, width=6)
+    pop(d, B / 2, 450, p.get("titel", "TEST AN DER MASCHINE"), p.get("titel_g", 96), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    _anzeige(d, 60, 1250, 420, 1470, "KILOMETER", f"{km:.0f}")
+    _anzeige(d, 450, 1250, B - 60, 1470, "DÄMPFUNG", f"{rest * 100:.0f} %", farbe=SOFT_BLUE if rest > 0.97 else CORAL)
+    _pille(d, 760, 760, p.get("pille", "−25 %"), p.get("g", 96), t - p.get("pille_bei", dauer * 0.6), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+def sz_schuhkm(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Am Fuß echter Läufer: Kilometerzähler bis 800, Dämpfung sinkt langsamer; dann teuer = günstig."""
+    p = p or {}
+    img = sommertag(t * 0.6)
+    lauf_k = weich((t - p.get("start_bei", 0.4)) / max(0.5, p.get("lauf_dauer", dauer * 0.45)))
+    km = float(p.get("km", 800)) * lauf_k
+    rest = 1 - (1 - float(p.get("rest", 0.70))) * lauf_k
+    aufkleben(img, lauf(t, tempo=1.6, hoehe=440), 300, 1404)
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 450, p.get("titel", "AM FUSS"), p.get("titel_g", 120), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    _anzeige(d, 60, 560, 500, 800, "KILOMETER", f"{km:.0f}", g=140)
+    _anzeige(d, 530, 560, B - 60, 800, "DÄMPFUNG ÜBRIG", f"{rest * 100:.0f} %", farbe=SOFT_BLUE if rest > 0.97 else CORAL, g=140)
+    _daempfbalken(d, 60, 850, B - 60, rest, 1)
+    tb = t - p.get("preis_bei", dauer * 0.75)                  # teuer = günstig
+    if tb > 0:
+        d.rounded_rectangle([540, 920, B - 50, 1372], radius=28, fill=MIDNIGHT, outline=CREME, width=6)
+        for i, farbe in enumerate((GELB, SOFT_BLUE)):
+            cy = 1040 + i * 210
+            if tb - i * 0.25 <= 0:
+                continue
+            aufkleben(img, schuh(max(40, int(270 * federn((tb - i * 0.25) / 0.35))), farbe=CORAL if i == 0 else (112, 160, 190)), 700, cy + 96)
+            d = ImageDraw.Draw(img)
+            d.polygon([(870, cy), (906, cy - 34), (1006, cy - 34), (1006, cy + 34), (906, cy + 34)], fill=farbe, outline=MIDNIGHT)
+            d.ellipse([896, cy - 8, 912, cy + 8], fill=MIDNIGHT)
+            d.text((960, cy), "€€€" if i == 0 else "€", font=schrift(44), fill=MIDNIGHT, anchor="mm")
+        _pille(d, B / 2, 1500, p.get("gleich", "TEUER = GÜNSTIG"), 76, tb - 0.6, fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+def sz_ausgleich(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Der Körper gleicht aus: Die Sohle wird flacher, der Schritt passt sich an, die Belastung bleibt."""
+    p = p or {}
+    img = tag(t * 0.6)
+    k = weich((t - p.get("start_bei", 0.5)) / max(0.5, p.get("dauer_platt", dauer * 0.4)))
+    aufkleben(img, lauf(t, tempo=1.6 - 0.25 * k, hoehe=520), B / 2 - 20, 1404)
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 440, p.get("titel", "DEIN KÖRPER GLEICHT AUS"), p.get("titel_g", 84), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    d.rounded_rectangle([50, 540, 520, 860], radius=28, fill=MIDNIGHT, outline=CREME, width=6)
+    d.text((285, 580), p.get("links", "DÄMPFUNG SINKT"), font=schrift(42), fill=SOFT_BLUE, anchor="mm")
+    aufkleben(img, schuh(380, platt=k * 0.9), 285, 830)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([560, 540, B - 50, 860], radius=28, fill=MIDNIGHT, outline=CREME, width=6)
+    d.text((795, 580), p.get("rechts", "BELASTUNG"), font=schrift(42), fill=SOFT_BLUE, anchor="mm")
+    for i in range(7):                                         # Messkurve: bleibt auf gleicher Höhe
+        x = 600 + i * 62
+        h = 100 + 8 * math.sin(t * 5 + i * 1.3)
+        d.rounded_rectangle([x, 834 - h, x + 40, 834], radius=8, fill=GELB)
+    d.line([(590, 726), (B - 80, 726)], fill=CREME, width=4)
+    _pille(d, 795, 662, p.get("gleich", "BLEIBT GLEICH"), 44, t - p.get("gleich_bei", dauer * 0.7), fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    _pille(d, B / 2, 1500, p.get("zeile", "SCHRITT ANGEPASST"), p.get("g", 80), t - p.get("zeile_bei", dauer * 0.45), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+def _pflaster(d, cx, cy, s: float = 1.0) -> None:
+    w, h = 74 * s, 26 * s
+    d.rounded_rectangle([cx - w, cy - h, cx + w, cy + h], radius=int(h), fill=(240, 200, 160), outline=MIDNIGHT, width=6)
+    d.rounded_rectangle([cx - w * 0.36, cy - h + 6, cx + w * 0.36, cy + h - 6], radius=8, fill=CREME, outline=MIDNIGHT, width=4)
+    for dx in (-0.68, 0.68):
+        for dy in (-0.35, 0.35):
+            d.ellipse([cx + w * dx - 4, cy + h * dy - 4, cx + w * dx + 4, cy + h * dy + 4], fill=MIDNIGHT)
+
+
+def sz_weichhart(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Zwei Gruppen, weiche und härtere Schuhe: Die Pflaster stapeln sich rechts höher."""
+    p = p or {}
+    img = labor().copy()
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 440, p.get("titel", "848 LÄUFER"), p.get("titel_g", 120), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    pop(d, B / 2, 540, p.get("unter", "6 MONATE · ZUFÄLLIG VERTEILT"), 50, t - 0.5, fill=MIDNIGHT, kontur=CREME, rand=6)
+    bei = _zeitpunkte(p, 2, dauer, 0.25, 0.6)
+    spalten = ((290, p.get("links", "WEICH"), int(p.get("n_links", 2)), False, SOFT_BLUE),
+               (790, p.get("rechts", "HÄRTER"), int(p.get("n_rechts", 3)), True, CORAL))
+    for i, (cx, name, n, hart, farbe) in enumerate(spalten):
+        d.rounded_rectangle([cx - 220, 1020, cx + 220, 1204], radius=24, fill=MIDNIGHT, outline=farbe, width=8)
+        d.text((cx, 1112), name, font=schrift(72), fill=farbe, anchor="mm")
+        aufkleben(img, schuh(340, hart=hart, farbe=CORAL if not hart else (112, 160, 190)), cx, 1026)
+        d = ImageDraw.Draw(img)
+        for j in range(n):
+            tj = t - bei[1] - j * 0.3 - i * 0.15
+            if tj > 0:
+                _pflaster(d, cx + (18 if j % 2 else -18), 760 - j * 70 - 60 * (1 - federn(tj / 0.3)), 1.0)
+    _pille(d, B / 2, 1330, p.get("zeile", "HÄRTER: MEHR VERLETZUNGEN"), p.get("g", 64), t - p.get("zeile_bei", dauer * 0.7), fill=CORAL, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+def sz_schuhcheck(t: float, dauer: float, p: dict | None = None) -> Image.Image:
+    """Woran du es merkst: großer Schuh mit Hinweisen, dann „Tauschen“."""
+    p = p or {}
+    img = sommertag(0.0).copy()
+    d = ImageDraw.Draw(img)
+    bei = _zeitpunkte(p, 3, dauer, 0.15, 0.8)
+    platt = 0.9 * weich((t - bei[0] + 0.3) / 0.8)
+    aufkleben(img, schuh(760, platt=platt), B / 2, 1400)
+    d = ImageDraw.Draw(img)
+    pop(d, B / 2, 450, p.get("titel", "WORAN DU ES MERKST"), p.get("titel_g", 96), t - 0.05, fill=MIDNIGHT, kontur=CREME)
+    hinweise = p.get("hinweise", ["HART & PLATT", "ES ZWICKT"])
+    if t > bei[0]:
+        _pille(d, 300, 1470, hinweise[0], 60, t - bei[0], fill=MIDNIGHT, rand=CORAL)
+    if t > bei[1]:
+        _pille(d, 300, 800, hinweise[1], 60, t - bei[1], fill=MIDNIGHT, rand=CORAL)
+        bx, by_ = 250, 940                                     # Blitz an der Ferse
+        d.polygon([(bx, by_ - 70), (bx - 50, by_ + 10), (bx - 8, by_ + 10), (bx - 30, by_ + 80), (bx + 44, by_ - 12), (bx, by_ - 12)],
+                  fill=GELB, outline=MIDNIGHT)
+    _pille(d, 760, 700, p.get("zeile", "TAUSCHEN!"), p.get("g", 92), t - bei[2], fill=GRUEN, rand=MIDNIGHT, farbe=WEISS)
+    return img
+
+
+SZENEN = {"pruefstand": sz_pruefstand, "schuhkm": sz_schuhkm, "ausgleich": sz_ausgleich, "weichhart": sz_weichhart, "schuhcheck": sz_schuhcheck, "staedte": sz_staedte, "atmung": sz_atmung, "strasse": sz_strasse, "ozon": sz_ozon, "luftmerk": sz_luftmerk, "lufthook": sz_lufthook, "hoehe": sz_hoehe, "hoehenlager": sz_hoehenlager, "smog": sz_smog, "gymluft": sz_gymluft, "frage": sz_frage, "denken": sz_denken, "zahl": sz_zahl, "kacheln": sz_kacheln,
           "balken": sz_balken, "gesicht": sz_gesicht, "haltung": sz_haltung, "flutlicht": sz_flutlicht, "bahnen": sz_bahnen, "figur": sz_figur, "schichten": sz_schichten, "rad": sz_rad, "hook": sz_hook, "raten": sz_raten, "entwarnung": sz_entwarnung, "stunde": sz_stunde,
           "fass": sz_fass, "test": sz_test, "gefuehl": sz_gefuehl, "schluss": sz_schluss,
           "liste": sz_liste, "wette": sz_wette, "mentions": sz_mentions,
