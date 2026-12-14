@@ -234,7 +234,7 @@ def titelseite(daten: dict, gesamt: int) -> Image.Image:
     d = ImageDraw.Draw(img)
     _kopfzeile(d, 1, gesamt, True)
     y = 180
-    g, zeilen = _gross(daten["titel"].upper() + "!", B - 2 * RAND, 230, 2)
+    g, zeilen = _gross(daten["titel"].upper() + ("" if daten.get("ohne_ausruf") else "!"), B - 2 * RAND, 230, 2)
     for z in zeilen:
         d.text((RAND - 6, y), z, font=kondensiert(g), fill=MIDNIGHT)
         y += int(g * 0.92)
