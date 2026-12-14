@@ -2172,6 +2172,16 @@
   "strava": "https://www.strava.com/clubs/gravel-braunschweig"
  },
  {
+  "schluessel": "club:braunschweig-sweet-gravel-ride",
+  "name": "sweet GRAVEL ride",
+  "stadt": "Braunschweig",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-13",
+  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt sweet spot studio, Marienstraße 34 (Östliches Ringgebiet)); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-14",
+  "strava": "https://www.strava.com/clubs/1319911"
+ },
+ {
   "schluessel": "ig:ballernballern",
   "name": "BALLERN",
   "stadt": "Bregenz",
@@ -2727,6 +2737,16 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "club:frankfurt-the-syn-gravel-ride",
+  "name": "The SYN Frankfurt – Gravel Ride",
+  "stadt": "Frankfurt am Main",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-13",
+  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt Main Plaza, Walther-von-Cronberg-Platz 1 (Mainseite), Sachsenhausen); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-14",
+  "strava": "https://www.strava.com/clubs/447862"
+ },
+ {
   "schluessel": "ig:bravacyclingclub",
   "name": "Brava Cycling Club",
   "stadt": "Freiburg im Breisgau",
@@ -2797,6 +2817,16 @@
   "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
   "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "club:freiburg-dccc-dos-caballos",
+  "name": "DCCC – Dos Caballos Cycling Club",
+  "stadt": "Freiburg im Breisgau",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-12",
+  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt Oltmannsstraße 32 (Wiehre)); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-14",
+  "strava": "https://www.strava.com/clubs/dc-cycling-club"
  },
  {
   "schluessel": "web:genf-hash-house-harriers",
@@ -3258,6 +3288,27 @@
   "grund": "War bis 07.12.2026 Club mit Einzelterminen (Treffpunkt Kjeks am Stadtpark); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers",
   "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "club:hamburg-gravel-hamburg-granfondo",
+  "name": "Gravel Hamburg – GravelGranFondo",
+  "stadt": "Hamburg",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-12",
+  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt Claus-Ferck-Straße 1 (Volksdorf)); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-14",
+  "strava": "https://www.strava.com/clubs/1129282"
+ },
+ {
+  "schluessel": "club:hamburg-cozy-sports-club",
+  "name": "Cozy Sports Club",
+  "stadt": "Hamburg",
+  "art": "Laufen",
+  "letzter_beleg": "2026-12-13",
+  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt Studio Gusto); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-14",
+  "strava": "https://www.strava.com/clubs/cozysports",
+  "instagram": "https://www.instagram.com/cozysports.cc/"
  },
  {
   "schluessel": "ig:lecirqle",
@@ -5749,6 +5800,16 @@
   "geprueft": "2026-11-23",
   "grund": "Einzelner Social Run des Run Store Zurich am 21.11.2026; danach auf Strava kein neuer Termin. Wieder anlegen, sobald ein neuer Treff angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 23.11.2026"
+ },
+ {
+  "schluessel": "club:zuerich-klabhaus-cycle-club",
+  "name": "KLABHAUS Cycle Club Zürich",
+  "stadt": "Zürich",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-12",
+  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt KLABHAUS, Grubenstrasse 25, 8045 Zürich); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "geprueft": "2026-12-14",
+  "strava": "https://www.strava.com/clubs/klabhaus"
  },
  {
   "schluessel": "strava:1233943",
