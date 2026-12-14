@@ -66,8 +66,8 @@ def pruefe(daten: dict) -> None:
     for feld in ("titel", "seiten", "schluss", "caption", "blog"):
         if not daten.get(feld):
             raise ValueError(f"Feld fehlt: {feld}")
-    if not 3 <= len(daten["seiten"]) <= 8:
-        raise ValueError("3 bis 8 Themenseiten")
+    if not 3 <= len(daten["seiten"]) <= 12:
+        raise ValueError("3 bis 12 Themenseiten")
     posen = [daten.get("figur", "stehen"), daten["schluss"].get("figur", "winken")]
     for s in daten["seiten"]:
         if not s.get("titel") or not (s.get("punkte") or s.get("satz")):
