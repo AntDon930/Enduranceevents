@@ -395,9 +395,15 @@ def seiten(daten: dict) -> list[Image.Image]:
     _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
     _PERSON["ohne_figur"] = bool(daten.get("ohne_figur"))
     _PERSON["ohne_nummer"] = bool(daten.get("ohne_nummer"))
+    # "ohne_figur" gilt für die Themenseiten; Titel und Schluss behalten die
+    # Figur, außer das Feld heißt "alle"
+    ohne = daten.get("ohne_figur")
+    _PERSON["ohne_figur"] = ohne == "alle"
     bilder = [titelseite(daten, gesamt)]
+    _PERSON["ohne_figur"] = bool(ohne)
     for i, s in enumerate(daten["seiten"]):
         bilder.append(themenseite(s, i + 2, gesamt, i + 1))
+    _PERSON["ohne_figur"] = ohne == "alle"
     bilder.append(schlussseite(daten, gesamt, gesamt))
     return bilder
 
