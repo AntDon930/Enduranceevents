@@ -70,10 +70,10 @@ def pruefe(daten: dict) -> None:
         raise ValueError("3 bis 8 Themenseiten")
     posen = [daten.get("figur", "stehen"), daten["schluss"].get("figur", "winken")]
     for s in daten["seiten"]:
-        if not s.get("titel") or not s.get("punkte"):
+        if not s.get("titel") or not (s.get("punkte") or s.get("satz")):
             raise ValueError(f"Seite ohne Titel oder Punkte: {s}")
         posen.append(s.get("figur", "stehen"))
-        for p in s["punkte"]:
+        for p in s.get("punkte") or []:
             if p.get("zeichen", "info") not in ZEICHEN:
                 raise ValueError(f"unbekanntes Zeichen: {p.get('zeichen')}")
     for p in posen:
@@ -264,6 +264,10 @@ def titelseite(daten: dict, gesamt: int) -> Image.Image:
 def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int | None = None) -> Image.Image:
     """`sichtbar`: nur die ersten N Punkte zeichnen (Reel) – gesetzt wird
     trotzdem mit allen, damit nichts springt, wenn der nächste dazukommt."""
+    # Minimal-Seite: nur EIN Satz, groß, ohne Zeichen (Feld "satz")
+    minimal = bool(seite.get("satz")) and not seite.get("punkte")
+    if minimal:
+        seite = {**seite, "punkte": [{"zeichen": "info", "text": seite["satz"]}]}
     hell = nr % 2 == 1
     grund = SOFT_BLUE if hell else MIDNIGHT
     img = _grund(grund, nr)
@@ -286,7 +290,7 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
     y += 70
     # Figur unten rechts; die Punkte werden daneben schmaler
     fig_x, fig_y = _figur_einsetzen(img, seite.get("figur", "stehen"), 450, B - 36, H - 96)
-    tx = RAND + 86
+    tx = RAND if minimal else RAND + 86
 
     def anordnen(g_text: int):
         """Setzt die Punkte probehalber; gibt (Zeilen je Punkt, Ende) zurück."""
@@ -305,14 +309,15 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
         return satz, yy, zeilen_h
 
     # so groß wie möglich, aber über der Fußzeile
-    g_text = 47
+    g_text = 60 if minimal else 47
     satz, ende, zeilen_h = anordnen(g_text)
     while ende > H - 110 and g_text > 34:
         g_text -= 3
         satz, ende, zeilen_h = anordnen(g_text)
     fett = text_schrift(g_text, True)
     for p, y0, zeilen in satz[:sichtbar]:
-        _zeichen(d, p.get("zeichen", "info"), RAND + 30, y0 + int(g_text * 0.64), hell)
+        if not minimal:
+            _zeichen(d, p.get("zeichen", "info"), RAND + 30, y0 + int(g_text * 0.64), hell)
         yy = y0
         for z in zeilen:
             x = tx
@@ -410,7 +415,7 @@ def reel_bilder(daten: dict) -> list[tuple[Image.Image, float, bool]]:
             nr = i + 2
             hell = nr % 2 == 1
             aus.append((_hochkant(themenseite(s, nr, gesamt, i + 1, 0), hell, nr), UEBERSCHRIFT_S, True))
-            for k, p in enumerate(s["punkte"], 1):
+            for k, p in enumerate((s.get("punkte") or [{"text": s.get("satz", "")}]), 1):
                 aus.append((_hochkant(themenseite(s, nr, gesamt, i + 1, k), hell, nr), lesezeit(p), False))
         hell = gesamt % 2 == 1
         aus.append((_hochkant(schlussseite(daten, gesamt, gesamt), hell, gesamt), SCHLUSS_S, True))
