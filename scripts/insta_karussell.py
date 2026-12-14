@@ -114,6 +114,8 @@ def _logo(d: ImageDraw.ImageDraw, x: int, y: int, g: int, kachel, linie) -> None
 
 
 def _kopfzeile(d: ImageDraw.ImageDraw, nr: int, gesamt: int, hell: bool) -> None:
+    if _PERSON.get("schlicht"):   # ohne Marke und Seitenzahl (Feld "schlicht")
+        return
     text = MIDNIGHT if hell else WEISS
     _logo(d, RAND, 56, 46, MIDNIGHT if hell else WEISS, WEISS if hell else MIDNIGHT)
     d.text((RAND + 62, 79), "AUSDAUERMASCHINE", font=kondensiert(32), fill=text, anchor="lm")
@@ -128,7 +130,7 @@ def _kopfzeile(d: ImageDraw.ImageDraw, nr: int, gesamt: int, hell: bool) -> None
 def _fusszeile(d: ImageDraw.ImageDraw, hell: bool, wischen: bool) -> None:
     farbe = MIDNIGHT if hell else SOFT_BLUE
     d.text((RAND, H - 64), BIO_HINWEIS, font=text_schrift(28, True), fill=farbe, anchor="lm")
-    if wischen and not _PERSON.get("reel"):
+    if wischen and not _PERSON.get("reel") and not _PERSON.get("schlicht"):
         x = RAND + breite(text_schrift(28, True), BIO_HINWEIS) + 34
         d.text((x, H - 64), "Wischen", font=text_schrift(28), fill=farbe, anchor="lm")
         x += breite(text_schrift(28), "Wischen") + 16
@@ -379,6 +381,7 @@ def schlussseite(daten: dict, nr: int, gesamt: int) -> Image.Image:
 def seiten(daten: dict) -> list[Image.Image]:
     gesamt = len(daten["seiten"]) + 2
     _PERSON["wer"] = person_fuer(daten)
+    _PERSON["schlicht"] = bool(daten.get("schlicht"))
     bilder = [titelseite(daten, gesamt)]
     for i, s in enumerate(daten["seiten"]):
         bilder.append(themenseite(s, i + 2, gesamt, i + 1))
@@ -417,6 +420,7 @@ def reel_bilder(daten: dict) -> list[tuple[Image.Image, float, bool]]:
     Überschrift, dann ein Bild mehr je Punkt."""
     gesamt = len(daten["seiten"]) + 2
     _PERSON["wer"] = person_fuer(daten)
+    _PERSON["schlicht"] = bool(daten.get("schlicht"))
     _PERSON["reel"] = True
     try:
         aus = [(_hochkant(titelseite(daten, gesamt), True, 0), TITEL_S, True)]
