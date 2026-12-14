@@ -233,10 +233,20 @@ def _figur_einsetzen(img: Image.Image, pose: str, hoehe: int, x_rechts: int, y_u
 
 # ---------------------------------------------------------------- Seiten
 
+def _hell(nr: int) -> bool:
+    """Feld "einfarbig": true = alle Seiten hell, "dunkel" = alle Midnight Navy."""
+    e = _PERSON.get("einfarbig")
+    if e == "dunkel":
+        return False
+    return nr % 2 == 1 or bool(e)
+
+
 def titelseite(daten: dict, gesamt: int) -> Image.Image:
-    img = _grund(SOFT_BLUE, 0)
+    thell = daten.get("einfarbig") != "dunkel"
+    tfarbe = MIDNIGHT if thell else WEISS
+    img = _grund(SOFT_BLUE if thell else MIDNIGHT, 0)
     d = ImageDraw.Draw(img)
-    _kopfzeile(d, 1, gesamt, True)
+    _kopfzeile(d, 1, gesamt, thell)
     mittig = bool(daten.get("mittig"))   # Titel und Figur zentriert, Titel etwas tiefer
     y = 250 if mittig else 180
     if mittig and _PERSON.get("ohne_figur"):
@@ -244,7 +254,7 @@ def titelseite(daten: dict, gesamt: int) -> Image.Image:
     g, zeilen = _gross(daten["titel"].upper() + ("" if daten.get("ohne_ausruf") else "!"), B - 2 * RAND, 230, 2)
     for z in zeilen:
         x = (B - breite(kondensiert(g), z)) // 2 if mittig else RAND - 6
-        d.text((x, y), z, font=kondensiert(g), fill=MIDNIGHT)
+        d.text((x, y), z, font=kondensiert(g), fill=tfarbe)
         y += int(g * 0.92)
     if mittig:
         y += 34   # Luft für die Umlautpunkte des Untertitels
@@ -266,13 +276,13 @@ def titelseite(daten: dict, gesamt: int) -> Image.Image:
             probe = f"{akt} {wort}".strip()
             max_b = (fig_x - RAND + 20) if y + 58 > fig_y + 80 else B - 2 * RAND
             if breite(f, probe) > max_b and akt:
-                d.text((RAND, y), akt, font=f, fill=MIDNIGHT)
+                d.text((RAND, y), akt, font=f, fill=tfarbe)
                 y += 58
                 akt = wort
             else:
                 akt = probe
-        d.text((RAND, y), akt, font=f, fill=MIDNIGHT)
-    _fusszeile(d, True, True)
+        d.text((RAND, y), akt, font=f, fill=tfarbe)
+    _fusszeile(d, thell, True)
     return img
 
 
@@ -283,7 +293,7 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
     minimal = bool(seite.get("satz")) and not seite.get("punkte")
     if minimal:
         seite = {**seite, "punkte": [{"zeichen": "info", "text": seite["satz"]}]}
-    hell = nr % 2 == 1 or bool(_PERSON.get("einfarbig"))   # Feld "einfarbig": alle Seiten hell
+    hell = _hell(nr)   # Feld "einfarbig": alle Seiten hell
     grund = SOFT_BLUE if hell else MIDNIGHT
     img = _grund(grund, nr)
     d = ImageDraw.Draw(img)
@@ -352,7 +362,7 @@ def themenseite(seite: dict, nr: int, gesamt: int, thema_nr: int, sichtbar: int 
 
 
 def schlussseite(daten: dict, nr: int, gesamt: int) -> Image.Image:
-    hell = nr % 2 == 1 or bool(_PERSON.get("einfarbig"))
+    hell = _hell(nr)
     img = _grund(SOFT_BLUE if hell else MIDNIGHT, nr)
     d = ImageDraw.Draw(img)
     text = MIDNIGHT if hell else WEISS
@@ -392,7 +402,7 @@ def seiten(daten: dict) -> list[Image.Image]:
     gesamt = len(daten["seiten"]) + 2
     _PERSON["wer"] = person_fuer(daten)
     _PERSON["schlicht"] = bool(daten.get("schlicht"))
-    _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
+    _PERSON["einfarbig"] = daten.get("einfarbig")
     _PERSON["ohne_figur"] = bool(daten.get("ohne_figur"))
     _PERSON["ohne_nummer"] = bool(daten.get("ohne_nummer"))
     # "ohne_figur" gilt für die Themenseiten; Titel und Schluss behalten die
@@ -440,7 +450,7 @@ def reel_bilder(daten: dict) -> list[tuple[Image.Image, float, bool]]:
     gesamt = len(daten["seiten"]) + 2
     _PERSON["wer"] = person_fuer(daten)
     _PERSON["schlicht"] = bool(daten.get("schlicht"))
-    _PERSON["einfarbig"] = bool(daten.get("einfarbig"))
+    _PERSON["einfarbig"] = daten.get("einfarbig")
     _PERSON["ohne_figur"] = bool(daten.get("ohne_figur"))
     _PERSON["ohne_nummer"] = bool(daten.get("ohne_nummer"))
     _PERSON["reel"] = True
@@ -448,7 +458,7 @@ def reel_bilder(daten: dict) -> list[tuple[Image.Image, float, bool]]:
         aus = [(_hochkant(titelseite(daten, gesamt), True, 0), TITEL_S, True)]
         for i, s in enumerate(daten["seiten"]):
             nr = i + 2
-            hell = nr % 2 == 1 or bool(_PERSON.get("einfarbig"))
+            hell = _hell(nr)
             aus.append((_hochkant(themenseite(s, nr, gesamt, i + 1, 0), hell, nr), UEBERSCHRIFT_S, True))
             for k, p in enumerate((s.get("punkte") or [{"text": s.get("satz", "")}]), 1):
                 aus.append((_hochkant(themenseite(s, nr, gesamt, i + 1, k), hell, nr), lesezeit(p), False))
