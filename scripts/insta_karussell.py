@@ -233,17 +233,26 @@ def titelseite(daten: dict, gesamt: int) -> Image.Image:
     img = _grund(SOFT_BLUE, 0)
     d = ImageDraw.Draw(img)
     _kopfzeile(d, 1, gesamt, True)
-    y = 180
+    mittig = bool(daten.get("mittig"))   # Titel und Figur zentriert, Titel etwas tiefer
+    y = 250 if mittig else 180
     g, zeilen = _gross(daten["titel"].upper() + ("" if daten.get("ohne_ausruf") else "!"), B - 2 * RAND, 230, 2)
     for z in zeilen:
-        d.text((RAND - 6, y), z, font=kondensiert(g), fill=MIDNIGHT)
+        x = (B - breite(kondensiert(g), z)) // 2 if mittig else RAND - 6
+        d.text((x, y), z, font=kondensiert(g), fill=MIDNIGHT)
         y += int(g * 0.92)
+    if mittig:
+        y += 34   # Luft für die Umlautpunkte des Untertitels
     if daten.get("untertitel"):
         g2, zeilen2 = _gross(daten["untertitel"].upper(), B - 2 * RAND, int(g * 0.62), 1)
-        d.text((RAND - 4, y), zeilen2[0], font=kondensiert(g2), fill=CORAL)
+        x = (B - breite(kondensiert(g2), zeilen2[0])) // 2 if mittig else RAND - 4
+        d.text((x, y), zeilen2[0], font=kondensiert(g2), fill=CORAL)
         y += int(g2 * 0.95)
     y += 36
-    fig_x, fig_y = _figur_einsetzen(img, daten.get("figur", "stehen"), 640, B - 30, H - 50)
+    if mittig:
+        fig = maskottchen.figur(daten.get("figur", "stehen"), 600, _PERSON["wer"])
+        fig_x, fig_y = _figur_einsetzen(img, daten.get("figur", "stehen"), 600, (B + fig.width) // 2, H - 110)
+    else:
+        fig_x, fig_y = _figur_einsetzen(img, daten.get("figur", "stehen"), 640, B - 30, H - 50)
     if daten.get("einleitung"):
         f = text_schrift(44)
         akt = ""
