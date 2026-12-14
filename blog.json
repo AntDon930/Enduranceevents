@@ -1,5 +1,22 @@
 [
  {
+  "slug": "neujahrslaeufe",
+  "titel": "Neujahrsläufe 2027: Mit Schwung ins neue Jahr",
+  "titel_en": "New Year’s runs 2027: start the year on the right foot",
+  "teaser": "Vom 5-km-Lauf am Neujahrsmorgen bis zum Marathon am 1. Januar: über 120 Läufe bis Mitte Januar – die schönsten Neujahrs- und Dreikönigsläufe aus unserer Liste.",
+  "teaser_en": "From a 5K on New Year’s morning to a marathon on 1 January: more than 120 races by mid-January – the best New Year’s and Epiphany runs from our calendar.",
+  "datum": "2026-12-14",
+  "sportart": "Laufen",
+  "kategorie": "Events",
+  "lesezeit_min": 5,
+  "bild": "bilder/blog/neujahrslaeufe.webp",
+  "bild_klein": "bilder/blog/neujahrslaeufe-480.webp",
+  "bild_alt": "Läuferfeld beim London Marathon, von oben fotografiert",
+  "bild_alt_en": "Field of runners at the London Marathon, photographed from above",
+  "bild_nachweis": "London Marathon 2026, Upper Thames Street. Foto: Acabashi, <a href=\"https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_01.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>",
+  "bild_nachweis_en": "London Marathon 2026, Upper Thames Street. Photo: Acabashi, <a href=\"https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_01.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>"
+ },
+ {
   "slug": "saisonplanung",
   "titel": "Saisonplanung 2027: So findest du deine Ziele für das neue Jahr",
   "titel_en": "Plan your 2027 season: one peak, a few tune-ups and room to breathe",
