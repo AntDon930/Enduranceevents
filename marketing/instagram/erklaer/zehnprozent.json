@@ -31,25 +31,20 @@
  "szenen": [
   {
    "bild": "laufbalken",
-   "text": "Die Zehn-Prozent-Regel soll dich vor Verletzungen schützen. Bei über fünftausend Läufern tat sie das nicht: Sprünge im Wochenumfang erhöhten das Verletzungsrisiko nicht.",
+   "text": "Die Zehn-Prozent-Regel achtet auf die falsche Zahl. Nicht deine Wochenkilometer verletzen dich, sondern ein einzelner Lauf.",
    "teile": [
     [
      0.0,
-     2.85,
+     2.95,
      7
     ],
     [
-     2.85,
-     5.35,
-     8
-    ],
-    [
-     5.35,
-     8.57,
-     7
+     2.95,
+     6.66,
+     9
     ]
    ],
-   "titel": "DIE 10-%-REGEL",
+   "titel": "DIE FALSCHE ZAHL",
    "wochen": [
     [
      "LETZTE WOCHE",
@@ -60,51 +55,51 @@
      33
     ]
    ],
-   "kopf": "5.205 LÄUFER · 18 MONATE",
-   "kopf_bei": 2.85,
+   "kopf": "DIE 10-%-REGEL: WOCHENKILOMETER",
+   "kopf_bei": 0,
    "woche_neu": 40,
-   "woche_bei": 5.35,
-   "pille": "VERLETZUNGSRISIKO: GLEICH",
-   "pille_g": 58,
-   "pille_bei": 6.949999999999999
+   "woche_bei": 3.0,
+   "pille": "NICHT DIE WOCHE VERLETZT DICH",
+   "pille_g": 52,
+   "pille_bei": 4.4
   },
   {
    "bild": "laufbalken",
-   "text": "Gefährlich war ein einzelner Lauf: länger als dein längster der letzten dreißig Tage.",
+   "text": "Das zeigen über fünftausend Läufer: Gefährlich wurde es, wenn ein Lauf länger war als der längste der letzten dreißig Tage.",
    "teile": [
     [
-     8.57,
-     10.47,
+     6.66,
+     8.63,
      5
     ],
     [
-     10.47,
-     13.06,
-     8
+     8.63,
+     13.27,
+     15
     ]
    ],
    "titel": "GEFÄHRLICH: EIN LAUF",
    "titel_g": 92,
-   "kopf": "DEINE LETZTEN 30 TAGE",
-   "laengster_bei": 2.5,
+   "kopf": "STUDIE: 5.205 LÄUFER · 30 TAGE",
+   "laengster_bei": 4.17,
    "neu_km": 18,
-   "neu_bei": 3.5,
+   "neu_bei": 2.77,
    "pille": "LÄNGER ALS DEIN LÄNGSTER",
    "pille_g": 58,
-   "pille_bei": 4.1
+   "pille_bei": 4.37
   },
   {
    "bild": "laufbalken",
    "text": "Schon zehn bis dreißig Prozent länger: Das Verletzungsrisiko stieg um vierundsechzig Prozent.",
    "teile": [
     [
-     13.06,
-     15.2,
+     13.27,
+     15.24,
      6
     ],
     [
-     15.2,
-     17.97,
+     15.24,
+     18.12,
      6
     ]
    ],
@@ -120,20 +115,20 @@
    "neu_dauer": 0.3,
    "pille": "VERLETZUNGSRISIKO +64 %",
    "pille_g": 60,
-   "pille_bei": 3.04
+   "pille_bei": 2.87
   },
   {
    "bild": "laufbalken",
    "text": "Mehr als doppelt so lang: Das Verletzungsrisiko war zwei Komma drei mal so hoch.",
    "teile": [
     [
-     17.97,
-     19.37,
+     18.12,
+     19.32,
      5
     ],
     [
-     19.37,
-     22.13,
+     19.32,
+     22.02,
      9
     ]
    ],
@@ -149,35 +144,35 @@
    "neu_dauer": 0.9,
    "pille": "VERLETZUNGSRISIKO ×2,3",
    "pille_g": 60,
-   "pille_bei": 2.3
+   "pille_bei": 2.1
   },
   {
    "bild": "laufbalken",
    "text": "So bleibst du gesund: Nimm deinen längsten Lauf der letzten dreißig Tage, zum Beispiel fünfzehn Kilometer. Plus zehn Prozent: Das ist deine Grenze.",
    "teile": [
     [
-     22.13,
-     23.38,
+     22.02,
+     23.23,
      4
     ],
     [
-     23.38,
-     25.94,
+     23.23,
+     25.8,
      8
     ],
     [
-     25.94,
-     27.57,
+     25.8,
+     27.44,
      4
     ],
     [
-     27.57,
-     28.84,
+     27.44,
+     28.64,
      3
     ],
     [
-     28.84,
-     30.12,
+     28.64,
+     29.82,
      4
     ]
    ],
@@ -185,17 +180,17 @@
    "titel_g": 92,
    "kopf": "DEINE LETZTEN 30 TAGE",
    "fertig": true,
-   "laengster_bei": 1.25,
+   "laengster_bei": 3.78,
    "linie_km": 16.5,
    "linie_text": "GRENZE: 16,5 KM",
-   "linie_bei": 5.44,
+   "linie_bei": 5.42,
    "neu_km": 16,
    "neu_farbe": "gruen",
-   "neu_bei": 6.71,
+   "neu_bei": 6.62,
    "pille": "LÄNGSTER LAUF + 10 %",
    "pille_g": 62,
    "pille_farbe": "gruen",
-   "pille_bei": 5.840000000000001,
+   "pille_bei": 5.82,
    "skala": 21
   },
   {
@@ -205,8 +200,8 @@
    "text": "Wie lang war dein längster Lauf im letzten Monat?",
    "teile": [
     [
-     30.12,
-     32.3,
+     29.82,
+     32.0,
      9
     ]
    ]
@@ -215,27 +210,27 @@
  "zeiten": [
   [
    0.0,
-   8.57
+   6.66
   ],
   [
-   8.57,
-   13.06
+   6.66,
+   13.27
   ],
   [
-   13.06,
-   17.97
+   13.27,
+   18.12
   ],
   [
-   17.97,
-   22.13
+   18.12,
+   22.02
   ],
   [
-   22.13,
-   30.12
+   22.02,
+   29.82
   ],
   [
-   30.12,
-   33.38
+   29.82,
+   33.1
   ]
  ]
 }
