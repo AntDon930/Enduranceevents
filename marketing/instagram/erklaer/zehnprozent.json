@@ -1,0 +1,231 @@
+{
+ "thema": "10-Prozent-Regel: Nicht die Woche zählt, sondern der einzelne Lauf",
+ "seed": 73,
+ "quellen": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110",
+  "https://blogs.bmj.com/bjsm/?p=11751"
+ ],
+ "_quellen": {
+  "studie": "Schuster Brandt Frandsen J et al. (2025), Br J Sports Med 59:1203-1210, „How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study“: 5.205 Läufer, 18 Monate, 588.071 Läufe mit Garmin-Uhren, 1.820 (35 %) verletzt. Ein Lauf, der länger war als der längste der letzten 30 Tage: >10–30 % länger HRR 1,64, >30–100 % HRR 1,52, mehr als doppelt so lang HRR 2,28 (Vergleich: höchstens 10 % länger). Verhältnis Woche zu Woche: kein Zusammenhang. Am 15.12.2026 per Websuche geprüft (Zahlen aus der Zusammenfassung von Physiotutors und dem BJSM-Blog, nicht aus dem Volltext).",
+  "faustregel": "„Längster Lauf plus 10 %“ folgt aus der Vergleichsgruppe der Studie (bis 10 % länger), ist aber eine Faustregel, kein Studienergebnis. Die Wochenbalken und Prozentsprünge im Bild sind Beispiele.",
+  "anlass": "15.12.2026, vom Nutzer: Bildschirmfotos zweier fremder Reels zum Thema („heute posten wir das Video mit den 10% und verletzungsrisiko“). Eigenes Skript, eigene Szenen und Farben. Sprecher: Dennis (15.12.2026)."
+ },
+ "cover": {
+  "titel": [
+   "SCHÜTZT DIE",
+   "10-%-REGEL",
+   "WIRKLICH?"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "denken",
+  "deko": "balken",
+  "dx": -170,
+  "balken_dx": 90
+ },
+ "caption": [
+  "Schützt die 10-%-Regel wirklich vor Verletzungen? 🤕",
+  "Wie lang war dein längster Lauf im letzten Monat? 👇",
+  "#laufen #lauftraining #laufverletzung #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "laufbalken",
+   "titel": "5.205 LÄUFER",
+   "kopf": "18 MONATE · 588.071 LÄUFE",
+   "wochen": [
+    "WOCHE 1",
+    "+12 %",
+    "−5 %",
+    "+25 %"
+   ],
+   "pille": "KEIN ZUSAMMENHANG",
+   "pille_g": 70,
+   "text": "Die Zehn-Prozent-Regel schützt dich nicht. Bei über fünftausend Läufern sagten Sprünge im Wochenumfang keine Verletzung voraus.",
+   "voll": 290,
+   "teile": [
+    [
+     0.0,
+     2.2,
+     5
+    ],
+    [
+     2.2,
+     6.73,
+     11
+    ]
+   ],
+   "wochen_bei": [
+    2.3,
+    3.1,
+    3.8,
+    4.5
+   ],
+   "pille_bei": 5.0
+  },
+  {
+   "bild": "laufbalken",
+   "titel": "EIN LAUF ZÄHLT",
+   "laengster": "LÄNGSTER",
+   "neu": 1.25,
+   "pille": "LÄNGER ALS DEIN LÄNGSTER",
+   "pille_g": 58,
+   "text": "Entscheidend war ein einzelner Lauf: länger als dein längster der letzten dreißig Tage.",
+   "voll": 290,
+   "fertig": true,
+   "teile": [
+    [
+     6.73,
+     8.55,
+     5
+    ],
+    [
+     8.55,
+     11.12,
+     8
+    ]
+   ],
+   "neu_bei": 1.82,
+   "pille_bei": 2.42
+  },
+  {
+   "bild": "laufbalken",
+   "titel": "10 BIS 30 % LÄNGER",
+   "titel_g": 96,
+   "laengster": "LÄNGSTER",
+   "laengster_bei": 0,
+   "neu_von": 1.0,
+   "neu": 1.2,
+   "neu_bei": 0.4,
+   "marke": "+20 %",
+   "pille": "RISIKO +64 %",
+   "pille_g": 92,
+   "text": "Schon zehn bis dreißig Prozent länger: Das Verletzungsrisiko stieg um vierundsechzig Prozent.",
+   "voll": 290,
+   "fertig": true,
+   "teile": [
+    [
+     11.12,
+     13.12,
+     6
+    ],
+    [
+     13.12,
+     16.39,
+     6
+    ]
+   ],
+   "pille_bei": 2.91
+  },
+  {
+   "bild": "laufbalken",
+   "titel": "DOPPELT SO LANG",
+   "titel_g": 100,
+   "laengster": "LÄNGSTER",
+   "laengster_bei": 0,
+   "neu_von": 1.2,
+   "neu": 2.1,
+   "neu_bei": 0.4,
+   "neu_dauer": 0.9,
+   "marke": "2×",
+   "pille": "RISIKO ×2,3",
+   "pille_g": 96,
+   "text": "Mehr als doppelt so lang: Das Risiko war zwei Komma drei mal so hoch.",
+   "fertig": true,
+   "teile": [
+    [
+     16.39,
+     17.13,
+     5
+    ],
+    [
+     17.13,
+     19.57,
+     9
+    ]
+   ],
+   "pille_bei": 1.34
+  },
+  {
+   "bild": "laufbalken",
+   "titel": "DEINE GRENZE",
+   "laengster": "15 KM",
+   "laengster_g": 40,
+   "laengster_bei": 2.47,
+   "linie": 1.1,
+   "linie_text": "GRENZE 16,5 KM",
+   "neu": 1.06,
+   "neu_farbe": "gruen",
+   "neu_bei": 6.2,
+   "pille": "LÄNGSTER LAUF + 10 %",
+   "pille_g": 62,
+   "pille_farbe": "gruen",
+   "text": "Die Faustregel: Nimm deinen längsten Lauf der letzten dreißig Tage, zum Beispiel fünfzehn Kilometer. Plus zehn Prozent: Das ist deine Grenze.",
+   "voll": 290,
+   "fertig": true,
+   "teile": [
+    [
+     19.57,
+     20.44,
+     2
+    ],
+    [
+     20.44,
+     24.98,
+     12
+    ],
+    [
+     24.98,
+     25.77,
+     3
+    ],
+    [
+     25.77,
+     26.95,
+     4
+    ]
+   ],
+   "linie_bei": 5.41,
+   "pille_bei": 5.81
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN LÄNGSTER?",
+   "blase": "LETZTE 30 TAGE?",
+   "text": "Wie lang war dein längster Lauf im letzten Monat?",
+   "teile": [
+    [
+     26.95,
+     29.25,
+     9
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0.0,
+   6.73
+  ],
+  [
+   6.73,
+   11.12
+  ],
+  [
+   11.12,
+   16.39
+  ],
+  [
+   16.39,
+   19.57
+  ],
+  [
+   19.57,
+   26.95
+  ],
+  [
+   26.95,
+   30.22
+  ]
+ ]
+}
