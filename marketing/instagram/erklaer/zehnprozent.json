@@ -31,20 +31,30 @@
  "szenen": [
   {
    "bild": "laufbalken",
-   "text": "Die Zehn-Prozent-Regel achtet auf die falsche Zahl. Nicht deine Wochenkilometer verletzen dich, sondern ein einzelner Lauf.",
+   "text": "Die Zehn-Prozent-Regel sagt: Steigere deine Wochenkilometer nie um mehr als zehn Prozent. Aber sie achtet auf die falsche Zahl. Nicht die Woche verletzt dich, sondern ein einzelner Lauf.",
    "teile": [
     [
      0.0,
-     2.95,
+     1.63,
+     3
+    ],
+    [
+     1.63,
+     5.37,
+     9
+    ],
+    [
+     5.37,
+     7.46,
      7
     ],
     [
-     2.95,
-     6.66,
+     7.46,
+     10.5,
      9
     ]
    ],
-   "titel": "DIE FALSCHE ZAHL",
+   "titel": "DIE 10-%-REGEL",
    "wochen": [
     [
      "LETZTE WOCHE",
@@ -55,51 +65,51 @@
      33
     ]
    ],
-   "kopf": "DIE 10-%-REGEL: WOCHENKILOMETER",
-   "kopf_bei": 0,
+   "kopf": "WOCHENKILOMETER: HÖCHSTENS +10 %",
+   "kopf_bei": 1.63,
    "woche_neu": 40,
-   "woche_bei": 3.0,
+   "woche_bei": 7.46,
    "pille": "NICHT DIE WOCHE VERLETZT DICH",
    "pille_g": 52,
-   "pille_bei": 4.4
+   "pille_bei": 7.76
   },
   {
    "bild": "laufbalken",
    "text": "Das zeigen über fünftausend Läufer: Gefährlich wurde es, wenn ein Lauf länger war als der längste der letzten dreißig Tage.",
    "teile": [
     [
-     6.66,
-     8.63,
+     10.5,
+     12.46,
      5
     ],
     [
-     8.63,
-     13.27,
+     12.46,
+     17.14,
      15
     ]
    ],
    "titel": "GEFÄHRLICH: EIN LAUF",
    "titel_g": 92,
    "kopf": "STUDIE: 5.205 LÄUFER · 30 TAGE",
-   "laengster_bei": 4.17,
+   "laengster_bei": 4.16,
    "neu_km": 18,
-   "neu_bei": 2.77,
+   "neu_bei": 2.76,
    "pille": "LÄNGER ALS DEIN LÄNGSTER",
    "pille_g": 58,
-   "pille_bei": 4.37
+   "pille_bei": 4.36
   },
   {
    "bild": "laufbalken",
    "text": "Schon zehn bis dreißig Prozent länger: Das Verletzungsrisiko stieg um vierundsechzig Prozent.",
    "teile": [
     [
-     13.27,
-     15.24,
+     17.14,
+     19.16,
      6
     ],
     [
-     15.24,
-     18.12,
+     19.16,
+     22.06,
      6
     ]
    ],
@@ -115,20 +125,20 @@
    "neu_dauer": 0.3,
    "pille": "VERLETZUNGSRISIKO +64 %",
    "pille_g": 60,
-   "pille_bei": 2.87
+   "pille_bei": 2.92
   },
   {
    "bild": "laufbalken",
    "text": "Mehr als doppelt so lang: Das Verletzungsrisiko war zwei Komma drei mal so hoch.",
    "teile": [
     [
-     18.12,
-     19.32,
+     22.06,
+     23.3,
      5
     ],
     [
-     19.32,
-     22.02,
+     23.3,
+     25.94,
      9
     ]
    ],
@@ -144,35 +154,30 @@
    "neu_dauer": 0.9,
    "pille": "VERLETZUNGSRISIKO ×2,3",
    "pille_g": 60,
-   "pille_bei": 2.1
+   "pille_bei": 2.14
   },
   {
    "bild": "laufbalken",
    "text": "So bleibst du gesund: Nimm deinen längsten Lauf der letzten dreißig Tage, zum Beispiel fünfzehn Kilometer. Plus zehn Prozent: Das ist deine Grenze.",
    "teile": [
     [
-     22.02,
-     23.23,
+     25.94,
+     27.14,
      4
     ],
     [
-     23.23,
-     25.8,
-     8
+     27.14,
+     31.33,
+     12
     ],
     [
-     25.8,
-     27.44,
-     4
-    ],
-    [
-     27.44,
-     28.64,
+     31.33,
+     32.58,
      3
     ],
     [
-     28.64,
-     29.82,
+     32.58,
+     33.78,
      4
     ]
    ],
@@ -180,17 +185,17 @@
    "titel_g": 92,
    "kopf": "DEINE LETZTEN 30 TAGE",
    "fertig": true,
-   "laengster_bei": 3.78,
+   "laengster_bei": 3.6,
    "linie_km": 16.5,
    "linie_text": "GRENZE: 16,5 KM",
-   "linie_bei": 5.42,
+   "linie_bei": 5.39,
    "neu_km": 16,
    "neu_farbe": "gruen",
-   "neu_bei": 6.62,
+   "neu_bei": 6.64,
    "pille": "LÄNGSTER LAUF + 10 %",
    "pille_g": 62,
    "pille_farbe": "gruen",
-   "pille_bei": 5.82,
+   "pille_bei": 5.79,
    "skala": 21
   },
   {
@@ -200,8 +205,8 @@
    "text": "Wie lang war dein längster Lauf im letzten Monat?",
    "teile": [
     [
-     29.82,
-     32.0,
+     33.78,
+     36.0,
      9
     ]
    ]
@@ -210,27 +215,27 @@
  "zeiten": [
   [
    0.0,
-   6.66
+   10.5
   ],
   [
-   6.66,
-   13.27
+   10.5,
+   17.14
   ],
   [
-   13.27,
-   18.12
+   17.14,
+   22.06
   ],
   [
-   18.12,
-   22.02
+   22.06,
+   25.94
   ],
   [
-   22.02,
-   29.82
+   25.94,
+   33.78
   ],
   [
-   29.82,
-   33.1
+   33.78,
+   37.09
   ]
  ]
 }
