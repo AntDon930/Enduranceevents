@@ -7,7 +7,7 @@
  ],
  "_quellen": {
   "studie": "Schuster Brandt Frandsen J et al. (2025), Br J Sports Med 59:1203-1210, „How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study“: 5.205 Läufer, 18 Monate, 588.071 Läufe mit Garmin-Uhren, 1.820 (35 %) verletzt. Ein Lauf, der länger war als der längste der letzten 30 Tage: >10–30 % länger HRR 1,64, >30–100 % HRR 1,52, mehr als doppelt so lang HRR 2,28 (Vergleich: höchstens 10 % länger). Verhältnis Woche zu Woche: kein Zusammenhang. Am 15.12.2026 per Websuche geprüft (Zahlen aus der Zusammenfassung von Physiotutors und dem BJSM-Blog, nicht aus dem Volltext).",
-  "faustregel": "„Längster Lauf plus 10 %“ folgt aus der Vergleichsgruppe der Studie (bis 10 % länger), ist aber eine Faustregel, kein Studienergebnis. Die Wochenbalken und Prozentsprünge im Bild sind Beispiele.",
+  "faustregel": "„Längster Lauf plus 10 %“ folgt aus der Vergleichsgruppe der Studie (bis 10 % länger), ist aber eine Faustregel, kein Studienergebnis. Die Wochenbalken und Prozentsprünge im Bild sind Beispiele. Die Kilometer im Bild (30/33/40 km je Woche, Läufe 8–15 km, heute 18/31/16 km) sind Beispiele.",
   "anlass": "15.12.2026, vom Nutzer: Bildschirmfotos zweier fremder Reels zum Thema („heute posten wir das Video mit den 10% und verletzungsrisiko“). Eigenes Skript, eigene Szenen und Farben. Sprecher: Dennis (15.12.2026)."
  },
  "cover": {
@@ -31,18 +31,7 @@
  "szenen": [
   {
    "bild": "laufbalken",
-   "titel": "DIE 10-%-REGEL",
-   "kopf": "5.205 LÄUFER · 18 MONATE",
-   "wochen": [
-    "WOCHE 1",
-    "+12 %",
-    "−5 %",
-    "+25 %"
-   ],
-   "pille": "VERLETZUNGSRISIKO: GLEICH",
-   "pille_g": 58,
    "text": "Die Zehn-Prozent-Regel soll dich vor Verletzungen schützen. Bei über fünftausend Läufern tat sie das nicht: Sprünge im Wochenumfang erhöhten das Verletzungsrisiko nicht.",
-   "voll": 290,
    "teile": [
     [
      0.0,
@@ -60,24 +49,28 @@
      7
     ]
    ],
-   "wochen_bei": [
-    5.45,
-    5.95,
-    6.45,
-    6.95
+   "titel": "DIE 10-%-REGEL",
+   "wochen": [
+    [
+     "LETZTE WOCHE",
+     30
+    ],
+    [
+     "DIESE WOCHE",
+     33
+    ]
    ],
-   "pille_bei": 7.35
+   "kopf": "5.205 LÄUFER · 18 MONATE",
+   "kopf_bei": 2.85,
+   "woche_neu": 40,
+   "woche_bei": 5.35,
+   "pille": "VERLETZUNGSRISIKO: GLEICH",
+   "pille_g": 58,
+   "pille_bei": 6.949999999999999
   },
   {
    "bild": "laufbalken",
-   "titel": "GEFÄHRLICH: EIN LAUF",
-   "laengster": "LÄNGSTER",
-   "neu": 1.25,
-   "pille": "LÄNGER ALS DEIN LÄNGSTER",
-   "pille_g": 58,
    "text": "Gefährlich war ein einzelner Lauf: länger als dein längster der letzten dreißig Tage.",
-   "voll": 290,
-   "fertig": true,
    "teile": [
     [
      8.57,
@@ -90,25 +83,19 @@
      8
     ]
    ],
-   "neu_bei": 1.9,
-   "pille_bei": 2.5,
-   "titel_g": 92
+   "titel": "GEFÄHRLICH: EIN LAUF",
+   "titel_g": 92,
+   "kopf": "DEINE LETZTEN 30 TAGE",
+   "laengster_bei": 2.5,
+   "neu_km": 18,
+   "neu_bei": 3.5,
+   "pille": "LÄNGER ALS DEIN LÄNGSTER",
+   "pille_g": 58,
+   "pille_bei": 4.1
   },
   {
    "bild": "laufbalken",
-   "titel": "10 BIS 30 % LÄNGER",
-   "titel_g": 96,
-   "laengster": "LÄNGSTER",
-   "laengster_bei": 0,
-   "neu_von": 1.0,
-   "neu": 1.2,
-   "neu_bei": 0.4,
-   "marke": "+20 %",
-   "pille": "VERLETZUNGSRISIKO +64 %",
-   "pille_g": 60,
    "text": "Schon zehn bis dreißig Prozent länger: Das Verletzungsrisiko stieg um vierundsechzig Prozent.",
-   "voll": 290,
-   "fertig": true,
    "teile": [
     [
      13.06,
@@ -121,23 +108,23 @@
      6
     ]
    ],
+   "titel": "10 BIS 30 % LÄNGER",
+   "titel_g": 96,
+   "kopf": "DEINE LETZTEN 30 TAGE",
+   "fertig": true,
+   "laengster_bei": 0,
+   "neu_von_km": 18,
+   "neu_km": 18,
+   "marke": "+20 %",
+   "neu_bei": 0.0,
+   "neu_dauer": 0.3,
+   "pille": "VERLETZUNGSRISIKO +64 %",
+   "pille_g": 60,
    "pille_bei": 3.04
   },
   {
    "bild": "laufbalken",
-   "titel": "DOPPELT SO LANG",
-   "titel_g": 100,
-   "laengster": "LÄNGSTER",
-   "laengster_bei": 0,
-   "neu_von": 1.2,
-   "neu": 2.1,
-   "neu_bei": 0.4,
-   "neu_dauer": 0.9,
-   "marke": "2×",
-   "pille": "VERLETZUNGSRISIKO ×2,3",
-   "pille_g": 60,
    "text": "Mehr als doppelt so lang: Das Verletzungsrisiko war zwei Komma drei mal so hoch.",
-   "fertig": true,
    "teile": [
     [
      17.97,
@@ -150,25 +137,23 @@
      9
     ]
    ],
+   "titel": "MEHR ALS DOPPELT",
+   "titel_g": 100,
+   "kopf": "DEINE LETZTEN 30 TAGE",
+   "fertig": true,
+   "laengster_bei": 0,
+   "neu_von_km": 18,
+   "neu_km": 31,
+   "marke": "2×",
+   "neu_bei": 0.3,
+   "neu_dauer": 0.9,
+   "pille": "VERLETZUNGSRISIKO ×2,3",
+   "pille_g": 60,
    "pille_bei": 2.3
   },
   {
    "bild": "laufbalken",
-   "titel": "SO BLEIBST DU GESUND",
-   "laengster": "15 KM",
-   "laengster_g": 40,
-   "laengster_bei": 3.81,
-   "linie": 1.1,
-   "linie_text": "GRENZE 16,5 KM",
-   "neu": 1.06,
-   "neu_farbe": "gruen",
-   "neu_bei": 6.71,
-   "pille": "LÄNGSTER LAUF + 10 %",
-   "pille_g": 62,
-   "pille_farbe": "gruen",
    "text": "So bleibst du gesund: Nimm deinen längsten Lauf der letzten dreißig Tage, zum Beispiel fünfzehn Kilometer. Plus zehn Prozent: Das ist deine Grenze.",
-   "voll": 290,
-   "fertig": true,
    "teile": [
     [
      22.13,
@@ -196,9 +181,22 @@
      4
     ]
    ],
+   "titel": "SO BLEIBST DU GESUND",
+   "titel_g": 92,
+   "kopf": "DEINE LETZTEN 30 TAGE",
+   "fertig": true,
+   "laengster_bei": 1.25,
+   "linie_km": 16.5,
+   "linie_text": "GRENZE: 16,5 KM",
    "linie_bei": 5.44,
-   "pille_bei": 5.84,
-   "titel_g": 92
+   "neu_km": 16,
+   "neu_farbe": "gruen",
+   "neu_bei": 6.71,
+   "pille": "LÄNGSTER LAUF + 10 %",
+   "pille_g": 62,
+   "pille_farbe": "gruen",
+   "pille_bei": 5.840000000000001,
+   "skala": 21
   },
   {
    "bild": "schluss",

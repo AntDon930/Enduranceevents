@@ -3456,11 +3456,12 @@ _MONAT = (0.42, 0.55, 0.36, 0.78, 0.44, 0.52, 0.38, 0.86, 0.46, 0.58, 0.40, 1.0,
 
 
 def sz_laufbalken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
-    """Ein Monat Läufe als Balken (Tag 1 bis 30) und der Lauf von heute. Je nach Parametern:
-    `wochen` (Klammern über den Wochen mit Prozentsprüngen), `neu` (Höhe des heutigen Laufs als
-    Anteil am längsten, wächst ab `neu_bei` von `neu_von`), `marke` (Schild am heutigen Lauf),
-    `linie` (gestrichelte Grenze bei diesem Anteil, mit `linie_text`), `laengster` (Schild am
-    längsten Lauf), `pille` (Aussage unten)."""
+    """Wenige, große Balken mit Kilometerzahl – eine Aussage je Szene.
+    `wochen` [[Name, km], [Name, km]]: zwei Wochen nebeneinander; `woche_neu` lässt die zweite ab
+    `woche_bei` weiterwachsen, darüber steht der Sprung in Prozent.
+    Sonst `laeufe` (km der letzten Läufe) und rechts der Lauf von HEUTE: `neu_km` (wächst ab
+    `neu_bei` von `neu_von_km`), `neu_farbe`, `marke`; `laengster_bei` hebt den längsten hervor;
+    `linie_km` + `linie_text` zeichnen die Grenze. `kopf` oben in der Karte, `pille` darunter."""
     p = p or {}
     img = tag(t * 0.6)
     aufkleben(img, lauf(t, tempo=1.5, hoehe=300), p.get("lauf_x", 150), 1404)
@@ -3468,68 +3469,77 @@ def sz_laufbalken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     pop(d, B / 2, 430, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=MIDNIGHT, kontur=CREME)
     x0, y0, x1, y1 = 50, 500, B - 50, 1080
     d.rounded_rectangle([x0, y0, x1, y1], radius=30, fill=MIDNIGHT, outline=CREME, width=6)
-    grund_y, voll = y1 - 70, float(p.get("voll", 200))        # Höhe des längsten Laufs in Pixel
+    grund_y = y1 - 96
+    hoch = grund_y - y0 - 150                                  # Platz für den höchsten Balken
+    skala = float(p.get("skala", 32))
     d.line([(x0 + 30, grund_y), (x1 - 30, grund_y)], fill=CREME, width=4)
-    for s_, x in (("TAG 1", x0 + 40), ("HEUTE", x1 - 40)):
-        d.text((x, grund_y + 34), s_, font=schrift(30), fill=SOFT_BLUE, anchor="lm" if x < B / 2 else "rm")
-    n = len(_MONAT) + 1
-    schritt = (x1 - x0 - 90) / n
-    bw = schritt * 0.62
+    if p.get("kopf") and t >= p.get("kopf_bei", 0):
+        d.text((x0 + 40, y0 + 48), p["kopf"], font=schrift(38), fill=SOFT_BLUE, anchor="lm")
 
-    def bx(i):
-        return x0 + 45 + schritt * i + (schritt - bw) / 2
+    def balken(xm, bw, km, farbe, unten_text="", oben_text=None, g=52, text_farbe=CREME, innen=False):
+        h = hoch * km / skala
+        d.rounded_rectangle([xm - bw / 2, grund_y - h, xm + bw / 2, grund_y], radius=14, fill=farbe)
+        if innen:                                              # Zahl im Balken (wenn darüber die Grenzlinie läuft)
+            d.text((xm, grund_y - h + 36), f"{km:.0f} KM", font=schrift(min(g, 42)), fill=MIDNIGHT, anchor="mm")
+            return grund_y - h
+        d.text((xm, grund_y - h - 36), oben_text if oben_text is not None else f"{km:.0f} KM".replace(".", ","),
+               font=schrift(g), fill=text_farbe, anchor="mm")
+        if unten_text:
+            d.text((xm, grund_y + 44), unten_text, font=schrift(34), fill=SOFT_BLUE, anchor="mm")
+        return grund_y - h
 
-    lang_i = _MONAT.index(1.0)
-    for i, a in enumerate(_MONAT):                             # der Monat baut sich auf
-        k = 1.0 if p.get("fertig") else federn((t - 0.1 - i * 0.04) / 0.3)   # "fertig": steht schon
-        if k <= 0:
-            continue
-        hell = i == lang_i and p.get("laengster") is not None and t >= p.get("laengster_bei", 0.5)
-        d.rounded_rectangle([bx(i), grund_y - voll * a * k, bx(i) + bw, grund_y], radius=10,
-                            fill=SOFT_BLUE if hell else (86, 122, 148))
-    if p.get("laengster") and t >= p.get("laengster_bei", 0.5):
-        if p.get("linie"):                                     # unter der Grenzlinie: links neben den Balken
-            d.text((bx(lang_i) - 10, grund_y - voll * 0.86), p["laengster"], font=schrift(p.get("laengster_g", 34)),
-                   fill=SOFT_BLUE, anchor="rm")
-        else:
-            d.text((bx(lang_i) + bw / 2, grund_y - voll - 34), p["laengster"], font=schrift(p.get("laengster_g", 34)),
-                   fill=SOFT_BLUE, anchor="mm")
-    if p.get("wochen"):                                        # Klammern über den Wochen
-        bei = p.get("wochen_bei") or [dauer * (0.2 + 0.12 * i) for i in range(len(p["wochen"]))]
-        je = len(_MONAT) / len(p["wochen"])
-        for i, w in enumerate(p["wochen"]):
-            if t < bei[i]:
+    grau = (96, 134, 160)
+    if p.get("wochen"):                                        # zwei Wochen im Vergleich
+        (n1, k1), (n2, k2) = p["wochen"][:2]
+        skala = float(p.get("skala", 50))
+        balken(330, 230, k1 * federn((t - 0.2) / 0.4), grau, n1, f"{k1:.0f} KM")
+        tw = t - p.get("woche_bei", dauer * 0.6)
+        ziel = float(p.get("woche_neu", k2))
+        km2 = (k2 + (ziel - k2) * weich(tw / 0.8)) * federn((t - 0.7) / 0.4)
+        if t > 0.7:
+            balken(750, 230, km2, CORAL, n2, f"{km2:.0f} KM")
+            sprung = (km2 / k1 - 1) * 100
+            _pille(d, 540, y0 + 130, f"+{sprung:.0f} %", 64, t - 1.1, fill=GELB, rand=MIDNIGHT, farbe=MIDNIGHT)
+    else:                                                      # die letzten Läufe und der Lauf von heute
+        laeufe = p.get("laeufe", [8, 10, 6, 15, 9])
+        n = len(laeufe) + 1
+        schritt = (x1 - x0 - 80) / n
+        bw = schritt * 0.66
+        lang_i = max(range(len(laeufe)), key=lambda i: laeufe[i])
+        hervor = p.get("laengster_bei") is not None and t >= p["laengster_bei"]
+        for i, km in enumerate(laeufe):
+            k = 1.0 if p.get("fertig") else federn((t - 0.1 - i * 0.1) / 0.3)
+            if k <= 0:
                 continue
-            xa, xb, yk = bx(i * je) - 4, bx((i + 1) * je - 1) + bw + 4, grund_y - voll - 90
-            d.line([(xa, yk + 22), (xa, yk), (xb, yk), (xb, yk + 22)], fill=GELB, width=5, joint="curve")
-            f = schrift(40 * federn((t - bei[i]) / 0.3))
-            d.text(((xa + xb) / 2, yk - 34), w, font=f, fill=GELB if i else CREME, anchor="mm")
-    if p.get("linie"):                                         # Grenze: längster Lauf plus zehn Prozent
-        tl = t - p.get("linie_bei", dauer * 0.5)
-        if tl > 0:
-            yl = grund_y - voll * float(p["linie"])
-            ende = x0 + 30 + (x1 - x0 - 60) * weich(tl / 0.5)
-            x = x0 + 30
-            while x < ende:
-                d.line([(x, yl), (min(x + 22, ende), yl)], fill=CREME, width=5)
-                x += 36
-            if tl > 0.3 and p.get("linie_text"):
-                d.text((x0 + 44, yl - 34), p["linie_text"], font=schrift(40), fill=CREME, anchor="lm")
-    if p.get("neu") is not None:                               # der Lauf von heute
-        tn = t - p.get("neu_bei", dauer * 0.3)
-        if tn > 0 or p.get("neu_von") is not None:
-            von = float(p.get("neu_von", 0))
-            a = von + (float(p["neu"]) - von) * weich(max(0, tn) / p.get("neu_dauer", 0.7))
-            farbe = GRUEN if p.get("neu_farbe") == "gruen" else CORAL
-            xn = bx(len(_MONAT))
-            if p.get("neu_farbe") != "gruen":                  # leichtes Glühen
-                d.rounded_rectangle([xn - 8, grund_y - voll * a - 8, xn + bw + 8, grund_y], radius=16, fill=(140, 70, 78))
-            d.rounded_rectangle([xn, grund_y - voll * a, xn + bw, grund_y], radius=10, fill=farbe)
-            if p.get("marke") and tn > p.get("neu_dauer", 0.7) * 0.8:
-                _pille(d, min(xn + bw / 2, x1 - 150), grund_y - voll * a - 54, p["marke"], 40,
-                       tn - p.get("neu_dauer", 0.7) * 0.8, fill=farbe, rand=CREME, farbe=WEISS)
-    if p.get("kopf"):                                          # kleine Zeile oben in der Karte
-        d.text((x0 + 44, y0 + 44), p["kopf"], font=schrift(34), fill=SOFT_BLUE, anchor="lm")
+            xm = x0 + 40 + schritt * (i + 0.5)
+            ist = hervor and i == lang_i
+            innen = bool(p.get("linie_km")) and km >= 12
+            oben = balken(xm, bw, km * k, SOFT_BLUE if ist else grau, g=56 if ist else 44,
+                          text_farbe=CREME if ist or not hervor else (150, 176, 196), innen=innen)
+            if ist:
+                d.text((xm, oben - (130 if innen else 96)), "LÄNGSTER", font=schrift(38), fill=GELB, anchor="mm")
+        xh = x0 + 40 + schritt * (n - 0.5)
+        d.text((xh, grund_y + 44), "HEUTE", font=schrift(34), fill=SOFT_BLUE, anchor="mm")
+        if p.get("linie_km"):                                  # Grenze: längster Lauf plus zehn Prozent
+            tl = t - p.get("linie_bei", dauer * 0.5)
+            if tl > 0:
+                yl = grund_y - hoch * float(p["linie_km"]) / skala
+                ende = x0 + 30 + (x1 - x0 - 60) * weich(tl / 0.5)
+                x = x0 + 30
+                while x < ende:
+                    d.line([(x, yl), (min(x + 24, ende), yl)], fill=GELB, width=6)
+                    x += 40
+                if tl > 0.3 and p.get("linie_text"):
+                    d.text((x0 + 44, yl - 40), p["linie_text"], font=schrift(48), fill=GELB, anchor="lm")
+        if p.get("neu_km") is not None:
+            tn = t - p.get("neu_bei", dauer * 0.3)
+            if tn > 0 or p.get("neu_von_km") is not None:
+                von = float(p.get("neu_von_km", 0))
+                km = von + (float(p["neu_km"]) - von) * weich(max(0, tn) / p.get("neu_dauer", 0.7))
+                farbe = GRUEN if p.get("neu_farbe") == "gruen" else CORAL
+                oben = balken(xh, bw, km, farbe, g=60, innen=bool(p.get("linie_km")))
+                if p.get("marke") and tn > p.get("neu_dauer", 0.7):
+                    _pille(d, xh - 20, oben - 110, p["marke"], 44, tn - p.get("neu_dauer", 0.7), fill=farbe, rand=CREME, farbe=WEISS)
     _pille(d, B / 2 + 110, 1240, p.get("pille", ""), p.get("pille_g", 78), t - p.get("pille_bei", dauer * 0.6),
            fill=GRUEN if p.get("pille_farbe") == "gruen" else CORAL, rand=MIDNIGHT, farbe=WEISS)
     return img
