@@ -31,62 +31,68 @@
  "szenen": [
   {
    "bild": "laufbalken",
-   "titel": "5.205 LÄUFER",
-   "kopf": "18 MONATE · 588.071 LÄUFE",
+   "titel": "DIE 10-%-REGEL",
+   "kopf": "5.205 LÄUFER · 18 MONATE",
    "wochen": [
     "WOCHE 1",
     "+12 %",
     "−5 %",
     "+25 %"
    ],
-   "pille": "KEIN ZUSAMMENHANG",
-   "pille_g": 70,
-   "text": "Die Zehn-Prozent-Regel schützt dich nicht. Bei über fünftausend Läufern sagten Sprünge im Wochenumfang keine Verletzung voraus.",
+   "pille": "VERLETZUNGSRISIKO: GLEICH",
+   "pille_g": 58,
+   "text": "Die Zehn-Prozent-Regel soll dich vor Verletzungen schützen. Bei über fünftausend Läufern tat sie das nicht: Sprünge im Wochenumfang erhöhten das Verletzungsrisiko nicht.",
    "voll": 290,
    "teile": [
     [
      0.0,
-     2.2,
-     5
+     2.85,
+     7
     ],
     [
-     2.2,
-     6.73,
-     11
+     2.85,
+     5.35,
+     8
+    ],
+    [
+     5.35,
+     8.57,
+     7
     ]
    ],
    "wochen_bei": [
-    2.3,
-    3.1,
-    3.8,
-    4.5
+    5.45,
+    5.95,
+    6.45,
+    6.95
    ],
-   "pille_bei": 5.0
+   "pille_bei": 7.35
   },
   {
    "bild": "laufbalken",
-   "titel": "EIN LAUF ZÄHLT",
+   "titel": "GEFÄHRLICH: EIN LAUF",
    "laengster": "LÄNGSTER",
    "neu": 1.25,
    "pille": "LÄNGER ALS DEIN LÄNGSTER",
    "pille_g": 58,
-   "text": "Entscheidend war ein einzelner Lauf: länger als dein längster der letzten dreißig Tage.",
+   "text": "Gefährlich war ein einzelner Lauf: länger als dein längster der letzten dreißig Tage.",
    "voll": 290,
    "fertig": true,
    "teile": [
     [
-     6.73,
-     8.55,
+     8.57,
+     10.47,
      5
     ],
     [
-     8.55,
-     11.12,
+     10.47,
+     13.06,
      8
     ]
    ],
-   "neu_bei": 1.82,
-   "pille_bei": 2.42
+   "neu_bei": 1.9,
+   "pille_bei": 2.5,
+   "titel_g": 92
   },
   {
    "bild": "laufbalken",
@@ -98,24 +104,24 @@
    "neu": 1.2,
    "neu_bei": 0.4,
    "marke": "+20 %",
-   "pille": "RISIKO +64 %",
-   "pille_g": 92,
+   "pille": "VERLETZUNGSRISIKO +64 %",
+   "pille_g": 60,
    "text": "Schon zehn bis dreißig Prozent länger: Das Verletzungsrisiko stieg um vierundsechzig Prozent.",
    "voll": 290,
    "fertig": true,
    "teile": [
     [
-     11.12,
-     13.12,
+     13.06,
+     15.2,
      6
     ],
     [
-     13.12,
-     16.39,
+     15.2,
+     17.97,
      6
     ]
    ],
-   "pille_bei": 2.91
+   "pille_bei": 3.04
   },
   {
    "bild": "laufbalken",
@@ -128,65 +134,71 @@
    "neu_bei": 0.4,
    "neu_dauer": 0.9,
    "marke": "2×",
-   "pille": "RISIKO ×2,3",
-   "pille_g": 96,
-   "text": "Mehr als doppelt so lang: Das Risiko war zwei Komma drei mal so hoch.",
+   "pille": "VERLETZUNGSRISIKO ×2,3",
+   "pille_g": 60,
+   "text": "Mehr als doppelt so lang: Das Verletzungsrisiko war zwei Komma drei mal so hoch.",
    "fertig": true,
    "teile": [
     [
-     16.39,
-     17.13,
+     17.97,
+     19.37,
      5
     ],
     [
-     17.13,
-     19.57,
+     19.37,
+     22.13,
      9
     ]
    ],
-   "pille_bei": 1.34
+   "pille_bei": 2.3
   },
   {
    "bild": "laufbalken",
-   "titel": "DEINE GRENZE",
+   "titel": "SO BLEIBST DU GESUND",
    "laengster": "15 KM",
    "laengster_g": 40,
-   "laengster_bei": 2.47,
+   "laengster_bei": 3.81,
    "linie": 1.1,
    "linie_text": "GRENZE 16,5 KM",
    "neu": 1.06,
    "neu_farbe": "gruen",
-   "neu_bei": 6.2,
+   "neu_bei": 6.71,
    "pille": "LÄNGSTER LAUF + 10 %",
    "pille_g": 62,
    "pille_farbe": "gruen",
-   "text": "Die Faustregel: Nimm deinen längsten Lauf der letzten dreißig Tage, zum Beispiel fünfzehn Kilometer. Plus zehn Prozent: Das ist deine Grenze.",
+   "text": "So bleibst du gesund: Nimm deinen längsten Lauf der letzten dreißig Tage, zum Beispiel fünfzehn Kilometer. Plus zehn Prozent: Das ist deine Grenze.",
    "voll": 290,
    "fertig": true,
    "teile": [
     [
-     19.57,
-     20.44,
-     2
+     22.13,
+     23.38,
+     4
     ],
     [
-     20.44,
-     24.98,
-     12
+     23.38,
+     25.94,
+     8
     ],
     [
-     24.98,
-     25.77,
+     25.94,
+     27.57,
+     4
+    ],
+    [
+     27.57,
+     28.84,
      3
     ],
     [
-     25.77,
-     26.95,
+     28.84,
+     30.12,
      4
     ]
    ],
-   "linie_bei": 5.41,
-   "pille_bei": 5.81
+   "linie_bei": 5.44,
+   "pille_bei": 5.84,
+   "titel_g": 92
   },
   {
    "bild": "schluss",
@@ -195,8 +207,8 @@
    "text": "Wie lang war dein längster Lauf im letzten Monat?",
    "teile": [
     [
-     26.95,
-     29.25,
+     30.12,
+     32.3,
      9
     ]
    ]
@@ -205,27 +217,27 @@
  "zeiten": [
   [
    0.0,
-   6.73
+   8.57
   ],
   [
-   6.73,
-   11.12
+   8.57,
+   13.06
   ],
   [
-   11.12,
-   16.39
+   13.06,
+   17.97
   ],
   [
-   16.39,
-   19.57
+   17.97,
+   22.13
   ],
   [
-   19.57,
-   26.95
+   22.13,
+   30.12
   ],
   [
-   26.95,
-   30.22
+   30.12,
+   33.38
   ]
  ]
 }

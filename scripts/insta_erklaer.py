@@ -3463,7 +3463,7 @@ def sz_laufbalken(t: float, dauer: float, p: dict | None = None) -> Image.Image:
     längsten Lauf), `pille` (Aussage unten)."""
     p = p or {}
     img = tag(t * 0.6)
-    aufkleben(img, lauf(t, tempo=1.5, hoehe=300), 250, 1404)
+    aufkleben(img, lauf(t, tempo=1.5, hoehe=300), p.get("lauf_x", 150), 1404)
     d = ImageDraw.Draw(img)
     pop(d, B / 2, 430, p.get("titel", ""), p.get("titel_g", 110), t - 0.05, fill=MIDNIGHT, kontur=CREME)
     x0, y0, x1, y1 = 50, 500, B - 50, 1080
