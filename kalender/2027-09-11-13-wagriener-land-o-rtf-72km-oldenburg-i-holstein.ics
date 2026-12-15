@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-13-wagriener-land-o-rtf-72km-oldenburg-i-holstein@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:13. Wagriener Land O-RTF – RTF 72 km
+LOCATION:Oldenburg i. Holstein\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 72 km\nhttp://www.rst-luebe
+ ck.de
+TRANSP:TRANSPARENT
+URL:http://www.rst-luebeck.de
+END:VEVENT
+END:VCALENDAR

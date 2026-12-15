@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-24-bacchus-pokal-jedermann-37-4km-offenburg@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Bacchus Pokal Jedermann – Hobbyrennen 37.4 km (Termin vorläufig)
+LOCATION:Offenburg\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 37.4 km\nhttps://www.rsg-offenburg-fessenbach.de/12-bacchus-
+ pokal-2027/
+TRANSP:TRANSPARENT
+URL:https://www.rsg-offenburg-fessenbach.de/12-bacchus-pokal-2027/
+END:VEVENT
+END:VCALENDAR

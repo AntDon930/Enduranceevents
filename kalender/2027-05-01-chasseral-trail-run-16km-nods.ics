@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-chasseral-trail-run-16km-nods@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20271003
+SUMMARY:Chasseral Trail Run
+LOCATION:Nods\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 16 km\nhttps://hotel-chassera
+ l.ch/events/chasseral-trail-run-2027/
+TRANSP:TRANSPARENT
+URL:https://hotel-chasseral.ch/events/chasseral-trail-run-2027/
+END:VEVENT
+END:VCALENDAR

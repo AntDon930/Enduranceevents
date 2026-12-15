@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-kleeblatt-rtf-36km-riegelsberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Kleeblatt RTF – RTF 36 km
+LOCATION:Riegelsberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 36 km\nhttps://www.rsf-phoe
+ nix.de
+TRANSP:TRANSPARENT
+URL:https://www.rsf-phoenix.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-swim-run-bad-salzungen-x-bad-salzungen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Swim&Run Bad Salzungen
+LOCATION:Bad Salzungen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: -\nhttps://www.triathlon
+ verein-werratal.de/swim-and-run/
+TRANSP:TRANSPARENT
+URL:https://www.triathlonverein-werratal.de/swim-and-run/
+END:VEVENT
+END:VCALENDAR

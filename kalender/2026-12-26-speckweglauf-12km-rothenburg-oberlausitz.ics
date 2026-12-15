@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Speckweglauf – 12 km Lauf (Jahrgang 2014 und älter)
 LOCATION:Rothenburg/Oberlausitz\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 km\nhttps://my.raceresult
- .com/430912/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 km\nhttps://speckweglauf.
+ com/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/430912/
+URL:https://speckweglauf.com/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-echterdinger-duathlon-2-5km-leinfelden-echterdingen@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Echterdinger Duathlon – 2\,5 km Laufen
+LOCATION:Leinfelden-Echterdingen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 2.5 km\nhttps://duathlo
+ n-echterdingen.com/Duathlon/Ausschreibung-Duathlon/
+TRANSP:TRANSPARENT
+URL:https://duathlon-echterdingen.com/Duathlon/Ausschreibung-Duathlon/
+END:VEVENT
+END:VCALENDAR

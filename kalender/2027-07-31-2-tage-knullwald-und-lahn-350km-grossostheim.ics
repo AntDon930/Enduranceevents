@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-2-tage-knullwald-und-lahn-350km-grossostheim@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:2 Tage Knüllwald und Lahn
+LOCATION:Großostheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 350 km\nhttps://www.rsv-wen
+ igumstadt.de
+TRANSP:TRANSPARENT
+URL:https://www.rsv-wenigumstadt.de
+END:VEVENT
+END:VCALENDAR

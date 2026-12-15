@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Illertisser RunBikeRock
 LOCATION:Illertissen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.zeitgem
- aess.info/event.php?ACCESSCODE=202706061
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://runbikerock
+ .com/
 TRANSP:TRANSPARENT
-URL:https://www.zeitgemaess.info/event.php?ACCESSCODE=202706061
+URL:https://runbikerock.com/
 END:VEVENT
 END:VCALENDAR

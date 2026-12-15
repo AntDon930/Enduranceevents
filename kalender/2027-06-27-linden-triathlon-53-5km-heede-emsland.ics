@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-linden-triathlon-53-5km-heede-emsland@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Linden Triathlon
+LOCATION:Heede (Emsland)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 53.5 km\nhttps://www.rwhe
+ ede.de/index.php/linden-triathlon-2027
+TRANSP:TRANSPARENT
+URL:https://www.rwheede.de/index.php/linden-triathlon-2027
+END:VEVENT
+END:VCALENDAR

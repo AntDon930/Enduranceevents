@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-langenberg-cross-duathlon-14km-klintum-leck@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Langenberg Cross-Duathlon
+LOCATION:Klintum (Leck)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 14 km\nhttps://my.racer
+ esult.com/433995/home
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/433995/home
+END:VEVENT
+END:VCALENDAR

@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:Blaufränkischland Marathon – 10\,4 km Bewerb
 LOCATION:Deutschkreutz\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.4 km\nhttps://www.time-no
- w-sports.at/blaufraenkischland-marathon-2027/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.4 km\nhttps://blaufraenki
+ schland-marathon.at/
 TRANSP:TRANSPARENT
-URL:https://www.time-now-sports.at/blaufraenkischland-marathon-2027/
+URL:https://blaufraenkischland-marathon.at/
 END:VEVENT
 END:VCALENDAR

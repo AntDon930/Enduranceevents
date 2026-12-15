@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-fahrrad-festival-43km-bad-homburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:FahrRad Festival – RTF 43 km
+LOCATION:Bad Homburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 43 km\nhttps://www.radfahrc
+ lub.de
+TRANSP:TRANSPARENT
+URL:https://www.radfahrclub.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-laufcup-uzwil-henau-14-9km-uzwil-henau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Laufcup Uzwil-Henau
+LOCATION:Uzwil-Henau\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 14.9 km\nhttps://www.lauf-cu
+ p.ch
+TRANSP:TRANSPARENT
+URL:https://www.lauf-cup.ch
+END:VEVENT
+END:VCALENDAR

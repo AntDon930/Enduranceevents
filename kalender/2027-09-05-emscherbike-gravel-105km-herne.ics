@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-emscherbike-gravel-105km-herne@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Emscherbike GRAVEL – Gravel Ride 105 km
+LOCATION:Herne\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 105 km\nhttps://www.rsg-her
+ ne.de
+TRANSP:TRANSPARENT
+URL:https://www.rsg-herne.de
+END:VEVENT
+END:VCALENDAR

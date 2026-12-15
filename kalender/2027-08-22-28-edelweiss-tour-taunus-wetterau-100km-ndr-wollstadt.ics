@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-28-edelweiss-tour-taunus-wetterau-100km-ndr-wollstadt@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:28. EDELWEISS Tour Taunus - Wetterau – CTF 100 km
+LOCATION:Ndr.Wöllstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 100 km\nhttps://www.r
+ c-edelweiss.de
+TRANSP:TRANSPARENT
+URL:https://www.rc-edelweiss.de
+END:VEVENT
+END:VCALENDAR

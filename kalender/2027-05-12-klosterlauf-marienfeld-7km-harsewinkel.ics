@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-12-klosterlauf-marienfeld-7km-harsewinkel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Klosterlauf Marienfeld
+LOCATION:Harsewinkel\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttp://volksbanken-nig
+ htcup.de/?page_id=1911
+TRANSP:TRANSPARENT
+URL:http://volksbanken-nightcup.de/?page_id=1911
+END:VEVENT
+END:VCALENDAR

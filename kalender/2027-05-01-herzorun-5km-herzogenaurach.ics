@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:HerzoRun – 5 km Straßenlauf
 LOCATION:Herzogenaurach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ladv.de/aussch
- reibung/detail/50038/9.-HerzoRun-2027-Herzogenaurach.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.tsherzogen
+ aurach.de/own_pages/view/12
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/50038/9.-HerzoRun-2027-Herzogenau
- rach.htm
+URL:https://www.tsherzogenaurach.de/own_pages/view/12
 END:VEVENT
 END:VCALENDAR

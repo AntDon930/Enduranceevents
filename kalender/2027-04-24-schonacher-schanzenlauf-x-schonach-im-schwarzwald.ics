@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Schonacher Schanzenlauf
 LOCATION:Schonach im Schwarzwald\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://my.raceresult.com/
- 432722/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.schonacher-sch
+ anzenlauf.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/432722/
+URL:https://www.schonacher-schanzenlauf.de/
 END:VEVENT
 END:VCALENDAR

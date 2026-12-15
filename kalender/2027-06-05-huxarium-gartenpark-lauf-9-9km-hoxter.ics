@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-huxarium-gartenpark-lauf-9-9km-hoxter@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Huxarium Gartenpark Lauf – 9\,9 km für alle Klassen
+LOCATION:Höxter\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9.9 km\nhttps://my.raceresul
+ t.com/439552/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/439552/
+END:VEVENT
+END:VCALENDAR

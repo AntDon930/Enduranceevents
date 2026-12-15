@@ -11,9 +11,11 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Wittenberger Erdbeerlauf
 LOCATION:Lutherstadt Wittenberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://my.raceresult.
- com/434764/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.ksb-witten
+ berg.de/aktuelles/die-vorfreude-beginnt-am-25-11-2026-um-18-uhr-oeffnet-d
+ ie-anmeldung.html
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434764/
+URL:https://www.ksb-wittenberg.de/aktuelles/die-vorfreude-beginnt-am-25-11
+ -2026-um-18-uhr-oeffnet-die-anmeldung.html
 END:VEVENT
 END:VCALENDAR

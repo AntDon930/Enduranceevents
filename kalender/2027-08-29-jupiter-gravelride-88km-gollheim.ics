@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-jupiter-gravelride-88km-gollheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Jupiter Gravelride – Gravel Ride 88 km
+LOCATION:Göllheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 88 km\nhttps://www.rv-falke
+ -donnersberg.de/veranstaltungen/jupiter-gravelride/
+TRANSP:TRANSPARENT
+URL:https://www.rv-falke-donnersberg.de/veranstaltungen/jupiter-gravelride
+ /
+END:VEVENT
+END:VCALENDAR

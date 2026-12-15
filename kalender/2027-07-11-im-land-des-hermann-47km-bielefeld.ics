@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-im-land-des-hermann-47km-bielefeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Im Land des Hermann – RTF 47 km
+LOCATION:Bielefeld\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 47 km\nhttps://www.tsve.de/
+ radsport/
+TRANSP:TRANSPARENT
+URL:https://www.tsve.de/radsport/
+END:VEVENT
+END:VCALENDAR

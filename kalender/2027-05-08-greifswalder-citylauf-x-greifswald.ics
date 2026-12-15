@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Greifswalder Citylauf
 LOCATION:Greifswald\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /435058/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.citylauf-grei
+ fswald.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/435058/
+URL:https://www.citylauf-greifswald.de/
 END:VEVENT
 END:VCALENDAR

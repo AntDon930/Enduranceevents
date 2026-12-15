@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-triathlon-der-ifl-hof-x-hof@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Triathlon der IfL Hof
+LOCATION:Hof\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.zeitgemaes
+ s.info/event.php?ACCESSCODE=202707111
+TRANSP:TRANSPARENT
+URL:https://www.zeitgemaess.info/event.php?ACCESSCODE=202707111
+END:VEVENT
+END:VCALENDAR

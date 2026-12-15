@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-oberlausitztrail-31-5km-neukirch-lausitz@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Oberlausitztrail – Mittlerer Oberlausitztrail
+LOCATION:Neukirch/Lausitz\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 31.5 km\nhttps://www.oberlaus
+ itztrail.de/de/index.html
+TRANSP:TRANSPARENT
+URL:https://www.oberlausitztrail.de/de/index.html
+END:VEVENT
+END:VCALENDAR

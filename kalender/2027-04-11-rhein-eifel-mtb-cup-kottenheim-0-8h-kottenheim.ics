@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-rhein-eifel-mtb-cup-kottenheim-0-8h-kottenheim@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Rhein-Eifel-MTB-Cup Kottenheim – Cross-Country 2.7 km
+LOCATION:Kottenheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 45 min\nhttps://www.r
+ hein-eifel-mtb-cup.de/veranstalter/rsc-mayen
+TRANSP:TRANSPARENT
+URL:https://www.rhein-eifel-mtb-cup.de/veranstalter/rsc-mayen
+END:VEVENT
+END:VCALENDAR

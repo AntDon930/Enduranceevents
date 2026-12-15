@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Silvesterlauf Aue – 10 km Lauf
 LOCATION:Schneeberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/378886/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.fce-winte
+ rsport.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/378886/
+URL:https://www.fce-wintersport.de/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-fleiner-cross-serie-x-talheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Fleiner Cross- Serie
+LOCATION:Talheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://ladv.de/ausschreib
+ ung/detail/50018/59.-Fleiner-Cross-Serie-2027-1.-Lauf-Flein.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50018/59.-Fleiner-Cross-Serie-202
+ 7-1.-Lauf-Flein.htm
+END:VEVENT
+END:VCALENDAR

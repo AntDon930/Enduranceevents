@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-auf-den-spuren-des-maltriz-37km-riegelsberg@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Auf den Spuren des Maltriz – CTF 37 km
+LOCATION:Riegelsberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 37 km\nhttp://www.rsf
+ -phoenix.de
+TRANSP:TRANSPARENT
+URL:http://www.rsf-phoenix.de
+END:VEVENT
+END:VCALENDAR

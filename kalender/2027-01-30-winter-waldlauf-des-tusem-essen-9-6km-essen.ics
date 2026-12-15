@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Winter-Waldlauf des TUSEM Essen – 9.600 m Hauptlauf
 LOCATION:Essen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9.6 km\nhttps://my.raceresul
- t.com/434615/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9.6 km\nhttps://tusem-leicht
+ athletik.de/winter-waldlauf/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434615/
+URL:https://tusem-leichtathletik.de/winter-waldlauf/
 END:VEVENT
 END:VCALENDAR

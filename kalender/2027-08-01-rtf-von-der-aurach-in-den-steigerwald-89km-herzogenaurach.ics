@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-rtf-von-der-aurach-in-den-steigerwald-89km-herzogenaurach@a
+ ntdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:RTF - Von der Aurach in den Steigerwald – RTF 89 km
+LOCATION:Herzogenaurach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 89 km\nhttp://rc-herzogenau
+ rach.de/
+TRANSP:TRANSPARENT
+URL:http://rc-herzogenaurach.de/
+END:VEVENT
+END:VCALENDAR

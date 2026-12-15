@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-hennefer-radsporttag-ctf-55km-hennef@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Hennefer Radsporttag CTF – CTF 55 km
+LOCATION:Hennef\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 55 km\nhttps://www.ra
+ dclub-cito-hennef.de
+TRANSP:TRANSPARENT
+URL:https://www.radclub-cito-hennef.de
+END:VEVENT
+END:VCALENDAR

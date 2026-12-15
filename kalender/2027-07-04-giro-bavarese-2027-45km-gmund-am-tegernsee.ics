@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-giro-bavarese-2027-45km-gmund-am-tegernsee@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Giro Bavarese 2027 – RTF 45 km
+LOCATION:Gmund am Tegernsee\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 45 km\nhttp://bicibavarese.
+ de
+TRANSP:TRANSPARENT
+URL:http://bicibavarese.de
+END:VEVENT
+END:VCALENDAR

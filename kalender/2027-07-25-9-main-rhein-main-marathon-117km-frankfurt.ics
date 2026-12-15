@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-25-9-main-rhein-main-marathon-117km-frankfurt@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:9. Main-Rhein-Main-Marathon – Radmarathon 117 km
+LOCATION:Frankfurt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 117 km\nhttps://rsc-edelwei
+ ss.de/
+TRANSP:TRANSPARENT
+URL:https://rsc-edelweiss.de/
+END:VEVENT
+END:VCALENDAR

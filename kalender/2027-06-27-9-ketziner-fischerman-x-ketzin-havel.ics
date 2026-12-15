@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:9. Ketziner Fischerman – Sprint
 LOCATION:Ketzin/Havel\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.ketzin.de/
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: -\nhttps://www.ketzin.de
+ /
 TRANSP:TRANSPARENT
 URL:https://www.ketzin.de/
 END:VEVENT

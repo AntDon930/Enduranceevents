@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cross im Grund
 LOCATION:Erfurt\, Deutschland
-DESCRIPTION:Sportart: Laufen / Hindernis\nLänge: 13 km\nhttps://my.raceres
- ult.com/383400/
+DESCRIPTION:Sportart: Laufen / Hindernis\nLänge: 13 km\nhttps://www.ocr-sq
+ uad-erfurt.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/383400/
+URL:https://www.ocr-squad-erfurt.de/
 END:VEVENT
 END:VCALENDAR

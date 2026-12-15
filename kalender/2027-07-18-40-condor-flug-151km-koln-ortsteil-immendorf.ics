@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-40-condor-flug-151km-koln-ortsteil-immendorf@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:40. Condor-Flug – RTF 151 km
+LOCATION:Köln Ortsteil Immendorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 151 km\nhttp://www.tsv-Imme
+ ndorf.de
+TRANSP:TRANSPARENT
+URL:http://www.tsv-Immendorf.de
+END:VEVENT
+END:VCALENDAR

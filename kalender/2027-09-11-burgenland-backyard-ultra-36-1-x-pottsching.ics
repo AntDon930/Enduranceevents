@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-burgenland-backyard-ultra-36-1-x-pottsching@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Burgenland Backyard Ultra 36+1
+LOCATION:Pöttsching\, Österreich
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://ww
+ w.laufkraft-events.at/events/backyard-ultra/
+TRANSP:TRANSPARENT
+URL:https://www.laufkraft-events.at/events/backyard-ultra/
+END:VEVENT
+END:VCALENDAR

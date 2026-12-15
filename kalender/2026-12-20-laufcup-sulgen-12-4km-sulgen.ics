@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-laufcup-sulgen-12-4km-sulgen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Laufcup Sulgen
+LOCATION:Sulgen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12.4 km\nhttps://www.lauf-cu
+ p.ch
+TRANSP:TRANSPARENT
+URL:https://www.lauf-cup.ch
+END:VEVENT
+END:VCALENDAR

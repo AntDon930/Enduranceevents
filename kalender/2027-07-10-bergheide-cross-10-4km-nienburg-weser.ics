@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-10-bergheide-cross-10-4km-nienburg-weser@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Bergheide-Cross – 10\,4 km Crosslauf ab 16 Jahren
+LOCATION:Nienburg/Weser\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10.4 km\nhttps://www.bergheid
+ e-cross.de/
+TRANSP:TRANSPARENT
+URL:https://www.bergheide-cross.de/
+END:VEVENT
+END:VCALENDAR

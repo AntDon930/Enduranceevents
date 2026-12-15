@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-09-kalterersee-triathlon-40km-seit@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Kalterersee Triathlon
+LOCATION:Seit\, Italien (Südtirol)
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 40 km\nhttps://www.kalter
+ ersee-triathlon.com/
+TRANSP:TRANSPARENT
+URL:https://www.kalterersee-triathlon.com/
+END:VEVENT
+END:VCALENDAR

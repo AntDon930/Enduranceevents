@@ -7990,21 +7990,28 @@
   "ort": "Güntersleben",
   "url": "https://www.tsv-guentersleben.de/seite/360522/bike-marathon.html",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.tsv-guentersleben.de/seite/360522/ausschreibung.html",
+   "https://www.tsv-guentersleben.de/seite/393484/strecken.html",
+   "https://www.tsv-guentersleben.de/seite/365734/ausdauersport.html"
+  ],
   "kuenftige_termine": [
-   "2026-12-11",
-   "2026-12-12"
+   "2027-01-09"
   ],
   "kandidaten": [],
-  "textlaenge": 7870,
+  "textlaenge": 20335,
   "nennt_den_lauf": [
    "maintal"
   ],
   "seiten_km": [
+   3.8,
    15.0,
    25.0,
-   42.2
+   42.0,
+   42.2,
+   180.0
   ],
   "flag": "NICHTS"
  },
@@ -10894,15 +10901,33 @@
   "ort": "Mössingen",
   "url": "https://www.lg-steinlach-zollern.de/",
   "letzte_ausgabe": "2026-10-04",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.lg-steinlach-zollern.de/veranstaltungen/moessinger-stadtlauf/strecken",
+   "https://www.lg-steinlach-zollern.de/abteilungen/triathlon/tria-kalender",
+   "https://www.lg-steinlach-zollern.de/veranstaltungen/moessinger-stadtlauf/roewa-stadtlauf",
+   "https://www.lg-steinlach-zollern.de/veranstaltungen/moessinger-stadtlauf/hall-of-fame",
+   "https://www.lg-steinlach-zollern.de/veranstaltungen/vollmondlauf"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 5138,
+  "textlaenge": 36720,
   "nennt_den_lauf": [
    "mossinger"
   ],
   "seiten_km": [
+   1.8,
+   1.9,
+   2.0,
+   2.5,
+   4.0,
+   5.0,
+   5.1,
+   5.2,
+   7.5,
+   8.0,
+   10.0,
    21.1
   ],
   "flag": "NICHTS"
@@ -11622,7 +11647,7 @@
   "ort": "Salzburg",
   "url": "https://jedermannlauf.at/",
   "letzte_ausgabe": "2026-10-04",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -12406,19 +12431,31 @@
   "ort": "Burgbernheim",
   "url": "https://www.tsvburgbernheim.de/index.php/b-u-t/start",
   "letzte_ausgabe": "2026-10-24",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.tsvburgbernheim.de/index.php/berglauf/ausschreibung",
+   "https://www.tsvburgbernheim.de/index.php/berglauf/strecke",
+   "https://www.tsvburgbernheim.de/index.php/abteilungen/tennis/termine",
+   "https://www.tsvburgbernheim.de/index.php/berglauf/anmeldung",
+   "https://www.tsvburgbernheim.de/index.php/b-u-t/infos"
+  ],
   "kuenftige_termine": [
-   "2026-11-14",
-   "2026-11-15",
-   "2026-11-28",
-   "2026-12-06",
-   "2026-12-12"
+   "2026-12-20",
+   "2027-01-16",
+   "2027-02-27",
+   "2027-03-13"
   ],
   "kandidaten": [],
-  "textlaenge": 4943,
+  "textlaenge": 30425,
   "nennt_den_lauf": [
    "host:burgbernheim"
+  ],
+  "seiten_km": [
+   2.0,
+   5.6,
+   10.0,
+   13.4
   ],
   "flag": "NICHTS"
  },
@@ -12448,15 +12485,33 @@
   "ort": "Bochum",
   "url": "https://www.triwit.de/veranstaltungen/abendlauf/anmeldung.html",
   "letzte_ausgabe": "2026-10-31",
-  "geprueft_am": "2026-11-02",
-  "status": 200,
-  "kuenftige_termine": [],
+  "geprueft_am": "2026-12-15",
+  "status": 404,
+  "startseite": 200,
+  "umgezogen": "https://www.triwit.de/",
+  "reiter": [
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=743&Itemid=396",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=4761&Itemid=1342",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=4763&Itemid=1344",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=1515&Itemid=946",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=1566&Itemid=948"
+  ],
+  "kuenftige_termine": [
+   "2030-12-31"
+  ],
   "kandidaten": [],
-  "textlaenge": 2165,
+  "textlaenge": 27577,
   "nennt_den_lauf": [
    "wittener"
   ],
   "seiten_km": [
+   1.0,
+   1.2,
+   1.5,
+   4.5,
+   5.0,
+   10.0,
+   18.6,
    42.2
   ],
   "flag": "NICHTS"
@@ -12466,26 +12521,29 @@
   "ort": "Ralingen",
   "url": "https://www.euro-cross.de/",
   "letzte_ausgabe": "2026-10-31",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.euro-cross.de/wettbewerbe"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 162,
+  "textlaenge": 325,
   "nennt_den_lauf": [
    "trier"
   ],
-  "flag": "LEER"
+  "flag": "NICHTS"
  },
  "halloweenlauf stadtlauf tsv|buchen": {
   "name": "Halloweenlauf Stadtlauf TSV Buchen 2026",
   "ort": "Buchen",
   "url": "https://www.time2finish.de",
   "letzte_ausgabe": "2026-10-31",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 2017,
+  "textlaenge": 2032,
   "nennt_den_lauf": [],
   "flag": "NICHTS"
  },
@@ -12494,15 +12552,25 @@
   "ort": "Rüggisberg",
   "url": "https://www.gantrischtrail.com",
   "letzte_ausgabe": "2026-11-01",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 2109,
+  "reiter": [
+   "https://www.gantrischtrail.com/strecke",
+   "https://www.gantrischtrail.com/programm",
+   "https://www.gantrischtrail.com/information",
+   "https://www.gantrischtrail.com/teilnehmerliste-1"
+  ],
+  "kuenftige_termine": [
+   "2027-11-07"
+  ],
+  "kandidaten": [
+   "2027-11-07"
+  ],
+  "textlaenge": 5104,
   "nennt_den_lauf": [
    "host:gantrisch"
   ],
-  "flag": "NICHTS"
+  "flag": "NEU"
  },
  "freundschaftslauf llg wustweiler|illingen": {
   "name": "22. Freundschaftslauf der LLG Wustweiler",
@@ -13757,15 +13825,19 @@
   "ort": "Wuppertal",
   "url": "https://schwebebahn-lauf.de/schwebebahn-lauf/",
   "letzte_ausgabe": "2027-06-13",
-  "geprueft_am": "2026-10-05",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://schwebebahn-lauf.de/event-spiele/",
+   "https://schwebebahn-lauf.de/event-spiele/wupperhuepfer/"
+  ],
   "kuenftige_termine": [
-   "2026-11-07",
+   "2026-12-24",
    "2027-04-30",
    "2027-06-13"
   ],
   "kandidaten": [],
-  "textlaenge": 6247,
+  "textlaenge": 11156,
   "nennt_den_lauf": [
    "host:schwebebahn"
   ],
@@ -13774,6 +13846,7 @@
    4.0,
    5.0,
    10.0,
+   15.0,
    21.1
   ],
   "flag": "NICHTS"
@@ -14209,21 +14282,39 @@
   "ort": "Freudenstadt-Grüntal",
   "url": "https://neckarlauf.com/geh-heim-lauf.html",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
-  "status": "fehler:ConnectionError",
-  "startseite": "fehler:ConnectionError",
-  "flag": "FEHLER"
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [
+   "2027-04-17",
+   "2027-10-03"
+  ],
+  "kandidaten": [
+   "2027-10-03"
+  ],
+  "textlaenge": 2325,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   3.6
+  ],
+  "flag": "NEU?"
  },
  "arkona kap|putgarten": {
   "name": "Kap-Arkona-Lauf",
   "ort": "Putgarten",
   "url": "https://kap-arkona-lauf.de",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://kap-arkona-lauf.de/strecken",
+   "https://kap-arkona-lauf.de/strecken/21-1-km-halbmarathon",
+   "https://kap-arkona-lauf.de/strecken/10-km",
+   "https://kap-arkona-lauf.de/strecken/400-m-kids"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 7973,
+  "textlaenge": 13880,
   "nennt_den_lauf": [
    "host:arkona"
   ],
@@ -14239,22 +14330,29 @@
   "ort": "Hannover",
   "url": "https://radsportgemeinschaft-hannover.de/",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://radsportgemeinschaft-hannover.de/termine/",
+   "https://radsportgemeinschaft-hannover.de/termine/veranstaltungen/",
+   "https://radsportgemeinschaft-hannover.de/events/vereinsabend-3-2026-12-18/",
+   "https://radsportgemeinschaft-hannover.de/events/frauentraining-winterpause-2026-12-15/",
+   "https://radsportgemeinschaft-hannover.de/events/vereinsabend-3-2027-01-15/"
+  ],
   "kuenftige_termine": [
-   "2026-11-15",
-   "2026-11-16",
-   "2026-11-20",
-   "2026-11-22",
-   "2026-11-23",
-   "2026-11-29",
-   "2026-11-30",
-   "2026-12-04",
-   "2026-12-06",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-27",
+   "2026-12-29",
+   "2026-12-31",
+   "2027-01-03",
+   "2027-01-05",
+   "2027-01-15"
   ],
   "kandidaten": [],
-  "textlaenge": 10986,
+  "textlaenge": 59215,
   "nennt_den_lauf": [
    "host:hannover"
   ],
@@ -14268,13 +14366,11 @@
   "ort": "Heltersberg",
   "url": "https://tus06heltersberg.de/",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-20"
-  ],
+  "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 5681,
+  "textlaenge": 5647,
   "nennt_den_lauf": [],
   "seiten_km": [
    2.0
@@ -14315,11 +14411,14 @@
   "ort": "Glöwen",
   "url": "https://www.gloewen.de/unity-ultra-run-news/",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.gloewen.de/terminaenderung-eroeffnung-muehlenweg/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 4020,
+  "textlaenge": 4636,
   "nennt_den_lauf": [
    "unity"
   ],
@@ -14333,27 +14432,58 @@
   "ort": "Breckerfeld",
   "url": "https://laufenamwengeberg.com/breckerfelder-flower-power-ultra/",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://laufenamwengeberg.com/850-2/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 7499,
+  "textlaenge": 16667,
   "nennt_den_lauf": [
    "flower"
   ],
   "seiten_km": [
+   1.0,
    5.0,
    10.0,
    15.0,
    20.0,
+   22.0,
+   24.0,
    25.0,
+   27.0,
+   28.0,
+   29.0,
    30.0,
+   32.0,
+   33.0,
+   35.0,
+   36.0,
+   37.0,
    40.0,
+   41.0,
+   42.0,
+   44.0,
    45.0,
+   46.0,
    47.0,
+   48.0,
    50.0,
-   70.0,
-   100.0
+   52.0,
+   53.0,
+   54.0,
+   55.0,
+   57.0,
+   58.0,
+   59.0,
+   61.0,
+   62.0,
+   64.0,
+   66.0,
+   67.0,
+   68.0,
+   70.0
   ],
   "flag": "NICHTS"
  },
@@ -14362,11 +14492,18 @@
   "ort": "Hoppegarten",
   "url": "https://www.bwmw.club/",
   "letzte_ausgabe": "2026-10-03",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.bwmw.club/event-directory/",
+   "https://www.bwmw.club/informationen-1-maenner/",
+   "https://www.bwmw.club/informationen-senioren-ue32/",
+   "https://www.bwmw.club/informationen-senioren-ue40/",
+   "https://www.bwmw.club/informationen-senioren-ue50/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 9799,
+  "textlaenge": 32650,
   "nennt_den_lauf": [
    "waldesruh"
   ],
@@ -14402,11 +14539,14 @@
   "ort": "Bad Harzburg",
   "url": "https://nrsg.de",
   "letzte_ausgabe": "2026-10-04",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://nrsg.de/events/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 2930,
+  "textlaenge": 4917,
   "nennt_den_lauf": [
    "nordharzer"
   ],
@@ -14465,19 +14605,24 @@
   "ort": "Zwickau",
   "url": "https://sv-vorwaerts-zwickau.de/",
   "letzte_ausgabe": "2026-10-07",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://sv-vorwaerts-zwickau.de/events/jahresabschluss-u8-u20/?occurrence=2026-12-18",
+   "https://sv-vorwaerts-zwickau.de/treppenlauf/",
+   "https://sv-vorwaerts-zwickau.de/gelungener-abschluss-der-zwickauer-laufsaison-trotz-widrigen-wetters/"
+  ],
   "kuenftige_termine": [
-   "2026-11-14",
-   "2026-11-18",
-   "2026-11-28",
-   "2026-12-12",
-   "2026-12-13"
+   "2026-12-18"
   ],
   "kandidaten": [],
-  "textlaenge": 5132,
+  "textlaenge": 15754,
   "nennt_den_lauf": [
    "stundenlauf"
+  ],
+  "seiten_km": [
+   1.7,
+   20.0
   ],
   "flag": "NICHTS"
  },
@@ -14486,15 +14631,30 @@
   "ort": "Warburg",
   "url": "https://www.warburgersv.de/veranstaltungen/archiv/29-warburger-stundenlauf-2019",
   "letzte_ausgabe": "2026-10-07",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-12-05"
+  "reiter": [
+   "https://www.warburgersv.de/termine-2023/12-warburger-diemellauf-am-25032023",
+   "https://www.warburgersv.de/events/fussballcamp-hollyvent-2025",
+   "https://www.warburgersv.de/events/real-madrid-fussballcamp",
+   "https://www.warburgersv.de/veranstaltungen/42-warburger-oktoberwochenlauf-2018",
+   "https://www.warburgersv.de/termine"
   ],
+  "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 4144,
+  "textlaenge": 26292,
   "nennt_den_lauf": [
    "host:warburger"
+  ],
+  "seiten_km": [
+   1.0,
+   1.1,
+   5.0,
+   5.9,
+   10.0,
+   10.8,
+   21.5,
+   21.9
   ],
   "flag": "NICHTS"
  },
@@ -14522,11 +14682,14 @@
   "ort": "Dautphetal",
   "url": "https://www.ssvhommertshausen.de/auwaldlauf",
   "letzte_ausgabe": "2026-10-10",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.ssvhommertshausen.de/veranstaltungen"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 2113,
+  "textlaenge": 4442,
   "nennt_den_lauf": [
    "auwald"
   ],
@@ -14590,11 +14753,11 @@
   "ort": "Schwabinger Tor",
   "url": "https://marathonmuenchen.org/",
   "letzte_ausgabe": "2026-10-11",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 10337,
+  "textlaenge": 9936,
   "nennt_den_lauf": [],
   "seiten_km": [
    10.0,
@@ -14608,15 +14771,15 @@
   "ort": "Geilenkirchen - Gillrath",
   "url": "http://www.djk-gillrath.de",
   "letzte_ausgabe": "2026-10-11",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
-   "2026-11-21",
-   "2026-12-13",
-   "2027-01-09"
+   "2026-12-16",
+   "2027-01-09",
+   "2027-01-17"
   ],
   "kandidaten": [],
-  "textlaenge": 4850,
+  "textlaenge": 4935,
   "nennt_den_lauf": [],
   "seiten_km": [
    21.1
@@ -14647,11 +14810,18 @@
   "ort": "Lütow",
   "url": "https://waterkant-gravel.de/",
   "letzte_ausgabe": "2026-10-17",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://waterkant-gravel.de/strecke/",
+   "https://waterkant-gravel.de/uncategorized/the-brain-streckenvorschlag-strassenkurs/",
+   "https://waterkant-gravel.de/uncategorized/the-brain-bike-race-usedom-2026/",
+   "https://waterkant-gravel.de/uncategorized/1-usedomer-gravelrennen/",
+   "https://waterkant-gravel.de/uncategorized/unsere-events-jetzt-auch-auf-dealgrid/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 5552,
+  "textlaenge": 13199,
   "nennt_den_lauf": [
    "brain"
   ],
@@ -14669,11 +14839,18 @@
   "ort": "Krummin",
   "url": "https://waterkant-gravel.de",
   "letzte_ausgabe": "2026-10-17",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://waterkant-gravel.de/strecke/",
+   "https://waterkant-gravel.de/uncategorized/the-brain-streckenvorschlag-strassenkurs/",
+   "https://waterkant-gravel.de/uncategorized/the-brain-bike-race-usedom-2026/",
+   "https://waterkant-gravel.de/uncategorized/1-usedomer-gravelrennen/",
+   "https://waterkant-gravel.de/uncategorized/unsere-events-jetzt-auch-auf-dealgrid/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 5552,
+  "textlaenge": 13199,
   "nennt_den_lauf": [
    "brain"
   ],
@@ -14691,18 +14868,20 @@
   "ort": "Berlin-Zehlendorf",
   "url": "https://tusli.de/leichtathletik",
   "letzte_ausgabe": "2026-10-17",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-12"
+  "reiter": [
+   "https://tusli.de/veranstaltungen/",
+   "https://tusli.de/veranstaltungen/tusli-feriencamps/",
+   "https://tusli.de/veranstaltungen/sommerfest/",
+   "https://tusli.de/veranstaltungen/ehrenbankett/",
+   "https://tusli.de/veranstaltungen/ue50-cafe/"
   ],
+  "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 22337,
+  "textlaenge": 55857,
   "nennt_den_lauf": [
    "host:tusli"
-  ],
-  "seiten_km": [
-   10.0
   ],
   "flag": "NICHTS"
  },
@@ -14711,31 +14890,16 @@
   "ort": "Schmalenberg",
   "url": "http://www.Rothaarsteig-marathon.de",
   "letzte_ausgabe": "2026-10-17",
-  "geprueft_am": "2026-11-09",
-  "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 5427,
-  "nennt_den_lauf": [
-   "host:rothaarsteig"
-  ],
-  "seiten_km": [
-   1.0,
-   3.5,
-   5.0,
-   12.5,
-   21.1,
-   22.6,
-   42.2
-  ],
-  "flag": "NICHTS"
+  "geprueft_am": "2026-12-15",
+  "status": "fehler:ConnectionError",
+  "flag": "FEHLER"
  },
  "falke rothaarsteigmarathon|fleckenberg schmallenberg": {
   "name": "23. Falke-Rothaarsteigmarathon",
   "ort": "Schmallenberg-Fleckenberg",
   "url": "http://www.rothaarsteig-marathon.de",
   "letzte_ausgabe": "2026-10-17",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -14759,13 +14923,18 @@
   "ort": "Strasshof an der Nordbahn",
   "url": "http://www.laufclub-strasshof.at",
   "letzte_ausgabe": "2026-10-17",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "http://www.laufclub-strasshof.at/events",
+   "https://www.laufclub-strasshof.at/2026/10/20/homepage-service-termin-und-veranstaltungskalender/"
+  ],
   "kuenftige_termine": [
-   "2026-11-14"
+   "2026-12-31",
+   "2027-01-03"
   ],
   "kandidaten": [],
-  "textlaenge": 2406,
+  "textlaenge": 11614,
   "nennt_den_lauf": [
    "host:strasshof"
   ],
@@ -14835,12 +15004,12 @@
   "ort": "Waischenfeld",
   "url": "https://wiesent-challenge.de/anmeldung-2026/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 5928,
+  "textlaenge": 6014,
   "nennt_den_lauf": [
    "panoramatrail"
   ],
@@ -14889,7 +15058,7 @@
   "ort": "Frankfurt am Main",
   "url": "https://www.frankfurt-marathon.com/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2027-10-31"
@@ -14897,7 +15066,7 @@
   "kandidaten": [
    "2027-10-31"
   ],
-  "textlaenge": 3225,
+  "textlaenge": 3443,
   "nennt_den_lauf": [],
   "seiten_km": [
    42.2
@@ -23409,21 +23578,23 @@
   "name": "Hüggel-Marathon",
   "ort": "Hasbergen",
   "url": "https://ultra-uwe-unterwegs.de/",
-  "letzte_ausgabe": "2026-10-21",
-  "geprueft_am": "2026-11-02",
+  "letzte_ausgabe": "2026-11-22",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
-   "2027-05-14"
+   "2027-05-14",
+   "2027-11-01"
   ],
-  "kandidaten": [],
-  "textlaenge": 58796,
+  "kandidaten": [
+   "2027-11-01"
+  ],
+  "textlaenge": 60593,
   "nennt_den_lauf": [
    "huggel"
   ],
   "seiten_km": [
    1.0,
    1.2,
-   1.3,
    1.4,
    1.5,
    2.0,
@@ -23433,7 +23604,7 @@
    4.4,
    4.5,
    6.0,
-   9.0,
+   6.7,
    9.1,
    10.0,
    13.0,
@@ -23445,9 +23616,11 @@
    25.3,
    27.0,
    31.0,
+   32.0,
    39.0,
    42.2,
    45.0,
+   45.7,
    47.0,
    47.2,
    50.0,
@@ -23455,10 +23628,14 @@
    60.0,
    63.0,
    67.0,
+   69.0,
+   72.0,
    114.0,
+   183.0,
    380.0
   ],
-  "flag": "NICHTS"
+  "flag": "NEU?",
+  "grund": "anderer Wochentag als die vorige Ausgabe"
  },
  "herbstlauf towerland|juist": {
   "name": "Töwerland Herbstlauf",
@@ -25031,7 +25208,7 @@
   "ort": "Radibor",
   "url": "https://www.rsv-bautzen.de",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -25091,17 +25268,37 @@
   "ort": "Harburg",
   "url": "http://www.lg-donau-ries.de",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
+  "reiter": [
+   "http://www.lg-donau-ries.de/index.php/1041-streckenchaos-verdraengt-sportliche-leistungen",
+   "http://www.lg-donau-ries.de/index.php/1035-starkes-auftaktrennen-der-49-jedermannslaufserie-in-mauren",
+   "http://www.lg-donau-ries.de/index.php/component/jevents/month.calendar/2026/12/15/-?Itemid=780",
+   "http://www.lg-donau-ries.de/index.php/component/jevents/day.listevents/2026/12/01/-?Itemid=780",
+   "http://www.lg-donau-ries.de/index.php/component/jevents/day.listevents/2026/12/02/-?Itemid=780"
+  ],
+  "kuenftige_termine": [
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25"
+  ],
   "kandidaten": [],
-  "textlaenge": 4127,
+  "textlaenge": 21453,
   "nennt_den_lauf": [
-   "eisbrunn"
+   "jedermannserie"
   ],
   "seiten_km": [
    2.0,
-   3.3,
+   3.0,
+   5.7,
+   7.0,
    10.0
   ],
   "flag": "NICHTS"
@@ -25109,15 +25306,13 @@
  "des mtv sangenstedt volkswaldlauf|borstel winsen": {
   "name": "46. Volkswaldlauf des MTV Borstel-Sangenstedt",
   "ort": "Winsen-Borstel",
-  "url": "http://www.MTV-Borstel-Sangenstedt.de/Volkslauf",
+  "url": "http://www.MTV-Borstel-Sangenstedt.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
-  "status": 404,
-  "startseite": 200,
-  "umgezogen": "http://www.MTV-Borstel-Sangenstedt.de/",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 2948,
+  "textlaenge": 3537,
   "nennt_den_lauf": [
    "host:borstel"
   ],
@@ -25128,7 +25323,7 @@
   "ort": "Gütersloh",
   "url": "https://www.djkguetersloh.de/events/gt-djk-halbmarathon/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -25200,13 +25395,16 @@
   "ort": "Königswinter",
   "url": "https://drachenlauf.net/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://drachenlauf.net/anmeldung/"
+  ],
   "kuenftige_termine": [
    "2027-01-16"
   ],
   "kandidaten": [],
-  "textlaenge": 3416,
+  "textlaenge": 4598,
   "nennt_den_lauf": [
    "host:drachenlauf"
   ],
@@ -25215,16 +25413,21 @@
  "eibsee herbstlauf|grainau": {
   "name": "45. Eibsee-Herbstlauf 2026",
   "ort": "Grainau",
-  "url": "http://www.eibseelauf.de/",
+  "url": "https://sceg.de/PublicEibseelauf",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "umgezogen": "https://sceg.de/PublicEibseelauf",
+  "reiter": [
+   "https://sceg.de/PublicAusschreibungAnmeldung",
+   "https://sceg.de/PublicAusschreibungVerwalten",
+   "https://sceg.de/EventsCalendar",
+   "https://sceg.de/PublicEvents"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 9084,
+  "textlaenge": 45444,
   "nennt_den_lauf": [
-   "host:eibsee"
+   "eibsee"
   ],
   "flag": "NICHTS"
  },
@@ -25265,17 +25468,14 @@
   "ort": "Stutensee",
   "url": "https://www.tv-friedrichstal.de/index.php?option=com_content&view=article&id=879&catid=4&Itemid=128",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-07",
-   "2026-11-08",
-   "2026-11-25",
-   "2026-12-05",
-   "2026-12-06"
+  "reiter": [
+   "https://www.tv-friedrichstal.de/events/"
   ],
+  "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 16005,
+  "textlaenge": 31343,
   "nennt_den_lauf": [
    "friedrichstaler"
   ],
@@ -25286,7 +25486,7 @@
   "ort": "Erlangen",
   "url": "https://fsvlauf.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -25304,7 +25504,7 @@
   "ort": "Bitterfeld",
   "url": "https://www.esv-bitterfeld.de",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": "fehler:SSLError",
   "flag": "FEHLER"
  },
@@ -25313,7 +25513,7 @@
   "ort": "Winden am See",
   "url": "https://www.pannonia-gravel.com",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2026-12-31"
@@ -25337,59 +25537,73 @@
   "ort": "Köniz",
   "url": "https://www.gurtenclassic.ch/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
-   "2026-11-14"
+   "2027-03-01",
+   "2027-06-15",
+   "2027-10-31"
   ],
-  "kandidaten": [],
-  "textlaenge": 5990,
+  "kandidaten": [
+   "2027-10-31"
+  ],
+  "textlaenge": 7111,
   "nennt_den_lauf": [
    "host:gurtenclassic"
   ],
-  "flag": "NICHTS"
+  "flag": "NEU"
  },
  "gurtenclassic|wabern": {
   "name": "GurtenClassic",
   "ort": "Wabern",
   "url": "https://www.gurtenclassic.ch/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
-   "2026-11-14"
+   "2027-03-01",
+   "2027-06-15",
+   "2027-10-31"
   ],
-  "kandidaten": [],
-  "textlaenge": 5990,
+  "kandidaten": [
+   "2027-10-31"
+  ],
+  "textlaenge": 7111,
   "nennt_den_lauf": [
    "host:gurtenclassic"
   ],
-  "flag": "NICHTS"
+  "flag": "NEU"
  },
  "halbmarathon isartal|pullach": {
   "name": "Isartal Halbmarathon",
   "ort": "Pullach",
   "url": "https://isartal-halbmarathon.de/index.php",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://isartal-halbmarathon.de/index.php?pid=2",
+   "https://isartal-halbmarathon.de/index.php?pid=3"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 193,
+  "textlaenge": 8992,
   "nennt_den_lauf": [
    "host:isartal"
   ],
   "seiten_km": [
+   2.0,
+   10.0,
    21.1
   ],
-  "flag": "LEER"
+  "flag": "NICHTS"
  },
  "halbmarathon ohmbachsee|brucken": {
   "name": "15. Ohmbachsee Halbmarathon",
   "ort": "Brücken",
   "url": "https://www.lg-ohmbachsee.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -25407,17 +25621,36 @@
   "ort": "Thale",
   "url": "https://www.bodetal.de/wandern-aktiv/harzlauf-thale",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-28"
+  "termin_von": "https://www.bodetal.de/events/harzer-bergtheater-thale",
+  "reiter": [
+   "https://www.bodetal.de/events/veranstaltungskalender-1",
+   "https://www.bodetal.de/events/walpurgisnacht",
+   "https://www.bodetal.de/events/hexoween-markt",
+   "https://www.bodetal.de/events/harzer-bergtheater-thale",
+   "https://www.bodetal.de/events/klubhaus-thale"
   ],
-  "kandidaten": [],
-  "textlaenge": 6724,
+  "kuenftige_termine": [
+   "2026-12-28",
+   "2027-01-03",
+   "2027-06-18",
+   "2027-06-25",
+   "2027-07-31",
+   "2027-08-01",
+   "2027-08-23",
+   "2027-08-26"
+  ],
+  "kandidaten": [
+   "2027-08-23",
+   "2027-08-26"
+  ],
+  "textlaenge": 57761,
   "nennt_den_lauf": [
    "harzlauf"
   ],
   "seiten_km": [
+   1.0,
    1.3,
    1.5,
    5.7,
@@ -25427,14 +25660,15 @@
    22.6,
    23.0
   ],
-  "flag": "NICHTS"
+  "flag": "NEU?",
+  "grund": "anderer Wochentag als die vorige Ausgabe"
  },
  "herbstlauf vrbw|schafstedt": {
   "name": "Schafstedter VRBW Herbstlauf",
   "ort": "Schafstedt",
   "url": "https://www.stgk.de/Veranstaltung_Detail.asp?Code=4",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -25448,11 +25682,26 @@
   "ort": "Glauchau",
   "url": "https://www.glauchauer-herbstlauf.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 6208,
+  "kuenftige_termine": [
+   "2027-06-01",
+   "2027-08-22",
+   "2027-09-19",
+   "2027-10-10",
+   "2027-10-20",
+   "2027-10-22",
+   "2027-10-23"
+  ],
+  "kandidaten": [
+   "2027-08-22",
+   "2027-09-19",
+   "2027-10-10",
+   "2027-10-20",
+   "2027-10-22",
+   "2027-10-23"
+  ],
+  "textlaenge": 6225,
   "nennt_den_lauf": [
    "host:glauchauer"
   ],
@@ -25464,23 +25713,28 @@
    21.1,
    42.2
   ],
-  "flag": "NICHTS"
+  "flag": "NEU?"
  },
  "herbstrosen trophy|lengau": {
   "name": "Herbstrosen Trophy",
   "ort": "Lengau",
   "url": "https://sportverein-lengau.at/ausschreibung.html",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "termin_von": "https://sportverein-lengau.at/",
+  "reiter": [
+   "https://sportverein-lengau.at/strecke.html",
+   "https://sportverein-lengau.at/jahresprogramm.html",
+   "https://sportverein-lengau.at/anmeldung.html"
+  ],
   "kuenftige_termine": [
    "2027-10-31"
   ],
   "kandidaten": [
    "2027-10-31"
   ],
-  "textlaenge": 6070,
+  "textlaenge": 13065,
   "nennt_den_lauf": [
    "trophy"
   ],
@@ -25492,7 +25746,7 @@
   "ort": "Holzkirchen",
   "url": "https://www.rslc-holzkirchen.de/marktlauf",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -25535,11 +25789,14 @@
   "ort": "Latsch",
   "url": "http://www.asvlatsch.com/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "http://www.asvlatsch.com/de/sektionen/fussball/spielkalender/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 2103,
+  "textlaenge": 4556,
   "nennt_den_lauf": [
    "host:latsch"
   ],
@@ -25550,11 +25807,21 @@
   "ort": "Braunschweig",
   "url": "https://www.braunschweiger-lauftage.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 2798,
+  "termin_von": "https://www.braunschweiger-lauftage.de/streckenplan",
+  "reiter": [
+   "https://www.braunschweiger-lauftage.de/streckenplan",
+   "https://www.braunschweiger-lauftage.de/empty-pagefdba02b6",
+   "https://www.braunschweiger-lauftage.de/empty-page"
+  ],
+  "kuenftige_termine": [
+   "2027-10-31"
+  ],
+  "kandidaten": [
+   "2027-10-31"
+  ],
+  "textlaenge": 5133,
   "nennt_den_lauf": [
    "host:braunschweiger"
   ],
@@ -25563,17 +25830,17 @@
    10.0,
    21.1
   ],
-  "flag": "NICHTS"
+  "flag": "NEU"
  },
  "lippeultratrail|bad horn meinberg": {
   "name": "LippeUltraTrail",
   "ort": "Horn-Bad Meinberg",
   "url": "https://tsvleopoldstal.de/Velmerstot-Volkslauf/LippeTrail",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 404,
   "startseite": 200,
-  "flag": "FEHLER"
+  "flag": "TOT"
  },
  "marathon|oldenburg": {
   "name": "Oldenburg Marathon",
@@ -25605,7 +25872,7 @@
   "ort": "Arnsberg",
   "url": "https://www.oeventroper-laeuferabend.de/straßenauf/2026/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": "robots",
   "flag": "FEHLER"
  },
@@ -25614,7 +25881,7 @@
   "ort": "Ahaus",
   "url": "https://www.wottellauf.com/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 403,
   "flag": "FEHLER"
  },
@@ -25623,11 +25890,14 @@
   "ort": "Wiesenburg/Mark",
   "url": "https://www.tsv-wiesenburg.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.tsv-wiesenburg.de/veranstaltungen/index.php"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 6512,
+  "textlaenge": 12123,
   "nennt_den_lauf": [
    "host:wiesenburg"
   ],
@@ -25638,14 +25908,15 @@
   "ort": "Pfinztal",
   "url": "https://www.tsv-berghausen.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
-   "2026-11-07",
-   "2026-11-08"
+   "2026-12-20",
+   "2027-01-17",
+   "2027-01-23"
   ],
   "kandidaten": [],
-  "textlaenge": 6574,
+  "textlaenge": 6486,
   "nennt_den_lauf": [],
   "flag": "NICHTS"
  },
@@ -25654,11 +25925,11 @@
   "ort": "Kahla",
   "url": "https://www.sv1910-kahla.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 3438,
+  "textlaenge": 3406,
   "nennt_den_lauf": [],
   "seiten_km": [
    1.6,
@@ -25672,16 +25943,12 @@
   "ort": "Urexweiler",
   "url": "https://lcfru.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 3223,
+  "textlaenge": 3486,
   "nennt_den_lauf": [],
-  "seiten_km": [
-   21.1,
-   42.2
-  ],
   "flag": "NICHTS"
  },
  "querfeldein|radibor": {
@@ -25689,7 +25956,7 @@
   "ort": "Radibor",
   "url": "http://www.rsv-bautzen.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -25702,11 +25969,16 @@
   "ort": "Mettmenstetten",
   "url": "https://www.radquermettmenstetten.ch/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.radquermettmenstetten.ch/radquer/strecke/",
+   "https://www.radquermettmenstetten.ch/radquer/programm-radquer/",
+   "https://www.radquermettmenstetten.ch/radquer/radquer-mettmenstetten/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 2597,
+  "textlaenge": 13197,
   "nennt_den_lauf": [
    "host:radquer"
   ],
@@ -25717,7 +25989,7 @@
   "ort": "Hannover",
   "url": "https://www.tusricklingen.de/volkslauf/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -25787,11 +26059,11 @@
   "ort": "Herxheim",
   "url": "http://www.rsv-herxheim.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 236,
+  "textlaenge": 189,
   "nennt_den_lauf": [],
   "flag": "LEER"
  },
@@ -25800,13 +26072,23 @@
   "ort": "Schönwalde-Glien",
   "url": "https://schnauf-lauf.de/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://schnauf-lauf.de/strecken.html",
+   "https://schnauf-lauf.de/infos.html",
+   "https://schnauf-lauf.de/anmeldung.html"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 1223,
+  "textlaenge": 4620,
   "nennt_den_lauf": [
    "host:schnauf"
+  ],
+  "seiten_km": [
+   1.0,
+   5.0,
+   10.0
   ],
   "flag": "NICHTS"
  },
@@ -25815,7 +26097,7 @@
   "ort": "Germering",
   "url": "https://leichtathletik.sv-germering.de/stadtlauf/germeringer-cewe-stadtlauf.html",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [
@@ -25824,7 +26106,7 @@
   "kandidaten": [
    "2027-10-24"
   ],
-  "textlaenge": 3882,
+  "textlaenge": 4031,
   "nennt_den_lauf": [],
   "seiten_km": [
    5.0,
@@ -25837,7 +26119,7 @@
   "ort": "Starzach",
   "url": "https://ltstarzach.de/starzachlauf",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -25856,7 +26138,7 @@
   "ort": "Wachendorf (Starzach)",
   "url": "https://ltstarzach.de/starzachlauf",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -25875,7 +26157,7 @@
   "ort": "Arnsberg-Oeventrop",
   "url": "https://www.oeventroper-laeuferabend.de/straßenauf/2026/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": "robots",
   "flag": "FEHLER"
  },
@@ -25884,7 +26166,7 @@
   "ort": "Freising",
   "url": "https://www.tsv-jahn-freising.de/abteilungen/triathlon/strassenlauf/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [
@@ -25893,7 +26175,7 @@
   "kandidaten": [
    "2027-10-24"
   ],
-  "textlaenge": 3247,
+  "textlaenge": 4883,
   "nennt_den_lauf": [],
   "flag": "NEU?"
  },
@@ -25902,15 +26184,28 @@
   "ort": "Emden",
   "url": "https://www.emder-lg.de/laufen/bahnserie/emder-stundenlauf",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.emder-lg.de/laufen/matjeslauf/ausschreibung",
+   "https://www.emder-lg.de/laufen/matjeslauf/laufstrecken",
+   "https://www.emder-lg.de/laufen/emder-berglauf/berglauf-ausschreibung",
+   "https://www.emder-lg.de/laufen/emder-berglauf/berglauf-laufstrecke",
+   "https://www.emder-lg.de/laufen/delftlauf/delftlauf-ausschreibung"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 10037,
+  "textlaenge": 76594,
   "nennt_den_lauf": [
    "host:emder"
   ],
   "seiten_km": [
+   1.3,
+   2.0,
+   2.5,
+   5.0,
+   6.0,
+   10.0,
    42.2
   ],
   "flag": "NICHTS"
@@ -25920,7 +26215,7 @@
   "ort": "Neukirch/Lausitz",
   "url": "https://www.tv-valtenberg.de/valtenberglauf/",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -25940,17 +26235,11 @@
   "ort": "Friedrichstal (Stutensee)",
   "url": "https://www.tv-friedrichstal.de",
   "letzte_ausgabe": "2026-10-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-07",
-   "2026-11-08",
-   "2026-11-25",
-   "2026-12-05",
-   "2026-12-06"
-  ],
+  "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 16005,
+  "textlaenge": 16251,
   "nennt_den_lauf": [],
   "flag": "NICHTS"
  },
@@ -25959,11 +26248,16 @@
   "ort": "Velden am Wörthersee",
   "url": "https://www.lfl-koestenberg.at/veranstaltungen/casinolauf/",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.lfl-koestenberg.at/veranstaltungen/",
+   "https://www.lfl-koestenberg.at/veranstaltungen/casinolauf-kurz-vor-event/casinolauf-anmeldungsinfos/",
+   "https://www.lfl-koestenberg.at/2026/06/28/anmeldung-casinolauf-velden-2026/"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 3824,
+  "textlaenge": 9812,
   "nennt_den_lauf": [
    "casinolauf"
   ],
@@ -25978,7 +26272,7 @@
   "ort": "Mistelbach",
   "url": "https://www.crosslauf.at/",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [],
   "kandidaten": [],
@@ -26018,20 +26312,22 @@
   "ort": "Anif",
   "url": "https://www.anif.salzburg.at",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.anif.salzburg.at/gemeindesaal",
+   "https://www.anif.salzburg.at/Unser_Anif/Freizeit/Veranstaltungen"
+  ],
   "kuenftige_termine": [
-   "2026-11-03",
-   "2026-11-05",
-   "2026-11-07",
-   "2026-11-08",
-   "2026-11-14",
-   "2026-11-15",
-   "2026-11-17",
-   "2026-11-19"
+   "2026-12-16",
+   "2026-12-20",
+   "2026-12-24",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-31"
   ],
   "kandidaten": [],
-  "textlaenge": 6786,
+  "textlaenge": 16237,
   "nennt_den_lauf": [
    "anifer"
   ],
@@ -26073,14 +26369,11 @@
   "ort": "Niedernsill",
   "url": "https://www.niedernsill.salzburg.at",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-10",
-   "2026-11-17"
-  ],
+  "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 3501,
+  "textlaenge": 3412,
   "nennt_den_lauf": [],
   "flag": "NICHTS"
  },
@@ -26120,11 +26413,17 @@
   "ort": "Wien",
   "url": "https://www.wienlaeuft.at/de/veranstaltungen-bewerbe/eventdbshow-wienlaeuft-lauffeiertag-26.10.2026?flat",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.wienlaeuft.at/de/veranstaltungen-bewerbe",
+   "https://www.wienlaeuft.at/de/veranstaltungen-bewerbe/de/veranstaltungen-bewerbe/eventdbshow-wienlaeuft-lauffeiertag-26.10.2026",
+   "https://www.wienlaeuft.at/de/print-nolinks-img/veranstaltungen-bewerbe/eventdbshow-wienlaeuft-lauffeiertag-26.10.2026",
+   "https://www.wienlaeuft.at/de/veranstaltungen-bewerbe/eventdbshow-wienlaeuft-lauffeiertag-26.10.2026"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 1665,
+  "textlaenge": 6565,
   "nennt_den_lauf": [
    "host:wienlaeuft"
   ],
@@ -26142,104 +26441,178 @@
   "ort": "Neckenmarkt",
   "url": "https://www.rotenasenlauf.at/lauf/neckenmarkter-rote-nasen-lauf-2026",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "termin_von": "https://www.rotenasenlauf.at/laeufe",
+  "reiter": [
+   "https://www.rotenasenlauf.at/laeufe",
+   "https://www.rotenasenlauf.at/information",
+   "https://www.rotenasenlauf.at/firmen-info",
+   "https://www.rotenasenlauf.at/veranstalter-info"
+  ],
   "kuenftige_termine": [
    "2026-12-31",
    "2027-06-05",
+   "2027-06-11",
    "2027-06-12",
+   "2027-06-13",
    "2027-07-17",
-   "2027-09-04"
+   "2027-08-29",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-19"
   ],
   "kandidaten": [
-   "2027-09-04"
+   "2027-08-29",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-19",
+   "2027-10-10"
   ],
-  "textlaenge": 5045,
+  "textlaenge": 34234,
   "nennt_den_lauf": [
    "host:nasen"
   ],
-  "flag": "NEU?",
-  "grund": "anderer Wochentag als die vorige Ausgabe"
+  "flag": "NEU?"
  },
  "nasen rote|neusiedler oggau see": {
   "name": "Oggauer Rote Nasen Lauf",
   "ort": "Oggau am Neusiedler See",
   "url": "https://www.rotenasenlauf.at/lauf/7-oggauer-rote-nasen-lauf-2026",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "termin_von": "https://www.rotenasenlauf.at/laeufe",
+  "reiter": [
+   "https://www.rotenasenlauf.at/laeufe",
+   "https://www.rotenasenlauf.at/information",
+   "https://www.rotenasenlauf.at/firmen-info",
+   "https://www.rotenasenlauf.at/veranstalter-info"
+  ],
   "kuenftige_termine": [
    "2026-12-31",
    "2027-06-05",
+   "2027-06-11",
    "2027-06-12",
+   "2027-06-13",
    "2027-07-17",
-   "2027-09-04"
+   "2027-08-29",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-19"
   ],
   "kandidaten": [
-   "2027-09-04"
+   "2027-08-29",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-19",
+   "2027-10-10"
   ],
-  "textlaenge": 5501,
+  "textlaenge": 34690,
   "nennt_den_lauf": [
    "host:nasen"
   ],
   "seiten_km": [
    1.0
   ],
-  "flag": "NEU?",
-  "grund": "anderer Wochentag als die vorige Ausgabe"
+  "flag": "NEU?"
  },
  "nasen rote|parndorf": {
   "name": "Parndorfer Rote Nasen Lauf",
   "ort": "Parndorf",
   "url": "https://www.rotenasenlauf.at/lauf/parndorfer-rote-nasen-lauf-2026",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "termin_von": "https://www.rotenasenlauf.at/laeufe",
+  "reiter": [
+   "https://www.rotenasenlauf.at/laeufe",
+   "https://www.rotenasenlauf.at/information",
+   "https://www.rotenasenlauf.at/firmen-info",
+   "https://www.rotenasenlauf.at/veranstalter-info"
+  ],
   "kuenftige_termine": [
    "2026-12-31",
    "2027-06-05",
+   "2027-06-11",
    "2027-06-12",
+   "2027-06-13",
    "2027-07-17",
-   "2027-09-04"
+   "2027-08-29",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-19"
   ],
   "kandidaten": [
-   "2027-09-04"
+   "2027-08-29",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-19",
+   "2027-10-10"
   ],
-  "textlaenge": 5590,
+  "textlaenge": 34779,
   "nennt_den_lauf": [
    "host:nasen"
   ],
   "seiten_km": [
    6.0
   ],
-  "flag": "NEU?",
-  "grund": "anderer Wochentag als die vorige Ausgabe"
+  "flag": "NEU?"
  },
  "oktoberlauf|johann pongau st": {
   "name": "28. St.Johanner Oktoberlauf",
   "ort": "St. Johann im Pongau",
   "url": "https://www.aufiowi.at",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 5634,
+  "reiter": [
+   "https://www.aufiowi.at/rennen/running"
+  ],
+  "kuenftige_termine": [
+   "2027-01-09",
+   "2027-01-10",
+   "2027-01-30",
+   "2027-02-20",
+   "2027-03-13",
+   "2027-04-02",
+   "2027-04-20",
+   "2027-05-08",
+   "2027-05-16",
+   "2027-05-22"
+  ],
+  "kandidaten": [
+   "2027-08-28",
+   "2027-09-04",
+   "2027-09-12",
+   "2027-09-18",
+   "2027-09-23",
+   "2027-10-02",
+   "2027-10-26"
+  ],
+  "textlaenge": 8284,
   "nennt_den_lauf": [
    "oktoberlauf"
   ],
-  "flag": "NICHTS"
+  "seiten_km": [
+   21.1
+  ],
+  "flag": "NEU?"
  },
  "pferscherlauf|brunn gebirge": {
   "name": "Brunner Pferscherlauf",
   "ort": "Brunn am Gebirge",
   "url": "https://www.brunnamgebirge.at/themen/freizeit-sport/pferscherlauf/",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.brunnamgebirge.at/themen/termine-und-veranstaltungen",
+   "https://www.brunnamgebirge.at/abteilungen/gebaeude-liegenschaften-veranstaltungen-glv"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 9129,
+  "textlaenge": 16668,
   "nennt_den_lauf": [
    "pferscherlauf"
   ],
@@ -26264,15 +26637,27 @@
   "ort": "Murau",
   "url": "https://www.murauerstadtlauf.at/",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.murauerstadtlauf.at/strecke",
+   "https://www.murauerstadtlauf.at/information",
+   "https://www.murauerstadtlauf.at/anmeldung"
+  ],
   "kuenftige_termine": [],
   "kandidaten": [],
-  "textlaenge": 3297,
+  "textlaenge": 8311,
   "nennt_den_lauf": [
    "host:murauer"
   ],
   "seiten_km": [
+   1.1,
+   2.0,
+   4.0,
+   5.0,
+   5.3,
+   10.0,
+   10.5,
    21.1
   ],
   "flag": "NICHTS"
@@ -26282,7 +26667,7 @@
   "ort": "Inzersdorf ob der Traisen",
   "url": "https://www.inzersdorf-getzersdorf.gv.at/10_WWW-Lauf_Wald-Wein-Wiesenlauf_vom_Lauftreff_Inzersdorf",
   "letzte_ausgabe": "2026-10-26",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 500,
   "flag": "FEHLER"
  },
@@ -26291,31 +26676,42 @@
   "ort": "Gunskirchen",
   "url": "https://www.rc-lambach.com",
   "letzte_ausgabe": "2026-11-22",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 2518,
+  "termin_von": "https://www.rc-lambach.com/index.php/termine",
+  "reiter": [
+   "https://www.rc-lambach.com/index.php/10-veranstaltungen/473-nadja-heigl-und-ettore-fabbro-gewinnen-die-elite-bewerbe-beim-querfeldein-gp-in-gunskirchen",
+   "https://www.rc-lambach.com/index.php/termine",
+   "https://www.rc-lambach.com/index.php/10-veranstaltungen",
+   "https://www.rc-lambach.com/index.php/10-veranstaltungen/472-terminaenderung-vereinsmeisterschaft-zeitfahren",
+   "https://www.rc-lambach.com/index.php/10-veranstaltungen/471-vm-berg-am-25-08"
+  ],
+  "kuenftige_termine": [
+   "2026-12-30",
+   "2027-12-15"
+  ],
+  "kandidaten": [
+   "2027-12-15"
+  ],
+  "textlaenge": 14377,
   "nennt_den_lauf": [
    "querfeldein"
   ],
-  "seiten_km": [
-   37.5
-  ],
-  "flag": "NICHTS"
+  "flag": "NEU?",
+  "grund": "anderer Wochentag als die vorige Ausgabe"
  },
  "raiffeisen silvesterlauf|peuerbach": {
   "name": "44. Int. Raiffeisen Silvesterlauf Peuerbach 2026",
   "ort": "Peuerbach",
   "url": "https://www.silvesterlauf.at/",
   "letzte_ausgabe": "2026-12-31",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2026-12-31"
   ],
   "kandidaten": [],
-  "textlaenge": 5751,
+  "textlaenge": 5837,
   "nennt_den_lauf": [],
   "flag": "NICHTS"
  },
@@ -26324,7 +26720,7 @@
   "ort": "Wesertal",
   "url": "https://mtv-vernawahlshausen.de/category/sparten/leichtathletik/",
   "letzte_ausgabe": "2027-01-03",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -26338,45 +26734,79 @@
   "ort": "Wien",
   "url": "https://www.lcc-wien.at",
   "letzte_ausgabe": "2027-01-17",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2026-11-08",
-   "2026-12-06"
+  "termin_von": "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=55&Itemid=27",
+  "reiter": [
+   "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=837:tolle-stimmung-beim-summer-night-race-2026",
+   "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=814:gutes-laufwetter-beim-summer-night-race-2025",
+   "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=813:summer-night-race-stadion-sperre-2025-",
+   "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=55&Itemid=27",
+   "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=826:der-49-internationale-wiener-silvesterlauf-verzeichnete-einen-teilnehmerrekord"
   ],
-  "kandidaten": [],
-  "textlaenge": 11721,
+  "kuenftige_termine": [
+   "2026-12-21",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31",
+   "2027-01-11",
+   "2027-01-17",
+   "2027-02-14",
+   "2027-03-14",
+   "2027-04-04"
+  ],
+  "kandidaten": [
+   "2027-12-05",
+   "2027-12-31"
+  ],
+  "textlaenge": 19030,
   "nennt_den_lauf": [
    "eisbarlauf"
   ],
   "seiten_km": [
+   3.0,
    5.0,
    7.0,
    10.0,
-   20.0,
+   14.0,
+   21.0,
    21.1,
+   28.0,
+   42.0,
    42.2
   ],
-  "flag": "NICHTS"
+  "flag": "NEU?"
  },
  "lenzerheide planoiras volkslanglauf|lantsch lenz": {
   "name": "Planoiras Volkslanglauf Lenzerheide",
   "ort": "Lantsch/Lenz",
   "url": "https://arosalenzerheide.swiss/de/Lenzerheide/Top-Events/Sport/Planoiras-Volkslanglauf",
   "letzte_ausgabe": "2027-01-17",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://arosalenzerheide.swiss/de/Lenzerheide/Top-Events/Sport/Planoiras-Volkslanglauf/Strecke-Planoiras",
+   "https://arosalenzerheide.swiss/en/Lenzerheide/Top-Events/Sports/Planoiras-Folk-Cross-Country-Skiing-Race",
+   "https://arosalenzerheide.swiss/de/Lenzerheide/Aktuell/Veranstaltungskalender",
+   "https://arosalenzerheide.swiss/de/Lenzerheide/Aktuell/Adventskalender-Lenzerheide",
+   "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Familienerlebnisse/Events-fuer-Familien"
+  ],
   "kuenftige_termine": [
+   "2027-01-08",
    "2027-01-09",
    "2027-01-10"
   ],
   "kandidaten": [],
-  "textlaenge": 10074,
+  "textlaenge": 49678,
   "nennt_den_lauf": [
    "host:lenzerheide"
   ],
   "seiten_km": [
+   5.0,
    13.0,
+   13.5,
+   25.0,
    225.0
   ],
   "flag": "NICHTS"
@@ -26386,20 +26816,34 @@
   "ort": "Bodenmais",
   "url": "https://www.skadi-loppet.de/de",
   "letzte_ausgabe": "2027-01-23",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.skadi-loppet.de/de/rennen",
+   "https://www.skadi-loppet.de/de/rennen/subaru-skadi-loppet",
+   "https://www.skadi-loppet.de/de/rennen/deutsche-meisterschaft-skimarathon",
+   "https://www.skadi-loppet.de/de/rennen/sparkassen-jet",
+   "https://www.skadi-loppet.de/de/rennen/junior-skadi-loppet"
+  ],
   "kuenftige_termine": [
+   "2027-01-17",
+   "2027-01-22",
    "2027-01-23",
-   "2027-01-24"
+   "2027-01-24",
+   "2027-02-07"
   ],
   "kandidaten": [],
-  "textlaenge": 2947,
+  "textlaenge": 36835,
   "nennt_den_lauf": [
    "host:skadi"
   ],
   "seiten_km": [
    1.1,
+   1.2,
    1.3,
+   1.5,
+   3.0,
+   4.5,
    22.0,
    42.0,
    42.2
@@ -26411,15 +26855,26 @@
   "ort": "Riggisberg",
   "url": "https://gantrischloppet.ch/",
   "letzte_ausgabe": "2027-01-31",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://gantrischloppet.ch/article/volkslanglauf-auf-dem-gurnigel-1",
+   "https://gantrischloppet.ch/programm",
+   "https://gantrischloppet.ch/article/der-gantrisch-loppet-2026",
+   "https://gantrischloppet.ch/teilnehmerliste",
+   "https://gantrischloppet.ch/anmeldung"
+  ],
   "kuenftige_termine": [
    "2027-01-31"
   ],
   "kandidaten": [],
-  "textlaenge": 3499,
+  "textlaenge": 10685,
   "nennt_den_lauf": [
    "host:gantrisch"
+  ],
+  "seiten_km": [
+   1.1,
+   2.6
   ],
   "flag": "NICHTS"
  },
@@ -26428,21 +26883,27 @@
   "ort": "Kandersteg",
   "url": "https://www.kandersteger.ch/",
   "letzte_ausgabe": "2027-02-06",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.kandersteger.ch/Programm"
+  ],
   "kuenftige_termine": [
+   "2027-01-30",
    "2027-02-06",
    "2027-02-07"
   ],
   "kandidaten": [],
-  "textlaenge": 2904,
+  "textlaenge": 6981,
   "nennt_den_lauf": [
    "host:kandersteger"
   ],
   "seiten_km": [
    10.0,
    14.0,
-   27.0
+   21.1,
+   27.0,
+   42.2
   ],
   "flag": "NICHTS"
  },
@@ -26451,13 +26912,16 @@
   "ort": "Weilrod",
   "url": "https://www.tusweilnau.de/lauf-und-triathlon/altweilnauer-wald-crosslauf/",
   "letzte_ausgabe": "2027-02-27",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.tusweilnau.de/kalender/"
+  ],
   "kuenftige_termine": [
    "2027-02-27"
   ],
   "kandidaten": [],
-  "textlaenge": 2963,
+  "textlaenge": 4481,
   "nennt_den_lauf": [
    "altweilnauer"
   ],
@@ -26471,30 +26935,51 @@
   "ort": "Obergoms VS",
   "url": "https://www.goms.ch/gommerlauf/uebersicht",
   "letzte_ausgabe": "2027-02-27",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [
-   "2027-02-27",
-   "2027-02-28"
+  "termin_von": "https://www.goms.ch/top-events",
+  "reiter": [
+   "https://www.goms.ch/gommerlauf/marathon",
+   "https://www.goms.ch/veranstaltungen",
+   "https://www.goms.ch/wochenprogramm",
+   "https://www.goms.ch/top-events",
+   "https://www.goms.ch/gommerlauf/freie-technik"
   ],
-  "kandidaten": [],
-  "textlaenge": 8307,
+  "kuenftige_termine": [
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25"
+  ],
+  "kandidaten": [
+   "2028-03-07",
+   "2028-03-12"
+  ],
+  "textlaenge": 70205,
   "nennt_den_lauf": [
    "gommerlauf"
   ],
   "seiten_km": [
+   21.0,
    21.1,
    42.0,
-   42.2
+   42.2,
+   42.5
   ],
-  "flag": "NICHTS"
+  "flag": "NEU?"
  },
  "bjerge meer|altona": {
   "name": "Meer Bjerge",
   "ort": "Altona",
   "url": "https://buchstabenfahrt.wordpress.com/meer-bjerge/",
   "letzte_ausgabe": "2027-03-05",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2027-03-05"
@@ -26528,24 +27013,44 @@
   "ort": "Weidach",
   "url": "https://www.seefeld.com/de/ganghoferlauf.html",
   "letzte_ausgabe": "2027-03-06",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.seefeld.com/de/ganghoferlauf-strecken.html",
+   "https://www.seefeld.com/de/events.html",
+   "https://www.seefeld.com/de/ganghoferlauf-programm.html",
+   "https://www.seefeld.com/de/festprogramm-wettersteinhalle.html",
+   "https://www.seefeld.com/de/green-event-ganghoferlauf.html"
+  ],
   "kuenftige_termine": [
-   "2026-11-09",
-   "2026-11-20",
-   "2026-11-27",
-   "2026-11-28",
-   "2026-12-04",
-   "2026-12-06",
-   "2026-12-09",
-   "2026-12-11",
+   "2026-12-18",
+   "2026-12-20",
+   "2026-12-22",
    "2026-12-31",
-   "2027-01-08"
+   "2027-01-01",
+   "2027-01-08",
+   "2027-01-10",
+   "2027-01-15",
+   "2027-01-29",
+   "2027-01-30"
   ],
   "kandidaten": [],
-  "textlaenge": 2202,
+  "textlaenge": 1911139,
   "nennt_den_lauf": [
    "ganghoferlauf"
+  ],
+  "seiten_km": [
+   1.1,
+   1.2,
+   10.0,
+   12.5,
+   21.0,
+   23.5,
+   23.8,
+   24.0,
+   42.0,
+   46.8,
+   47.0
   ],
   "flag": "NICHTS"
  },
@@ -26554,22 +27059,29 @@
   "ort": "Wien",
   "url": "http://www.feuerwehrlauf.at",
   "letzte_ausgabe": "2027-04-03",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": "fehler:ConnectionError",
-  "flag": "FEHLER"
+  "flag": "TOT"
  },
  "bundner fruhlingslauf|tamins": {
   "name": "Bündner Frühlingslauf",
   "ort": "Tamins",
   "url": "https://fruehlingslauf.ch/",
   "letzte_ausgabe": "2027-04-10",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.fruehlingslauf.ch/strecken/",
+   "https://www.fruehlingslauf.ch/2026/03/08/08-03-26-aenderungen-auf-der-strecke/",
+   "https://www.fruehlingslauf.ch/weitere-laufevents/",
+   "https://www.fruehlingslauf.ch/programm/",
+   "https://www.fruehlingslauf.ch/informationen/"
+  ],
   "kuenftige_termine": [
    "2027-04-10"
   ],
   "kandidaten": [],
-  "textlaenge": 4666,
+  "textlaenge": 13881,
   "nennt_den_lauf": [
    "bundner"
   ],
@@ -26585,14 +27097,14 @@
   "ort": "Wolfsburg",
   "url": "http://www.vfl-run.de",
   "letzte_ausgabe": "2027-04-25",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2027-04-25",
    "2027-06-13"
   ],
   "kandidaten": [],
-  "textlaenge": 2144,
+  "textlaenge": 2070,
   "nennt_den_lauf": [],
   "flag": "NICHTS"
  },
@@ -26601,14 +27113,19 @@
   "ort": "Schweinfurt",
   "url": "https://laufen-triathlon.de/maincitytriathlon/",
   "letzte_ausgabe": "2027-06-06",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://laufen-triathlon.de/maincitytriathlon/sprintdistanz/",
+   "https://laufen-triathlon.de/maincitytriathlon/kurzdistanz/",
+   "https://laufen-triathlon.de/maincitytriathlon/paratriathlon-sprint/",
+   "https://laufen-triathlon.de/abteilungsinfos/"
+  ],
   "kuenftige_termine": [
-   "2026-12-01",
    "2027-06-06"
   ],
   "kandidaten": [],
-  "textlaenge": 2072,
+  "textlaenge": 11674,
   "nennt_den_lauf": [
    "maincitytriathlon"
   ],
@@ -26626,15 +27143,33 @@
   "ort": "Neubrandenburg",
   "url": "https://tollenseseelauf.de",
   "letzte_ausgabe": "2027-06-12",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://tollenseseelauf.de/laeuferinformationen/ausschreibung/",
+   "https://tollenseseelauf.de/laeuferinformationen/wettbewerbe/",
+   "https://tollenseseelauf.de/laeuferinformationen/die-laufstrecke/",
+   "https://tollenseseelauf.de/laeuferinformationen/streckenrekorde/",
+   "https://tollenseseelauf.de/laeuferinformationen/infos-zum-rahmenprogramm/"
+  ],
   "kuenftige_termine": [
+   "2027-06-11",
    "2027-06-12"
   ],
   "kandidaten": [],
-  "textlaenge": 12517,
+  "textlaenge": 86839,
   "nennt_den_lauf": [
    "host:tollenseseelauf"
+  ],
+  "seiten_km": [
+   2.0,
+   5.0,
+   8.0,
+   10.0,
+   11.0,
+   13.0,
+   21.1,
+   42.2
   ],
   "flag": "NICHTS"
  },
@@ -26643,19 +27178,43 @@
   "ort": "Bad Ischl",
   "url": "https://www.salzkammergut-trophy.at/gravel-marathon-pid2133",
   "letzte_ausgabe": "2027-07-17",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://www.salzkammergut-trophy.at/ausschreibung-pid1498",
+   "https://www.salzkammergut-trophy.at/strecken-pid177",
+   "https://www.salzkammergut-trophy.at/ausschreibung-pid2118",
+   "https://www.salzkammergut-trophy.at/strecken-pid2375",
+   "https://www.salzkammergut-trophy.at/ausschreibung-pid1994"
+  ],
   "kuenftige_termine": [
-   "2027-07-17"
+   "2027-05-29",
+   "2027-06-06",
+   "2027-06-12",
+   "2027-06-19",
+   "2027-07-17",
+   "2027-07-18",
+   "2027-08-07"
   ],
   "kandidaten": [],
-  "textlaenge": 5848,
+  "textlaenge": 40064,
   "nennt_den_lauf": [
    "host:salzkammergut"
   ],
   "seiten_km": [
+   2.0,
+   21.8,
+   25.0,
+   37.0,
+   37.3,
    42.2,
-   93.3
+   54.5,
+   54.9,
+   57.7,
+   74.7,
+   93.3,
+   119.6,
+   201.9
   ],
   "flag": "NICHTS"
  },
@@ -26664,7 +27223,7 @@
   "ort": "Ischgl",
   "url": "https://www.ischglironbike.com",
   "letzte_ausgabe": "2027-08-07",
-  "geprueft_am": "2026-11-02",
+  "geprueft_am": "2026-12-15",
   "status": "fehler:SSLError",
   "flag": "FEHLER"
  },
@@ -26998,7 +27557,7 @@
   "ort": "Berlin",
   "url": "https://charitywalk.de/events/1-ahmadiyya-charity-walk-berlin-tempelhof",
   "letzte_ausgabe": "2026-10-27",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "startseite": 200,
   "kuenftige_termine": [],
@@ -27012,11 +27571,17 @@
   "ort": "Zeulenroda-Triebes",
   "url": "https://www.tsv-zeulenroda.de/",
   "letzte_ausgabe": "2026-10-28",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
+  "reiter": [
+   "https://www.tsv-zeulenroda.de/events"
+  ],
+  "kuenftige_termine": [
+   "2027-04-24",
+   "2027-06-16"
+  ],
   "kandidaten": [],
-  "textlaenge": 317,
+  "textlaenge": 2157,
   "nennt_den_lauf": [
    "host:zeulenroda"
   ],
@@ -27027,13 +27592,16 @@
   "ort": "Döbeln",
   "url": "https://mittelsaechsische-lauftour.com/wettkaempfe/fackellauf.html",
   "letzte_ausgabe": "2026-10-28",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://mittelsaechsische-lauftour.com/ausschreibung.html"
+  ],
   "kuenftige_termine": [
    "2027-01-22"
   ],
   "kandidaten": [],
-  "textlaenge": 2711,
+  "textlaenge": 6150,
   "nennt_den_lauf": [
    "fackellauf"
   ],
@@ -27044,18 +27612,25 @@
   "ort": "Würzburg",
   "url": "https://hublandrun.de/",
   "letzte_ausgabe": "2026-10-28",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
+  "reiter": [
+   "https://hublandrun.de/hubland-run-2027",
+   "https://hublandrun.de/firmenrun-2027"
+  ],
   "kuenftige_termine": [
-   "2026-12-13"
+   "2027-03-26",
+   "2027-03-27",
+   "2027-04-14",
+   "2027-04-15"
   ],
   "kandidaten": [],
-  "textlaenge": 4500,
+  "textlaenge": 11443,
   "nennt_den_lauf": [
    "host:hubland"
   ],
   "seiten_km": [
-   2.4,
+   2.6,
    5.0,
    10.0
   ],
@@ -27085,7 +27660,7 @@
   "ort": "Rotenburg (Wümme)",
   "url": "https://halloween-run-rotenburg.de/",
   "letzte_ausgabe": "2026-10-30",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2027-10-30",
@@ -27095,7 +27670,7 @@
    "2027-10-30",
    "2027-10-31"
   ],
-  "textlaenge": 8258,
+  "textlaenge": 8261,
   "nennt_den_lauf": [
    "host:halloween"
   ],
@@ -27114,32 +27689,63 @@
   "ort": "Morges VD",
   "url": "https://nightrunmorges.ch/",
   "letzte_ausgabe": "2026-10-30",
-  "geprueft_am": "2026-11-09",
+  "geprueft_am": "2026-12-15",
   "status": 200,
-  "kuenftige_termine": [],
-  "kandidaten": [],
-  "textlaenge": 4997,
+  "reiter": [
+   "https://nightrunmorges.ch/informations-sur-la-course/",
+   "https://nightrunmorges.ch/parcours/",
+   "https://nightrunmorges.ch/categories-et-horaires/"
+  ],
+  "kuenftige_termine": [
+   "2027-04-19",
+   "2027-10-25",
+   "2027-11-06"
+  ],
+  "kandidaten": [
+   "2027-10-25",
+   "2027-11-06"
+  ],
+  "textlaenge": 21511,
   "nennt_den_lauf": [
    "host:morges"
   ],
-  "flag": "NICHTS"
+  "seiten_km": [
+   1.0,
+   2.5,
+   5.0,
+   10.0
+  ],
+  "flag": "NEU?"
  },
  "abendlauf wittener|bochum": {
   "name": "Wittener Abendlauf",
   "ort": "Bochum",
-  "url": "https://www.triwit.de/veranstaltungen/abendlauf.html",
+  "url": "https://www.triwit.de/",
   "letzte_ausgabe": "2026-10-31",
-  "geprueft_am": "2026-11-09",
-  "status": 404,
-  "startseite": 200,
-  "umgezogen": "https://www.triwit.de/",
-  "kuenftige_termine": [],
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=743&Itemid=396",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=4761&Itemid=1342",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=4763&Itemid=1344",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=1515&Itemid=946",
+   "https://www.triwit.de/index.php?option=com_content&view=article&id=1566&Itemid=948"
+  ],
+  "kuenftige_termine": [
+   "2030-12-31"
+  ],
   "kandidaten": [],
-  "textlaenge": 4253,
+  "textlaenge": 27577,
   "nennt_den_lauf": [
    "wittener"
   ],
   "seiten_km": [
+   1.0,
+   1.2,
+   1.5,
+   4.5,
+   5.0,
+   10.0,
    18.6,
    42.2
   ],
@@ -37748,6 +38354,2911 @@
   "url": "https://www.altstadtadventlauf.at",
   "letzte_ausgabe": "2027-11-28",
   "geprueft_am": "2026-12-07",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-11-28"
+  ],
+  "kandidaten": [],
+  "textlaenge": 1882,
+  "nennt_den_lauf": [
+   "host:altstadt"
+  ],
+  "flag": "NICHTS"
+ },
+ "cup ems weser|gretesch osnabruck": {
+  "name": "Weser-Ems-Cup Osnabrück",
+  "ort": "Osnabrück-Gretesch",
+  "url": "https://www.radrenngemeinschaft-osnabrueck.de/rennsport/querfeldein/cross-os-bornheide/",
+  "letzte_ausgabe": "2026-10-25",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.radrenngemeinschaft-osnabrueck.de/rennsport/straßenrennen/",
+   "https://www.radrenngemeinschaft-osnabrueck.de/rennsport/straßenrennen/lvm-straße-gesmold/",
+   "https://www.radrenngemeinschaft-osnabrueck.de/rennsport/straßenrennen/lvm-berg-osnabrück/",
+   "https://www.radrenngemeinschaft-osnabrueck.de/rennsport/straßenrennen/sparkassen-wg-regiorunde/",
+   "https://www.radrenngemeinschaft-osnabrueck.de/rennsport/straßenrennen/gr-preis-zentrale-autoglas/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 13834,
+  "nennt_den_lauf": [
+   "host:osnabrueck"
+  ],
+  "seiten_km": [
+   20.0
+  ],
+  "flag": "NICHTS"
+ },
+ "christkindllauf|rheda wiedenbruck": {
+  "name": "34. Wiedenbrücker Christkindllauf",
+  "ort": "Rheda-Wiedenbrück",
+  "url": "https://www.lgburg.de/",
+  "letzte_ausgabe": "2026-12-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1980,
+  "nennt_den_lauf": [
+   "christkindllauf"
+  ],
+  "flag": "NICHTS"
+ },
+ "community|hannover": {
+  "name": "Community Run - Hannover",
+  "ort": "Hannover",
+  "url": "https://hannover-runners.de/lauftreffs/community-run/",
+  "letzte_ausgabe": "2026-12-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://hannover-runners.de/verein/kalender/",
+   "https://hannover-runners.de/events/",
+   "https://hannover-runners.de/events/weihnachtsfeier-2026/",
+   "https://hannover-runners.de/events/hannover-backyard-ultra/",
+   "https://hannover-runners.de/events/sportklamottentauschborse/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-18"
+  ],
+  "kandidaten": [],
+  "textlaenge": 20435,
+  "nennt_den_lauf": [
+   "host:hannover"
+  ],
+  "seiten_km": [
+   1.0,
+   1.4,
+   6.7,
+   8.0,
+   42.2,
+   261.5
+  ],
+  "flag": "NICHTS"
+ },
+ "flora marathon westfalica|rheda wiedenbruck": {
+  "name": "46. Flora Westfalica Marathon",
+  "ort": "Rheda-Wiedenbrück",
+  "url": "https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/flora-westfalica",
+  "letzte_ausgabe": "2026-12-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/",
+   "https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/rückblicke/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-23",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-29",
+   "2027-01-02",
+   "2027-01-12",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-27",
+   "2027-02-06"
+  ],
+  "kandidaten": [],
+  "textlaenge": 50894,
+  "nennt_den_lauf": [
+   "flora"
+  ],
+  "seiten_km": [
+   6.1,
+   7.0,
+   42.2,
+   45.5,
+   45.6,
+   60.0
+  ],
+  "flag": "NICHTS"
+ },
+ "marathon runde rur um|rutersheim": {
+  "name": "RuR-Marathon \"Runde um Rutersheim\"",
+  "ort": "Rutersheim",
+  "url": "https://100marathon42.de/blog/eigene-laeufe/rur",
+  "letzte_ausgabe": "2026-12-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://100marathon42.de/blog/category/2011/10/",
+   "https://100marathon42.de/blog/category/2012/kurzere-distanzen/",
+   "https://100marathon42.de/blog/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-19",
+   "2026-12-28"
+  ],
+  "kandidaten": [],
+  "textlaenge": 16026,
+  "nennt_den_lauf": [
+   "runde"
+  ],
+  "seiten_km": [
+   2.0,
+   3.0,
+   5.0,
+   10.1,
+   10.5,
+   21.1,
+   28.0,
+   42.2,
+   63.1
+  ],
+  "flag": "NICHTS"
+ },
+ "nacht stadtpark zipfelmutzen|norderstedt": {
+  "name": "Zipfelmützen-Nacht im Stadtpark Norderstedt",
+  "ort": "Norderstedt",
+  "url": "https://norderstedt-weihnachten.de/",
+  "letzte_ausgabe": "2026-12-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://norderstedt-weihnachten.de/ausschreibung/",
+   "https://norderstedt-weihnachten.de/strecke-2/",
+   "https://norderstedt-weihnachten.de/2026/11/26/laufstrecke/",
+   "https://norderstedt-weihnachten.de/2026/11/05/die-zipfelmuetzen-warten-schon/",
+   "https://norderstedt-weihnachten.de/2026/11/05/norderstedt-wird-wieder-weihnachtlich/"
+  ],
+  "kuenftige_termine": [
+   "2027-06-17",
+   "2027-08-28",
+   "2027-08-29",
+   "2027-09-01",
+   "2027-09-05",
+   "2027-09-12"
+  ],
+  "kandidaten": [],
+  "textlaenge": 13748,
+  "nennt_den_lauf": [
+   "host:nacht"
+  ],
+  "flag": "NICHTS"
+ },
+ "10k rainbow|a frankfurt m": {
+  "name": "5/10k Rainbow Run 2026",
+  "ort": "Frankfurt a.M.",
+  "url": "https://www.fvv-xmas.org/sport/rainbowrun/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.fvv-xmas.org/rahmenprogramm/",
+   "https://www.fvv-xmas.org/rahmenprogramm/brunch/",
+   "https://www.fvv-xmas.org/rahmenprogramm/check-in/",
+   "https://www.fvv-xmas.org/rahmenprogramm/city-tour/",
+   "https://www.fvv-xmas.org/rahmenprogramm/dinner/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 22292,
+  "nennt_den_lauf": [
+   "rainbow"
+  ],
+  "seiten_km": [
+   2.5,
+   10.0,
+   12.0
+  ],
+  "flag": "NICHTS"
+ },
+ "adventslauf|dohna": {
+  "name": "Dohnaer Adventslauf",
+  "ort": "Dohna",
+  "url": "https://www.msv-meusegast.de/veranstaltungen/adventslauf/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [
+   "2027-12-04"
+  ],
+  "kandidaten": [
+   "2027-12-04"
+  ],
+  "textlaenge": 4290,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   1.4,
+   1.8,
+   2.4,
+   4.8,
+   5.3,
+   8.0,
+   9.6,
+   42.2
+  ],
+  "flag": "NEU?"
+ },
+ "alv des nikolauslauf|mainz": {
+  "name": "Nikolauslauf des ALV Mainz",
+  "ort": "Mainz",
+  "url": "http://www.alvmainz.de",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "http://www.alvmainz.de/ALV-Veranstaltungen/",
+   "http://www.alvmainz.de/ALV-Veranstaltungen/Nikolauslauf/",
+   "http://www.alvmainz.de/ALV-Veranstaltungen/Swim-Run/",
+   "http://www.alvmainz.de/ALV-Veranstaltungen/Vereinsmeisterschaft-im-Triathlon/",
+   "http://www.alvmainz.de/ALV-Veranstaltungen/Nikolauslauf/index.php/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 36122,
+  "nennt_den_lauf": [
+   "host:mainz"
+  ],
+  "seiten_km": [
+   3.0,
+   5.0,
+   6.0,
+   15.0,
+   20.0,
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "aok cross viktoria winterlaufserie|augsburg": {
+  "name": "49. Augsburger AOK-Winterlaufserie Viktoria-Cross",
+  "ort": "Augsburg",
+  "url": "https://tgva.de/augsburger-winterlaufserie/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://tgva.de/termine-2/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-20",
+   "2027-03-21",
+   "2027-04-18"
+  ],
+  "kandidaten": [],
+  "textlaenge": 7121,
+  "nennt_den_lauf": [
+   "viktoria"
+  ],
+  "seiten_km": [
+   2.8,
+   3.1,
+   3.2,
+   6.2,
+   6.4,
+   9.0,
+   9.3,
+   9.6,
+   9.9
+  ],
+  "flag": "NICHTS"
+ },
+ "b crosslauf crosslaufserie w waldviertler|zwettl": {
+  "name": "15. Zwettler Crosslauf (28.W.E.B. - Waldviertler Crosslaufserie - 2. Lauf",
+  "ort": "Zwettl",
+  "url": "https://sc-zwickl.zwettl.at/2026/09/15-crosslauf-im-zwettltal-am-05-12-2026/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2070,
+  "nennt_den_lauf": [
+   "waldviertler"
+  ],
+  "seiten_km": [
+   1.2,
+   3.0,
+   6.4
+  ],
+  "flag": "NICHTS"
+ },
+ "berliner nikolauslauf|krumme lanke": {
+  "name": "Berliner Nikolauslauf",
+  "ort": "Krumme Lanke",
+  "url": "https://www.berliner-nikolauslauf.com/startseite/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.berliner-nikolauslauf.com/ausschreibung/aktuelles",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/einleitung",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/regeln",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/zeitplan",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/startgeld"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 15524,
+  "nennt_den_lauf": [
+   "host:berliner"
+  ],
+  "seiten_km": [
+   1.3,
+   5.5,
+   10.9,
+   16.2,
+   21.5,
+   26.9,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "by lch nikolauslauf plopsa|hassloch": {
+  "name": "Plopsa Nikolauslauf Haßloch by LCH",
+  "ort": "Haßloch",
+  "url": "https://lc-hassloch.de/plopsa-nikolauslauf-by-lch/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://lc-hassloch.de/termine/",
+   "https://lc-hassloch.de/anmeldung-plopsa-nikolauslauf-by-lch/",
+   "https://lc-hassloch.de/informationen-plopsa-nikolauslauf-by-lch/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 13671,
+  "nennt_den_lauf": [
+   "host:hassloch"
+  ],
+  "seiten_km": [
+   1.1,
+   3.3,
+   5.0,
+   5.5,
+   10.0,
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "corrida raiffeisen|neuenburg": {
+  "name": "Corrida Raiffeisen",
+  "ort": "Neuenburg",
+  "url": "https://www.corrida-raiffeisen.ch/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.corrida-raiffeisen.ch/parcours/",
+   "https://www.corrida-raiffeisen.ch/infos-pratiques/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 4741,
+  "nennt_den_lauf": [
+   "host:corrida"
+  ],
+  "flag": "NICHTS"
+ },
+ "crosslauf nikolaus|glucksburg": {
+  "name": "2. Glücksburger Nikolaus-Crosslauf",
+  "ort": "Glücksburg",
+  "url": "http://www.tsv-gluecksburg.de",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2097,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "crosslauf rodelberg|pinneberg": {
+  "name": "Crosslauf am Rodelberg",
+  "ort": "Pinneberg",
+  "url": "https://www.vfl-pinneberg.de/de/aktuelles/aktuelles/crosslauf/?returnToListName=News_Newsroom_de&returnToListPage=1",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 404,
+  "startseite": 200,
+  "flag": "FEHLER"
+ },
+ "crossmania|fredersdorf vogelsdorf": {
+  "name": "Crossmania #4 - Fredersdorf",
+  "ort": "Fredersdorf-Vogelsdorf",
+  "url": "https://crossmania.de/1crossmania",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://crossmania.de/rules-and-ausschreibung"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 4978,
+  "nennt_den_lauf": [
+   "host:crossmania"
+  ],
+  "flag": "NICHTS"
+ },
+ "de defi leysin|aigle": {
+  "name": "Défi de Leysin",
+  "ort": "Aigle",
+  "url": "https://in.sptiming.com/defi-de-leysin-2026",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1,
+  "nennt_den_lauf": [],
+  "flag": "LEER"
+ },
+ "des nikolauslauf ruderclub westfalen|herdecke": {
+  "name": "Nikolauslauf des Ruderclub \"Westfalen\" Herdecke",
+  "ort": "Herdecke",
+  "url": "https://www.rc-herdecke.de/nikolauslauf/allgemeine-informationen",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.rc-herdecke.de/veranstaltungen/index.php",
+   "https://www.rc-herdecke.de/seite/735199/online-anmeldung.html"
+  ],
+  "kuenftige_termine": [
+   "2027-12-04"
+  ],
+  "kandidaten": [
+   "2027-12-04"
+  ],
+  "textlaenge": 8891,
+  "nennt_den_lauf": [
+   "host:herdecke"
+  ],
+  "flag": "NEU"
+ },
+ "duathlon frankfurter nikolaus|kelsterbach": {
+  "name": "29. Frankfurter Nikolaus Duathlon",
+  "ort": "Kelsterbach",
+  "url": "https://triathlon.eintracht.de/wettkaempfe/nikolaus-duathlon/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://triathlon.eintracht.de/wettkaempfe/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 8844,
+  "nennt_den_lauf": [
+   "nikolaus"
+  ],
+  "seiten_km": [
+   1.0,
+   2.0,
+   2.5,
+   5.0,
+   10.0,
+   30.0
+  ],
+  "flag": "NICHTS"
+ },
+ "duathlon nikolaus|frankfurt main": {
+  "name": "Nikolaus Duathlon",
+  "ort": "Frankfurt am Main",
+  "url": "https://triathlon.eintracht.de/wettkaempfe/nikolaus-duathlon/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://triathlon.eintracht.de/wettkaempfe/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 8844,
+  "nennt_den_lauf": [
+   "nikolaus"
+  ],
+  "seiten_km": [
+   1.0,
+   2.0,
+   2.5,
+   5.0,
+   10.0,
+   30.0
+  ],
+  "flag": "NICHTS"
+ },
+ "green marathon suppenlauf|zurich": {
+  "name": "Green Suppenlauf Marathon",
+  "ort": "Zürich",
+  "url": "https://www.100marathonclub.ch/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.100marathonclub.ch/ausschreibungs-und-anmeldeportal",
+   "https://www.100marathonclub.ch/termine",
+   "https://www.100marathonclub.ch/termine/100mcs_marathons"
+  ],
+  "kuenftige_termine": [
+   "2026-12-19",
+   "2026-12-25",
+   "2027-01-16",
+   "2027-02-13",
+   "2027-02-20",
+   "2027-04-30",
+   "2027-05-01",
+   "2027-05-02",
+   "2027-05-06",
+   "2027-05-07"
+  ],
+  "kandidaten": [],
+  "textlaenge": 25401,
+  "nennt_den_lauf": [
+   "green"
+  ],
+  "seiten_km": [
+   42.2,
+   43.3,
+   50.0,
+   53.0,
+   60.0
+  ],
+  "flag": "NICHTS"
+ },
+ "hannover nikolauslauf|silbersee": {
+  "name": "Nikolauslauf Hannover",
+  "ort": "Silbersee",
+  "url": "https://www.marathon-hannover.de/nikolauslauf",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "https://www.marathon-hannover.de/",
+  "kuenftige_termine": [
+   "2027-04-11",
+   "2027-10-09"
+  ],
+  "kandidaten": [
+   "2027-10-09"
+  ],
+  "textlaenge": 13315,
+  "nennt_den_lauf": [
+   "host:hannover"
+  ],
+  "seiten_km": [
+   5.0,
+   6.0,
+   10.0,
+   21.1,
+   42.2
+  ],
+  "flag": "NEU?",
+  "grund": "Termin von der Startseite, nicht von der Seite des Laufs"
+ },
+ "km nikolauslauf|burgsteinfurt steinfurt": {
+  "name": "52. Steinfurter Nikolauslauf 10 km",
+  "ort": "Steinfurt-Burgsteinfurt",
+  "url": "https://www.marathon-steinfurt.de/aktuelles/meldung/51-nikolauslauf-am-06122025/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 404,
+  "startseite": 200,
+  "flag": "FEHLER"
+ },
+ "lights|crans montana": {
+  "name": "1000 Lights Run - Crans-Montana",
+  "ort": "Crans-Montana",
+  "url": "https://www.mso.swiss/events/2590-1000-lights-run-crans-montana",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "https://www.mso.swiss/events",
+  "reiter": [
+   "https://www.mso.swiss/events",
+   "https://www.mso.swiss/events/2590-1000-lights-run-crans-montana/subscriptions",
+   "https://www.mso.swiss/events/2590-1000-lights-run-crans-montana/engaged"
+  ],
+  "kuenftige_termine": [
+   "2026-12-19",
+   "2027-01-09",
+   "2027-01-10",
+   "2027-01-13",
+   "2027-01-14",
+   "2027-01-16",
+   "2027-01-21",
+   "2027-01-23",
+   "2027-01-24",
+   "2027-01-27"
+  ],
+  "kandidaten": [
+   "2027-11-27"
+  ],
+  "textlaenge": 24202,
+  "nennt_den_lauf": [
+   "lights"
+  ],
+  "seiten_km": [
+   2.5,
+   5.0,
+   10.0,
+   42.2
+  ],
+  "flag": "NEU?",
+  "grund": "Termin von der Startseite, nicht von der Seite des Laufs"
+ },
+ "mile race self transcendence|heidelberg": {
+  "name": "Self-Transcendence 2 Mile Race - Heidelberg",
+  "ort": "Heidelberg",
+  "url": "https://de.srichinmoyraces.org/self-transcendence-2-mile-race/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": "fehler:ReadTimeout",
+  "flag": "FEHLER"
+ },
+ "mountainman nikolaus trail|pommelsbrunn": {
+  "name": "Mountainman Nikolaus-Trail Pommelsbrunn",
+  "ort": "Pommelsbrunn",
+  "url": "https://mountainman.de/trailrunning-events/hills/nikolaustrail-pommelsbrunn/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-01-23",
+   "2027-05-07",
+   "2027-05-08",
+   "2027-06-02",
+   "2027-06-06",
+   "2027-08-27",
+   "2027-08-28",
+   "2027-09-24",
+   "2027-09-25",
+   "2027-12-04"
+  ],
+  "kandidaten": [
+   "2027-12-04",
+   "2027-12-05"
+  ],
+  "textlaenge": 25601,
+  "nennt_den_lauf": [
+   "host:mountainman"
+  ],
+  "seiten_km": [
+   1.8,
+   5.0,
+   6.0,
+   10.0,
+   12.0,
+   15.0,
+   17.0,
+   18.0,
+   30.0,
+   32.0,
+   42.0,
+   42.2,
+   43.0
+  ],
+  "flag": "NEU"
+ },
+ "nikolaus waldlauf|weissenbrunn": {
+  "name": "Nikolaus Waldlauf - Weißenbrunn",
+  "ort": "Weißenbrunn",
+  "url": "https://xn--leichtathletik-weienbrunn-dbc.de/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://xn--leichtathletik-weienbrunn-dbc.de/nikolaus-waldlauf-2026",
+   "https://xn--leichtathletik-weienbrunn-dbc.de/anmeldung/",
+   "https://xn--leichtathletik-weienbrunn-dbc.de/infos-zu-unserem-waldlauf/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 11934,
+  "nennt_den_lauf": [
+   "nikolaus"
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf schnaitheim tsg|an brenz heidenheim": {
+  "name": "Nikolauslauf der TSG Schnaitheim",
+  "ort": "Heidenheim an der Brenz",
+  "url": "https://www.tsg-schnaitheim.de/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.tsg-schnaitheim.de/kalender/",
+   "https://www.tsg-schnaitheim.de/Kalender"
+  ],
+  "kuenftige_termine": [
+   "2026-12-29",
+   "2027-01-09"
+  ],
+  "kandidaten": [],
+  "textlaenge": 7635,
+  "nennt_den_lauf": [
+   "host:schnaitheim"
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf tsg|dulmen": {
+  "name": "Nikolauslauf der TSG Dülmen",
+  "ort": "Dülmen",
+  "url": "https://www.tsg-duelmen.de/de/sport/leichtathletik/termine--ausschreibungen/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.tsg-duelmen.de/de/unser-verein/veranstaltungsraum/",
+   "https://www.tsg-duelmen.de/de/service/veranstaltungskalender-2026/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 12968,
+  "nennt_den_lauf": [
+   "host:duelmen"
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf tsg|schnaitheim": {
+  "name": "Nikolauslauf der TSG Schnaitheim",
+  "ort": "Schnaitheim",
+  "url": "https://www.tsg-schnaitheim.de/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.tsg-schnaitheim.de/kalender/",
+   "https://www.tsg-schnaitheim.de/Kalender"
+  ],
+  "kuenftige_termine": [
+   "2026-12-29",
+   "2027-01-09"
+  ],
+  "kandidaten": [],
+  "textlaenge": 7635,
+  "nennt_den_lauf": [
+   "host:schnaitheim"
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|berlin zehlendorf": {
+  "name": "Berliner Nikolauslauf",
+  "ort": "Berlin-Zehlendorf",
+  "url": "https://www.berliner-nikolauslauf.com/startseite/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.berliner-nikolauslauf.com/ausschreibung/aktuelles",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/einleitung",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/regeln",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/zeitplan",
+   "https://www.berliner-nikolauslauf.com/ausschreibung/startgeld"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 15524,
+  "nennt_den_lauf": [
+   "host:berliner"
+  ],
+  "seiten_km": [
+   1.3,
+   5.5,
+   10.9,
+   16.2,
+   21.5,
+   26.9,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|forchheim": {
+  "name": "48. Forchheimer Nikolauslauf",
+  "ort": "Forchheim",
+  "url": "http://www.wkm-iad.de/nikolauslauf.html",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 403,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1156,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   10.0
+  ],
+  "flag": "NICHTS"
+ },
+ "ruhh|hamburg": {
+  "name": "RuHH 100",
+  "ort": "Hamburg",
+  "url": "https://www.feinerlauf.de/05-12-2027-ueberraschung-es-zieht-uns-in-den-norden-deutschlands-das-geheimnis-lueften-wir-am-18-05/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 404,
+  "startseite": 200,
+  "flag": "FEHLER"
+ },
+ "weihnachtslauf|gossau sg": {
+  "name": "Gossauer Weihnachtslauf",
+  "ort": "Gossau SG",
+  "url": "https://www.weihnachtslauf.ch/",
+  "letzte_ausgabe": "2026-12-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-12-04"
+  ],
+  "kandidaten": [
+   "2027-12-04"
+  ],
+  "textlaenge": 1528,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   4.5
+  ],
+  "flag": "NEU?"
+ },
+ "a nikolauslauf|landsberg lech": {
+  "name": "Nikolauslauf Landsberg a. Lech",
+  "ort": "Landsberg am Lech",
+  "url": "https://www.ftjahn-landsberg.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-04-17"
+  ],
+  "kandidaten": [],
+  "textlaenge": 4112,
+  "nennt_den_lauf": [
+   "host:landsberg"
+  ],
+  "flag": "NICHTS"
+ },
+ "adventlauf lcc|wien": {
+  "name": "LCC Adventlauf",
+  "ort": "Wien",
+  "url": "http://www.lcc-wien.at",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "http://www.lcc-wien.at/index.php?option=com_content&view=article&id=55&Itemid=27",
+  "reiter": [
+   "http://www.lcc-wien.at/index.php?option=com_content&view=article&id=55&Itemid=27"
+  ],
+  "kuenftige_termine": [
+   "2026-12-21",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31",
+   "2027-01-11",
+   "2027-01-17",
+   "2027-02-14",
+   "2027-03-14",
+   "2027-04-04"
+  ],
+  "kandidaten": [
+   "2027-10-10",
+   "2027-11-07",
+   "2027-12-05",
+   "2027-12-31"
+  ],
+  "textlaenge": 8539,
+  "nennt_den_lauf": [
+   "adventlauf"
+  ],
+  "seiten_km": [
+   3.0,
+   5.0,
+   7.0,
+   10.0,
+   14.0,
+   21.0,
+   21.1,
+   28.0,
+   42.0,
+   42.2
+  ],
+  "flag": "NEU?"
+ },
+ "adventslauf koppe rund um|melsungen": {
+  "name": "56. Melsunger Adventslauf Rund um die Koppe",
+  "ort": "Melsungen",
+  "url": "https://lauftreff-melsungen.de/veranstaltungen/adventslauf/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://lauftreff-melsungen.de/veranstaltungen/bartenwetzer-volkslauf/",
+   "https://lauftreff-melsungen.de/veranstaltungen/himmelsberglauf/",
+   "https://lauftreff-melsungen.de/veranstaltungen/pokallauf/",
+   "https://lauftreff-melsungen.de/veranstaltungen/bad-liebenstein-stafette/",
+   "https://lauftreff-melsungen.de/termine/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 26497,
+  "nennt_den_lauf": [
+   "melsunger"
+  ],
+  "seiten_km": [
+   1.0,
+   1.2,
+   1.6,
+   5.0,
+   5.1,
+   8.0,
+   8.1,
+   9.7,
+   9.9,
+   10.0,
+   12.0,
+   14.0,
+   14.1,
+   16.2,
+   19.0,
+   19.2,
+   20.0,
+   30.2,
+   40.0,
+   60.0,
+   116.0
+  ],
+  "flag": "NICHTS"
+ },
+ "adventslauf tg|lage": {
+  "name": "Adventslauf der TG Lage",
+  "ort": "Lage",
+  "url": "https://tglage.de/laufen.html",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [
+   "2027-05-08"
+  ],
+  "kandidaten": [],
+  "textlaenge": 30536,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   1.0,
+   1.2,
+   2.0,
+   2.3,
+   4.9,
+   5.0,
+   5.7,
+   6.0,
+   10.0,
+   10.5,
+   21.1,
+   42.2,
+   100.0,
+   132.3,
+   161.7,
+   331.1,
+   544.8
+  ],
+  "flag": "NICHTS"
+ },
+ "barbara firmenlauf runde sparkassen|bergkamen": {
+  "name": "Barbara-Runde mit Sparkassen-Firmenlauf",
+  "ort": "Bergkamen",
+  "url": "https://leichtathletik.susoberaden.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://leichtathletik.susoberaden.de/barbara-runde-2026/",
+   "https://leichtathletik.susoberaden.de/veranstaltungen/",
+   "https://leichtathletik.susoberaden.de/events/",
+   "https://leichtathletik.susoberaden.de/diskuswurf-vm/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 41093,
+  "nennt_den_lauf": [
+   "barbara"
+  ],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "blitzenreute crosslaufserie oberschwaben|wolpertswende": {
+  "name": "Crosslaufserie Oberschwaben - Blitzenreute",
+  "ort": "Wolpertswende",
+  "url": "https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/06-12-2026-blitzenreute/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.crosslaufserie-oberschwaben.de/",
+   "https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/20-12-2026-reute-bad-waldsee/",
+   "https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/10-01-2027-vogt/",
+   "https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/24-01-2027-birkenhard-bc/",
+   "https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/allgemeine-hinweise/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-20",
+   "2027-01-10",
+   "2027-01-24"
+  ],
+  "kandidaten": [],
+  "textlaenge": 10248,
+  "nennt_den_lauf": [
+   "host:oberschwaben"
+  ],
+  "seiten_km": [
+   1.0,
+   1.2,
+   1.6,
+   3.6,
+   4.0,
+   7.2,
+   7.5,
+   8.0
+  ],
+  "flag": "NICHTS"
+ },
+ "cochem crosslauf crosslaufserie nikolaus zell|alflen": {
+  "name": "47. Nikolaus - Crosslauf in Alflen - 4. Lauf der 39. Crosslaufserie Cochem - Zell",
+  "ort": "Alflen",
+  "url": "http://www.sportverein-alflen.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-06-25",
+   "2027-06-27"
+  ],
+  "kandidaten": [],
+  "textlaenge": 8300,
+  "nennt_den_lauf": [
+   "host:alflen"
+  ],
+  "seiten_km": [
+   7.5
+  ],
+  "flag": "NICHTS"
+ },
+ "cross fischteiche nospa|achtrup": {
+  "name": "Nospa Fischteiche Cross",
+  "ort": "Achtrup",
+  "url": "https://sv-enge-sande.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2826,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "cross fischteiche nospa|leck": {
+  "name": "Nospa Fischteiche Cross",
+  "ort": "Leck",
+  "url": "https://sv-enge-sande.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2826,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "crosslauf sportverein weissenseer|berlin": {
+  "name": "161. Crosslauf Weißenseer Sportverein",
+  "ort": "Berlin",
+  "url": "http://wsv-berlin.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 440,
+  "nennt_den_lauf": [
+   "weissenseer"
+  ],
+  "flag": "NICHTS"
+ },
+ "crosslauf werdener|essen": {
+  "name": "12. Werdener Crosslauf",
+  "ort": "Essen",
+  "url": "https://www.werdener-turnerbund.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://werdener-turnerbund.de/leichtathletik/terminewettkaempfe/ausschreibungen-2/",
+   "https://werdener-turnerbund.de/leichtathletik/terminewettkaempfe/",
+   "https://werdener-turnerbund.de/aufnahmeantrag/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 19597,
+  "nennt_den_lauf": [
+   "host:werdener"
+  ],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "crosslaufserie oberschwabische|blitzenreute": {
+  "name": "49. Oberschwäbische Crosslaufserie 1. Lauf in Blitzenreute",
+  "ort": "Blitzenreute",
+  "url": "http://www.crosslaufserie-oberschwaben.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/allgemeine-hinweise/",
+   "http://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/06-12-2026-blitzenreute/",
+   "http://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/20-12-2026-reute-bad-waldsee/",
+   "http://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/10-01-2027-vogt/",
+   "http://www.crosslaufserie-oberschwaben.de/veranstaltungsorte/24-01-2027-birkenhard-bc/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-20",
+   "2027-01-10",
+   "2027-01-24"
+  ],
+  "kandidaten": [],
+  "textlaenge": 10248,
+  "nennt_den_lauf": [
+   "oberschwabische"
+  ],
+  "seiten_km": [
+   1.0,
+   1.2,
+   1.6,
+   3.6,
+   4.0,
+   7.2,
+   7.5,
+   8.0
+  ],
+  "flag": "NICHTS"
+ },
+ "cyclocross de orc|bramois": {
+  "name": "ORC 8 - Cyclocross de Bramois",
+  "ort": "Bramois",
+  "url": "https://www.cyclophilesedunois.ch/orc-sion/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 404,
+  "startseite": 200,
+  "umgezogen": "https://www.cyclophilesedunois.ch/",
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2986,
+  "nennt_den_lauf": [
+   "cyclocross"
+  ],
+  "flag": "NICHTS"
+ },
+ "des nikolauslauf tsv|ahrensburg": {
+  "name": "59. Nikolauslauf des Ahrensburger TSV",
+  "ort": "Ahrensburg",
+  "url": "https://www.meinatsv.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 94725,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   1.0,
+   1.1,
+   1.5,
+   2.0,
+   3.0,
+   4.8
+  ],
+  "flag": "NICHTS"
+ },
+ "elm halbmarathon|konigslutter": {
+  "name": "Elm-Halbmarathon",
+  "ort": "Königslutter",
+  "url": "https://tsvlelm.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": "fehler:ConnectionError",
+  "flag": "FEHLER"
+ },
+ "emb nikolauslauf|michendorf": {
+  "name": "Michendorfer EMB Nikolauslauf",
+  "ort": "Michendorf",
+  "url": "http://www.lc-michendorf.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2026-12-31",
+   "2027-01-28"
+  ],
+  "kandidaten": [],
+  "textlaenge": 4297,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "firmenstaffel fun nikolauslauf seepark|zulpich": {
+  "name": "4. Zülpicher Seepark Nikolauslauf mit Fun/Firmenstaffel",
+  "ort": "Zülpich",
+  "url": "https://www.tuszuelpich-leichtathletik.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.tuszuelpich-leichtathletik.de/veranstaltungen.html"
+  ],
+  "kuenftige_termine": [
+   "2027-03-07",
+   "2027-03-14"
+  ],
+  "kandidaten": [],
+  "textlaenge": 15793,
+  "nennt_den_lauf": [
+   "seepark"
+  ],
+  "seiten_km": [
+   1.2,
+   2.2,
+   3.5,
+   4.3
+  ],
+  "flag": "NICHTS"
+ },
+ "gravel niederrhein race|kranenburg": {
+  "name": "Niederrhein Gravel Race",
+  "ort": "Kranenburg",
+  "url": "https://www.niederrhein-gravel.de/ausschreibung_nrg_race/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.niederrhein-gravel.de/landingpage_nrg_race2026/",
+   "https://www.niederrhein-gravel.de/strecke_nrg_race/",
+   "https://www.niederrhein-gravel.de/ausschreibung_nrg_race/?s=",
+   "https://www.niederrhein-gravel.de/nl/uitschrijving-nrg-race/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 32150,
+  "nennt_den_lauf": [
+   "host:niederrhein"
+  ],
+  "seiten_km": [
+   15.0,
+   45.0,
+   110.0,
+   160.0,
+   300.0
+  ],
+  "flag": "NICHTS"
+ },
+ "itdesign nikolauslauf|tubingen": {
+  "name": "51. itdesign-Nikolauslauf Tübingen",
+  "ort": "Tübingen",
+  "url": "https://nikolauslauf-tuebingen.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "https://nikolauslauf-tuebingen.de/ausschreibung/",
+  "reiter": [
+   "https://nikolauslauf-tuebingen.de/ausschreibung/app/",
+   "https://nikolauslauf-tuebingen.de/ausschreibung/",
+   "https://nikolauslauf-tuebingen.de/ausschreibung/strecke/",
+   "https://nikolauslauf-tuebingen.de/ausschreibung/anreise/",
+   "https://nikolauslauf-tuebingen.de/ausschreibung/messe/"
+  ],
+  "kuenftige_termine": [
+   "2027-12-05"
+  ],
+  "kandidaten": [
+   "2027-12-05"
+  ],
+  "textlaenge": 42181,
+  "nennt_den_lauf": [
+   "host:tuebingen"
+  ],
+  "seiten_km": [
+   1.0,
+   8.5,
+   10.0,
+   21.1
+  ],
+  "flag": "NEU"
+ },
+ "klausdorfer nikolauslauf|schwentinental": {
+  "name": "Klausdorfer Nikolauslauf",
+  "ort": "Schwentinental",
+  "url": "https://tsv-klausdorf.de/nikolauslauf",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-01-02",
+   "2027-01-05",
+   "2027-02-02",
+   "2027-03-02",
+   "2027-06-12"
+  ],
+  "kandidaten": [],
+  "textlaenge": 2495,
+  "nennt_den_lauf": [
+   "klausdorfer"
+  ],
+  "flag": "NICHTS"
+ },
+ "krampuslauf|ried traunkreis": {
+  "name": "Krampuslauf Ried im Traunkreis",
+  "ort": "Ried im Traunkreis",
+  "url": "https://krampuslauf-ried.at/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 6114,
+  "nennt_den_lauf": [
+   "host:krampuslauf"
+  ],
+  "seiten_km": [
+   1.1,
+   5.0,
+   7.6
+  ],
+  "flag": "NICHTS"
+ },
+ "landesoffener nikolaus waldlauf|arnstorf": {
+  "name": "46. landesoffener Nikolaus-Waldlauf",
+  "ort": "Arnstorf",
+  "url": "http://www.lac-arnstorf.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 628,
+  "nennt_den_lauf": [
+   "nikolaus"
+  ],
+  "flag": "NICHTS"
+ },
+ "laufwelt nikolauslauf|rastatt": {
+  "name": "Laufwelt Nikolauslauf",
+  "ort": "Rastatt",
+  "url": "https://rsg-ried-rastatt.de/veranstaltungen/rsg-lauf/ausschreibung-laufwelt-nikolauslauf-der-rsg-ried-rastatt/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "https://rsg-ried-rastatt.de/",
+  "kuenftige_termine": [
+   "2027-01-16",
+   "2027-01-17",
+   "2027-01-31",
+   "2027-02-07",
+   "2027-02-14",
+   "2027-03-20",
+   "2027-03-26",
+   "2027-06-24",
+   "2027-07-14",
+   "2027-07-22"
+  ],
+  "kandidaten": [
+   "2027-12-05"
+  ],
+  "textlaenge": 19665,
+  "nennt_den_lauf": [
+   "laufwelt"
+  ],
+  "seiten_km": [
+   10.0,
+   21.1,
+   46.0
+  ],
+  "flag": "NEU?",
+  "grund": "Termin von der Startseite, nicht von der Seite des Laufs"
+ },
+ "marathon meer steinhuder|hagenburg": {
+  "name": "Steinhuder Meer Marathon",
+  "ort": "Hagenburg",
+  "url": "https://lauffieber-schaumburg.de/2026/09/22/16-steinhuder-meer-marathon/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 5330,
+  "nennt_den_lauf": [
+   "steinhuder"
+  ],
+  "seiten_km": [
+   30.0,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "marathon nikolo|linz": {
+  "name": "Linz Marathon Nikolo Run",
+  "ort": "Linz",
+  "url": "https://www.linzmarathon.at/de/events/details/event.nikolo-run?appointment=182",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.linzmarathon.at/de/bewerbe",
+   "https://www.linzmarathon.at/de/bewerbe/oberbank-marathon",
+   "https://www.linzmarathon.at/de/bewerbe/orlen-halbmarathon",
+   "https://www.linzmarathon.at/de/bewerbe/hyundai-staffelmarathon",
+   "https://www.linzmarathon.at/de/bewerbe/linz-ag-viertelmarathon"
+  ],
+  "kuenftige_termine": [
+   "2027-04-11"
+  ],
+  "kandidaten": [],
+  "textlaenge": 28291,
+  "nennt_den_lauf": [
+   "nikolo"
+  ],
+  "seiten_km": [
+   5.0,
+   6.9,
+   9.3,
+   10.0,
+   10.5,
+   11.0,
+   14.3,
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "muhlenberger nikolauslauf|hannover": {
+  "name": "Mühlenberger Nikolauslauf",
+  "ort": "Hannover",
+  "url": "https://www.muehlenberger-nikolauslauf.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2280,
+  "nennt_den_lauf": [
+   "host:muehlenberger"
+  ],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "neander race track|mettmann": {
+  "name": "Neander//Track//Race",
+  "ort": "Mettmann",
+  "url": "https://www.me-sport.de/de/me-sport-plus/neandertrackrace/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "https://www.me-sport.de/de/sport-a-bis-z/gesundheit-und-fitness/aktive-herren/termine/",
+  "reiter": [
+   "https://www.me-sport.de/de/me-sport-plus/bachlauf/Strecken/",
+   "https://www.me-sport.de/de/me-sport-plus/duathlon/Strecken/",
+   "https://www.me-sport.de/de/sport-a-bis-z/gesundheit-und-fitness/aktive-herren/termine/",
+   "https://www.me-sport.de/de/sport-a-bis-z/kampfsport/judo/trainingszeiten/Terminplan/",
+   "https://www.me-sport.de/de/me-sport-plus/wanderland/Wanderland-Termine/"
+  ],
+  "kuenftige_termine": [
+   "2027-01-16",
+   "2027-03-26",
+   "2027-04-09",
+   "2027-04-18",
+   "2027-07-02",
+   "2027-10-03",
+   "2027-10-15"
+  ],
+  "kandidaten": [
+   "2027-10-03",
+   "2027-10-15"
+  ],
+  "textlaenge": 56926,
+  "nennt_den_lauf": [
+   "neander"
+  ],
+  "seiten_km": [
+   1.6,
+   2.0,
+   2.8,
+   4.9,
+   5.0,
+   10.0,
+   10.3
+  ],
+  "flag": "NEU?"
+ },
+ "nikolauscross|heeslingen": {
+  "name": "13. Heeslinger Nikolauscross",
+  "ort": "Heeslingen",
+  "url": "https://www.heeslinger-sc.de/nikolauscrosslauf/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1854,
+  "nennt_den_lauf": [
+   "host:heeslinger"
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf sport tahedl|regensburg": {
+  "name": "Sport-Tahedl-Nikolauslauf - Regensburg",
+  "ort": "Regensburg",
+  "url": "https://www.lg-telis-finanz.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.lg-telis-finanz.de/component/events/?view=events&jahr=2026&Itemid=111",
+   "https://www.lg-telis-finanz.de/component/events/?view=events&jahr=2026&Itemid=226",
+   "https://www.lg-telis-finanz.de/50-aktuelles/9322-neuer-zeitplan-beim-nikolauslauf",
+   "https://www.lg-telis-finanz.de/veranstaltungen/details/107-sparkassen-gala"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 43033,
+  "nennt_den_lauf": [
+   "tahedl"
+  ],
+  "seiten_km": [
+   1.5,
+   1.7,
+   3.0,
+   5.0,
+   10.0,
+   21.1,
+   30.0,
+   42.2,
+   64.0
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|allgau immenstadt": {
+  "name": "Nikolauslauf Immenstadt",
+  "ort": "Immenstadt im Allgäu",
+  "url": "https://tvimmenstadt-triathlon.de/aktuelles/NIkOLAUSLAUF_2026.php",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1593,
+  "nennt_den_lauf": [
+   "host:immenstadt"
+  ],
+  "seiten_km": [
+   5.0,
+   10.0
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|bad schonborn": {
+  "name": "Nikolauslauf Bad Schönborn",
+  "ort": "Bad Schönborn",
+  "url": "http://www.sg-badschoenborn.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "termin_von": "https://www.sg-badschoenborn.de/vereinskalender/",
+  "reiter": [
+   "https://www.sg-badschoenborn.de/vereinskalender/",
+   "https://www.sg-badschoenborn.de/events/49-nikolauslauf/",
+   "https://www.sg-badschoenborn.de/veranstaltungen/2026-12-11/?event_archetype=event",
+   "https://www.sg-badschoenborn.de/events/weihnachtsfeier-gruppe-gudrun-2/",
+   "https://www.sg-badschoenborn.de/events/interne-weihnachtsfeier/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-27",
+   "2027-01-23",
+   "2027-02-05",
+   "2027-02-27",
+   "2027-03-06",
+   "2027-05-13",
+   "2027-05-29",
+   "2027-06-26"
+  ],
+  "kandidaten": [
+   "2027-10-02",
+   "2027-12-05"
+  ],
+  "textlaenge": 23232,
+  "nennt_den_lauf": [
+   "host:schoenborn"
+  ],
+  "flag": "NEU?"
+ },
+ "nikolauslauf|bedburg": {
+  "name": "Bedburger Nikolauslauf",
+  "ort": "Bedburg",
+  "url": "https://www.bedburger-nikolauslauf.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.bedburger-nikolauslauf.de/ausschreibung/",
+   "https://www.bedburger-nikolauslauf.de/strecken/",
+   "https://www.bedburger-nikolauslauf.de/strecken/burgrunde/",
+   "https://www.bedburger-nikolauslauf.de/strecken/seerunde/",
+   "https://www.bedburger-nikolauslauf.de/ausschreibung-und-anmeldung-2026-online/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 9518,
+  "nennt_den_lauf": [
+   "host:bedburger"
+  ],
+  "seiten_km": [
+   2.2,
+   4.4
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|bonn": {
+  "name": "Bonner Nikolauslauf",
+  "ort": "Bonn",
+  "url": "https://www.bonner-nikolauslauf.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-12-05"
+  ],
+  "kandidaten": [
+   "2027-12-05"
+  ],
+  "textlaenge": 3928,
+  "nennt_den_lauf": [
+   "host:bonner"
+  ],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NEU"
+ },
+ "nikolauslauf|hannover muhlenberg": {
+  "name": "47. Mühlenberger Nikolauslauf",
+  "ort": "Mühlenberg (Hannover)",
+  "url": "https://www.muehlenberger-nikolauslauf.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2280,
+  "nennt_den_lauf": [
+   "host:muehlenberger"
+  ],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|ilsfeld": {
+  "name": "Nikolauslauf Ilsfeld",
+  "ort": "Ilsfeld",
+  "url": "https://sc-ilsfeld.de/nikolauslauf/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://sc-ilsfeld.de/nikolauslauf/einladung-ausschreibung/",
+   "https://sc-ilsfeld.de/nikolauslauf/strecken/",
+   "https://sc-ilsfeld.de/termine/",
+   "https://sc-ilsfeld.de/termine",
+   "https://sc-ilsfeld.de/nikolauslauf/anmeldung-nikolauslauf/"
+  ],
+  "kuenftige_termine": [
+   "2027-01-08",
+   "2027-02-13",
+   "2027-02-14",
+   "2027-05-01"
+  ],
+  "kandidaten": [],
+  "textlaenge": 25408,
+  "nennt_den_lauf": [
+   "host:ilsfeld"
+  ],
+  "seiten_km": [
+   1.6,
+   1.9,
+   2.0,
+   5.0,
+   10.0
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|koln": {
+  "name": "29. Kölner Nikolauslauf",
+  "ort": "Köln",
+  "url": "https://koelner-nikolauslauf.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://koelner-nikolauslauf.de/der-lauf/ein-lauf-drei-rennen/",
+   "https://koelner-nikolauslauf.de/der-lauf/start-und-ziel/",
+   "https://koelner-nikolauslauf.de/anmeldungen/",
+   "https://koelner-nikolauslauf.de/2026/11/30/teilnehmerinformationen-3/"
+  ],
+  "kuenftige_termine": [
+   "2027-03-14",
+   "2027-07-16",
+   "2027-08-29"
+  ],
+  "kandidaten": [],
+  "textlaenge": 22236,
+  "nennt_den_lauf": [
+   "host:koelner"
+  ],
+  "seiten_km": [
+   3.4,
+   6.7,
+   10.0,
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|ochsenfurt": {
+  "name": "Nikolauslauf in Ochsenfurt",
+  "ort": "Ochsenfurt",
+  "url": "https://www.tvochsenfurt-leichtathletik.de",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.tvochsenfurt-leichtathletik.de/dominik-klopfer-meistert-erfolgreich-seine-erste-mitteldistanz-beim-ironman-70-3-zell-am-see/",
+   "https://www.tvochsenfurt-leichtathletik.de/veranstaltungen/nikolauslauf-2026/",
+   "https://www.tvochsenfurt-leichtathletik.de/veranstaltungen/vereinstriathlon-2026/",
+   "https://www.tvochsenfurt-leichtathletik.de/veranstaltungen/",
+   "https://www.tvochsenfurt-leichtathletik.de/veranstaltungen/vereinstriathlon-2023/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 31908,
+  "nennt_den_lauf": [
+   "host:ochsenfurt"
+  ],
+  "seiten_km": [
+   1.0,
+   1.5,
+   1.9,
+   2.0,
+   3.0,
+   5.0,
+   7.5,
+   10.0,
+   14.0,
+   21.1,
+   42.2,
+   90.0
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|oelde": {
+  "name": "52. Oelder Nikolauslauf",
+  "ort": "Oelde",
+  "url": "https://www.lgow.de/index.php/veranstaltungen/nikolauslauf",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1759,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   1.0,
+   3.0,
+   7.5,
+   11.5
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|weiterstadt": {
+  "name": "40. Weiterstädter Nikolauslauf",
+  "ort": "Weiterstadt",
+  "url": "https://www.tusgriesheim.de/de/vereinssport/sportarten/triathlon/Nikolauslauf/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [
+   "2027-04-25"
+  ],
+  "kandidaten": [],
+  "textlaenge": 11877,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   1.0,
+   2.0,
+   5.0,
+   10.0,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "nikolauslauf|wildeshausen": {
+  "name": "Wildeshauser Nikolauslauf",
+  "ort": "Wildeshausen",
+  "url": "https://www.wildeshauser-lauftreff.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 27,
+  "nennt_den_lauf": [
+   "host:wildeshauser"
+  ],
+  "flag": "LEER"
+ },
+ "querfeldeinrennen|finsterwalde": {
+  "name": "Finsterwalder Querfeldeinrennen",
+  "ort": "Finsterwalde",
+  "url": "https://www.rsv-finsterwalde.de/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2164,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "siebengebirgsmarathon|aegidienberg": {
+  "name": "Siebengebirgsmarathon",
+  "ort": "Aegidienberg",
+  "url": "https://siebengebirgsmarathon.net",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-12-05"
+  ],
+  "kandidaten": [
+   "2027-12-05"
+  ],
+  "textlaenge": 4464,
+  "nennt_den_lauf": [
+   "host:siebengebirgsmarathon"
+  ],
+  "seiten_km": [
+   1.0,
+   21.1,
+   36.1,
+   42.2
+  ],
+  "flag": "NEU"
+ },
+ "spenden walk|remscheid": {
+  "name": "Spenden Run & Walk Remscheid",
+  "ort": "Remscheid",
+  "url": "https://aidshilfe-wuppertal.de/de/veranstaltung/spendenlauf-remscheid",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://aidshilfe-wuppertal.de/de/veranstaltungen"
+  ],
+  "kuenftige_termine": [
+   "2027-02-25"
+  ],
+  "kandidaten": [],
+  "textlaenge": 4178,
+  "nennt_den_lauf": [
+   "spenden"
+  ],
+  "flag": "NICHTS"
+ },
+ "teltowkanalhalbmarathon|teltow": {
+  "name": "Teltowkanalhalbmarathon",
+  "ort": "Teltow",
+  "url": "https://www.sc-potsdam.de/leichtathletik/",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 4970,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   21.1
+  ],
+  "flag": "NICHTS"
+ },
+ "weihnachtslauf|lachen": {
+  "name": "Weihnachtslauf Lachen",
+  "ort": "Lachen",
+  "url": "https://www.tvlachen.ch",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.tvlachen.ch/kalender",
+   "https://www.tvlachen.ch/?b=1000445&c=EL&s=djEt3rW_i2OKWIBRic7-V3WkbDp1iv_2OVR9kpilzcRKBPM=&subscribe=true",
+   "https://www.tvlachen.ch/?b=1000447&c=EL&s=djEtGNAEjV2BJY4N1k58mA-4v9Ou8Gt05Fbxm-yjHntChWQ=&subscribe=true"
+  ],
+  "kuenftige_termine": [
+   "2026-12-18",
+   "2026-12-22",
+   "2026-12-25",
+   "2026-12-29"
+  ],
+  "kandidaten": [],
+  "textlaenge": 4654,
+  "nennt_den_lauf": [
+   "host:lachen"
+  ],
+  "flag": "NICHTS"
+ },
+ "winterlauf|saalfeld": {
+  "name": "Saalfelder Winterlauf",
+  "ort": "Saalfeld",
+  "url": "https://www.saalfelder-lv.de/winterlauf_2026_ausschreibung",
+  "letzte_ausgabe": "2026-12-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.saalfelder-lv.de/kulmberglauf_2026_ausschreibung",
+   "https://www.saalfelder-lv.de/streckenführung",
+   "https://www.saalfelder-lv.de/bahneroeffnung_ausschreibung_2026",
+   "https://www.saalfelder-lv.de/wurfabend_2026_ausschreibung",
+   "https://www.saalfelder-lv.de/bambini_schlossparklauf_2026_ausschreibung"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 10617,
+  "nennt_den_lauf": [
+   "host:saalfelder"
+  ],
+  "seiten_km": [
+   2.0,
+   5.0,
+   13.0,
+   15.0
+  ],
+  "flag": "NICHTS"
+ },
+ "winterlaufserie|augsburg": {
+  "name": "Augsburger Winterlaufserie",
+  "ort": "Augsburg",
+  "url": "https://tgva.de/augsburger-winterlaufserie/",
+  "letzte_ausgabe": "2026-12-20",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [
+   "2026-12-20"
+  ],
+  "kandidaten": [],
+  "textlaenge": 5875,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   2.8,
+   3.1,
+   3.2,
+   6.2,
+   6.4,
+   9.0,
+   9.3,
+   9.6,
+   9.9
+  ],
+  "flag": "NICHTS"
+ },
+ "joglland murzer nacht wintertriathlon|jakob st walde": {
+  "name": "Nacht-Wintertriathlon Mürzer & Joglland",
+  "ort": "St. Jakob im Walde",
+  "url": "https://fun-sports.at/",
+  "letzte_ausgabe": "2027-01-09",
+  "geprueft_am": "2026-12-15",
+  "status": "fehler:ConnectTimeout",
+  "flag": "FEHLER"
+ },
+ "jogllandloipen nacht wintertriathlon|jakob sankt walde": {
+  "name": "Jogllandloipen Nacht- & Wintertriathlon",
+  "ort": "Sankt Jakob im Walde",
+  "url": "https://fun-sports.at/nacht-wintertriathlon-2023/",
+  "letzte_ausgabe": "2027-01-09",
+  "geprueft_am": "2026-12-15",
+  "status": "fehler:ConnectTimeout",
+  "flag": "FEHLER"
+ },
+ "staufenbike|diedenbergen hofheim": {
+  "name": "22.Staufenbike",
+  "ort": "Hofheim-Diedenbergen",
+  "url": "https://www.rc-hattersheim.de",
+  "letzte_ausgabe": "2027-03-07",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.rc-hattersheim.de/de/veranstaltungen/",
+   "https://www.rc-hattersheim.de/de/veranstaltungen/offenes-trainingslager-2026-in-nussdorf-am-inn/",
+   "https://www.rc-hattersheim.de/de/veranstaltungen/39-giro-hattersheim-2026/",
+   "https://www.rc-hattersheim.de/de/veranstaltungen/21-staufenbike-2026/",
+   "https://www.rc-hattersheim.de/de/veranstaltungen/giro-hattersheim-1-1-1-1/"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 30315,
+  "nennt_den_lauf": [
+   "staufenbike"
+  ],
+  "seiten_km": [
+   1.0,
+   1.4,
+   1.5,
+   23.0,
+   33.0,
+   40.0,
+   42.2,
+   46.0,
+   54.0,
+   58.0,
+   71.0,
+   77.0,
+   105.0,
+   112.0,
+   151.0,
+   161.0,
+   214.0,
+   219.0,
+   500.0
+  ],
+  "flag": "NICHTS"
+ },
+ "bally du mont trail|gimel": {
+  "name": "Trail du Mont Bally",
+  "ort": "Gimel",
+  "url": "https://traildumontbally.ch",
+  "letzte_ausgabe": "2027-03-20",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "umgezogen": "https://traildumontbailly.ch/",
+  "reiter": [
+   "https://traildumontbailly.ch/parcours",
+   "https://traildumontbailly.ch/infos-pratiques",
+   "https://traildumontbailly.ch/accueil"
+  ],
+  "kuenftige_termine": [
+   "2027-03-21"
+  ],
+  "kandidaten": [],
+  "textlaenge": 6621,
+  "nennt_den_lauf": [
+   "host:bally"
+  ],
+  "seiten_km": [
+   1.0,
+   1.6,
+   2.4,
+   4.0,
+   11.0,
+   27.0
+  ],
+  "flag": "NICHTS"
+ },
+ "fricktal gp osterlauf|eiken": {
+  "name": "GP Fricktal / Osterlauf Eiken",
+  "ort": "Eiken",
+  "url": "https://www.osterlauf.ch",
+  "letzte_ausgabe": "2027-03-27",
+  "geprueft_am": "2026-12-15",
+  "status": "robots",
+  "flag": "FEHLER"
+ },
+ "badsoossbrunn|bad voslau": {
+  "name": "Badsooßbrunn Lauf",
+  "ort": "Bad Vöslau",
+  "url": "https://badsoossbrunn-lauf.at/",
+  "letzte_ausgabe": "2027-04-11",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://badsoossbrunn-lauf.at/kinderlaeufe-bad-voeslau/",
+   "https://badsoossbrunn-lauf.at/bad-halbmarathon/",
+   "https://badsoossbrunn-lauf.at/3er-teamlauf/",
+   "https://badsoossbrunn-lauf.at/sooss-nordic-walking/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-31",
+   "2027-01-31",
+   "2027-02-28",
+   "2027-04-04",
+   "2027-04-05",
+   "2027-04-08",
+   "2027-04-10",
+   "2027-04-11"
+  ],
+  "kandidaten": [],
+  "textlaenge": 41208,
+  "nennt_den_lauf": [
+   "host:badsoossbrunn"
+  ],
+  "seiten_km": [
+   5.9,
+   6.0,
+   21.1
+  ],
+  "flag": "NICHTS"
+ },
+ "oichtental|haunsberg nussdorf": {
+  "name": "Oichtental Lauf",
+  "ort": "Nußdorf am Haunsberg",
+  "url": "https://oichtental-lauf.at/oichtental-lauf-ausschreibung-lauf/",
+  "letzte_ausgabe": "2027-04-11",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://oichtental-lauf.at/oichtental-lauf-ausschreibung-lauf/oichtental-lauf-strecke/"
+  ],
+  "kuenftige_termine": [
+   "2027-03-01",
+   "2027-04-11"
+  ],
+  "kandidaten": [],
+  "textlaenge": 8178,
+  "nennt_den_lauf": [
+   "host:oichtental"
+  ],
+  "seiten_km": [
+   1.4,
+   5.0,
+   6.1,
+   10.0,
+   15.0,
+   21.1
+  ],
+  "flag": "NICHTS"
+ },
+ "fruhjahrs klassiker|harsewinkel": {
+  "name": "Der Frühjahrs-Klassiker",
+  "ort": "Harsewinkel",
+  "url": "https://www.rsg-harsewinkel.de",
+  "letzte_ausgabe": "2027-04-18",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-01-10"
+  ],
+  "kandidaten": [],
+  "textlaenge": 1749,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "ein flach h r|griesheim": {
+  "name": "24. R(h)ein flach",
+  "ort": "Griesheim",
+  "url": "https://www.tusgriesheim.de/de/vereinssport/sportarten/radsport/",
+  "letzte_ausgabe": "2027-04-25",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "startseite": 200,
+  "kuenftige_termine": [
+   "2027-04-25"
+  ],
+  "kandidaten": [],
+  "textlaenge": 12923,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "drehkreuz gravel hugel ins land vom|kronau": {
+  "name": "Vom Drehkreuz ins Land der 1000 Hügel - Gravel",
+  "ort": "Kronau",
+  "url": "http://www.rsv-kronau.de/",
+  "letzte_ausgabe": "2027-05-02",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1115,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "flach lang nach norden|herne": {
+  "name": "Lang und flach nach Norden",
+  "ort": "Herne",
+  "url": "https://www.rsg-herne.de/herner-radmarathon",
+  "letzte_ausgabe": "2027-05-02",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 1775,
+  "nennt_den_lauf": [
+   "flach"
+  ],
+  "seiten_km": [
+   42.2,
+   215.0
+  ],
+  "flag": "NICHTS"
+ },
+ "geneve marathon|genf": {
+  "name": "Genève Marathon",
+  "ort": "Genf",
+  "url": "https://www.generaligenevemarathon.com/",
+  "letzte_ausgabe": "2027-05-08",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.generaligenevemarathon.com/wheelchair-race",
+   "https://www.generaligenevemarathon.com/junior-races"
+  ],
+  "kuenftige_termine": [
+   "2027-05-08",
+   "2027-05-09"
+  ],
+  "kandidaten": [],
+  "textlaenge": 22788,
+  "nennt_den_lauf": [
+   "host:geneve"
+  ],
+  "seiten_km": [
+   1.0,
+   2.0,
+   2.5,
+   3.0,
+   5.0,
+   10.0,
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "bikefestival gravel veloschatz|oschatz": {
+  "name": "VELOschatz Bikefestival - Gravel",
+  "ort": "Oschatz",
+  "url": "https://veloschatz.de",
+  "letzte_ausgabe": "2027-05-16",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 25,
+  "nennt_den_lauf": [
+   "host:veloschatz"
+  ],
+  "flag": "LEER"
+ },
+ "and fun gravelride roll rsg|hovelhof": {
+  "name": "RSG - Roll and Fun - Gravelride",
+  "ort": "Hövelhof",
+  "url": "https://rsg-hoevelhof.blogspot.com/",
+  "letzte_ausgabe": "2027-05-22",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 5031,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   42.0,
+   43.0,
+   63.0,
+   74.0,
+   117.0,
+   121.0,
+   125.0,
+   130.0,
+   156.0
+  ],
+  "flag": "NICHTS"
+ },
+ "davert durch venne|ascheberg herbern": {
+  "name": "Durch Davert und Venne",
+  "ort": "Ascheberg-Herbern",
+  "url": "http://www.svh-herbern.de",
+  "letzte_ausgabe": "2027-05-27",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 2542,
+  "nennt_den_lauf": [
+   "durch"
+  ],
+  "seiten_km": [
+   16.0
+  ],
+  "flag": "NICHTS"
+ },
+ "b c o rtf|gifhorn": {
+  "name": "B.O.C..RTF",
+  "ort": "Gifhorn",
+  "url": "https://www.rsv-loewe-gifhorn.de",
+  "letzte_ausgabe": "2027-05-30",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [
+   "2027-02-20",
+   "2027-03-06",
+   "2027-03-13",
+   "2027-04-10",
+   "2027-05-08"
+  ],
+  "kandidaten": [],
+  "textlaenge": 2315,
+  "nennt_den_lauf": [],
+  "flag": "NICHTS"
+ },
+ "de naye rochers|montreux": {
+  "name": "Montreux Rochers-de-Naye",
+  "ort": "Montreux",
+  "url": "https://www.montreuxlesrochersdenaye.ch/",
+  "letzte_ausgabe": "2027-06-05",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.montreuxlesrochersdenaye.ch/infos-pratiques/"
+  ],
+  "kuenftige_termine": [
+   "2027-01-03",
+   "2027-05-02",
+   "2027-06-04",
+   "2027-06-05",
+   "2027-06-06"
+  ],
+  "kandidaten": [],
+  "textlaenge": 15062,
+  "nennt_den_lauf": [
+   "host:montreux"
+  ],
+  "seiten_km": [
+   5.4,
+   9.2,
+   18.7,
+   25.5,
+   42.2,
+   42.6
+  ],
+  "flag": "NICHTS"
+ },
+ "big challenge five gravel mittelholstein serie|nortorf": {
+  "name": "Gravel Challenge Mittelholstein- Big Five Gravel Serie",
+  "ort": "Nortorf",
+  "url": "https://www.nortorf.bike",
+  "letzte_ausgabe": "2027-06-06",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.nortorf.bike/radsport/technik/d-wie-disziplin/",
+   "https://www.nortorf.bike/radsport/termine/",
+   "https://www.nortorf.bike/veranstaltungen/",
+   "https://www.nortorf.bike/veranstaltungen/rsv-kaffeeklatsch/",
+   "https://www.nortorf.bike/veranstaltungen/flensburg-hamburg/"
+  ],
+  "kuenftige_termine": [
+   "2027-02-28",
+   "2027-03-10",
+   "2027-03-13",
+   "2027-10-17"
+  ],
+  "kandidaten": [],
+  "textlaenge": 50298,
+  "nennt_den_lauf": [
+   "gravel"
+  ],
+  "seiten_km": [
+   20.0,
+   25.0,
+   42.2,
+   50.0,
+   74.0,
+   76.0,
+   150.0,
+   245.0,
+   250.0
+  ],
+  "flag": "NICHTS"
+ },
+ "rothsee triathlon|hilpoltstein": {
+  "name": "Rothsee Triathlon",
+  "ort": "Hilpoltstein",
+  "url": "https://rothsee-triathlon.de/",
+  "letzte_ausgabe": "2027-06-18",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://rothsee-triathlon.de/ausschreibung/",
+   "https://rothsee-triathlon.de/wettkampfstrecken/",
+   "https://rothsee-triathlon.de/schwimmstrecke/",
+   "https://rothsee-triathlon.de/radstrecke/",
+   "https://rothsee-triathlon.de/laufstrecke/"
+  ],
+  "kuenftige_termine": [
+   "2027-06-06",
+   "2027-06-19",
+   "2027-06-20",
+   "2027-07-06"
+  ],
+  "kandidaten": [],
+  "textlaenge": 38233,
+  "nennt_den_lauf": [
+   "host:rothsee"
+  ],
+  "seiten_km": [
+   1.0,
+   1.2,
+   1.5,
+   2.5,
+   5.0,
+   6.8,
+   10.0,
+   19.5,
+   42.0
+  ],
+  "flag": "NICHTS"
+ },
+ "buycycle triathlon vierlanden|hamburg": {
+  "name": "30. buycycle Vierlanden-Triathlon 2027",
+  "ort": "Hamburg",
+  "url": "https://vierlanden-triathlon.de/",
+  "letzte_ausgabe": "2027-06-20",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://vierlanden-triathlon.de/ausschreibung/",
+   "https://vierlanden-triathlon.de/zeitplan/",
+   "https://vierlanden-triathlon.de/anmeldung/",
+   "https://vierlanden-triathlon.de/anwohnerinfo/"
+  ],
+  "kuenftige_termine": [
+   "2027-05-28",
+   "2027-06-20"
+  ],
+  "kandidaten": [],
+  "textlaenge": 35877,
+  "nennt_den_lauf": [
+   "host:vierlanden"
+  ],
+  "seiten_km": [
+   1.0,
+   1.5,
+   1.8,
+   2.0,
+   2.5,
+   5.0,
+   7.5,
+   10.0,
+   20.0,
+   21.0,
+   40.0,
+   80.0
+  ],
+  "flag": "NICHTS"
+ },
+ "gravelride jura radmarathon|lupburg": {
+  "name": "Jura-Radmarathon - Gravelride",
+  "ort": "Lupburg",
+  "url": "https://www.sv-lupburg.de/abteilungen/radsport/jura-radmarathon-rft-fahrten.html",
+  "letzte_ausgabe": "2027-06-20",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.sv-lupburg.de/abteilungen/fussball/neuigkeiten-termine.html",
+   "https://www.sv-lupburg.de/abteilungen/radsport/neuigkeiten-termine.html",
+   "https://www.sv-lupburg.de/abteilungen/body-fitness/frauensport-fitness-am-mittwoch/neuigkeiten-termine.html",
+   "https://www.sv-lupburg.de/abteilungen/body-fitness/generation/neuigkeiten-termine.html",
+   "https://www.sv-lupburg.de/abteilungen/body-fitness/dance-fitness/neuigkeiten-termine.html"
+  ],
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 15154,
+  "nennt_den_lauf": [
+   "radmarathon"
+  ],
+  "seiten_km": [
+   42.2,
+   206.0,
+   633.0
+  ],
+  "flag": "NICHTS"
+ },
+ "gravel meer steinhuder|wunstorf": {
+  "name": "Wunstorfer Steinhuder Meer Gravel",
+  "ort": "Wunstorf",
+  "url": "https://www.rscwunstorf.de/",
+  "letzte_ausgabe": "2027-06-27",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 3518,
+  "nennt_den_lauf": [],
+  "seiten_km": [
+   3.0,
+   20.1
+  ],
+  "flag": "NICHTS"
+ },
+ "gravelride hochsauerlandklassiker|eslohe": {
+  "name": "Hochsauerlandklassiker - Gravelride",
+  "ort": "Eslohe",
+  "url": "https://www.rsc-hochsauerland.de",
+  "letzte_ausgabe": "2027-07-03",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.rsc-hochsauerland.de/termine/"
+  ],
+  "kuenftige_termine": [
+   "2026-12-16",
+   "2027-02-07",
+   "2027-02-19",
+   "2027-04-18",
+   "2027-07-03",
+   "2027-09-04",
+   "2027-10-10"
+  ],
+  "kandidaten": [],
+  "textlaenge": 1734,
+  "nennt_den_lauf": [
+   "hochsauerlandklassiker"
+  ],
+  "seiten_km": [
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "ctf radrundfahrt waldmunchner|waldmunchen": {
+  "name": "Waldmünchner Radrundfahrt - CTF",
+  "ort": "Waldmünchen",
+  "url": "https://waldmuenchner-radrundfahrt.de/",
+  "letzte_ausgabe": "2027-07-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://waldmuenchner-radrundfahrt.de/ausschreibung/",
+   "https://waldmuenchner-radrundfahrt.de/strecken/",
+   "https://waldmuenchner-radrundfahrt.de/strecken/rennrad/",
+   "https://waldmuenchner-radrundfahrt.de/strecken/familientour/",
+   "https://waldmuenchner-radrundfahrt.de/strecken/gravelbike-tour/"
+  ],
+  "kuenftige_termine": [
+   "2027-07-04"
+  ],
+  "kandidaten": [],
+  "textlaenge": 20817,
+  "nennt_den_lauf": [
+   "host:radrundfahrt"
+  ],
+  "seiten_km": [
+   9.0,
+   12.5,
+   22.0,
+   25.0,
+   32.0,
+   37.1,
+   42.0,
+   42.2,
+   43.0,
+   64.0,
+   65.0,
+   67.0,
+   70.0,
+   71.0,
+   82.0,
+   93.0,
+   103.0,
+   121.0,
+   131.0,
+   154.0,
+   184.0,
+   206.0
+  ],
+  "flag": "NICHTS"
+ },
+ "lexware triathlon|breisgau freiburg seepark": {
+  "name": "LEXWARE Freiburg-Triathlon",
+  "ort": "Seepark Freiburg im Breisgau",
+  "url": "https://www.triteamfreiburg.de/",
+  "letzte_ausgabe": "2027-07-04",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.triteamfreiburg.de/strecken",
+   "https://www.triteamfreiburg.de/tri-team-kalender",
+   "https://www.triteamfreiburg.de/zeitplan",
+   "https://www.triteamfreiburg.de/termine",
+   "https://www.triteamfreiburg.de/anmeldung-infos"
+  ],
+  "kuenftige_termine": [
+   "2026-12-20",
+   "2027-07-04"
+  ],
+  "kandidaten": [],
+  "textlaenge": 18396,
+  "nennt_den_lauf": [
+   "host:freiburg"
+  ],
+  "seiten_km": [
+   1.0,
+   1.5,
+   1.9,
+   2.0,
+   2.5,
+   5.0,
+   5.5,
+   8.0,
+   10.0,
+   18.4,
+   19.4,
+   20.0,
+   21.0,
+   28.0,
+   32.0,
+   38.0,
+   40.0,
+   80.0
+  ],
+  "flag": "NICHTS"
+ },
+ "berglauf vogellisi|adelboden": {
+  "name": "Vogellisi Berglauf Adelboden",
+  "ort": "Adelboden",
+  "url": "https://www.vogellisi-berglauf.ch",
+  "letzte_ausgabe": "2027-07-11",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://vogellisi-berglauf.ch/kinderplauschrennen/",
+   "https://vogellisi-berglauf.ch/vorbereitung/",
+   "https://vogellisi-berglauf.ch/infos/",
+   "https://vogellisi-berglauf.ch/berglauf/",
+   "https://vogellisi-berglauf.ch/staffel/"
+  ],
+  "kuenftige_termine": [
+   "2027-07-11"
+  ],
+  "kandidaten": [],
+  "textlaenge": 22002,
+  "nennt_den_lauf": [
+   "host:vogellisi"
+  ],
+  "seiten_km": [
+   1.8,
+   3.2,
+   3.5,
+   4.0,
+   6.0,
+   6.6,
+   10.0,
+   12.6
+  ],
+  "flag": "NICHTS"
+ },
+ "rottenlauf|obergoms vs": {
+  "name": "Rottenlauf",
+  "ort": "Obergoms VS",
+  "url": "https://rottenlauf.ch/",
+  "letzte_ausgabe": "2027-08-21",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 53,
+  "nennt_den_lauf": [
+   "host:rottenlauf"
+  ],
+  "seiten_km": [
+   13.0
+  ],
+  "flag": "LEER"
+ },
+ "rottenlauf|reckingen": {
+  "name": "Rottenlauf Reckingen",
+  "ort": "Reckingen",
+  "url": "https://www.rottenlauf.ch",
+  "letzte_ausgabe": "2027-08-21",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "kuenftige_termine": [],
+  "kandidaten": [],
+  "textlaenge": 53,
+  "nennt_den_lauf": [
+   "host:rottenlauf"
+  ],
+  "seiten_km": [
+   13.0
+  ],
+  "flag": "LEER"
+ },
+ "forde triathlon|kiel": {
+  "name": "Förde Triathlon Kiel",
+  "ort": "Kiel",
+  "url": "https://www.kiel-triathlon.de/",
+  "letzte_ausgabe": "2027-08-22",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.kiel-triathlon.de/pages/28",
+   "https://www.kiel-triathlon.de/pages/4",
+   "https://www.kiel-triathlon.de/pages/31",
+   "https://www.kiel-triathlon.de/pages/2",
+   "https://www.kiel-triathlon.de/pages/30"
+  ],
+  "kuenftige_termine": [
+   "2027-02-01",
+   "2027-08-22"
+  ],
+  "kandidaten": [],
+  "textlaenge": 17240,
+  "nennt_den_lauf": [
+   "forde"
+  ],
+  "seiten_km": [
+   1.5,
+   1.7,
+   5.0,
+   5.5,
+   20.0,
+   22.0
+  ],
+  "flag": "NICHTS"
+ },
+ "bugles the trailrun|krumbach": {
+  "name": "Run the Bugles Trailrun",
+  "ort": "Krumbach",
+  "url": "https://buckltour.at/events/run-the-bugles",
+  "letzte_ausgabe": "2027-08-29",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://buckltour.at/info"
+  ],
+  "kuenftige_termine": [
+   "2027-04-03",
+   "2027-04-17",
+   "2027-05-08",
+   "2027-05-23",
+   "2027-05-29",
+   "2027-06-12",
+   "2027-06-19",
+   "2027-07-03",
+   "2027-07-17",
+   "2027-08-23"
+  ],
+  "kandidaten": [],
+  "textlaenge": 7413,
+  "nennt_den_lauf": [
+   "bugles"
+  ],
+  "seiten_km": [
+   5.0,
+   10.0,
+   15.0,
+   21.1,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "festival nightrun trailrunning|salzburg": {
+  "name": "16. Salzburg Trailrunning Festival - Nightrun",
+  "ort": "Salzburg",
+  "url": "http://www.trailrunning-festival.at",
+  "letzte_ausgabe": "2027-10-22",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "http://www.trailrunning-festival.at/de/",
+   "http://www.trailrunning-festival.at/de/bewerbe/anmeldegebühren.html",
+   "http://www.trailrunning-festival.at/de/bewerbe/hellbrunn-nightrun.html",
+   "http://www.trailrunning-festival.at/de/bewerbe/parktrail.html",
+   "http://www.trailrunning-festival.at/de/bewerbe/sparkasse-panoramatrail.html"
+  ],
+  "kuenftige_termine": [
+   "2027-03-31",
+   "2027-06-31",
+   "2027-10-15",
+   "2027-10-22",
+   "2027-10-23",
+   "2027-10-24"
+  ],
+  "kandidaten": [],
+  "textlaenge": 20976,
+  "nennt_den_lauf": [
+   "host:trailrunning"
+  ],
+  "seiten_km": [
+   1.3,
+   5.0,
+   7.0,
+   7.5,
+   15.0,
+   19.0,
+   29.0,
+   41.0,
+   44.0,
+   49.0
+  ],
+  "flag": "NICHTS"
+ },
+ "swisscitymarathon|luzern": {
+  "name": "SwissCityMarathon Luzern",
+  "ort": "Luzern",
+  "url": "https://www.swisscitymarathon.ch",
+  "letzte_ausgabe": "2027-10-31",
+  "geprueft_am": "2026-12-15",
+  "status": 200,
+  "reiter": [
+   "https://www.swisscitymarathon.ch/marathon/",
+   "https://www.swisscitymarathon.ch/halbmarathon/",
+   "https://www.swisscitymarathon.ch/cityrun/",
+   "https://www.swisscitymarathon.ch/charityrun/",
+   "https://www.swisscitymarathon.ch/fuer-teilnehmende/kids-races/"
+  ],
+  "kuenftige_termine": [
+   "2027-10-31"
+  ],
+  "kandidaten": [],
+  "textlaenge": 60759,
+  "nennt_den_lauf": [
+   "host:swisscitymarathon"
+  ],
+  "seiten_km": [
+   2.2,
+   6.0,
+   10.0,
+   16.0,
+   21.0,
+   21.1,
+   42.0,
+   42.2
+  ],
+  "flag": "NICHTS"
+ },
+ "adventlauf altstadt|modling": {
+  "name": "Altstadt Adventlauf Mödling",
+  "ort": "Mödling",
+  "url": "https://www.altstadtadventlauf.at/",
+  "letzte_ausgabe": "2027-11-28",
+  "geprueft_am": "2026-12-15",
   "status": 200,
   "kuenftige_termine": [
    "2027-11-28"

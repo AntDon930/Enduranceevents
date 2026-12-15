@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-rheinisches-revier-rtf-83km-titz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Rheinisches-Revier RTF – RTF 83 km
+LOCATION:Titz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 83 km\nhttp://www.svmalefin
+ kbach.de
+TRANSP:TRANSPARENT
+URL:http://www.svmalefinkbach.de
+END:VEVENT
+END:VCALENDAR

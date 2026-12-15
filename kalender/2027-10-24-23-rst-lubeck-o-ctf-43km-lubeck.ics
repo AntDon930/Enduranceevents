@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-24-23-rst-lubeck-o-ctf-43km-lubeck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:23. RST Lübeck O-CTF – O-CTF
+LOCATION:Lübeck\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 43 km\nhttps://rst-lu
+ ebeck.de/
+TRANSP:TRANSPARENT
+URL:https://rst-luebeck.de/
+END:VEVENT
+END:VCALENDAR
