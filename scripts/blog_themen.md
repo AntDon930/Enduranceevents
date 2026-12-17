@@ -193,7 +193,7 @@ Beitrag das nicht, ist der Test rot und der Beitrag geht nicht live.
 | Mo 07.12.2026 | [x] `geschenkideen-startnummer` (07.12.) | E | alle | Geschenkideen für Ausdauersportler: Eine Startnummer statt Socken |
 | Do 10.12.2026 | [x] `saisonplanung` (10.12.) | L | alle | Saisonplanung 2027: So findest du deine Ziele für das neue Jahr |
 | Mo 14.12.2026 | [x] `neujahrslaeufe` (14.12.) | E | Laufen | Neujahrsläufe 2027: Mit Schwung ins neue Jahr |
-| Do 17.12.2026 | [ ] | W | alle | Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist (Laktat-Shuttle nach Brooks, Laktatschwelle, warum Laktat nicht den Muskelkater macht, wie Schwellen gemessen werden) |
+| Do 17.12.2026 | [x] `laktat` (17.12.) | W | alle | Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist (Laktat-Shuttle nach Brooks, Laktatschwelle, warum Laktat nicht den Muskelkater macht, wie Schwellen gemessen werden) |
 | Mo 21.12.2026 | [ ] | Q | Triathlon | Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen |
 | Do 24.12.2026 | [ ] | L | Laufen | Dein erster Trailrun: Was anders ist als auf der Straße |
 | Mo 28.12.2026 | [ ] | Q | alle | Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst |

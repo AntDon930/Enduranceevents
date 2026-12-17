@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tdm-reservation" content="1">
+<!-- Erzeugt von scripts/build_blog.py aus blog.json und scripts/blog_texte/laktat.html – nicht von Hand ändern. -->
+<title>Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist – Endurance Events</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://endurance-events.de/blog/laktat.html">
+<link rel="alternate" hreflang="de" href="https://endurance-events.de/blog/laktat.html">
+<link rel="alternate" hreflang="en" href="https://endurance-events.de/blog/en/laktat.html">
+<link rel="alternate" hreflang="x-default" href="https://endurance-events.de/blog/laktat.html">
+<meta name="theme-color" content="#0b1220">
+<!-- Gewählte Sprache EN: gleich zur anderen Fassung (build_blog.py). -->
+<script>try { if (localStorage.getItem('endurance-lang') === 'en') { window.EE_UMLEITUNG = true; location.replace('en/laktat.html' + location.hash); } } catch (e) { /* ignorieren */ }</script>
+<!-- Wartungsmodus: wortgleich wie in Startseite, Liste und Karte (test_wartung). -->
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('https://firestore.googleapis.com/v1/projects/endurance-5177a/databases/(default)/documents/config/wartung', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var f = d && d.fields && d.fields.aktiv;
+      if (f && f.booleanValue === true) location.replace('../wartung.html');
+    })
+    .catch(function () { /* ohne Antwort läuft die Seite normal */ });
+})();
+</script>
+<!-- Farbschema hell/dunkel: wortgleich wie in den anderen Seiten (test_farbschema_skript). -->
+<script>
+(function () {
+  var wahl = null;
+  try { wahl = localStorage.getItem('endurance-theme'); } catch (e) { /* privater Modus */ }
+  var hell = wahl ? wahl === 'light'
+    : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  var setze = function (h) {
+    document.documentElement.setAttribute('data-theme', h ? 'light' : 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', h ? '#ffffff' : '#0b1220');
+  };
+  setze(hell);
+  document.addEventListener('DOMContentLoaded', function () {
+    var knopf = document.querySelector('.theme-btn');
+    if (!knopf) return;
+    knopf.addEventListener('click', function () {
+      hell = document.documentElement.getAttribute('data-theme') !== 'light';
+      setze(hell);
+      try { localStorage.setItem('endurance-theme', hell ? 'light' : 'dark'); } catch (e) { /* ignorieren */ }
+    });
+  });
+})();
+</script>
+<meta name="description" content="Brennende Beine, Übersäuerung, Muskelkater – an allem sollte die Milchsäure schuld sein. Die Forschung zeigt: Laktat ist ein Brennstoff, den dein Körper ständig herstellt und verbrennt.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Endurance Events">
+<meta property="og:title" content="Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist">
+<meta property="og:description" content="Brennende Beine, Übersäuerung, Muskelkater – an allem sollte die Milchsäure schuld sein. Die Forschung zeigt: Laktat ist ein Brennstoff, den dein Körper ständig herstellt und verbrennt.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://endurance-events.de/blog/laktat.html">
+<meta property="og:image" content="https://endurance-events.de/bilder/blog/laktat.webp">
+<meta property="article:published_time" content="2026-12-17">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist", "description": "Brennende Beine, Übersäuerung, Muskelkater – an allem sollte die Milchsäure schuld sein. Die Forschung zeigt: Laktat ist ein Brennstoff, den dein Körper ständig herstellt und verbrennt.", "datePublished": "2026-12-17", "inLanguage": "de", "image": "https://endurance-events.de/bilder/blog/laktat.webp", "mainEntityOfPage": "https://endurance-events.de/blog/laktat.html", "publisher": {"@type": "Organization", "name": "Endurance Events", "url": "https://endurance-events.de"}, "articleSection": "Wissenschaft"}</script>
+<link rel="stylesheet" href="../vendor/fonts/barlow.css">
+<link rel="stylesheet" href="../site.css?v=8c4c26ed">
+<link rel="stylesheet" href="../blog.css?v=e51de366">
+</head>
+<body>
+
+<!-- Dieselbe Kopfzeile wie Liste und Karte (site.css). -->
+<header class="site-header top-bar">
+  <a class="brand" href="../index.html">
+    <span class="brand-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 46 L26 20 L38 34 L51 17"/><circle cx="51" cy="17" r="5" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <h1 class="brand-name" id="page-title">Endurance Events</h1>
+  </a>
+  <nav class="site-nav" aria-label="Seiten">
+    <a class="nav-link" href="../events.html" id="nav-events">Events</a>
+    <a class="nav-link nav-neu" href="../clubs.html" id="nav-clubs">Clubs<span class="nav-neu-text">new</span></a>
+    <a class="nav-link" href="../karte.html" id="nav-map">Karte</a>
+    <a class="nav-link active" href="../blog.html" id="nav-blog" aria-current="page">Blog</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn theme-btn" id="theme-btn" aria-label="Hell / Dunkel – Light / Dark" title="Hell / Dunkel – Light / Dark">
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div id="auth-mount"></div>
+  </div>
+</header>
+
+
+<div class="lese-fortschritt" aria-hidden="true"><span id="lese-balken"></span></div>
+<main class="blog-main">
+<article class="beitrag">
+  <a class="beitrag-zurueck" href="../blog.html" id="blog-zurueck">← Alle Beiträge</a>
+  <header class="beitrag-hero">
+    <img class="beitrag-hero-bild" src="../bilder/blog/laktat.webp" srcset="../bilder/blog/laktat-480.webp 480w, ../bilder/blog/laktat.webp 960w" sizes="(max-width: 1120px) 100vw, 1120px" alt="Schwimmstart eines Triathlons in der Dämmerung, Schwimmer und Begleitboote auf dem See" width="960" height="640" fetchpriority="high">
+    <div class="beitrag-hero-text">
+      <div class="blog-meta">
+        <span class="blog-tag serie-wissenschaft">Wissenschaft</span><span>17. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min. Lesezeit</span>
+      </div>
+      <h1>Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist</h1>
+    </div>
+  </header>
+  <p class="beitrag-nachweis">Schwimmstart beim Ironman New Zealand 2009. Foto: Grayskullduggery, <a href="https://commons.wikimedia.org/wiki/File:Swim_start_-_Ironman_New_Zealand_2009.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a></p>
+  <div class="beitrag-spalte">
+  <p class="beitrag-serie">Aus der Serie <a href="../blog.html?serie=wissenschaft">Wissenschaft</a>: Hier geht es genauer in die Biologie hinter dem Ausdauertraining – mit Fachbegriffen, aber für alle verständlich erklärt.</p>
+  <nav class="beitrag-inhalt" aria-labelledby="inhalt-titel">
+    <h2 id="inhalt-titel">Inhalt</h2>
+    <ol><li><a href="#woher-der-schlechte-ruf-kommt">Woher der schlechte Ruf kommt</a></li><li><a href="#der-laktat-shuttle-ein-brennstoff-auf-reisen">Der Laktat-Shuttle: ein Brennstoff auf Reisen</a></li><li><a href="#macht-laktat-den-muskel-sauer">Macht Laktat den Muskel sauer?</a></li><li><a href="#und-der-muskelkater">Und der Muskelkater?</a></li><li><a href="#die-laktatschwelle-was-sie-wirklich-anzeigt">Die Laktatschwelle: Was sie wirklich anzeigt</a></li><li><a href="#was-training-veraendert">Was Training verändert</a></li><li><a href="#was-das-fuer-dein-training-heisst">Was das für dein Training heißt</a></li></ol>
+  </nav>
+<p class="beitrag-lead">Brennende Oberschenkel am Berg, schwere Beine im Zielsprint, Muskelkater am Tag danach: Für all das musste jahrzehntelang die „Milchsäure“ herhalten. Die Forschung der letzten vierzig Jahre erzählt eine andere Geschichte. Laktat ist kein Abfall, der den Muskel vergiftet, sondern ein Brennstoff, den dein Körper ständig herstellt, verschickt und verbrennt. Und mit dem Muskelkater hat es nichts zu tun.</p>
+
+<div class="beitrag-text">
+
+<h2 id="woher-der-schlechte-ruf-kommt">Woher der schlechte Ruf kommt</h2>
+<p>Entdeckt wurde Laktat 1780<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup> – in saurer Milch, daher der Name. Im 20. Jahrhundert setzte sich dann ein Bild fest, das bis heute in Umkleiden und Trainingsbüchern steht: Wenn dem Muskel der Sauerstoff ausgeht, entsteht Milchsäure. Sie galt als Sackgasse des Stoffwechsels, als Hauptursache der Ermüdung und als Grund für die Übersäuerung<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>.</p>
+<p>Seit den 1970er-Jahren hat sich dieses Bild Stück für Stück aufgelöst. Der Physiologe L. Bruce Gladden spricht von einer „Laktat-Revolution“<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>. Den entscheidenden Anstoß gab in den 1980er-Jahren der Amerikaner George Brooks mit dem Konzept des Laktat-Shuttles<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Übrigens: Im Körper liegt der Stoff praktisch nicht als Säure vor, sondern als Laktat, dem Salz der Milchsäure. Deshalb sprechen Fachleute von Laktat und nicht von Milchsäure<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>.</p>
+
+<h2 id="der-laktat-shuttle-ein-brennstoff-auf-reisen">Der Laktat-Shuttle: ein Brennstoff auf Reisen</h2>
+<p>Die erste Überraschung: Laktat entsteht nicht erst, wenn es hart wird. Der Körper bildet es ununterbrochen, auch in Ruhe und bei bester Sauerstoffversorgung<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>. Im Blut eines ruhenden Menschen schwimmt deshalb immer etwa ein Millimol pro Liter<sup class="q"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>.</p>
+<p>Die zweite: Es bleibt nicht liegen. Laktat wandert von Zellen, die gerade viel Zucker abbauen, zu Zellen, die es gebrauchen können. Das meint Brooks mit Shuttle, einem Pendelverkehr. Das Laktat erfüllt dabei mindestens drei Aufgaben: Es ist eine wichtige Energiequelle, der wichtigste Baustein, aus dem die Leber neuen Zucker herstellt, und ein Signalstoff<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>.</p>
+<p>Wie viel davon verbrannt wird, hat Brooks mit markiertem Laktat gemessen. Bei gleichmäßiger Belastung werden mehr als drei Viertel des gebildeten Laktats noch während der Belastung oxidiert, also zur Energiegewinnung verbrannt. Nur etwa ein Fünftel wird zu Zucker umgebaut. Die Abnehmer sind vor allem ausdauernde Muskelfasern in der arbeitenden Muskulatur selbst und das Herz<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>. Ein Teil des Laktats verlässt den Muskel also gar nicht erst. Was die eine Faser abgibt, verbrennt die Nachbarfaser.</p>
+<p>Die Mengen sind beachtlich. In einer Studie mit sechs trainierten und sechs untrainierten Männern stammte bei einer Stunde Radfahren an der Laktatschwelle rund ein Drittel der Energie aus Kohlenhydraten aus dem Laktat im Blut<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>. Auch das Gehirn greift zu. In Ruhe deckte Laktat aus dem Blut bei sechs gesunden Versuchspersonen etwa 8 Prozent des Energiebedarfs des Gehirns. Bei Belastung mit erhöhtem Laktatspiegel waren es 27 Prozent<sup class="q"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>.</p>
+
+<h2 id="macht-laktat-den-muskel-sauer">Macht Laktat den Muskel sauer?</h2>
+<p>Bei sehr harter Belastung wird der Muskel tatsächlich saurer, und gleichzeitig steigt das Laktat. Dass zwei Dinge zusammen auftreten, heißt aber nicht, dass das eine das andere verursacht. Der Biochemiker Robert Robergs hat 2004 die Reaktionen einzeln nachgerechnet. Sein Ergebnis: Die Säure, genauer die Wasserstoff-Ionen, entsteht, wenn der Muskel sehr schnell Energie umsetzt und die Mitochondrien nicht mehr alles abfangen. Die Bildung von Laktat verbraucht dabei sogar Säure. Sie bremst die Übersäuerung, statt sie zu verursachen<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>. Laktat ist nach dieser Lesart der Rauchmelder, nicht das Feuer.</p>
+<p>Robergs’ Rechnung ist unter Biochemikern umstritten geblieben. Einig ist man sich in einem anderen Punkt: Das Laktat selbst schwächt den Muskel kaum. In Versuchen an einzelnen Muskelfasern hatte es wenig schädliche Wirkung, in manchen Experimenten schützte es die Kraft sogar. Die Säure dagegen kann die Leistung des ganzen Körpers durchaus bremsen: Bei Wettkämpfen von einer bis zehn Minuten Dauer hilft es nachweislich, das Blut vorher weniger sauer zu machen<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>. Das Brennen im Muskel ist also echt. Nur der Schuldige ist ein anderer.</p>
+
+<h2 id="und-der-muskelkater">Und der Muskelkater?</h2>
+<p>Hier ist die Sache eindeutig, und zwar seit über vierzig Jahren. 1983 ließ eine Gruppe um James Schwane Läufer 45 Minuten aufs Laufband: einmal in der Ebene, einmal 10 Prozent bergab. In der Ebene stieg das Laktat im Blut deutlich an. Muskelkater bekam niemand. Bergab stieg das Laktat überhaupt nicht. Dafür hatten die Läufer in den folgenden drei Tagen deutlichen Muskelkater<sup class="q"><a href="#q9" aria-label="Quelle 9">[9]</a></sup>.</p>
+<p>Muskelkater folgt also nicht dem Laktat, sondern der ungewohnten Bremsarbeit, die der Muskel beim Bergablaufen leistet. Nach der Belastung wird das restliche Laktat ohnehin weiter verbrannt oder in der Leber zu Zucker umgebaut<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>. Ein „Ausschwemmen der Milchsäure“ gegen Muskelkater kannst du dir sparen.</p>
+<p>Der Umbau zu Zucker hat allerdings Grenzen. Weil der größte Teil des Laktats verbrannt wird, reicht der Rest nicht aus, um die Kohlenhydratspeicher wieder zu füllen. Vollständig aufgefüllt werden sie erst, wenn du wieder isst<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>.</p>
+
+<div class="beitrag-tabelle-huelle">
+<table class="zweispaltig">
+  <thead><tr><th>Die alte Vorstellung</th><th>Was die Forschung zeigt</th></tr></thead>
+  <tbody>
+    <tr><td>Laktat entsteht nur bei Sauerstoffmangel</td><td>Es entsteht ständig, auch in Ruhe und mit genug Sauerstoff<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup><sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup></td></tr>
+    <tr><td>Laktat ist ein Abfallprodukt</td><td>Mehr als drei Viertel werden bei gleichmäßiger Belastung als Brennstoff verbrannt<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup></td></tr>
+    <tr><td>Laktat übersäuert den Muskel</td><td>Die Säure stammt aus dem schnellen Energieumsatz; Laktat zeigt ihn an<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup></td></tr>
+    <tr><td>Laktat macht müde</td><td>Laktat selbst schwächt die Muskelfaser kaum<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup></td></tr>
+    <tr><td>Laktat macht Muskelkater</td><td>Kein Zusammenhang: Muskelkater ohne Laktat, Laktat ohne Muskelkater<sup class="q"><a href="#q9" aria-label="Quelle 9">[9]</a></sup></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="die-laktatschwelle-was-sie-wirklich-anzeigt">Die Laktatschwelle: Was sie wirklich anzeigt</h2>
+<p>Wenn Laktat ständig gebildet und ständig abgebaut wird, dann zeigt der Wert im Blut nur die Differenz aus beidem. Solange Bildung und Abbau im Gleichgewicht sind, bleibt der Spiegel flach. Ab einer bestimmten Intensität kommt der Abbau nicht mehr hinterher, und der Wert steigt.</p>
+<p>Lange hieß dieser Punkt „anaerobe Schwelle“, weil man annahm, dem Muskel gehe dort der Sauerstoff aus. Diese Annahme gilt als überholt: Sauerstoffmangel ist nicht der Hauptgrund für den Anstieg. Der Muskel baut bei höherer Leistung schlicht mehr Zucker ab, und damit entsteht mehr Laktat<sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup>.</p>
+<p>Gemessen wird im Stufentest: Alle paar Minuten wird das Tempo oder die Wattzahl erhöht, dazu gibt es jedes Mal einen Tropfen Blut aus dem Ohrläppchen oder Finger. Aus der Kurve lesen Diagnostiker zwei Punkte ab. Der erste ist der Moment, in dem das Laktat erstmals über den Ruhewert steigt. Der zweite ist die höchste Belastung, bei der Bildung und Abbau gerade noch im Gleichgewicht sind, das maximale Laktat-Steady-State<sup class="q"><a href="#q11" aria-label="Quelle 11">[11]</a></sup>. Die bekannte feste Marke von 4 Millimol pro Liter geht auf die Kölner Arbeitsgruppe um Hermann Heck und Alois Mader zurück<sup class="q"><a href="#q12" aria-label="Quelle 12">[12]</a></sup>.</p>
+<p>Wie man die Punkte genau bestimmt, darüber gibt es keine Einigkeit. Eine Übersichtsarbeit aus Saarbrücken zählte 25 verschiedene Schwellenkonzepte<sup class="q"><a href="#q11" aria-label="Quelle 11">[11]</a></sup>. Deine Schwelle hängt also auch davon ab, wer sie nach welcher Methode ausrechnet.</p>
+<p>Wichtig ist auch, was die Schwelle nicht ist: eine Grenze, hinter der der Muskel plötzlich „anaerob“ arbeitet. Eine Übersicht von 2021, an der Brooks und Gladden mitgeschrieben haben, zieht nach über fünfzig Jahren Streit Bilanz. Die Belastung, ab der der Körper dauerhaft Energie ohne Sauerstoff zuschießen muss, liegt demnach oft weit oberhalb der Laktatschwelle<sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup>. Zwischen beiden Punkten liegt ein breiter Bereich, in dem das Laktat zwar erhöht ist, der Stoffwechsel aber stabil bleibt.</p>
+
+<h2 id="was-training-veraendert">Was Training verändert</h2>
+<p>Ausdauertrainierte haben bei gleichem Tempo weniger Laktat im Blut. Woran das liegt, zeigt eine Studie aus Brooks’ Labor: Neun Männer trainierten neun Wochen lang fünfmal pro Woche auf dem Rad. Bei derselben Wattzahl wie vorher lag ihr Laktatspiegel danach 41 Prozent niedriger. Die Muskeln bildeten weniger Laktat und räumten bei hoher Belastung mehr davon ab<sup class="q"><a href="#q13" aria-label="Quelle 13">[13]</a></sup>.</p>
+<p>Der trainierte Körper ist vor allem der bessere Verwerter. An der Laktatschwelle verbrannten Trainierte pro Minute deutlich mehr Laktat als Untrainierte: 22,7 gegenüber 13,4 Milligramm pro Kilogramm Körpergewicht<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>. Möglicherweise stößt Laktat diese Anpassung sogar selbst an. In Zellkulturen schaltete es Gene für Laktat-Transporter und für den Bau neuer Mitochondrien ein<sup class="q"><a href="#q14" aria-label="Quelle 14">[14]</a></sup>. Beim Menschen ist das noch nicht belegt.</p>
+
+<h2 id="was-das-fuer-dein-training-heisst">Was das für dein Training heißt</h2>
+<p>Erstens: Du musst Laktat nicht fürchten und nicht „wegtrainieren“. Es ist ein Zeichen dafür, dass dein Muskel schnell viel Energie umsetzt. Das Brennen bei harten Intervallen ist kein Schaden. Zweitens: Die wichtigste Laktat-Anpassung ist die Fähigkeit, es zu verbrennen. Dafür braucht es Mitochondrien, und die baut regelmäßiges Ausdauertraining auf. Mehr dazu in <a href="mitochondrien-kapillaren.html">„Mitochondrien und Kapillaren“</a> und <a href="zone-2-training.html">„Zone-2-Training“</a>.</p>
+<p>Drittens: Wenn du einen Laktattest machst, vergleiche nur Tests mit demselben Ablauf und derselben Auswertung. Bei 25 Schwellenkonzepten<sup class="q"><a href="#q11" aria-label="Quelle 11">[11]</a></sup> sagt der Vergleich zwischen zwei Anbietern wenig. Wandert deine eigene Kurve dagegen von Test zu Test nach rechts, bist du ausdauernder geworden<sup class="q"><a href="#q11" aria-label="Quelle 11">[11]</a></sup>. Viertens: Gegen Muskelkater hilft kein Laktat-Abbau, weil Laktat ihn nicht auslöst<sup class="q"><a href="#q9" aria-label="Quelle 9">[9]</a></sup>. Was nach harten Einheiten wirklich zählt, steht in <a href="regeneration.html">„Regeneration“</a>.</p>
+
+<section class="beitrag-cta">
+  <h2>Ein Ziel für deinen Stoffwechsel</h2>
+  <p>Ob 10-km-Lauf, Radmarathon oder Triathlon: Im Rennen merkst du, was dein Stoffwechsel gelernt hat. Such dir ein Ziel – oder eine Gruppe, mit der die lockeren Kilometer leichter fallen.</p>
+  <div class="cta-knoepfe">
+    <a class="cta-knopf" href="../events.html">Events entdecken</a>
+    <a class="cta-knopf leise" href="../clubs.html">Gruppe in deiner Nähe finden</a>
+  </div>
+</section>
+
+<section class="beitrag-quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Quellen</h2>
+  <ol>
+    <li id="q1">Brooks G. A.: The Science and Translation of Lactate Shuttle Theory. Cell Metab 2018;27:757–785. <a href="https://doi.org/10.1016/j.cmet.2018.03.008" rel="noopener">doi:10.1016/j.cmet.2018.03.008</a></li>
+    <li id="q2">Ferguson B. S. et al.: Lactate metabolism: historical context, prior misinterpretations, and current understanding. Eur J Appl Physiol 2018;118:691–728. <a href="https://doi.org/10.1007/s00421-017-3795-6" rel="noopener">doi:10.1007/s00421-017-3795-6</a></li>
+    <li id="q3">Gladden L. B.: Lactate metabolism: a new paradigm for the third millennium. J Physiol 2004;558:5–30. <a href="https://doi.org/10.1113/jphysiol.2003.058701" rel="noopener">doi:10.1113/jphysiol.2003.058701</a></li>
+    <li id="q4">Brooks G. A.: The lactate shuttle during exercise and recovery. Med Sci Sports Exerc 1986;18:360–368. <a href="https://doi.org/10.1249/00005768-198606000-00019" rel="noopener">doi:10.1249/00005768-198606000-00019</a></li>
+    <li id="q5">Emhoff C. A. et al.: Direct and indirect lactate oxidation in trained and untrained men. J Appl Physiol 2013;115:829–838. <a href="https://doi.org/10.1152/japplphysiol.00538.2013" rel="noopener">doi:10.1152/japplphysiol.00538.2013</a></li>
+    <li id="q6">van Hall G. et al.: Blood lactate is an important energy source for the human brain. J Cereb Blood Flow Metab 2009;29:1121–1129. <a href="https://doi.org/10.1038/jcbfm.2009.35" rel="noopener">doi:10.1038/jcbfm.2009.35</a></li>
+    <li id="q7">Robergs R. A., Ghiasvand F., Parker D.: Biochemistry of exercise-induced metabolic acidosis. Am J Physiol Regul Integr Comp Physiol 2004;287:R502–R516. <a href="https://doi.org/10.1152/ajpregu.00114.2004" rel="noopener">doi:10.1152/ajpregu.00114.2004</a></li>
+    <li id="q8">Cairns S. P.: Lactic acid and exercise performance: culprit or friend? Sports Med 2006;36:279–291. <a href="https://doi.org/10.2165/00007256-200636040-00001" rel="noopener">doi:10.2165/00007256-200636040-00001</a></li>
+    <li id="q9">Schwane J. A. et al.: Is Lactic Acid Related to Delayed-Onset Muscle Soreness? Phys Sportsmed 1983;11:124–131. <a href="https://doi.org/10.1080/00913847.1983.11708485" rel="noopener">doi:10.1080/00913847.1983.11708485</a></li>
+    <li id="q10">Poole D. C. et al.: The anaerobic threshold: 50+ years of controversy. J Physiol 2021;599:737–767. <a href="https://doi.org/10.1113/JP279963" rel="noopener">doi:10.1113/JP279963</a></li>
+    <li id="q11">Faude O., Kindermann W., Meyer T.: Lactate threshold concepts: how valid are they? Sports Med 2009;39:469–490. <a href="https://doi.org/10.2165/00007256-200939060-00003" rel="noopener">doi:10.2165/00007256-200939060-00003</a></li>
+    <li id="q12">Heck H. et al.: Justification of the 4-mmol/l lactate threshold. Int J Sports Med 1985;6:117–130. <a href="https://doi.org/10.1055/s-2008-1025824" rel="noopener">doi:10.1055/s-2008-1025824</a></li>
+    <li id="q13">Bergman B. C. et al.: Active muscle and whole body lactate kinetics after endurance training in men. J Appl Physiol 1999;87:1684–1696. <a href="https://doi.org/10.1152/jappl.1999.87.5.1684" rel="noopener">doi:10.1152/jappl.1999.87.5.1684</a></li>
+    <li id="q14">Hashimoto T. et al.: Lactate sensitive transcription factor network in L6 cells: activation of MCT1 and mitochondrial biogenesis. FASEB J 2007;21:2602–2612. <a href="https://doi.org/10.1096/fj.07-8174com" rel="noopener">doi:10.1096/fj.07-8174com</a></li>
+  </ol>
+  <p>Alle Quellen abgerufen am 17. Dezember 2026.</p>
+</section>
+
+</div>
+  <div class="beitrag-teilen">
+    <span id="teilen-text">Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.</span>
+    <button type="button" class="cta-knopf leise" id="teilen-knopf">Beitrag teilen</button>
+  </div>
+  </div>
+  <section class="beitrag-weitere" aria-labelledby="weitere-titel">
+    <h2 id="weitere-titel">Weitere Beiträge</h2>
+    <ul class="blog-liste">
+    <li class="blog-karte"><a href="saisonplanung.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/saisonplanung-480.webp" alt="Hunderte Schwimmer im Morgenlicht kurz nach dem Start eines Triathlons, von oben gesehen, dahinter Begleitboote" loading="lazy" width="480" height="320"><span class="blog-tags"></span></div>
+      <div class="blog-karte-text"><h3>Saisonplanung 2027: So findest du deine Ziele für das neue Jahr</h3><div class="blog-meta"><span>10. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="geschenkideen-startnummer.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/geschenkideen-startnummer-480.webp" alt="Triathleten laufen beim Start gemeinsam ins Meer, im Hintergrund ein Begleitboot und Berge" loading="lazy" width="480" height="320"><span class="blog-tags"></span></div>
+      <div class="blog-karte-text"><h3>Geschenkideen für Ausdauersportler: Eine Startnummer statt Socken</h3><div class="blog-meta"><span>7. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="mitochondrien-kapillaren.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/mitochondrien-kapillaren-480.webp" alt="Große Menschenmenge am Seeufer vor dem Schwimmstart eines Triathlons in der Morgendämmerung" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag serie-wissenschaft">Wissenschaft</span></span></div>
+      <div class="blog-karte-text"><h3>Mitochondrien und Kapillaren: Was im Muskel passiert, wenn du Ausdauer trainierst</h3><div class="blog-meta"><span>3. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="seiten-footer">
+    <a id="footer-impressum" href="../impressum.html">Impressum</a>
+    <a id="footer-datenschutz" href="../datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script defer src="../vendor/firebase-10.14.1/firebase-app-compat.js"></script>
+<script defer src="../vendor/firebase-10.14.1/firebase-auth-compat.js"></script>
+<script defer src="../firebase-config.js"></script>
+<script defer src="../auth.js"></script>
+<script defer src="../stats.js?v=8b948eef"></script>
+<script>
+(function () {
+  // Diese Seite ist deutsch. Gibt es die andere Fassung, wechselt DE/EN
+  // dorthin; sonst schaltet DE/EN nur die Bedienung um.
+  if (window.EE_UMLEITUNG) return;
+  var SEITE = 'de', ANDERE = 'en/laktat.html';
+  var T = {
+    de: { events: 'Events', clubs: 'Clubs', map: 'Karte', blog: 'Blog', back: '← Alle Beiträge', share: 'Beitrag teilen', share_text: 'Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.', copied: 'Link kopiert', imprint: 'Impressum', privacy: 'Datenschutz' },
+    en: { events: 'Events', clubs: 'Clubs', map: 'Map', blog: 'Blog', back: '← All articles', share: 'Share article', share_text: 'Found this helpful? Share it with your training partners.', copied: 'Link copied', imprint: 'Legal notice', privacy: 'Privacy' }
+  };
+  function setze(lang) {
+    try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+    var t = T[lang];
+    document.getElementById('nav-events').textContent = t.events;
+    // Nur den Text setzen – das Schildchen „new“ bleibt stehen.
+    document.getElementById('nav-clubs').firstChild.nodeValue = t.clubs;
+    document.getElementById('nav-map').textContent = t.map;
+    document.getElementById('nav-blog').textContent = t.blog;
+    document.getElementById('blog-zurueck').textContent = t.back;
+    document.getElementById('teilen-knopf').textContent = t.share;
+    document.getElementById('teilen-text').textContent = t.share_text;
+    document.getElementById('footer-impressum').textContent = t.imprint;
+    document.getElementById('footer-datenschutz').textContent = t.privacy;
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  var lang = SEITE;
+  if (!ANDERE) {
+    try { var s = localStorage.getItem('endurance-lang'); if (s === 'de' || s === 'en') lang = s; } catch (e) { /* ignorieren */ }
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () {
+    lang = b.dataset.lang;
+    if (ANDERE && lang !== SEITE) {
+      try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+      location.href = ANDERE;
+      return;
+    }
+    setze(lang);
+  }); });
+  setze(lang);
+  // Teilen: Teilen-Dialog des Geräts, sonst den Link kopieren.
+  var knopf = document.getElementById('teilen-knopf');
+  knopf.addEventListener('click', function () {
+    var daten = { title: document.title, url: location.href.split('#')[0] };
+    if (navigator.share) { navigator.share(daten).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(daten.url).then(function () {
+      knopf.textContent = T[lang].copied;
+      setTimeout(function () { knopf.textContent = T[lang].share; }, 2000);
+    }).catch(function () {});
+  });
+  // Lesefortschritt oben am Rand – nur Anzeige, nichts wird gespeichert.
+  var balken = document.getElementById('lese-balken');
+  var artikel = document.querySelector('.beitrag-spalte');
+  var geplant = false;
+  function fortschritt() {
+    geplant = false;
+    var r = artikel.getBoundingClientRect();
+    var weg = Math.min(Math.max(-r.top / Math.max(r.height - innerHeight, 1), 0), 1);
+    balken.style.transform = 'scaleX(' + weg.toFixed(3) + ')';
+  }
+  addEventListener('scroll', function () { if (!geplant) { geplant = true; requestAnimationFrame(fortschritt); } }, { passive: true });
+  fortschritt();
+})();
+</script>
+
+</body>
+</html>

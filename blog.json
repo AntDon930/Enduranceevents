@@ -1,5 +1,22 @@
 [
  {
+  "slug": "laktat",
+  "titel": "Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist",
+  "titel_en": "Lactate: why “lactic acid” is not a waste product",
+  "teaser": "Brennende Beine, Übersäuerung, Muskelkater – an allem sollte die Milchsäure schuld sein. Die Forschung zeigt: Laktat ist ein Brennstoff, den dein Körper ständig herstellt und verbrennt.",
+  "teaser_en": "Burning legs, acidic muscles, soreness – lactic acid was blamed for all of it. Research shows that lactate is a fuel your body makes and burns all the time.",
+  "datum": "2026-12-17",
+  "kategorie": "Training",
+  "serie": "wissenschaft",
+  "lesezeit_min": 7,
+  "bild": "bilder/blog/laktat.webp",
+  "bild_klein": "bilder/blog/laktat-480.webp",
+  "bild_alt": "Schwimmstart eines Triathlons in der Dämmerung, Schwimmer und Begleitboote auf dem See",
+  "bild_alt_en": "Swim start of a triathlon at dusk, swimmers and support boats on the lake",
+  "bild_nachweis": "Schwimmstart beim Ironman New Zealand 2009. Foto: Grayskullduggery, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_start_-_Ironman_New_Zealand_2009.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>",
+  "bild_nachweis_en": "Swim start at Ironman New Zealand 2009. Photo: Grayskullduggery, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_start_-_Ironman_New_Zealand_2009.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>"
+ },
+ {
   "slug": "neujahrslaeufe",
   "titel": "Neujahrsläufe 2027: Mit Schwung ins neue Jahr",
   "titel_en": "New Year’s runs 2027: start the year on the right foot",
