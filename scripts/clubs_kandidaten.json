@@ -1771,9 +1771,9 @@
   "art": "Laufen",
   "strava": "https://www.strava.com/clubs/1098712",
   "instagram": "https://www.instagram.com/cycling_bats/",
-  "letzter_beleg": "2026-11-30",
-  "geprueft": "2026-12-03",
-  "grund": "War Club mit Einzeltermin (Lauf mit Active am 30.11.2026, Niederwall 6); danach kein neuer Termin auf Strava. Wieder anlegen, sobald einer steht.",
+  "letzter_beleg": "2026-12-17",
+  "geprueft": "2026-12-17",
+  "grund": "War Club mit Einzeltermin (Lauf mit Active am 30.11.2026, Niederwall 6); danach kein neuer Termin auf Strava. Wieder anlegen, sobald einer steht. Stand 17.12.2026: Season Opening (Rad) am Ostermontag, 29.03.2027, 15 Uhr in Bielefeld angekündigt (Gruppen mit ca. 60 und 40–50 km), genauer Treffpunkt steht noch nicht – anlegen, sobald er feststeht.",
   "hinweis": "aus clubs.json übernommen am 03.12.2026"
  },
  {
@@ -2180,6 +2180,17 @@
   "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt sweet spot studio, Marienstraße 34 (Östliches Ringgebiet)); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
   "geprueft": "2026-12-14",
   "strava": "https://www.strava.com/clubs/1319911"
+ },
+ {
+  "schluessel": "club:braunschweig-rose-winterabend-gravel",
+  "name": "WINTERABEND-Gravel (ROSE Bikes Braunschweig)",
+  "stadt": "Braunschweig",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-16",
+  "grund": "War Club mit Einzelterminen (WINTERABEND-Gravel an den Mittwochen im Dezember 2026, 17:00 ab Monkey Island, Wendenmaschstraße 20, über grouprides.cc); letzter angekündigter Termin 16.12.2026. Wieder aufnehmen, sobald neue Termine stehen.",
+  "hinweis": "aus clubs.json übernommen am 17.12.2026",
+  "geprueft": "2026-12-17",
+  "webseite": "https://www.grouprides.cc/rides/winterabend-gravel-2026-12-02"
  },
  {
   "schluessel": "ig:ballernballern",
@@ -2737,16 +2748,6 @@
   "geprueft": "2026-12-07"
  },
  {
-  "schluessel": "club:frankfurt-the-syn-gravel-ride",
-  "name": "The SYN Frankfurt – Gravel Ride",
-  "stadt": "Frankfurt am Main",
-  "art": "Fahrrad",
-  "letzter_beleg": "2026-12-13",
-  "grund": "War bis 14.12.2026 Club mit Einzelterminen (Treffpunkt Main Plaza, Walther-von-Cronberg-Platz 1 (Mainseite), Sachsenhausen); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
-  "geprueft": "2026-12-14",
-  "strava": "https://www.strava.com/clubs/447862"
- },
- {
   "schluessel": "ig:bravacyclingclub",
   "name": "Brava Cycling Club",
   "stadt": "Freiburg im Breisgau",
@@ -2795,17 +2796,6 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "club:freiburg-salty-collective-run",
-  "name": "SALTY Collective Run Freiburg",
-  "stadt": "Freiburg im Breisgau",
-  "art": "Laufen",
-  "letzter_beleg": "2026-11-23",
-  "geprueft": "2026-11-26",
-  "grund": "Collective Run Freiburg #11 am 24.11.2026 war der letzte Termin; am 29.11. nur ein Gear-Test im Münstertal. Der Collective Run findet am letzten Dienstag im Monat statt (Startort wechselt) – wieder anlegen, sobald der nächste angekündigt ist.",
-  "hinweis": "aus clubs.json übernommen am 26.11.2026",
-  "strava": "https://www.strava.com/clubs/1228075"
  },
  {
   "schluessel": "strava:2253647",
@@ -2970,17 +2960,6 @@
   "strava": "https://www.strava.com/clubs/1147353",
   "letzter_beleg": "2026-12-06",
   "grund": "Strava beigetreten 05.12.2026: Ausfahrt am 06.12.2026 ab Lotti’s – Cafe & Croissants in drei Gruppen (10:00/10:15/10:30); Rhythmus nicht belegt.",
-  "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
-  "geprueft": "2026-12-05"
- },
- {
-  "schluessel": "strava:1078948",
-  "name": "Gravel Grinders Graz",
-  "stadt": "Graz",
-  "art": "Fahrrad",
-  "strava": "https://www.strava.com/clubs/1078948",
-  "letzter_beleg": "2026-12-06",
-  "grund": "Strava beigetreten 05.12.2026: nur ein Einzeltermin (Ugly Sweater Ride, 06.12.2026, 10:00, Augartensteg); regelmäßiger Treff nicht belegt.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
   "geprueft": "2026-12-05"
  },
