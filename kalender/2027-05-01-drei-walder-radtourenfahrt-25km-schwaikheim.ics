@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-drei-walder-radtourenfahrt-25km-schwaikheim@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Drei-Wälder-Radtourenfahrt – RTF 25 km
+LOCATION:Schwaikheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 25 km\nhttp://www.rsv-schwa
+ ikheim.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsv-schwaikheim.de/
+END:VEVENT
+END:VCALENDAR

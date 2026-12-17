@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-01-lake-lucerne-ultra-125km-luzern@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Lake Lucerne Ultra – Single 125 km
+LOCATION:Luzern\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 125 km\nhttps://lakelucerneu
+ ltra.com/
+TRANSP:TRANSPARENT
+URL:https://lakelucerneultra.com/
+END:VEVENT
+END:VCALENDAR

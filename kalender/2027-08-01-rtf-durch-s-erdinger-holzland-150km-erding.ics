@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-rtf-durch-s-erdinger-holzland-150km-erding@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:RTF - Durch's Erdinger Holzland – RTF 150 km
+LOCATION:Erding\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 150 km\nhttps://rsverding.d
+ e/rtf/
+TRANSP:TRANSPARENT
+URL:https://rsverding.de/rtf/
+END:VEVENT
+END:VCALENDAR

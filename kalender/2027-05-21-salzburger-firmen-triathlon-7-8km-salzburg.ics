@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-21-salzburger-firmen-triathlon-7-8km-salzburg@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Salzburger Firmen Triathlon – 7\,8 km Radfahren
+LOCATION:Salzburg\, Österreich
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 7.8 km\nhttps://time2win.
+ at/event/1190
+TRANSP:TRANSPARENT
+URL:https://time2win.at/event/1190
+END:VEVENT
+END:VCALENDAR

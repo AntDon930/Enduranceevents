@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-trail-ngravel-wurmbergchallenger-x-braunlage@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Trail'NGravel - WurmbergChallenger
+LOCATION:Braunlage\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://my.raceresult.com/
+ 439721/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/439721/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-21-bramscher-konigstannen-kanal-cross-9km-bramsche@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Bramscher Königstannen-Kanal-Cross – 9 km \, 3 Runden\, ab Jahrgan
+ g 2015 und älter
+LOCATION:Bramsche\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9 km\nhttps://bramscher-rumla
+ eufer.de/
+TRANSP:TRANSPARENT
+URL:https://bramscher-rumlaeufer.de/
+END:VEVENT
+END:VCALENDAR

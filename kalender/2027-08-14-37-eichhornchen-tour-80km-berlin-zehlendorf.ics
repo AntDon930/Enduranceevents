@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-37-eichhornchen-tour-80km-berlin-zehlendorf@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:37. Eichhörnchen Tour – RTF 80 km
+LOCATION:Berlin-Zehlendorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 80 km\nhttp://www.radsport-
+ eichhoernchen.de
+TRANSP:TRANSPARENT
+URL:http://www.radsport-eichhoernchen.de
+END:VEVENT
+END:VCALENDAR

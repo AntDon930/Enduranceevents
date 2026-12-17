@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-10-beyond-peaks-charity-everesting-ochsenkopf-x-bischofsgrun@a
+ ntdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:Beyond Peaks Charity Everesting Ochsenkopf
+LOCATION:Bischofsgrün\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: -\nhttps://my.race
+ result.com/436604/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/436604/
+END:VEVENT
+END:VCALENDAR

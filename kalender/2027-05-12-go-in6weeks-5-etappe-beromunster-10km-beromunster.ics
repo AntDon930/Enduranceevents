@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-12-go-in6weeks-5-etappe-beromunster-10km-beromunster@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:GO-IN6WEEKS\, 5. Etappe\, Beromünster
+LOCATION:Beromünster\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.6weeks.ch
+TRANSP:TRANSPARENT
+URL:https://www.6weeks.ch
+END:VEVENT
+END:VCALENDAR

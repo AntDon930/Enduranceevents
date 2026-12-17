@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-20-regensburger-welt-kult-tour-25km-regensburg@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:20. Regensburger Welt-Kult-Tour – Radmarathon 25 km
+LOCATION:Regensburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 25 km\nhttps://www.weltkult
+ tour.de/
+TRANSP:TRANSPARENT
+URL:https://www.weltkulttour.de/
+END:VEVENT
+END:VCALENDAR

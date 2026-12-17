@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-51-rtf-rund-um-ilbenstadt-115km-niddatal-ilbenstadt@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:51. RTF Rund um Ilbenstadt – RTF 115 km
+LOCATION:Niddatal-Ilbenstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 115 km\nhttps://www.rc03-il
+ benstadt.de/
+TRANSP:TRANSPARENT
+URL:https://www.rc03-ilbenstadt.de/
+END:VEVENT
+END:VCALENDAR

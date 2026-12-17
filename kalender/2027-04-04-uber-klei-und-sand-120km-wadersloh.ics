@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-uber-klei-und-sand-120km-wadersloh@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Über Klei und Sand – RTF 120 km
+LOCATION:Wadersloh\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 120 km\nhttps://rsc-wadersl
+ oh.de
+TRANSP:TRANSPARENT
+URL:https://rsc-wadersloh.de
+END:VEVENT
+END:VCALENDAR

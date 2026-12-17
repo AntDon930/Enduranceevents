@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-pipeline-trail-golmer-hohenweg-19km-tschagguns@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Pipeline Trail Golmer Höhenweg
+LOCATION:Tschagguns\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 19 km\nhttps://atleta.cc/e/dH
+ vrCwhGsoqi
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvrCwhGsoqi
+END:VEVENT
+END:VCALENDAR

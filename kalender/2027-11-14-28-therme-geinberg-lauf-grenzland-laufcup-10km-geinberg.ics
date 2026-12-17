@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-14-28-therme-geinberg-lauf-grenzland-laufcup-10km-geinberg@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:28. Therme Geinberg-Lauf (Grenzland Laufcup)
+LOCATION:Geinberg\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.lcgeinberg
+ .com
+TRANSP:TRANSPARENT
+URL:http://www.lcgeinberg.com
+END:VEVENT
+END:VCALENDAR

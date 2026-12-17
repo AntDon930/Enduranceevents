@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-hegau-bodensee-panorama-tour-gravel-80km-orsingen-nenzingen
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Hegau Bodensee Panorama Tour - Gravel – Gravel Tour 80 km
+LOCATION:Orsingen-Nenzingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 80 km\nhttps://www.rmsv-ors
+ ingen.de
+TRANSP:TRANSPARENT
+URL:https://www.rmsv-orsingen.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-rtf-durch-das-hochstift-paderborn-110km-borchen@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:RTF Durch das Hochstift Paderborn – RTF 110 km
+LOCATION:Borchen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://www.rad-tre
+ ff-borchen.de
+TRANSP:TRANSPARENT
+URL:https://www.rad-treff-borchen.de
+END:VEVENT
+END:VCALENDAR

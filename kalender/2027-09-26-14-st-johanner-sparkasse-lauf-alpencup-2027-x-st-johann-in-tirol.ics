@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-14-st-johanner-sparkasse-lauf-alpencup-2027-x-st-johann-in-
+ tirol@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:14. St. Johanner Sparkasse-Lauf (Alpencup 2027)
+LOCATION:St. Johann in Tirol\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.sparkasse-lauf
+ .at
+TRANSP:TRANSPARENT
+URL:http://www.sparkasse-lauf.at
+END:VEVENT
+END:VCALENDAR

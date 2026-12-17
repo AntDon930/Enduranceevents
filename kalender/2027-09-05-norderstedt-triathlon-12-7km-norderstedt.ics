@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-norderstedt-triathlon-12-7km-norderstedt@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Norderstedt Triathlon – My First Triathlon / Mini
+LOCATION:Norderstedt\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 12.7 km\nhttps://norderst
+ edt-triathlon.de/
+TRANSP:TRANSPARENT
+URL:https://norderstedt-triathlon.de/
+END:VEVENT
+END:VCALENDAR

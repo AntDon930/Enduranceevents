@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-pott-s-leeze-tour-75km-ahlen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Pott°s Leeze Tour – RTF 75 km
+LOCATION:Ahlen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 75 km\nhttp://www.rsf67ahle
+ n.de
+TRANSP:TRANSPARENT
+URL:http://www.rsf67ahlen.de
+END:VEVENT
+END:VCALENDAR

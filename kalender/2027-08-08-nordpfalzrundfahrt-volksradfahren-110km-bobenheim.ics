@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-nordpfalzrundfahrt-volksradfahren-110km-bobenheim@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Nordpfalzrundfahrt + Volksradfahren – RTF 110 km
+LOCATION:Bobenheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://www.rv-bobe
+ nheim-roxheim.de
+TRANSP:TRANSPARENT
+URL:https://www.rv-bobenheim-roxheim.de
+END:VEVENT
+END:VCALENDAR

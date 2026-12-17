@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-donaudammlauf-ingolstadt-10km-ingolstadt@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Donaudammlauf Ingolstadt – Jugend U18 und U20 sowie Frauen und Män
+ ner im Cuplauf
+LOCATION:Ingolstadt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://asc-tria.de/v
+ eranstaltungen/donaudammlauf/
+TRANSP:TRANSPARENT
+URL:https://asc-tria.de/veranstaltungen/donaudammlauf/
+END:VEVENT
+END:VCALENDAR

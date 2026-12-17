@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-hickis-60th-lauf-walk-2h-bad-lauterberg-im-harz@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Hickis 60th Lauf/Walk – 2 hr
+LOCATION:Bad Lauterberg im Harz\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 2 h\nhttps://my.raceresult.c
+ om/436970/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/436970/
+END:VEVENT
+END:VCALENDAR

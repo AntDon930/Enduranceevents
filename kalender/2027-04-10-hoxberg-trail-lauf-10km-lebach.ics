@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-hoxberg-trail-lauf-10km-lebach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Hoxberg Trail Lauf
+LOCATION:Lebach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10 km\nhttps://www.ltf-theelt
+ al.de/veranstaltungen/crosslauf/
+TRANSP:TRANSPARENT
+URL:https://www.ltf-theeltal.de/veranstaltungen/crosslauf/
+END:VEVENT
+END:VCALENDAR

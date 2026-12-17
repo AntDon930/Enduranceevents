@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-dinslakener-rtf-76km-dinslaken-hiesfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Dinslakener RTF – RTF 76 km
+LOCATION:Dinslaken-Hiesfeld\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 76 km\nhttps://rsc1922.de/
+TRANSP:TRANSPARENT
+URL:https://rsc1922.de/
+END:VEVENT
+END:VCALENDAR

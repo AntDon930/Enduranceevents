@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-45-gutersloher-radsport-schiffner-himmelsfahrt-r-44km-guter
+ sloh@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:45. Gütersloher Radsport-Schiffner Himmelsfahrt RTF – RTF 44 km
+LOCATION:Gütersloh\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 44 km\nhttps://www.rsv-guet
+ ersloh.de/index.php?id=aktuelles&artikel=1566
+TRANSP:TRANSPARENT
+URL:https://www.rsv-guetersloh.de/index.php?id=aktuelles&artikel=1566
+END:VEVENT
+END:VCALENDAR

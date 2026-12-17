@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-4-stairway-to-devil-2h-kaiserslautern@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:4. Stairway to devil – 2 hr
+LOCATION:Kaiserslautern\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 2 h\nhttps://fck-running.de/
+ stairway-to-devil/allgemeines/
+TRANSP:TRANSPARENT
+URL:https://fck-running.de/stairway-to-devil/allgemeines/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-hegau-bodensee-panoramatour-74km-orsingen-nenzingen@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Hegau-Bodensee-Panoramatour – Radmarathon 74 km
+LOCATION:Orsingen-Nenzingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 74 km\nhttps://www.rmsv-ors
+ ingen.de
+TRANSP:TRANSPARENT
+URL:https://www.rmsv-orsingen.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-obwaldner-schuler-und-volkscross-x-sarnen@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Obwaldner Schüler- und Volkscross
+LOCATION:Sarnen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
+ /433986/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/433986/
+END:VEVENT
+END:VCALENDAR

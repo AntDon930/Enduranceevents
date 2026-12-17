@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-vom-drehkreuz-ins-land-der-1000-hugel-110km-kronau@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Vom Drehkreuz ins Land der 1000 Hügel – RTF 110 km
+LOCATION:Kronau\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttp://www.rsv-kron
+ au.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-kronau.de
+END:VEVENT
+END:VCALENDAR

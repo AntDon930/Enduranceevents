@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-ltv-almabtrieb-76km-kiel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:LTV Almabtrieb – RTF 76 km
+LOCATION:Kiel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 76 km\nhttp://www.ltvkiel-o
+ st.de
+TRANSP:TRANSPARENT
+URL:http://www.ltvkiel-ost.de
+END:VEVENT
+END:VCALENDAR

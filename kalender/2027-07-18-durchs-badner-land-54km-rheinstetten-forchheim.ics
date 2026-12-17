@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-durchs-badner-land-54km-rheinstetten-forchheim@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Durchs Badner Land – RTF 54 km
+LOCATION:Rheinstetten/Forchheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 54 km\nhttp://www.rsv-forch
+ heim.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-forchheim.de
+END:VEVENT
+END:VCALENDAR

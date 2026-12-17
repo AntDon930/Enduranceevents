@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-16-venediger-trail-festival-44km-neukirchen-am-grossvenediger@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Venediger Trail Festival – Long Trail Marathon
+LOCATION:Neukirchen am Großvenediger\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 44 km\nhttps://time2win.at/ev
+ ent/1154
+TRANSP:TRANSPARENT
+URL:https://time2win.at/event/1154
+END:VEVENT
+END:VCALENDAR

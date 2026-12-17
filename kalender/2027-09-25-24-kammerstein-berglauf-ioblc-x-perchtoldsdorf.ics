@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-25-24-kammerstein-berglauf-ioblc-x-perchtoldsdorf@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:24. Kammerstein-Berglauf (IÖBLC)
+LOCATION:Perchtoldsdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://avlp.at
+TRANSP:TRANSPARENT
+URL:https://avlp.at
+END:VEVENT
+END:VCALENDAR

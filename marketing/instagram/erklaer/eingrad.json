@@ -1,0 +1,275 @@
+{
+ "thema": "Was kostet ein Grad mehr im Marathon?",
+ "seed": 35,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/22649525/",
+  "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0037407.s003"
+ ],
+ "_quellen": {
+  "elhelou": "El Helou N et al. (2012), PLoS One 7(5):e37407, Tabelle S3 (quadratisches Modell, 1.791.972 Zielzeiten): Median der Männer – Optimum 6,24 °C bei 2,96 m/s (= 3:57:35 h); Tempoverlust +5 °C (11,2 °C) 0,95 %, +10 °C (16,2 °C) 3,91 %, +15 °C (21,2 °C) 9,26 %, +20 °C (26,2 °C) 17,73 %; −5 °C 0,94 %, −10 °C 3,77 %.",
+  "rechnung": "Zeitzuwachs = 1/(1 − Tempoverlust) − 1, auf 3:57:35 h: +2,3 min (11 °C), +9,7 min (16 °C), +24,2 min (21 °C), +51,2 min (26 °C). Gilt für den mittleren Läufer der Auswertung (Männer); Frauen-Median verliert etwas weniger (2,84 % bei +10 °C, 12,43 % bei +20 °C).",
+  "faustregel": "„Ab 15 °C Zielzeit anpassen, ab 20 °C Bestzeit vergessen“ ist eine Merkhilfe aus diesen Zahlen (rund 3 % bzw. rund 8 % Tempoverlust), keine Aussage der Studie."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "EIN GRAD",
+   "MEHR?"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Was kostet dich ein Grad mehr im Marathon? 🌡️",
+  "Wie heiß war dein wärmstes Rennen? 👇",
+  "#marathon #laufen #lauftraining #hitze #bestzeit"
+ ],
+ "szenen": [
+  {
+   "bild": "temp",
+   "gross": true,
+   "titel": "WAS KOSTET EIN GRAD MEHR?",
+   "titel_g": 84,
+   "marke_von": 6,
+   "marke_bis": 27,
+   "marke_bei": 0.1,
+   "marke_dauer": 2.4,
+   "text": "Was kostet dich ein Grad mehr im Marathon?",
+   "teile": [
+    [
+     0,
+     0.94,
+     3
+    ],
+    [
+     1.05,
+     2.74,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 2,
+   "vor": "+",
+   "nach": " MIN",
+   "oben": "VON 6 AUF 11 °C",
+   "einheit": "BEI 4 STUNDEN ZIELZEIT",
+   "zeile": "FAST NICHTS",
+   "g": 96,
+   "klein": "mittlerer Läufer · El Helou et al. 2012",
+   "zaehlen": 0.5,
+   "text": "Kommt drauf an, wo du startest. Ein Vier-Stunden-Läufer verliert von sechs auf elf Grad nur zwei Minuten.",
+   "teile": [
+    [
+     2.94,
+     4.55,
+     6
+    ],
+    [
+     4.74,
+     8.02,
+     8
+    ],
+    [
+     8.1,
+     9.17,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 10,
+   "vor": "+",
+   "nach": " MIN",
+   "oben": "BEI 16 °C",
+   "einheit": "BEI 4 STUNDEN ZIELZEIT",
+   "zeile": "VIERMAL SO VIEL",
+   "g": 96,
+   "zaehlen": 0.5,
+   "text": "Bei sechzehn Grad sind es schon zehn.",
+   "teile": [
+    [
+     9.42,
+     11.44,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "MINUTEN LANGSAMER",
+   "oben_g": 96,
+   "balken": [
+    [
+     "11 °C",
+     2.3,
+     "+2",
+     "blau"
+    ],
+    [
+     "16 °C",
+     9.7,
+     "+10",
+     "gelb"
+    ],
+    [
+     "21 °C",
+     24.2,
+     "+24",
+     "coral"
+    ],
+    [
+     "26 °C",
+     51.2,
+     "+51",
+     "coral"
+    ]
+   ],
+   "zeile": "4-STUNDEN-LÄUFER · PERFEKT WÄREN 6 °C",
+   "g": 48,
+   "text": "Bei einundzwanzig Grad vierundzwanzig Minuten. Und bei sechsundzwanzig über fünfzig.",
+   "teile": [
+    [
+     11.87,
+     12.98,
+     3
+    ],
+    [
+     13.09,
+     14.46,
+     2
+    ],
+    [
+     14.72,
+     15.92,
+     3
+    ],
+    [
+     16.11,
+     17.18,
+     2
+    ]
+   ]
+  },
+  {
+   "bild": "temp",
+   "titel": "JEDES GRAD KOSTET MEHR",
+   "titel_g": 88,
+   "band": [
+    4,
+    10
+   ],
+   "band_bei": 0,
+   "kurve_bei": -5,
+   "marke_von": 6,
+   "marke_bis": 27,
+   "marke_bei": 0.2,
+   "marke_dauer": 2.2,
+   "zeile": "ALS DAS DAVOR",
+   "g": 96,
+   "zeile_bei": 1.0,
+   "klein": "Modell nach El Helou et al. 2012",
+   "text": "Jedes Grad kostet mehr als das davor.",
+   "teile": [
+    [
+     17.28,
+     19.72,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 15,
+   "vor": "AB ",
+   "nach": " °C",
+   "oben": "FAUSTREGEL",
+   "einheit": "ZIELZEIT ANPASSEN",
+   "zeile": "AB 20 °C: BESTZEIT VERGESSEN",
+   "g": 72,
+   "zaehlen": 0.3,
+   "text": "Faustregel: Ab fünfzehn Grad Zielzeit anpassen. Ab zwanzig die Bestzeit vergessen.",
+   "teile": [
+    [
+     19.94,
+     20.61,
+     1
+    ],
+    [
+     20.86,
+     22.0,
+     3
+    ],
+    [
+     22.16,
+     23.3,
+     2
+    ],
+    [
+     23.52,
+     24.27,
+     2
+    ],
+    [
+     24.49,
+     25.64,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN WÄRMSTES RENNEN?",
+   "g": 96,
+   "blase": "WIE VIELE GRAD?",
+   "blase_g": 80,
+   "text": "Wie heiß war dein wärmstes Rennen? Ab in die Kommentare!",
+   "teile": [
+    [
+     25.88,
+     27.75,
+     6
+    ],
+    [
+     27.99,
+     29.06,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   2.84
+  ],
+  [
+   2.84,
+   9.3
+  ],
+  [
+   9.3,
+   11.55
+  ],
+  [
+   11.55,
+   17.23
+  ],
+  [
+   17.23,
+   19.83
+  ],
+  [
+   19.83,
+   25.76
+  ],
+  [
+   25.76,
+   29.36
+  ]
+ ]
+}

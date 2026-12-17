@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28-dreilander-wintertriple-45-4km-dieburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dreiländer-Wintertriple
+LOCATION:Dieburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 45.4 km\nhttps://my.raceresu
+ lt.com/436899/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/436899/
+END:VEVENT
+END:VCALENDAR

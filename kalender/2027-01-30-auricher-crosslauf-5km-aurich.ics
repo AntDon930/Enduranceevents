@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-auricher-crosslauf-5km-aurich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Auricher Crosslauf – 5 km Kurzstrecke\, Jahrgänge 2011 und älter
+LOCATION:Aurich\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.lg-ostfries
+ land.de/auricher-crosslauf
+TRANSP:TRANSPARENT
+URL:https://www.lg-ostfriesland.de/auricher-crosslauf
+END:VEVENT
+END:VCALENDAR

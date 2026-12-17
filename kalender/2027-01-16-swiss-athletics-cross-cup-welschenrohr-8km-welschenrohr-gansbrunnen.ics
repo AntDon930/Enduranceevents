@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-swiss-athletics-cross-cup-welschenrohr-8km-welschenrohr-gan
+ sbrunnen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Swiss Athletics Cross Cup Welschenrohr – Frauen und Männer 8000 m
+LOCATION:Welschenrohr-Gänsbrunnen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://my.raceresult.c
+ om/437736/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/437736/
+END:VEVENT
+END:VCALENDAR

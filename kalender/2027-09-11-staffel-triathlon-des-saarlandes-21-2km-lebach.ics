@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-staffel-triathlon-des-saarlandes-21-2km-lebach@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Staffel-Triathlon des Saarlandes – Sprintdistanz 21.2 km
+LOCATION:Lebach\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 21.2 km\nhttp://www.ltf-t
+ heeltal.de
+TRANSP:TRANSPARENT
+URL:http://www.ltf-theeltal.de
+END:VEVENT
+END:VCALENDAR

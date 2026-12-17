@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-strade-di-cemento-114km-kumhausen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Strade di Cemento – RTF 114 km
+LOCATION:Kumhausen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 114 km\nhttps://www.team-ba
+ ier.de/
+TRANSP:TRANSPARENT
+URL:https://www.team-baier.de/
+END:VEVENT
+END:VCALENDAR

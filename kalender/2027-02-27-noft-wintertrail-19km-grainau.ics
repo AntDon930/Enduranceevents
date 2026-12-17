@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-noft-wintertrail-19km-grainau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NOFT Wintertrail
+LOCATION:Grainau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 19 km\nhttps://www.datasport.
+ de/anmeldeservice/wt27
+TRANSP:TRANSPARENT
+URL:https://www.datasport.de/anmeldeservice/wt27
+END:VEVENT
+END:VCALENDAR

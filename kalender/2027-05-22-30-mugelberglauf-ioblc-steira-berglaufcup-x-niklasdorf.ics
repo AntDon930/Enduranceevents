@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-30-mugelberglauf-ioblc-steira-berglaufcup-x-niklasdorf@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:30. Mugelberglauf (IÖBLC\, Steira-Berglaufcup)
+LOCATION:Niklasdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttp://www.wsv-niklasdorf.
+ at
+TRANSP:TRANSPARENT
+URL:http://www.wsv-niklasdorf.at
+END:VEVENT
+END:VCALENDAR

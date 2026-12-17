@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-13-6-zuger-mountain-trophy-zug-zugerberg-5-8km-zug-zugerber
+ g@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:13. 6. Zuger-Mountain-Trophy Zug-Zugerberg – 5.8 km / 450 hm
+LOCATION:Zug-Zugerberg\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5.8 km\nhttps://www.zuger-tro
+ phy.ch
+TRANSP:TRANSPARENT
+URL:https://www.zuger-trophy.ch
+END:VEVENT
+END:VCALENDAR

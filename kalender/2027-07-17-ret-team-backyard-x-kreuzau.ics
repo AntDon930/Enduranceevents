@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-ret-team-backyard-x-kreuzau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:RET-Team Backyard
+LOCATION:Kreuzau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://ww
+ w.rureifel-trail.com/team-backyard12
+TRANSP:TRANSPARENT
+URL:https://www.rureifel-trail.com/team-backyard12
+END:VEVENT
+END:VCALENDAR

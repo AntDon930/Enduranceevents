@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27-jahreswendlauf-konigsee-x-konigsee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Jahreswendlauf - Königsee
+LOCATION:Königsee\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://laufvereinkoenigs
+ ee.de/jahreswendlauf
+TRANSP:TRANSPARENT
+URL:https://laufvereinkoenigsee.de/jahreswendlauf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-11-odenwald-impressionen-marathon-213km-rodermark@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:11. Odenwald Impressionen - Marathon – Radmarathon 213 km
+LOCATION:Rödermark\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 213 km\nhttps://vcfrankfurt
+ .de/
+TRANSP:TRANSPARENT
+URL:https://vcfrankfurt.de/
+END:VEVENT
+END:VCALENDAR

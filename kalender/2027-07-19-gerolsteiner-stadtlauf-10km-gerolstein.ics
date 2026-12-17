@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-19-gerolsteiner-stadtlauf-10km-gerolstein@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Gerolsteiner Stadtlauf
+LOCATION:Gerolstein\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.sv-gerols
+ tein.de/veranstaltungen/gerolsteiner-stadtlauf/
+TRANSP:TRANSPARENT
+URL:https://www.sv-gerolstein.de/veranstaltungen/gerolsteiner-stadtlauf/
+END:VEVENT
+END:VCALENDAR

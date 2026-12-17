@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-25-rund-um-die-siegburger-abtei-80km-siegburg@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Rund um die Siegburger Abtei – RTF 80 km
+LOCATION:Siegburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 80 km\nhttp://rv-siegburg 1
+ 894.de
+TRANSP:TRANSPARENT
+URL:http://rv-siegburg 1894.de
+END:VEVENT
+END:VCALENDAR

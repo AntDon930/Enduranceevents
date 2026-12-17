@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-16-rtf-weissenburg-56km-weissenburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:16. RTF Weißenburg – RTF 56 km
+LOCATION:Weißenburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 56 km\nhttps://www.rcg-weis
+ senburg.de
+TRANSP:TRANSPARENT
+URL:https://www.rcg-weissenburg.de
+END:VEVENT
+END:VCALENDAR

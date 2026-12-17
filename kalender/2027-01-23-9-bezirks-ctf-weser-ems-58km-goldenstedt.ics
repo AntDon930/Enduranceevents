@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-9-bezirks-ctf-weser-ems-58km-goldenstedt@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:9. Bezirks-CTF Weser-Ems – CTF 58 km
+LOCATION:Goldenstedt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 58 km\nhttps://www.ra
+ dsport-weser-ems.de
+TRANSP:TRANSPARENT
+URL:https://www.radsport-weser-ems.de
+END:VEVENT
+END:VCALENDAR

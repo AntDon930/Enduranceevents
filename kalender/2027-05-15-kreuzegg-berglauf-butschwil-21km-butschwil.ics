@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-kreuzegg-berglauf-butschwil-21km-butschwil@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Kreuzegg-Berglauf Bütschwil – 21 km / 1000 / - hm
+LOCATION:Bütschwil\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 21 km\nhttps://www.kreuzegg.c
+ h
+TRANSP:TRANSPARENT
+URL:https://www.kreuzegg.ch
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-kesswiler-seelauf-5km-kesswil@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Kesswiler Seelauf
+LOCATION:Kesswil\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://stvkesswil.ch/
+ seelauf/
+TRANSP:TRANSPARENT
+URL:https://stvkesswil.ch/seelauf/
+END:VEVENT
+END:VCALENDAR

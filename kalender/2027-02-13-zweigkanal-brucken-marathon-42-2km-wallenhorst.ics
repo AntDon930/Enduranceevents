@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-zweigkanal-brucken-marathon-42-2km-wallenhorst@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Zweigkanal-Brücken-Marathon – Marathon
+LOCATION:Wallenhorst\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://racetimer-a
+ pp.de/event_details.php?id=91
+TRANSP:TRANSPARENT
+URL:https://racetimer-app.de/event_details.php?id=91
+END:VEVENT
+END:VCALENDAR

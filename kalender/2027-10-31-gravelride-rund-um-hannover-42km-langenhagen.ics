@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-31-gravelride-rund-um-hannover-42km-langenhagen@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Gravelride Rund um Hannover – Gravel Ride 42 km
+LOCATION:Langenhagen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 42 km\nhttp://www.blau-gelb
+ -langenhagen.de
+TRANSP:TRANSPARENT
+URL:http://www.blau-gelb-langenhagen.de
+END:VEVENT
+END:VCALENDAR

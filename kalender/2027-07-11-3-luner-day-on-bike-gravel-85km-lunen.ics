@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-3-luner-day-on-bike-gravel-85km-lunen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:3. Lüner 'DAY ON BIKE' - Gravel – Gravel Ride 85 km
+LOCATION:Lünen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 85 km\nhttps://www.rsv-luen
+ en.de/aktuelles
+TRANSP:TRANSPARENT
+URL:https://www.rsv-luenen.de/aktuelles
+END:VEVENT
+END:VCALENDAR

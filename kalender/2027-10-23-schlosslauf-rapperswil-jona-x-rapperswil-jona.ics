@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-23-schlosslauf-rapperswil-jona-x-rapperswil-jona@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:Schlosslauf Rapperswil-Jona
+LOCATION:Rapperswil-Jona\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://schlosslauf.ch/
+TRANSP:TRANSPARENT
+URL:https://schlosslauf.ch/
+END:VEVENT
+END:VCALENDAR

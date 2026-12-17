@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-schwarzwald-bike-marathon-46km-furtwangen@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Schwarzwald-Bike-Marathon – MTB-Marathon Singer Cup 46 km
+LOCATION:Furtwangen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 46 km\nhttp://www.sch
+ warzwald-bike-marathon.de
+TRANSP:TRANSPARENT
+URL:http://www.schwarzwald-bike-marathon.de
+END:VEVENT
+END:VCALENDAR

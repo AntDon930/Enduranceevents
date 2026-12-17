@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-31-brevet-des-rc-endspurt-herford-200km-herford@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Brevet des RC Endspurt Herford – Brevet 200 km
+LOCATION:Herford\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 200 km\nhttps://www.endspur
+ t-herford.de
+TRANSP:TRANSPARENT
+URL:https://www.endspurt-herford.de
+END:VEVENT
+END:VCALENDAR

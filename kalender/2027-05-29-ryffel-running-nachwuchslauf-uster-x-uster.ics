@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-ryffel-running-nachwuchslauf-uster-x-uster@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Ryffel Running Nachwuchslauf Uster
+LOCATION:Uster\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.nachwuchslauf
+ .ch
+TRANSP:TRANSPARENT
+URL:https://www.nachwuchslauf.ch
+END:VEVENT
+END:VCALENDAR

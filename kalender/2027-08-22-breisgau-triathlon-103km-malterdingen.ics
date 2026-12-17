@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-breisgau-triathlon-103km-malterdingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Breisgau Triathlon – Mitteldistanz
+LOCATION:Malterdingen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 103 km\nhttps://www.tnb-m
+ alterdingen.de/breisgau-triathlon/
+TRANSP:TRANSPARENT
+URL:https://www.tnb-malterdingen.de/breisgau-triathlon/
+END:VEVENT
+END:VCALENDAR

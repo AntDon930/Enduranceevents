@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-owl-classic-230km-lubbecke@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:OWL Classic – Brevet 230 km
+LOCATION:Lübbecke\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 230 km\nhttps://bsg-merkur-
+ gauselmann.de/
+TRANSP:TRANSPARENT
+URL:https://bsg-merkur-gauselmann.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-basodino-mountain-run-6km-cevio@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Basodino Mountain Run
+LOCATION:Cevio\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://basodinomountai
+ nrun.ch/
+TRANSP:TRANSPARENT
+URL:https://basodinomountainrun.ch/
+END:VEVENT
+END:VCALENDAR

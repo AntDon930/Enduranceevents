@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-burgenpatt-ultramarathon-23km-ludinghausen@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Burgenpatt Ultramarathon
+LOCATION:Lüdinghausen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 23 km\nhttps://my.raceresult
+ .com/433578/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/433578/
+END:VEVENT
+END:VCALENDAR

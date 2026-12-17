@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-rund-um-moor-und-geest-120km-schwanewede-meyenburg@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Rund um Moor und Geest – RTF 120 km
+LOCATION:Schwanewede / Meyenburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 120 km\nhttps://rscvegesack
+ .de/rtf/
+TRANSP:TRANSPARENT
+URL:https://rscvegesack.de/rtf/
+END:VEVENT
+END:VCALENDAR

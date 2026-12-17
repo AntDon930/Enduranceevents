@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-stubai-ultra-trail-by-utmb-stubai-kids-x-neustift-im-stubai
+ tal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Stubai Ultra Trail by UTMB & Stubai Kids
+LOCATION:Neustift im Stubaital\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://stubai.utmb.world/
+ de
+TRANSP:TRANSPARENT
+URL:https://stubai.utmb.world/de
+END:VEVENT
+END:VCALENDAR

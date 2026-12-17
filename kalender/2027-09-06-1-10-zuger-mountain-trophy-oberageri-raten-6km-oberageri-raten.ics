@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-06-1-10-zuger-mountain-trophy-oberageri-raten-6km-oberageri-ra
+ ten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:1. 10. Zuger-Mountain-Trophy Oberägeri-Raten – 6 km / 340 hm
+LOCATION:Oberägeri-Raten\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://www.zuger-troph
+ y.ch
+TRANSP:TRANSPARENT
+URL:https://www.zuger-trophy.ch
+END:VEVENT
+END:VCALENDAR

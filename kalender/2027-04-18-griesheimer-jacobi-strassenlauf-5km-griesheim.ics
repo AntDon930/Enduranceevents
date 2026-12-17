@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-griesheimer-jacobi-strassenlauf-5km-griesheim@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Griesheimer Jacobi-Straßenlauf
+LOCATION:Griesheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
+ com/439933/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/439933/
+END:VEVENT
+END:VCALENDAR

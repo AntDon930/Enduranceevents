@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-stadtlauf-osterburken-10-6km-osterburken@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Stadtlauf Osterburken – Hauptlauf\, 10\,6 km
+LOCATION:Osterburken\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.6 km\nhttps://stadtlauf-o
+ sterburken.jimdosite.com/
+TRANSP:TRANSPARENT
+URL:https://stadtlauf-osterburken.jimdosite.com/
+END:VEVENT
+END:VCALENDAR

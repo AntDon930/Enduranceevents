@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-campus-rtf-125km-bonn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Campus RTF – RTF 125 km
+LOCATION:Bonn\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 125 km\nhttps://www.radtref
+ fcampus.de/campus-rtf/
+TRANSP:TRANSPARENT
+URL:https://www.radtreffcampus.de/campus-rtf/
+END:VEVENT
+END:VCALENDAR

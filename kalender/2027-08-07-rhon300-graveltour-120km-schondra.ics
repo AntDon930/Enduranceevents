@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-07-rhon300-graveltour-120km-schondra@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:RHÖN300 Graveltour – Gravel Ride 120 km
+LOCATION:Schondra\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 120 km\nhttps://www.rhoen30
+ 0.de
+TRANSP:TRANSPARENT
+URL:https://www.rhoen300.de
+END:VEVENT
+END:VCALENDAR

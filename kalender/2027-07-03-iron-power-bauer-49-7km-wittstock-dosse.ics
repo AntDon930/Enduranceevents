@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-iron-power-bauer-49-7km-wittstock-dosse@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Iron Power Bauer – Olympische Distanz
+LOCATION:Wittstock/Dosse\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 49.7 km\nhttps://www.iron
+ -power-bauer.de/
+TRANSP:TRANSPARENT
+URL:https://www.iron-power-bauer.de/
+END:VEVENT
+END:VCALENDAR

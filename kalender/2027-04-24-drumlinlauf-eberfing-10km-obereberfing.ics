@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-drumlinlauf-eberfing-10km-obereberfing@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Drumlinlauf Eberfing – 2×5 km Teamrun oder solo zwei Runden (10 km
+ ).
+LOCATION:Obereberfing\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://drumlinlauf.d
+ e/
+TRANSP:TRANSPARENT
+URL:https://drumlinlauf.de/
+END:VEVENT
+END:VCALENDAR

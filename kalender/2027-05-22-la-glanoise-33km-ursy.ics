@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-la-glanoise-33km-ursy@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:La Glânoise – MTB-Marathon 33 km
+LOCATION:Ursy\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 33 km\nhttps://www.la
+ glanoise.ch/
+TRANSP:TRANSPARENT
+URL:https://www.laglanoise.ch/
+END:VEVENT
+END:VCALENDAR

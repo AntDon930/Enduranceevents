@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-6-mountainman-xl-trail-marathon-nesselwang-42-2km-nesselwan
+ g@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:6. MOUNTAINMAN XL-Trail Marathon Nesselwang
+LOCATION:Nesselwang\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 42.2 km\nhttps://mountainman.
+ de/trailrunning-events/alps/nesselwang
+TRANSP:TRANSPARENT
+URL:https://mountainman.de/trailrunning-events/alps/nesselwang
+END:VEVENT
+END:VCALENDAR

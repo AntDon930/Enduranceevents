@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-gravel-durch-den-kaiserstuhl-50km-march-holzhausen@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Gravel durch den Kaiserstuhl – Gravel Tour Gravel-Tour 50 km
+LOCATION:March-Holzhausen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 50 km\nhttp://www.rv-holzha
+ usen.de/
+TRANSP:TRANSPARENT
+URL:http://www.rv-holzhausen.de/
+END:VEVENT
+END:VCALENDAR

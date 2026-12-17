@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-14-ortenauer-laufnacht-10km-willstatt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Ortenauer Laufnacht
+LOCATION:Willstätt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ladv.de/aussc
+ hreibung/detail/50106/13.-Ortenauer-Laufnacht-Willst%C3%A4tt.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50106/13.-Ortenauer-Laufnacht-Wil
+ lst%C3%A4tt.htm
+END:VEVENT
+END:VCALENDAR

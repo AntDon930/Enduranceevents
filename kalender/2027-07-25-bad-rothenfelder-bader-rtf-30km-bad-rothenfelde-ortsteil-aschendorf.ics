@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-25-bad-rothenfelder-bader-rtf-30km-bad-rothenfelde-ortsteil-as
+ chendorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Bad Rothenfelder Bäder RTF – Gravel Ride 30 km
+LOCATION:Bad Rothenfelde\, Ortsteil Aschendorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 30 km\nhttps://www.teutonia
+ 07.de
+TRANSP:TRANSPARENT
+URL:https://www.teutonia07.de
+END:VEVENT
+END:VCALENDAR

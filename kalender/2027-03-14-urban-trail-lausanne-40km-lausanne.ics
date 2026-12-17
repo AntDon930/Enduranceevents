@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-urban-trail-lausanne-40km-lausanne@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Urban Trail Lausanne – 40 km mit +910 m D+
+LOCATION:Lausanne\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 40 km\nhttps://lgtrail.com/lg
+ -urban-trail/
+TRANSP:TRANSPARENT
+URL:https://lgtrail.com/lg-urban-trail/
+END:VEVENT
+END:VCALENDAR

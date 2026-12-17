@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-bergstrasse-odenwald-challenge-jedermannrennen-85km-hirschb
+ erg-grosssachsen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:BERGSTRASSE-ODENWALD CHALLENGE - JEDERMANNRENNEN – BERGSTRASSE-ODE
+ NWALD CHALLENGE Gesamtpaket 85 km
+LOCATION:Hirschberg-Großsachsen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 85 km\nhttps://www.Bergstra
+ sse-Odenwald-Challenge.de
+TRANSP:TRANSPARENT
+URL:https://www.Bergstrasse-Odenwald-Challenge.de
+END:VEVENT
+END:VCALENDAR

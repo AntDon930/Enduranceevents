@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-33-svk-ft-crosstriathlon-kirchzarten-freiburg-x-freiburg-im
+ -breisgau-rosskopf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:33. SVK & FT Crosstriathlon Kirchzarten/Freiburg
+LOCATION:Freiburg im Breisgau (Roßkopf)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Cross\nLänge: -\nhttps://svkirchzarten.d
+ e/triathlon/svk-ft-cross-triathlon/
+TRANSP:TRANSPARENT
+URL:https://svkirchzarten.de/triathlon/svk-ft-cross-triathlon/
+END:VEVENT
+END:VCALENDAR

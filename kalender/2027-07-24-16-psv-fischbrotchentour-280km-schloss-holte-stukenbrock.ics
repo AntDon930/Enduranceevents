@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-24-16-psv-fischbrotchentour-280km-schloss-holte-stukenbrock@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:16. PSV Fischbrötchentour
+LOCATION:Schloß Holte-Stukenbrock\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 280 km\nhttps://psv-stukenb
+ rock-senne.de/radsport/fischbroetchentour/
+TRANSP:TRANSPARENT
+URL:https://psv-stukenbrock-senne.de/radsport/fischbroetchentour/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-13-course-de-la-solidarite-6km-plateau-de-diesse@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Course de la Solidarité – 6 km : Strecke für Walking und Genuss
+LOCATION:Plateau de Diesse\, Schweiz
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 6 km\nhttps://coursedelasoli
+ darite.ch/
+TRANSP:TRANSPARENT
+URL:https://coursedelasolidarite.ch/
+END:VEVENT
+END:VCALENDAR

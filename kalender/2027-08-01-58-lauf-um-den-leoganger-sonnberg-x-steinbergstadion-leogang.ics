@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-58-lauf-um-den-leoganger-sonnberg-x-steinbergstadion-leogan
+ g@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:58. Lauf um den Leoganger Sonnberg
+LOCATION:Steinbergstadion Leogang\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.scleogang.at/
+ untervereine/lauf - Onlineanmeldung zeitgerecht unter my.raceresult.com
+TRANSP:TRANSPARENT
+URL:https://www.scleogang.at/untervereine/lauf - Onlineanmeldung zeitgerec
+ ht unter my.raceresult.com
+END:VEVENT
+END:VCALENDAR

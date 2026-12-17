@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-velo-solingen-radtourenfahrt-110km-dorperhof@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Velo Solingen Radtourenfahrt – RTF 110 km
+LOCATION:Dorperhof\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttp://www.velosoli
+ ngen.de
+TRANSP:TRANSPARENT
+URL:http://www.velosolingen.de
+END:VEVENT
+END:VCALENDAR

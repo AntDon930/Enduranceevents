@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-21-altstadtlauf-heppenheim-10km-heppenheim-bergstrasse@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Altstadtlauf Heppenheim
+LOCATION:Heppenheim (Bergstraße)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.altstadtl
+ auf-heppenheim.com/
+TRANSP:TRANSPARENT
+URL:https://www.altstadtlauf-heppenheim.com/
+END:VEVENT
+END:VCALENDAR

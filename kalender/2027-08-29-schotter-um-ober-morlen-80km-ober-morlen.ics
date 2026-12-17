@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-schotter-um-ober-morlen-80km-ober-morlen@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Schotter um Ober-Mörlen – Gravel Ride 80 km
+LOCATION:Ober-Mörlen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 80 km\nhttps://www.rv-ober-
+ moerlen.de
+TRANSP:TRANSPARENT
+URL:https://www.rv-ober-moerlen.de
+END:VEVENT
+END:VCALENDAR

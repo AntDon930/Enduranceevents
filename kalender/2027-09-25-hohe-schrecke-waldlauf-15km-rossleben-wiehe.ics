@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-25-hohe-schrecke-waldlauf-15km-rossleben-wiehe@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Hohe Schrecke Waldlauf – 15 km mit 220 Höhenmetern
+LOCATION:Roßleben-Wiehe\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 15 km\nhttps://www.hohe-schre
+ cke-waldlauf.com/
+TRANSP:TRANSPARENT
+URL:https://www.hohe-schrecke-waldlauf.com/
+END:VEVENT
+END:VCALENDAR

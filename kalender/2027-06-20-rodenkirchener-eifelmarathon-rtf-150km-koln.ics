@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-rodenkirchener-eifelmarathon-rtf-150km-koln@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Rodenkirchener Eifelmarathon & RTF – Radmarathon 150 km
+LOCATION:Köln\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 150 km\nhttps://www.rtc-rod
+ enkirchen.de
+TRANSP:TRANSPARENT
+URL:https://www.rtc-rodenkirchen.de
+END:VEVENT
+END:VCALENDAR

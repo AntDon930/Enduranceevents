@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-glambecker-see-schwimmen-in-planung-2425km-planung@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Glambecker See Schwimmen (in Planung)
+LOCATION:Planung\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 2425 km\nhttps://glam
+ becker-see-schwimmen.de
+TRANSP:TRANSPARENT
+URL:https://glambecker-see-schwimmen.de
+END:VEVENT
+END:VCALENDAR

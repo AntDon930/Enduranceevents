@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-saalfelder-stauseemeile-schwimm-laufkombination-x-unterwell
+ enborn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Saalfelder Stauseemeile & Schwimm-Laufkombination
+LOCATION:Unterwellenborn\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: -\nhttps://my.raceresu
+ lt.com/417258/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/417258/
+END:VEVENT
+END:VCALENDAR

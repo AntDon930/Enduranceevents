@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-kirschblutenlauf-8km-krumpendorf-am-worthersee@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Kirschblütenlauf – 8 km Lauf
+LOCATION:Krumpendorf am Wörthersee\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://www.kirschblue
+ tenlauf.at/
+TRANSP:TRANSPARENT
+URL:https://www.kirschbluetenlauf.at/
+END:VEVENT
+END:VCALENDAR

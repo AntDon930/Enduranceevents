@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-die-flughafenrunde-122km-langenhagen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Die Flughafenrunde – RTF 122 km
+LOCATION:Langenhagen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 122 km\nhttp://blau-gelb-la
+ ngenhagen.de/die-flughafenrunde/
+TRANSP:TRANSPARENT
+URL:http://blau-gelb-langenhagen.de/die-flughafenrunde/
+END:VEVENT
+END:VCALENDAR

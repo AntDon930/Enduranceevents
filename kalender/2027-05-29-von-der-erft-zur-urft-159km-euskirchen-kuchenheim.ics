@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-von-der-erft-zur-urft-159km-euskirchen-kuchenheim@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Von der Erft zur Urft – RTF 159 km
+LOCATION:Euskirchen-Kuchenheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 159 km\nhttp://www.rsv-eusk
+ irchen.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-euskirchen.de
+END:VEVENT
+END:VCALENDAR

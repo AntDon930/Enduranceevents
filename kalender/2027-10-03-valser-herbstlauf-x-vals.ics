@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-valser-herbstlauf-x-vals@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Valser Herbstlauf
+LOCATION:Vals\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://vals.ch/erleben/ak
+ tivitaeten/valser-herbstlauf/
+TRANSP:TRANSPARENT
+URL:https://vals.ch/erleben/aktivitaeten/valser-herbstlauf/
+END:VEVENT
+END:VCALENDAR

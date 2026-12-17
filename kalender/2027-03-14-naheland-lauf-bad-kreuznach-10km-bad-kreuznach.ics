@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-naheland-lauf-bad-kreuznach-10km-bad-kreuznach@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Naheland-Lauf Bad Kreuznach – 10 km Straßenlauf
+LOCATION:Bad Kreuznach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://lauffreunde-n
+ aheland.de/naheland-lauf
+TRANSP:TRANSPARENT
+URL:https://lauffreunde-naheland.de/naheland-lauf
+END:VEVENT
+END:VCALENDAR

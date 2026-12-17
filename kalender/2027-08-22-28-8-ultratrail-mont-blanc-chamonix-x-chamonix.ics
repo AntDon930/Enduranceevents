@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-28-8-ultratrail-mont-blanc-chamonix-x-chamonix@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:28. 8. Ultratrail Mont-Blanc Chamonix
+LOCATION:Chamonix\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://montblanc.utmb.wor
+ ld/races/UTMB
+TRANSP:TRANSPARENT
+URL:https://montblanc.utmb.world/races/UTMB
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-02-veitscher-skytrail-vertical-race-ioblc-x-brunnalm@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Veitscher Skytrail Vertical Race (IÖBLC)
+LOCATION:Brunnalm\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttp://www.veitscherskytra
+ il.run
+TRANSP:TRANSPARENT
+URL:http://www.veitscherskytrail.run
+END:VEVENT
+END:VCALENDAR

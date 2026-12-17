@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-rund-um-moor-und-geest-13-5km-schwanewede-meyenburg@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Rund um Moor und Geest – RTF 13.5 km
+LOCATION:Schwanewede / Meyenburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 13.5 km\nhttps://rscvegesac
+ k.de/rtf/
+TRANSP:TRANSPARENT
+URL:https://rscvegesack.de/rtf/
+END:VEVENT
+END:VCALENDAR

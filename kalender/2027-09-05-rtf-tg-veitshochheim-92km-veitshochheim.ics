@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-rtf-tg-veitshochheim-92km-veitshochheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:RTF TG Veitshöchheim – RTF 92 km
+LOCATION:Veitshöchheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 92 km\nhttps://tgveitshoech
+ heim.de/
+TRANSP:TRANSPARENT
+URL:https://tgveitshoechheim.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-38-dumeklemmer-klassiker-119km-ratingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:38. Dumeklemmer-Klassiker – RTF 119 km
+LOCATION:Ratingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 119 km\nhttp://www.radsport
+ -rath-ratingen.de
+TRANSP:TRANSPARENT
+URL:http://www.radsport-rath-ratingen.de
+END:VEVENT
+END:VCALENDAR

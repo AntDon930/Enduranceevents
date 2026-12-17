@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-uci-3rides-gravel-sudheide-84km-hermannsburg@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:UCI 3RIDES Gravel Südheide – Gravel Race AK 60+ m\, AK 50+ w 84 km
+LOCATION:Hermannsburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 84 km\nhttps://3rides.de/ev
+ ents/suedheide/
+TRANSP:TRANSPARENT
+URL:https://3rides.de/events/suedheide/
+END:VEVENT
+END:VCALENDAR

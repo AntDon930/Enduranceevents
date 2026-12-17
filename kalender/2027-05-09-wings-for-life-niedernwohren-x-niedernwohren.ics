@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-wings-for-life-niedernwohren-x-niedernwohren@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Wings for Life - Niedernwöhren
+LOCATION:Niedernwöhren\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.wingsforlifew
+ orldrun.com/en/locations/niedernwohren-niedersachsen-schaumburg
+TRANSP:TRANSPARENT
+URL:https://www.wingsforlifeworldrun.com/en/locations/niedernwohren-nieder
+ sachsen-schaumburg
+END:VEVENT
+END:VCALENDAR

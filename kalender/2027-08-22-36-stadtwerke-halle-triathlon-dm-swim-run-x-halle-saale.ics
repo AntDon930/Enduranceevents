@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-36-stadtwerke-halle-triathlon-dm-swim-run-x-halle-saale@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:36. Stadtwerke Halle Triathlon / DM Swim & Run
+LOCATION:Halle (Saale)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: -\nhttp://www.triathlon-
+ halle.de
+TRANSP:TRANSPARENT
+URL:http://www.triathlon-halle.de
+END:VEVENT
+END:VCALENDAR

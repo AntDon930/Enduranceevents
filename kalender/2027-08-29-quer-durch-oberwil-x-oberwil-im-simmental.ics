@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-quer-durch-oberwil-x-oberwil-im-simmental@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Quer durch Oberwil
+LOCATION:Oberwil im Simmental\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.scoberwil.ch/
+ termine.html
+TRANSP:TRANSPARENT
+URL:https://www.scoberwil.ch/termine.html
+END:VEVENT
+END:VCALENDAR

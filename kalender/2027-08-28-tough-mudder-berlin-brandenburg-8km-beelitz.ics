@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-tough-mudder-berlin-brandenburg-8km-beelitz@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Tough Mudder - Berlin - Brandenburg – Tough Mudder 5-8 km – 12+ Hi
+ ndernisse\, Preis ab €75.
+LOCATION:Beelitz\, Deutschland
+DESCRIPTION:Sportart: Laufen / Hindernis\nLänge: 8 km\nhttps://toughmudder
+ .de/events/berlin-brandenburg/
+TRANSP:TRANSPARENT
+URL:https://toughmudder.de/events/berlin-brandenburg/
+END:VEVENT
+END:VCALENDAR

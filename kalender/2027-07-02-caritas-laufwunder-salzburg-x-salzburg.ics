@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-02-caritas-laufwunder-salzburg-x-salzburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Caritas LaufWunder Salzburg
+LOCATION:Salzburg\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.caritas-salzb
+ urg.at/news-details/news/101040-gemeinsam-laufend-gutes-tun/
+TRANSP:TRANSPARENT
+URL:https://www.caritas-salzburg.at/news-details/news/101040-gemeinsam-lau
+ fend-gutes-tun/
+END:VEVENT
+END:VCALENDAR

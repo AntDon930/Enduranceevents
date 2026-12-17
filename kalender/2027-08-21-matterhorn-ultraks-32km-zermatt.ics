@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-21-matterhorn-ultraks-32km-zermatt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Matterhorn Ultraks – Mountain 32 km (2000 hm)
+LOCATION:Zermatt\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 32 km\nhttps://www.matterhorn
+ -ultraks.ch/
+TRANSP:TRANSPARENT
+URL:https://www.matterhorn-ultraks.ch/
+END:VEVENT
+END:VCALENDAR

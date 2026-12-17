@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-6-facher-freiolsheimer-155km-gaggenau-freiolsheim@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:6-facher Freiolsheimer – RTF 155 km
+LOCATION:Gaggenau-Freiolsheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 155 km\nhttp://www.rsv-forc
+ hheim.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-forchheim.de
+END:VEVENT
+END:VCALENDAR

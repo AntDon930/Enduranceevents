@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-vor-den-toren-berlins-153km-konigs-wusterhausen@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Vor den Toren Berlins – RTF 153 km
+LOCATION:Königs Wusterhausen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 153 km\nhttps://www.radspor
+ t-kw.de/33-rtf-vor-den-toren-berlins/
+TRANSP:TRANSPARENT
+URL:https://www.radsport-kw.de/33-rtf-vor-den-toren-berlins/
+END:VEVENT
+END:VCALENDAR
