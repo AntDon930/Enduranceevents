@@ -1,5 +1,22 @@
 [
  {
+  "slug": "koppeltraining",
+  "titel": "Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen",
+  "titel_en": "Brick training: why your legs feel so strange after the bike",
+  "teaser": "Vom Rad aufs Laufen – und die Beine machen nicht mit. Was beim Wechsel im Körper passiert, was Koppeleinheiten wirklich bringen und wie du sie in deine Woche einbaust.",
+  "teaser_en": "From bike to run – and your legs won’t play along. What happens in your body at the changeover, what brick sessions really do and how to fit them into your week.",
+  "datum": "2026-12-21",
+  "sportart": "Triathlon",
+  "kategorie": "Training",
+  "lesezeit_min": 6,
+  "bild": "bilder/blog/koppeltraining.webp",
+  "bild_klein": "bilder/blog/koppeltraining-480.webp",
+  "bild_alt": "Triathleten in Neoprenanzügen gehen vom Strand ins Wasser, von hinten fotografiert",
+  "bild_alt_en": "Triathletes in wetsuits walking from the beach into the water, photographed from behind",
+  "bild_nachweis": "Schwimmstart beim Ironman Coeur d’Alene 2012. Foto: Raniel Diaz, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_start_at_Ironman_Coeur_d%27Alene_2012.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>",
+  "bild_nachweis_en": "Swim start at Ironman Coeur d’Alene 2012. Photo: Raniel Diaz, <a href=\"https://commons.wikimedia.org/wiki/File:Swim_start_at_Ironman_Coeur_d%27Alene_2012.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>"
+ },
+ {
   "slug": "laktat",
   "titel": "Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist",
   "titel_en": "Lactate: why “lactic acid” is not a waste product",

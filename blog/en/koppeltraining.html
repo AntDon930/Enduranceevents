@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tdm-reservation" content="1">
+<!-- Erzeugt von scripts/build_blog.py aus blog.json und scripts/blog_texte/en/koppeltraining.html – nicht von Hand ändern. -->
+<title>Brick training: why your legs feel so strange after the bike – Endurance Events</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://endurance-events.de/blog/en/koppeltraining.html">
+<link rel="alternate" hreflang="de" href="https://endurance-events.de/blog/koppeltraining.html">
+<link rel="alternate" hreflang="en" href="https://endurance-events.de/blog/en/koppeltraining.html">
+<link rel="alternate" hreflang="x-default" href="https://endurance-events.de/blog/koppeltraining.html">
+<meta name="theme-color" content="#0b1220">
+<!-- Gewählte Sprache DE: gleich zur anderen Fassung (build_blog.py). -->
+<script>try { if (localStorage.getItem('endurance-lang') === 'de') { window.EE_UMLEITUNG = true; location.replace('../koppeltraining.html' + location.hash); } } catch (e) { /* ignorieren */ }</script>
+<!-- Wartungsmodus: wortgleich wie in Startseite, Liste und Karte (test_wartung). -->
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('https://firestore.googleapis.com/v1/projects/endurance-5177a/databases/(default)/documents/config/wartung', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var f = d && d.fields && d.fields.aktiv;
+      if (f && f.booleanValue === true) location.replace('../../wartung.html');
+    })
+    .catch(function () { /* ohne Antwort läuft die Seite normal */ });
+})();
+</script>
+<!-- Farbschema hell/dunkel: wortgleich wie in den anderen Seiten (test_farbschema_skript). -->
+<script>
+(function () {
+  var wahl = null;
+  try { wahl = localStorage.getItem('endurance-theme'); } catch (e) { /* privater Modus */ }
+  var hell = wahl ? wahl === 'light'
+    : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  var setze = function (h) {
+    document.documentElement.setAttribute('data-theme', h ? 'light' : 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', h ? '#ffffff' : '#0b1220');
+  };
+  setze(hell);
+  document.addEventListener('DOMContentLoaded', function () {
+    var knopf = document.querySelector('.theme-btn');
+    if (!knopf) return;
+    knopf.addEventListener('click', function () {
+      hell = document.documentElement.getAttribute('data-theme') !== 'light';
+      setze(hell);
+      try { localStorage.setItem('endurance-theme', hell ? 'light' : 'dark'); } catch (e) { /* ignorieren */ }
+    });
+  });
+})();
+</script>
+<meta name="description" content="From bike to run – and your legs won’t play along. What happens in your body at the changeover, what brick sessions really do and how to fit them into your week.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Endurance Events">
+<meta property="og:title" content="Brick training: why your legs feel so strange after the bike">
+<meta property="og:description" content="From bike to run – and your legs won’t play along. What happens in your body at the changeover, what brick sessions really do and how to fit them into your week.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:url" content="https://endurance-events.de/blog/en/koppeltraining.html">
+<meta property="og:image" content="https://endurance-events.de/bilder/blog/koppeltraining.webp">
+<meta property="article:published_time" content="2026-12-21">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Brick training: why your legs feel so strange after the bike", "description": "From bike to run – and your legs won’t play along. What happens in your body at the changeover, what brick sessions really do and how to fit them into your week.", "datePublished": "2026-12-21", "inLanguage": "en", "image": "https://endurance-events.de/bilder/blog/koppeltraining.webp", "mainEntityOfPage": "https://endurance-events.de/blog/en/koppeltraining.html", "publisher": {"@type": "Organization", "name": "Endurance Events", "url": "https://endurance-events.de"}}</script>
+<link rel="stylesheet" href="../../vendor/fonts/barlow.css">
+<link rel="stylesheet" href="../../site.css?v=8c4c26ed">
+<link rel="stylesheet" href="../../blog.css?v=e51de366">
+</head>
+<body>
+
+<!-- Dieselbe Kopfzeile wie Liste und Karte (site.css). -->
+<header class="site-header top-bar">
+  <a class="brand" href="../../index.html">
+    <span class="brand-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 46 L26 20 L38 34 L51 17"/><circle cx="51" cy="17" r="5" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <h1 class="brand-name" id="page-title">Endurance Events</h1>
+  </a>
+  <nav class="site-nav" aria-label="Pages">
+    <a class="nav-link" href="../../events.html" id="nav-events">Events</a>
+    <a class="nav-link nav-neu" href="../../clubs.html" id="nav-clubs">Clubs<span class="nav-neu-text">new</span></a>
+    <a class="nav-link" href="../../karte.html" id="nav-map">Map</a>
+    <a class="nav-link active" href="../../blog.html" id="nav-blog" aria-current="page">Blog</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn theme-btn" id="theme-btn" aria-label="Hell / Dunkel – Light / Dark" title="Hell / Dunkel – Light / Dark">
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div id="auth-mount"></div>
+  </div>
+</header>
+
+
+<div class="lese-fortschritt" aria-hidden="true"><span id="lese-balken"></span></div>
+<main class="blog-main">
+<article class="beitrag">
+  <a class="beitrag-zurueck" href="../../blog.html" id="blog-zurueck">← All articles</a>
+  <header class="beitrag-hero">
+    <img class="beitrag-hero-bild" src="../../bilder/blog/koppeltraining.webp" srcset="../../bilder/blog/koppeltraining-480.webp 480w, ../../bilder/blog/koppeltraining.webp 960w" sizes="(max-width: 1120px) 100vw, 1120px" alt="Triathletes in wetsuits walking from the beach into the water, photographed from behind" width="960" height="640" fetchpriority="high">
+    <div class="beitrag-hero-text">
+      <div class="blog-meta">
+        <span class="blog-tag sport-triathlon">Triathlon</span><span>21 December 2026</span><span aria-hidden="true">·</span><span>6 min read</span>
+      </div>
+      <h1>Brick training: why your legs feel so strange after the bike</h1>
+    </div>
+  </header>
+  <p class="beitrag-nachweis">Swim start at Ironman Coeur d’Alene 2012. Photo: Raniel Diaz, <a href="https://commons.wikimedia.org/wiki/File:Swim_start_at_Ironman_Coeur_d%27Alene_2012.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a></p>
+  <div class="beitrag-spalte">
+  <nav class="beitrag-inhalt" aria-labelledby="inhalt-titel">
+    <h2 id="inhalt-titel">Contents</h2>
+    <ol><li><a href="#what-happens-in-your-body-at-the-changeover">What happens in your body at the changeover</a></li><li><a href="#your-body-is-still-sitting-on-the-bike">Your body is still sitting on the bike</a></li><li><a href="#why-the-pros-make-it-look-so-easy">Why the pros make it look so easy</a></li><li><a href="#what-brick-training-does-and-what-it-doesn-t">What brick training does – and what it doesn’t</a></li><li><a href="#how-to-build-bricks-into-your-week">How to build bricks into your week</a></li><li><a href="#high-cadence-before-the-changeover">High cadence before the changeover?</a></li><li><a href="#on-race-day-the-first-minutes">On race day: the first minutes</a></li></ol>
+  </nav>
+<p class="beitrag-lead">You get off the bike, start running – and your legs suddenly belong to someone else. Heavy, stiff, somehow out of rhythm: everyone who has done a triathlon or duathlon knows the feeling. It is not imagination and not a sign of poor fitness. Your circulation, your posture and your muscle control all need time to switch over. And that is exactly what you can practise. The session for it is called a brick.</p>
+
+<div class="beitrag-text">
+
+<h2 id="what-happens-in-your-body-at-the-changeover">What happens in your body at the changeover</h2>
+<p>A brick means training two disciplines back to back without a break, usually cycling and running. The name fits the feeling in your thighs rather well.</p>
+<p>The best-studied part is what happens to breathing and circulation. French researchers had seven triathletes run ten kilometres twice at the same pace: once fresh, once straight after 40 kilometres on the bike. After cycling, heart rate averaged 175 instead of 168 beats per minute. The athletes used about seven per cent more oxygen and breathed considerably more air, roughly 100 instead of 84 litres per minute<sup class="q"><a href="#q2" aria-label="Source 2">[2]</a></sup>. The same pace simply costs more after the bike.</p>
+<p>How much more depends on ability. A review in the British Journal of Sports Medicine puts the extra energy cost of running after cycling at between 1.6 and 11.6 per cent. The better the triathletes, the smaller the penalty<sup class="q"><a href="#q1" aria-label="Source 1">[1]</a></sup>.</p>
+
+<h2 id="your-body-is-still-sitting-on-the-bike">Your body is still sitting on the bike</h2>
+<p>The second reason is posture. On the bike you lean forward, and your hips stay flexed the whole time. When you run, they are supposed to extend backwards with every stride. That switch takes longer than you might think.</p>
+<p>In an American study, 28 triathletes rode for half an hour in the aero position and then ran on a treadmill while cameras recorded their movement. After the ride, the pelvis was tilted further forward, the hips were more flexed and they extended less. This lasted at least 14 minutes. The researchers did not measure for longer<sup class="q"><a href="#q4" aria-label="Source 4">[4]</a></sup>. Other papers describe a more forward-leaning trunk and shorter strides at first<sup class="q"><a href="#q1" aria-label="Source 1">[1]</a></sup><sup class="q"><a href="#q3" aria-label="Source 3">[3]</a></sup>.</p>
+<p>Then there is muscle control. Australian researchers measured the activity of the muscle at the front of the shin in 14 world-class triathletes. In five of them, the muscle worked in a different pattern when running after cycling, one that resembled the pattern on the bike. This had nothing to do with fatigue<sup class="q"><a href="#q5" aria-label="Source 5">[5]</a></sup>. The nervous system was, in a sense, still playing the old programme.</p>
+<p>So the “weird feeling” has three ingredients: your circulation is working harder, your hips are still in cycling posture, and your muscles need a moment to find the new movement pattern.</p>
+
+<h2 id="why-the-pros-make-it-look-so-easy">Why the pros make it look so easy</h2>
+<p>In the very best, little of this can be measured. Seven triathletes from the international elite ran in the lab once fresh and once after cycling, both after 20 easy and after 50 hard minutes. Their oxygen consumption while running was practically identical in both cases, as were joint angles and muscle activity<sup class="q"><a href="#q6" aria-label="Source 6">[6]</a></sup>.</p>
+<p>A study like this cannot tell whether that is down to talent or to many years and hundreds of transitions. But together with the finding that the penalty shrinks with performance level<sup class="q"><a href="#q1" aria-label="Source 1">[1]</a></sup>, it strongly suggests that the changeover is a skill that develops. Even at the top the problem does not vanish entirely, as the five out of 14 show<sup class="q"><a href="#q5" aria-label="Source 5">[5]</a></sup>.</p>
+
+<h2 id="what-brick-training-does-and-what-it-doesn-t">What brick training does – and what it doesn’t</h2>
+<p>The most precise answer comes from a small training study. Twelve competitive triathletes were randomly split into two groups. For six weeks both trained the same amount. Only the hard sessions differed: one group did them as repeated short switches between bike and run, the other did them separately<sup class="q"><a href="#q7" aria-label="Source 7">[7]</a></sup>.</p>
+<p>In the end both groups had improved by a similar margin in the bike-run test. Bricks do not make you fitter than normal training. The difference showed up exactly where you would expect it: in the changeover itself and over the first 333 metres, the brick group gained a good 11 seconds, the other group only about one<sup class="q"><a href="#q7" aria-label="Source 7">[7]</a></sup>.</p>
+<p>Brick training is therefore no substitute for cycling and running kilometres. It is skill and familiarisation training for the first few minutes. A more recent review explicitly recommends transitions at race pace for this<sup class="q"><a href="#q8" aria-label="Source 8">[8]</a></sup>.</p>
+
+<h2 id="how-to-build-bricks-into-your-week">How to build bricks into your week</h2>
+<p>There are hardly any studies on the exact design. What follows is therefore coaches’ experience. It does fit what research shows about the first few minutes.</p>
+
+<div class="beitrag-tabelle-huelle">
+<table class="zweispaltig">
+  <thead><tr><th>Session</th><th>What it is good for</th></tr></thead>
+  <tbody>
+    <tr><td>Easy ride, then 10 to 15 minutes of easy running</td><td>Getting started: learning the feeling without much fatigue</td></tr>
+    <tr><td>3 to 4 times: 10 minutes brisk on the bike, 5 minutes running at race pace</td><td>Many transitions in one session, modelled on the training study<sup class="q"><a href="#q7" aria-label="Source 7">[7]</a></sup></td></tr>
+    <tr><td>Longer ride at planned race pace, then 15 to 20 minutes running at race pace</td><td>Dress rehearsal in the last weeks before the race</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>For beginners the first version is usually enough, about once a week in the two to three months before the race. The run afterwards does not have to be long. The biggest changes happen in the first minutes<sup class="q"><a href="#q2" aria-label="Source 2">[2]</a></sup>. If you add ten kilometres after every ride, you mostly collect fatigue.</p>
+<p>Practise the transition itself while you are at it: shoes ready, helmet off, go. In winter this works well from the indoor trainer. Your running shoes sit next to it, and you are out of the door within a minute. How to use the trainer sensibly is covered in our post on <a href="rollentraining-winter.html">turbo training in winter</a>.</p>
+
+<h2 id="high-cadence-before-the-changeover">High cadence before the changeover?</h2>
+<p>A common piece of advice is to shift down and spin faster over the last kilometre. The evidence is mixed. In an American experiment, 13 triathletes ran 3,200 metres almost a minute faster when they had cycled at a high instead of a low cadence beforehand. They carried the faster rhythm over into their stride rate<sup class="q"><a href="#q9" aria-label="Source 9">[9]</a></sup>.</p>
+<p>A French group, by contrast, found no difference in finishing time over 3,000 metres, whether the nine athletes had pedalled at 60, 80 or 100 revolutions per minute. Only over the first 500 metres were they faster after 80 and 100 revolutions<sup class="q"><a href="#q10" aria-label="Source 10">[10]</a></sup>. So an easier gear at the end of the bike leg is unlikely to hurt. Just don’t expect miracles from it.</p>
+
+<h2 id="on-race-day-the-first-minutes">On race day: the first minutes</h2>
+<p>The most important thing research offers for race day: the strange feeling is strongest at the start. Heart rate and oxygen uptake settle after one to two minutes. Breathing takes about seven<sup class="q"><a href="#q2" aria-label="Source 2">[2]</a></sup>. Your hips are still not quite in running posture after a quarter of an hour<sup class="q"><a href="#q4" aria-label="Source 4">[4]</a></sup>.</p>
+<p>So start under control and do not judge your form by the first 500 metres. Your strides are shorter at first anyway<sup class="q"><a href="#q3" aria-label="Source 3">[3]</a></sup>, so go for short, quick steps rather than long ones. After a few hundred metres, consciously straighten up once. Your heart rate will be higher at the same pace than in run training<sup class="q"><a href="#q2" aria-label="Source 2">[2]</a></sup>. Plan your race pace from your brick runs, not from your personal best over the stand-alone distance.</p>
+<p>If your first race is still ahead of you, our post <a href="erster-triathlon.html">“Your first triathlon”</a> helps you pick the right distance. How to combine swimming, the trainer and the treadmill over the cold months is covered in our <a href="wintertraining-triathlon.html">triathlon winter plan</a>.</p>
+
+<section class="beitrag-cta">
+  <h2>Pick a race to practise for</h2>
+  <p>Practice is easiest with a date in the calendar. Sprint triathlons are a good way in – and many clubs and groups do their bricks together.</p>
+  <div class="cta-knoepfe">
+    <a class="cta-knopf" href="../../events.html?sportart=Triathlon">Browse triathlons</a>
+    <a class="cta-knopf leise" href="../../clubs.html">Find a group near you</a>
+  </div>
+</section>
+
+<section class="beitrag-quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Sources</h2>
+  <ol>
+    <li id="q1">Millet G. P., Vleck V. E.: Physiological and biomechanical adaptations to the cycle to run transition in Olympic triathlon: review and practical recommendations for training. Br J Sports Med 2000;34:384–390. <a href="https://doi.org/10.1136/bjsm.34.5.384" rel="noopener">doi:10.1136/bjsm.34.5.384</a></li>
+    <li id="q2">Hue O. et al.: The influence of prior cycling on biomechanical and cardiorespiratory response profiles during running in triathletes. Eur J Appl Physiol 1998;77:98–105. <a href="https://doi.org/10.1007/s004210050306" rel="noopener">doi:10.1007/s004210050306</a></li>
+    <li id="q3">Hausswirth C., Bigard A. X., Guezennec C. Y.: Relationships between running mechanics and energy cost of running at the end of a triathlon and a marathon. Int J Sports Med 1997;18:330–339. <a href="https://doi.org/10.1055/s-2007-972642" rel="noopener">doi:10.1055/s-2007-972642</a></li>
+    <li id="q4">Rendos N. K. et al.: Sagittal plane kinematics during the transition run in triathletes. J Sci Med Sport 2013;16:259–265. <a href="https://doi.org/10.1016/j.jsams.2012.06.007" rel="noopener">doi:10.1016/j.jsams.2012.06.007</a></li>
+    <li id="q5">Chapman A. R. et al.: Does cycling effect motor coordination of the leg during running in elite triathletes? J Sci Med Sport 2008;11:371–380. <a href="https://doi.org/10.1016/j.jsams.2007.02.008" rel="noopener">doi:10.1016/j.jsams.2007.02.008</a></li>
+    <li id="q6">Bonacci J. et al.: Neuromuscular control and running economy is preserved in elite international triathletes after cycling. Sports Biomech 2011;10:59–71. <a href="https://doi.org/10.1080/14763141.2010.547593" rel="noopener">doi:10.1080/14763141.2010.547593</a></li>
+    <li id="q7">Hue O. et al.: Effects of multicycle-run training on triathlete performance. Res Q Exerc Sport 2002;73:289–295. <a href="https://doi.org/10.1080/02701367.2002.10609022" rel="noopener">doi:10.1080/02701367.2002.10609022</a></li>
+    <li id="q8">Walsh J. A.: The Rise of Elite Short-Course Triathlon Re-Emphasises the Necessity to Transition Efficiently from Cycling to Running. Sports (Basel) 2019;7:99. <a href="https://doi.org/10.3390/sports7050099" rel="noopener">doi:10.3390/sports7050099</a></li>
+    <li id="q9">Gottschall J. S., Palmer B. M.: The acute effects of prior cycling cadence on running performance and kinematics. Med Sci Sports Exerc 2002;34:1518–1522. <a href="https://doi.org/10.1097/00005768-200209000-00019" rel="noopener">doi:10.1097/00005768-200209000-00019</a></li>
+    <li id="q10">Bernard T. et al.: Effect of cycling cadence on subsequent 3 km running performance in well trained triathletes. Br J Sports Med 2003;37:154–158. <a href="https://doi.org/10.1136/bjsm.37.2.154" rel="noopener">doi:10.1136/bjsm.37.2.154</a></li>
+  </ol>
+  <p>All sources accessed on 21 December 2026.</p>
+</section>
+
+</div>
+  <div class="beitrag-teilen">
+    <span id="teilen-text">Found this helpful? Share it with your training partners.</span>
+    <button type="button" class="cta-knopf leise" id="teilen-knopf">Share article</button>
+  </div>
+  </div>
+  <section class="beitrag-weitere" aria-labelledby="weitere-titel">
+    <h2 id="weitere-titel">More articles</h2>
+    <ul class="blog-liste">
+    <li class="blog-karte"><a href="wintertraining-triathlon.html">
+      <div class="blog-karte-bild"><img src="../../bilder/blog/wintertraining-triathlon-480.webp" alt="Triathlon swim start on a lake in the morning mist, hundreds of athletes in the water, spectators on the shore seen from behind" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-triathlon">Triathlon</span></span></div>
+      <div class="blog-karte-text"><h3>Swim, spin, run: your triathlon winter plan</h3><div class="blog-meta"><span>12 November 2026</span><span aria-hidden="true">·</span><span>5 min</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="erster-triathlon.html">
+      <div class="blog-karte-bild"><img src="../../bilder/triathlon-480.webp" alt="Swim start of a triathlon: lots of athletes in swim caps in the water" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-triathlon">Triathlon</span></span></div>
+      <div class="blog-karte-text"><h3>Your first triathlon: finding the right entry matters</h3><div class="blog-meta"><span>4 November 2026</span><span aria-hidden="true">·</span><span>7 min</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="laktat.html">
+      <div class="blog-karte-bild"><img src="../../bilder/blog/laktat-480.webp" alt="Swim start of a triathlon at dusk, swimmers and support boats on the lake" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag serie-wissenschaft">Science</span></span></div>
+      <div class="blog-karte-text"><h3>Lactate: why “lactic acid” is not a waste product</h3><div class="blog-meta"><span>17 December 2026</span><span aria-hidden="true">·</span><span>7 min</span></div></div>
+    </a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="seiten-footer">
+    <a id="footer-impressum" href="../../impressum.html">Legal notice</a>
+    <a id="footer-datenschutz" href="../../datenschutz.html">Privacy</a>
+  </div>
+</footer>
+
+<script defer src="../../vendor/firebase-10.14.1/firebase-app-compat.js"></script>
+<script defer src="../../vendor/firebase-10.14.1/firebase-auth-compat.js"></script>
+<script defer src="../../firebase-config.js"></script>
+<script defer src="../../auth.js"></script>
+<script defer src="../../stats.js?v=8b948eef"></script>
+<script>
+(function () {
+  // Diese Seite ist englisch. Gibt es die andere Fassung, wechselt DE/EN
+  // dorthin; sonst schaltet DE/EN nur die Bedienung um.
+  if (window.EE_UMLEITUNG) return;
+  var SEITE = 'en', ANDERE = '../koppeltraining.html';
+  var T = {
+    de: { events: 'Events', clubs: 'Clubs', map: 'Karte', blog: 'Blog', back: '← Alle Beiträge', share: 'Beitrag teilen', share_text: 'Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.', copied: 'Link kopiert', imprint: 'Impressum', privacy: 'Datenschutz' },
+    en: { events: 'Events', clubs: 'Clubs', map: 'Map', blog: 'Blog', back: '← All articles', share: 'Share article', share_text: 'Found this helpful? Share it with your training partners.', copied: 'Link copied', imprint: 'Legal notice', privacy: 'Privacy' }
+  };
+  function setze(lang) {
+    try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+    var t = T[lang];
+    document.getElementById('nav-events').textContent = t.events;
+    // Nur den Text setzen – das Schildchen „new“ bleibt stehen.
+    document.getElementById('nav-clubs').firstChild.nodeValue = t.clubs;
+    document.getElementById('nav-map').textContent = t.map;
+    document.getElementById('nav-blog').textContent = t.blog;
+    document.getElementById('blog-zurueck').textContent = t.back;
+    document.getElementById('teilen-knopf').textContent = t.share;
+    document.getElementById('teilen-text').textContent = t.share_text;
+    document.getElementById('footer-impressum').textContent = t.imprint;
+    document.getElementById('footer-datenschutz').textContent = t.privacy;
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  var lang = SEITE;
+  if (!ANDERE) {
+    try { var s = localStorage.getItem('endurance-lang'); if (s === 'de' || s === 'en') lang = s; } catch (e) { /* ignorieren */ }
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () {
+    lang = b.dataset.lang;
+    if (ANDERE && lang !== SEITE) {
+      try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+      location.href = ANDERE;
+      return;
+    }
+    setze(lang);
+  }); });
+  setze(lang);
+  // Teilen: Teilen-Dialog des Geräts, sonst den Link kopieren.
+  var knopf = document.getElementById('teilen-knopf');
+  knopf.addEventListener('click', function () {
+    var daten = { title: document.title, url: location.href.split('#')[0] };
+    if (navigator.share) { navigator.share(daten).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(daten.url).then(function () {
+      knopf.textContent = T[lang].copied;
+      setTimeout(function () { knopf.textContent = T[lang].share; }, 2000);
+    }).catch(function () {});
+  });
+  // Lesefortschritt oben am Rand – nur Anzeige, nichts wird gespeichert.
+  var balken = document.getElementById('lese-balken');
+  var artikel = document.querySelector('.beitrag-spalte');
+  var geplant = false;
+  function fortschritt() {
+    geplant = false;
+    var r = artikel.getBoundingClientRect();
+    var weg = Math.min(Math.max(-r.top / Math.max(r.height - innerHeight, 1), 0), 1);
+    balken.style.transform = 'scaleX(' + weg.toFixed(3) + ')';
+  }
+  addEventListener('scroll', function () { if (!geplant) { geplant = true; requestAnimationFrame(fortschritt); } }, { passive: true });
+  fortschritt();
+})();
+</script>
+
+</body>
+</html>
