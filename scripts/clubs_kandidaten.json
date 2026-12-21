@@ -2316,6 +2316,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "club:bremerhaven-havenbike-sundayride",
+  "name": "havenBike SundayRide",
+  "stadt": "Bremerhaven",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt havenBike, Schiffdorfer Chaussee 192, 27574 Bremerhaven); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "webseite": "https://www.grouprides.cc/rides/havenbike-sundayride-2-apeler-see-mit-drangstedter-wald-2026-12-18"
+ },
+ {
   "schluessel": "ig:wildpace.runclub",
   "name": "Wildpace Runclub",
   "stadt": "Brixen",
@@ -2345,6 +2356,17 @@
   "grund": "Strava beigetreten 27.10.2026: Serien seit 2014 (So 11:00 Hobby-Ausfahrt ab Rest. Kreuz, Di Indoor) – ob sie 2026 noch stattfinden, ist nicht belegt.",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
   "geprueft": "2026-11-19"
+ },
+ {
+  "schluessel": "club:chemnitz-the-syn-gravel-ride",
+  "name": "The SYN Chemnitz – Gravel Ride",
+  "stadt": "Chemnitz",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt Maximilian Barbershop, Straße der Nationen 26, 09111 Chemnitz); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "strava": "https://www.strava.com/clubs/447862"
  },
  {
   "schluessel": "ig:dortmundrunclub",
@@ -2456,6 +2478,17 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "club:dresden-the-syn-social-ride",
+  "name": "The SYN Dresden – Social Ride",
+  "stadt": "Dresden",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt Alaunplatz, Äußere Neustadt); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "strava": "https://www.strava.com/clubs/447862"
  },
  {
   "schluessel": "ig:astafahrrad",
@@ -2748,6 +2781,17 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "club:frankfurt-the-syn-gravel-ride",
+  "name": "The SYN Frankfurt – Gravel Ride",
+  "stadt": "Frankfurt am Main",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt Main Plaza, Walther-von-Cronberg-Platz 1 (Mainseite), Sachsenhausen); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "strava": "https://www.strava.com/clubs/447862"
+ },
+ {
   "schluessel": "ig:bravacyclingclub",
   "name": "Brava Cycling Club",
   "stadt": "Freiburg im Breisgau",
@@ -2973,6 +3017,18 @@
   "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
   "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "club:graz-gravel-grinders-graz",
+  "name": "Gravel Grinders Graz",
+  "stadt": "Graz",
+  "art": "Fahrrad",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt Augartensteg, 8020 Graz); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "strava": "https://www.strava.com/clubs/1078948",
+  "webseite": "https://www.gravelgrindersgraz.at/"
  },
  {
   "schluessel": "strava:1296762",
@@ -3999,9 +4055,10 @@
   "stadt": "Leipzig",
   "art": "Fahrrad",
   "strava": "https://www.strava.com/clubs/rennradliste-leipzig-937",
-  "letzter_beleg": null,
-  "grund": "Strava-Club mit „Upcoming Club Event“ (nur angemeldet sichtbar); kein Termin/Treffpunkt öffentlich",
-  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+  "letzter_beleg": "2026-12-21",
+  "grund": "Strava-Club mit „Upcoming Club Event“ (nur angemeldet sichtbar); kein Termin/Treffpunkt öffentlich Stand 21.12.2026: Jahresabschlussrunde „El Clásico“ in der Silvesterwoche (28.12.2026–03.01.2027) ab Simsonplatz 1 angekündigt, der Tag steht noch nicht fest (erster Tag mit gutem Wetter).",
+  "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026",
+  "geprueft": "2026-12-21"
  },
  {
   "schluessel": "ig:spinningwheelclub",
@@ -4251,6 +4308,17 @@
   "grund": "Strava beigetreten 07.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 07.12.2026",
   "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "club:mannheim-running-with-attitude",
+  "name": "RUNNING WITH ATTITUDE RUN CLUB",
+  "stadt": "Mannheim",
+  "art": "Laufen",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt wechselnd – siehe Termin); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "strava": "https://www.strava.com/clubs/1803723"
  },
  {
   "schluessel": "club:mattsee-rerun-laufshop",
@@ -5239,6 +5307,17 @@
   "letzter_beleg": null,
   "grund": "Rad-Gruppe der US-Militärgemeinde Stuttgart; Strava 403, Offenheit und Termine unklar",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "club:stuttgart-jonny-m-run-club",
+  "name": "JONNY M. RUN CLUB – Community Run Stuttgart",
+  "stadt": "Stuttgart",
+  "art": "Laufen",
+  "letzter_beleg": "2026-12-20",
+  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt JONNY M. Club Königstraße); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 21.12.2026",
+  "geprueft": "2026-12-21",
+  "strava": "https://www.strava.com/clubs/1464058"
  },
  {
   "schluessel": "strava:204309",

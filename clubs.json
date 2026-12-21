@@ -672,12 +672,6 @@
     "wochentag": 6,
     "uhrzeit": "10:00",
     "bezeichnung": "Kiez Run & Coffee: Treffen 9:50, 5 km in 6:30–7:00 min/km, danach Kaffee (nur Barzahlung); Taschenabgabe möglich"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Run & Secret Santa: lockere 8 km durch den Kiez, danach Kaffee und Wichteln"
    }
   ],
   "strava": "https://www.strava.com/clubs/1519737",
@@ -755,12 +749,6 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-17",
-    "uhrzeit": "18:30",
-    "bezeichnung": "FAR Ost: letzte Feierabendrunde Ost des Jahres ab Rummelsburger Bucht, zwei Gruppen (50/60 km bzw. 40/45 km Gravel)"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-22",
     "uhrzeit": "18:30",
     "bezeichnung": "FAR GRWD: Feierabendrunde im Grunewald (Startpunkt im Strava-Termin)"
@@ -817,6 +805,12 @@
     "wochentag": 3,
     "uhrzeit": "18:30",
     "bezeichnung": "Bergfest Gravel Ride in zwei Gruppen: Fast Pace und Social Pace (21–23 km/h)"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-31",
+    "uhrzeit": "10:00",
+    "bezeichnung": "The very last Ride: traditionelle letzte Ausfahrt des Jahres, ca. 100 km ab Am Schloßpark 4; Details folgen im Strava-Club"
    }
   ],
   "dauer_min": 120,
@@ -831,11 +825,11 @@
    "https://www.strava.com/clubs/1014321/group_events/3395325614216680584",
    "https://rundedrehen.de/grouprides/berlin",
    "https://www.strava.com/clubs/1014321",
-   "Strava-Club-Termine, abgerufen am 19.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Deutschland",
-  "geprueft": "2026-11-19",
-  "zuletzt_aktiv": "2026-11-19"
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "leipzig-parkrun-kuechenholz",
@@ -3027,12 +3021,6 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "09:00",
-    "bezeichnung": "Longrun: 22 km in 5:45–6:00 min/km, Treffpunkt Europahalle"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-26",
     "uhrzeit": "09:00",
     "bezeichnung": "Longrun: 15 km in 5:30–5:45 min/km, Treffpunkt Europahalle"
@@ -3778,12 +3766,6 @@
     "wochentag": 1,
     "uhrzeit": "20:30",
     "bezeichnung": "Late Night Run Club: 10 km Richtung St. Ottilien"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-18",
-    "uhrzeit": "19:30",
-    "bezeichnung": "Güterbahnhof Urban Run ab Eugen-Martin-Straße 14 (gegenüber Siemens): Runden mit 6 und 8 km zum SC-Stadion, 6:00–7:00 min/km"
    }
   ],
   "strava": "https://www.strava.com/clubs/freiburg-run",
@@ -4380,9 +4362,9 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "12:15",
-    "bezeichnung": "Christmas Run, 10 km: Treffen 12:15 im LUCA (Taschenabgabe möglich), Start 12:30"
+    "datum": "2027-01-01",
+    "uhrzeit": "14:00",
+    "bezeichnung": "New Years Run (Treffpunkt im Strava-Termin)"
    }
   ],
   "instagram": "https://www.instagram.com/onemoremile.club/",
@@ -4393,10 +4375,10 @@
    "https://socialrunclubs.de/tuebingen/onemoremile/",
    "https://www.strava.com/clubs/onemoremileCLUB",
    "https://www.strava.com/clubs/1266228",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17"
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "konstanz-drescher-running-lauftreff",
@@ -6706,12 +6688,6 @@
     "ab": "2026-06-18",
     "wochentag": 4,
     "uhrzeit": "18:30"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-17",
-    "uhrzeit": "18:00",
-    "bezeichnung": "Christmas-Motto Socialrun ab Lendkai 1: gemütliche 4–5 km entlang der Mur im Weihnachtsoutfit, danach ins Café"
    }
   ],
   "distanz_km": [
@@ -8445,11 +8421,11 @@
    "https://img1.wsimg.com/blobby/go/5844c0cf-a8c6-41e2-8150-db0c2c524167/WHAT%20WHERE%20%26%20WHEN.pdf",
    "Instagram-Profil @the6zhclub (Bio und Beiträge), Screenshot des Betreibers vom 19.10.2026",
    "https://www.strava.com/clubs/1153380",
-   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Schweiz",
-  "geprueft": "2026-12-07",
-  "zuletzt_aktiv": "2026-12-07"
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "zuerich-district-runners",
@@ -8645,12 +8621,6 @@
     "rhythmus": "woechentlich",
     "wochentag": 3,
     "uhrzeit": "18:30"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-17",
-    "uhrzeit": "18:30",
-    "bezeichnung": "Holiday Edition (ausnahmsweise donnerstags): geführte 5 und 7 km ab dem On Flagship Store, Schuhtest ab 18:00, letzter Lauf des Jahres"
    }
   ],
   "distanz_km": [
@@ -9539,12 +9509,6 @@
     "wochentag": 7,
     "uhrzeit": "16:00",
     "bezeichnung": "Sunset Run, 5–12 km in sechs Tempogruppen"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "17:00",
-    "bezeichnung": "Last Run & Xmas Party: letzter Lauf der Saison ab Quai Jean-Pascal Delamuraz 1, danach Apéro"
    }
   ],
   "kosten": {
@@ -9805,12 +9769,6 @@
   "lat": 47.56765,
   "lon": 7.57691,
   "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "10:00",
-    "bezeichnung": "SamstagMorgenAusfahrt (Strasse), Abfahrt 10:15"
-   },
    {
     "rhythmus": "zweiwoechentlich",
     "wochentag": 4,
@@ -16234,12 +16192,13 @@
   "beschreibung_de": "Kostenloser, ehrenamtlich organisierter 5-km-Lauf jeden Samstag um 9 Uhr, Wendepunktstrecke am Ufer des Kemnader Sees; Gehen, Joggen und Laufen sind willkommen.",
   "beschreibung_en": "Free volunteer-run 5 km event every Saturday at 9 am, out-and-back course along Kemnader See; walkers, joggers and runners welcome.",
   "quelle": [
+   "https://www.strava.com/clubs/Kemnader-See-parkrun",
    "https://images.parkrun.com/events.json",
    "https://parkruns.de/kemnadersee",
-   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-07",
-  "zuletzt_aktiv": "2026-12-07"
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "aachen-lousberg-parkrun",
@@ -17292,12 +17251,6 @@
      "von": "6:00",
      "bis": "6:00"
     }
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "18:00",
-    "bezeichnung": "Christmas Run, 10 km: Ziel im Greentrees Oberkassel, Luegallee 43 (Glühwein gratis, Pizza zum Kaufen); Anmeldung über den Link im letzten Instagram-Beitrag"
    }
   ],
   "distanz_km": [
@@ -17584,12 +17537,12 @@
    "https://socialrunclubs.de/duesseldorf/zone-2-running-club/",
    "https://www.strava.com/clubs/zone2",
    "https://www.strava.com/clubs/1648356",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
+  "geprueft": "2026-12-21",
   "pruefung_offen": true,
   "pruefung_grund": "Di 18:30 Theodor-Heuss-Brücke nur Sammelseite; eigene Strava-Seite bestätigt nur Düsseldorf und lockeres Tempo für alle, Termin nur für Mitglieder sichtbar; genauer Treffpunkt an der Brücke unklar; Runde 4 (20.10.2026): Strava-Beschreibung gelesen (lockeres Tempo, niemand wird abgehängt), weiterhin keine Zeit/kein Treffpunkt",
-  "zuletzt_aktiv": "2026-11-12"
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "duesseldorf-tru-running-club",
@@ -21450,6 +21403,12 @@
     "wochentag": 6,
     "uhrzeit": "09:00",
     "bezeichnung": "Social Run"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-02",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Social Run drip x HWYD Blend Special: 5 oder 7 km ab Ars Electronica Center, Anmeldung über howwasyourdayclub.com"
    }
   ],
   "pace": {
@@ -21477,12 +21436,12 @@
    "https://www.strava.com/clubs/howwasyourdayclub",
    "https://www.1000thingsmagazine.com/de/a/2188663/run-clubs-oesterreich/",
    "https://luma.com/user/howwasyourday",
-   "Strava-Club-Termine, abgerufen am 10.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-10",
+  "geprueft": "2026-12-21",
   "pruefung_offen": true,
   "pruefung_grund": "Luma-Kalender (Abruf 20.10.2026): Social Runs samstags 09:00 ab Ars Electronica Center, etwa zweimal im Monat (14.11., 28.11., 12.12., 19.12.2026, 09.01., 23.01.2027 …) – meist 2. und 4. Samstag, aber nicht immer (19.12. = 3.); Termine je Monat auf Luma prüfen",
-  "zuletzt_aktiv": "2026-12-10"
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "linz-liva-lauftreff",
@@ -21970,6 +21929,12 @@
     "ab": "2026-11-22",
     "uhrzeit": "10:30",
     "bezeichnung": "Sunday Social Run ab 7shotscoffee, 6 km (6:00–6:30 min/km)"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-27",
+    "uhrzeit": "10:30",
+    "bezeichnung": "CRC @ Cinnamood (Details folgen im Strava-Club)"
    }
   ],
   "distanz_km": [
@@ -22004,10 +21969,10 @@
    "https://rausgegangen.de/en/events/cozyrunclub-socialrun-soulmate-cafe-3/",
    "https://www.instagram.com/cozy.runclub/",
    "https://www.strava.com/clubs/1423896",
-   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-07",
-  "zuletzt_aktiv": "2026-12-07"
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "regensburg-runningclub-easy5",
@@ -23319,12 +23284,6 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "09:30",
-    "bezeichnung": "Letzter Coffee Run des Jahres: Treffen 9:15 an der drei Kaffeebar, 45 Minuten in 5:30 oder 6:15 min/km"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2027-01-02",
     "uhrzeit": "09:30",
     "bezeichnung": "IP Classic zum Jahresstart: Treffen 9:15 an der drei Kaffeebar, 45 Minuten auf der Main-Runde in zwei Tempogruppen"
@@ -23344,15 +23303,15 @@
    "https://freizeit.journal-frankfurt.de/freizeit_aufmacher/Freizeit-163/Lauftreffs-in-Frankfurt-Run-Clubs-Laufen-Kaffee-trinken-neue-Leute-kennenlernen-45460.html",
    "https://www.strava.com/clubs/regularpractice",
    "https://www.strava.com/clubs/1061597",
-   "Strava-Club-Termine, abgerufen am 10.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-10",
+  "geprueft": "2026-12-21",
   "pace": {
    "von": "5:30",
    "bis": "6:15"
   },
   "dauer_min": 45,
-  "zuletzt_aktiv": "2026-12-10"
+  "zuletzt_aktiv": "2026-12-21"
  },
  {
   "id": "stuttgart-runningclub-stuttgart-degerloch",
@@ -29424,18 +29383,6 @@
     "uhrzeit": "07:30",
     "ab": "2026-10-28",
     "bezeichnung": "Morning Miles, lockerer Lauf ab Zeit für Brot, Eppendorfer Baum 25"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Fartlek Session am Linnering 3 (Stadtpark)"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-17",
-    "uhrzeit": "19:00",
-    "bezeichnung": "Social Xmas Run: 7 km in einer Gruppe ab Ballindamm 36, danach Kekse"
    }
   ],
   "strava": "https://www.strava.com/clubs/176543",
@@ -30554,9 +30501,9 @@
   "termine": [
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-20",
+    "datum": "2027-01-01",
     "uhrzeit": "11:00",
-    "bezeichnung": "Advents-Graveln #4 – das Finale, 61 km Social Ride ab Heerstraße 37a"
+    "bezeichnung": "Neujahrs-Graveln: 55 km durch den Grunewald ab Trek Charlottenburg, Heerstraße 37a (Treffen ab 10:45), 18–22 km/h, No-Drop; Helmpflicht"
    }
   ],
   "distanz_km": [
@@ -30579,11 +30526,12 @@
   "beschreibung_de": "Der Trek Store Adlershof lädt zu Gravelrunden ein, als Nächstes eine einsteigerfreundliche Runde über rund 40 km in gemäßigtem Tempo ohne Zurücklassen, danach Kaffee im Laden.",
   "beschreibung_en": "Trek Store Adlershof hosts gravel rides; next up a beginner-friendly no-drop loop of about 40 km at a moderate pace, with coffee at the store afterwards.",
   "quelle": [
+   "https://www.strava.com/clubs/trekberlin",
    "https://www.strava.com/clubs/1030482",
-   "Strava-Club-Termine, abgerufen am 07.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-07",
-  "zuletzt_aktiv": "2026-12-07",
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21",
   "pruefung_offen": true,
   "pruefung_grund": "Bisher nur Einzeltermine auf Strava (07.11. Adlershof, 14.11. Charlottenburg); prüfen, ob es regelmäßige Ausfahrten gibt."
  },
@@ -31046,12 +30994,6 @@
     "wochentag": 1,
     "uhrzeit": "07:00",
     "bezeichnung": "7 km, ca. 6:00 min/km, danach Kaffee"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "10:30",
-    "bezeichnung": "Not Another Santa Run: 5 km ab Schillerstraße 18, danach Kaffee und Glühwein; letzter Samstagslauf vor der Winterpause"
    }
   ],
   "distanz_km": [
@@ -31228,12 +31170,6 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "09:00",
-    "bezeichnung": "Long Run: gemütlicher Sonntagslauf in 6:30–7:30 min/km ab Runners Store, nach Absprache auch länger"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-26",
     "uhrzeit": "09:00",
     "bezeichnung": "After Christmas Easy Run: 45–60 Minuten gemütlich ab Runners Store Linz, Tempo offen für alle, danach Kaffee und Kekse"
@@ -31244,11 +31180,11 @@
   "instagram": "https://www.instagram.com/runcrewlinz/",
   "beschreibung_de": "Wöchentliches Tempotraining am Mittwochabend ab dem Runners Store in Urfahr: Einlaufen, Intervalle, Auslaufen.",
   "beschreibung_en": "Weekly tempo session on Wednesday evenings from the Runners Store in Urfahr: warm-up, intervals, cool-down.",
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17",
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21",
   "quelle": [
    "https://www.strava.com/clubs/runcrewlinz",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ]
  },
  {
@@ -31808,49 +31744,6 @@
   "webseite": "https://www.grouprides.cc/rides/mtbandgravel-training-viktoria-lovenich-2026-12-05"
  },
  {
-  "id": "bremerhaven-havenbike-sundayride",
-  "name": "havenBike SundayRide",
-  "art": "Fahrrad",
-  "stadt": "Bremerhaven",
-  "land": "Deutschland",
-  "treffpunkt": "havenBike, Schiffdorfer Chaussee 192, 27574 Bremerhaven",
-  "lat": 53.52962,
-  "lon": 8.62799,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "11:00",
-    "bezeichnung": "SundayRide #2 – Apeler See mit Drangstedter Wald, 53 km"
-   }
-  ],
-  "rad_typ": "Gravel",
-  "distanz_km": [
-   53,
-   53
-  ],
-  "pace": {
-   "von": 20,
-   "bis": 20
-  },
-  "anmeldung": "empfohlen",
-  "anmeldung_ueber": "grouprides.cc",
-  "merkmale": [
-   "mehrere_gruppen",
-   "anfaengerfreundlich"
-  ],
-  "pruefung_offen": true,
-  "pruefung_grund": "Rhythmus unklar: gelesen ist nur der Termin am 20.12.2026 (11:00); die Sitemap von grouprides.cc führt weitere SundayRides (Jan./Feb. 2027) mit widersprüchlichen Daten in der Adresse – vermutlich monatlich, nicht belegt.",
-  "beschreibung_de": "Entspannte Gravelrunde des Radladens havenBike über festen Untergrund (S0, flach), rund 53 km bei etwa 20 km/h in zwei Gruppen (Cappuccino und Kette rechts) – kein Wettkampf.",
-  "beschreibung_en": "Relaxed hardpack gravel ride by the havenBike shop (S0, flat), about 53 km at roughly 20 km/h in two groups (cappuccino and fast) – not a race.",
-  "quelle": [
-   "https://www.grouprides.cc/rides/havenbike-sundayride-2-apeler-see-mit-drangstedter-wald-2026-12-18"
-  ],
-  "geprueft": "2026-12-01",
-  "zuletzt_aktiv": "2026-12-01",
-  "webseite": "https://www.grouprides.cc/rides/havenbike-sundayride-2-apeler-see-mit-drangstedter-wald-2026-12-18"
- },
- {
   "id": "muenchen-1860-running-mittwoch",
   "name": "1860 Running – Easy Run & Einsteigerlauf am Mittwoch",
   "art": "Laufen",
@@ -32175,78 +32068,6 @@
   "zuletzt_aktiv": "2026-12-05"
  },
  {
-  "id": "stuttgart-jonny-m-run-club",
-  "name": "JONNY M. RUN CLUB – Community Run Stuttgart",
-  "art": "Laufen",
-  "stadt": "Stuttgart",
-  "land": "Deutschland",
-  "treffpunkt": "JONNY M. Club Königstraße",
-  "lat": 48.77802,
-  "lon": 9.17715,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Community Run ab dem JONNY M. Club, danach Cool-down und Get-together"
-   }
-  ],
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "strava": "https://www.strava.com/clubs/1464058",
-  "beschreibung_de": "Kostenlose Community-Läufe des Fitnessclubs JONNY M. am Samstagvormittag, offen für alle. Die Läufe wechseln zwischen den Clubs in Stuttgart, Ludwigsburg, Bietigheim-Bissingen und Karlsruhe; die Termine stehen im Strava-Club.",
-  "beschreibung_en": "Free Saturday-morning community runs hosted by the JONNY M. fitness clubs, open to everyone. The runs rotate between the clubs in Stuttgart, Ludwigsburg, Bietigheim-Bissingen and Karlsruhe; dates are listed in the Strava club.",
-  "quelle": [
-   "https://www.strava.com/clubs/1464058",
-   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
-  ],
-  "geprueft": "2026-12-05",
-  "zuletzt_aktiv": "2026-12-05"
- },
- {
-  "id": "mannheim-running-with-attitude",
-  "name": "RUNNING WITH ATTITUDE RUN CLUB",
-  "art": "Laufen",
-  "stadt": "Mannheim",
-  "land": "Deutschland",
-  "treffpunkt": "wechselnd – siehe Termin",
-  "lat": 49.48341,
-  "lon": 8.47445,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "11:00",
-    "bezeichnung": "Hotel Run ab dem Parkhotel Mannheim: 5–6 km in 6:00–6:30 min/km, letzter Lauf des Jahres"
-   }
-  ],
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "strava": "https://www.strava.com/clubs/1803723",
-  "beschreibung_de": "Run Club im Raum Mannheim/Heidelberg mit lockeren Gemeinschaftsläufen über 5–6 km an wechselnden Orten. Die Termine stehen im Strava-Club.",
-  "beschreibung_en": "Run club in the Mannheim/Heidelberg area with easy 5–6 km community runs at changing locations. Dates are listed in the Strava club.",
-  "quelle": [
-   "https://www.strava.com/clubs/1803723",
-   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
-  ],
-  "geprueft": "2026-12-05",
-  "zuletzt_aktiv": "2026-12-05",
-  "distanz_km": [
-   5,
-   6
-  ],
-  "pace": {
-   "von": "6:00",
-   "bis": "6:30"
-  }
- },
- {
   "id": "wien-vicc-sunday-ride",
   "name": "VICC – Vienna International Cycle Club",
   "art": "Fahrrad",
@@ -32302,8 +32123,14 @@
   "termine": [
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-17",
+    "datum": "2026-12-22",
     "uhrzeit": "18:30",
+    "bezeichnung": "BALLERN: Intervalle auf der Laufbahn in Rohr i. NB (Kleinfeldweg), jedes Tempo, auch für Einsteiger"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-24",
+    "uhrzeit": "10:00",
     "bezeichnung": "5K Social ab dem Freibad Abensberg: ca. 5 km in 7:00 min/km, niemand wird zurückgelassen"
    }
   ],
@@ -32317,10 +32144,10 @@
   "beschreibung_en": "Young run club in Abensberg: easy 5 km runs from the outdoor pool and interval sessions on the track in Rohr. Beginners are explicitly welcome. Dates are announced individually in the Strava club.",
   "quelle": [
    "https://www.strava.com/clubs/2122790",
-   "Strava-Club-Termine, abgerufen am 14.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-14",
-  "zuletzt_aktiv": "2026-12-14",
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21",
   "merkmale": [
    "anfaengerfreundlich",
    "no_drop"
@@ -32446,120 +32273,6 @@
   ]
  },
  {
-  "id": "frankfurt-the-syn-gravel-ride",
-  "name": "The SYN Frankfurt – Gravel Ride",
-  "art": "Fahrrad",
-  "stadt": "Frankfurt am Main",
-  "treffpunkt": "Main Plaza, Walther-von-Cronberg-Platz 1 (Mainseite), Sachsenhausen",
-  "lat": 50.10618,
-  "lon": 8.69569,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "10:30",
-    "bezeichnung": "Gravel Ride: 44 km, 220 Höhenmeter, danach Kaffee und Kuchen; gefahren wird auch bei Regen"
-   }
-  ],
-  "rad_typ": "Gravel",
-  "distanz_km": [
-   44,
-   44
-  ],
-  "strava": "https://www.strava.com/clubs/447862",
-  "beschreibung_de": "Gravel-Ausfahrten der SYN-Community in Frankfurt ab dem Main Plaza. Die Termine werden einzeln im Strava-Club angekündigt.",
-  "beschreibung_en": "Gravel rides by the SYN community in Frankfurt, starting at Main Plaza. Dates are announced individually in the Strava club.",
-  "land": "Deutschland",
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17",
-  "quelle": [
-   "https://www.strava.com/clubs/447862",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
-  ]
- },
- {
-  "id": "dresden-the-syn-social-ride",
-  "name": "The SYN Dresden – Social Ride",
-  "art": "Fahrrad",
-  "stadt": "Dresden",
-  "treffpunkt": "Alaunplatz, Äußere Neustadt",
-  "lat": 51.07086,
-  "lon": 13.75621,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-19",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Social Ride: 56 km, 530 Höhenmeter auf Asphalt, niemand bleibt zurück"
-   }
-  ],
-  "rad_typ": "Rennrad",
-  "distanz_km": [
-   56,
-   56
-  ],
-  "merkmale": [
-   "no_drop"
-  ],
-  "strava": "https://www.strava.com/clubs/447862",
-  "beschreibung_de": "Rennrad-Ausfahrten der SYN-Community in Dresden ab dem Alaunplatz, im geselligen Tempo. Die Termine werden einzeln im Strava-Club angekündigt.",
-  "beschreibung_en": "Road rides by the SYN community in Dresden, starting at Alaunplatz at a social pace. Dates are announced individually in the Strava club.",
-  "land": "Deutschland",
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17",
-  "quelle": [
-   "https://www.strava.com/clubs/447862",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
-  ]
- },
- {
-  "id": "chemnitz-the-syn-gravel-ride",
-  "name": "The SYN Chemnitz – Gravel Ride",
-  "art": "Fahrrad",
-  "stadt": "Chemnitz",
-  "treffpunkt": "Maximilian Barbershop, Straße der Nationen 26, 09111 Chemnitz",
-  "lat": 50.83558,
-  "lon": 12.92478,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "13:00",
-    "bezeichnung": "Advent Gravel Ride: 45 km, 550 Höhenmeter"
-   }
-  ],
-  "rad_typ": "Gravel",
-  "distanz_km": [
-   45,
-   45
-  ],
-  "strava": "https://www.strava.com/clubs/447862",
-  "beschreibung_de": "Gravel-Ausfahrten der SYN-Community in Chemnitz. Die Termine werden einzeln im Strava-Club angekündigt.",
-  "beschreibung_en": "Gravel rides by the SYN community in Chemnitz. Dates are announced individually in the Strava club.",
-  "land": "Deutschland",
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17",
-  "quelle": [
-   "https://www.strava.com/clubs/447862",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
-  ]
- },
- {
   "id": "leipzig-the-syn-gravel-ride",
   "name": "The SYN Leipzig – Gravel Ride",
   "art": "Fahrrad",
@@ -32604,41 +32317,78 @@
   ]
  },
  {
-  "id": "graz-gravel-grinders-graz",
-  "name": "Gravel Grinders Graz",
+  "id": "salzburg-the-syn-social-ride",
+  "name": "The SYN Salzburg – Social Ride",
   "art": "Fahrrad",
-  "stadt": "Graz",
+  "stadt": "Salzburg",
   "land": "Österreich",
-  "treffpunkt": "Augartensteg, 8020 Graz",
-  "lat": 47.06079,
-  "lon": 15.43442,
+  "treffpunkt": "220 Grad Rupertinum, Salzburg",
+  "lat": 47.79825,
+  "lon": 13.0439,
   "termine": [
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-20",
-    "uhrzeit": "10:30",
-    "bezeichnung": "Adventmarkt Ride über Kerscheck und Hühnerberg zum Weihnachtsmarkt in Enzelsdorf, zurück an der Mur; Niveau Einsteiger, Tempo moderat. Bargeld und Licht mitbringen, Helmpflicht"
+    "datum": "2027-01-01",
+    "uhrzeit": "13:00",
+    "bezeichnung": "New Years Social Ride: 60 km, 570 Höhenmeter rund um den Untersberg, ca. 25 km/h, an Anstiegen wird gewartet"
    }
   ],
-  "rad_typ": "Gravel",
-  "merkmale": [
-   "anfaengerfreundlich",
-   "no_drop"
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   60,
+   60
   ],
-  "strava": "https://www.strava.com/clubs/1078948",
-  "webseite": "https://www.gravelgrindersgraz.at/",
-  "beschreibung_de": "Gemeinsame Gravel-Ausfahrten in und um Graz ohne Leistungsdruck: Es wird aufeinander gewartet, niemand bleibt bei einer Panne allein. Die Termine werden einzeln im Strava-Club angekündigt.",
-  "beschreibung_en": "Group gravel rides in and around Graz without performance pressure: the group waits for everyone and nobody is left alone with a mechanical. Dates are announced individually in the Strava club.",
+  "pace": {
+   "von": 25,
+   "bis": 25
+  },
+  "strava": "https://www.strava.com/clubs/447862",
+  "pruefung_offen": true,
+  "pruefung_grund": "Treffpunkt laut Text „220 Grad Rupertinum“ (Altstadt), der Strava-Termin zeigt aber Maxglaner Hauptstraße 29 – Koordinaten bitte prüfen.",
+  "beschreibung_de": "Rennrad-Ausfahrten der SYN-Community in Salzburg im gemütlichen Tempo. Die Termine werden einzeln im Strava-Club angekündigt.",
+  "beschreibung_en": "Road rides by the SYN community in Salzburg at a comfortable pace. Dates are announced individually in the Strava club.",
   "kosten": {
    "gratis": true,
    "betrag_eur": null,
    "text": null
   },
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17",
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21",
   "quelle": [
-   "https://www.strava.com/clubs/1078948",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
+   "https://www.strava.com/clubs/447862",
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
+  "id": "bietigheim-bissingen-jonny-m-run-club",
+  "name": "JONNY M. RUN CLUB – Community Run Bietigheim-Bissingen",
+  "art": "Laufen",
+  "stadt": "Bietigheim-Bissingen",
+  "treffpunkt": "JONNY M. Club Bietigheim-Bissingen",
+  "lat": 48.94303,
+  "lon": 9.13922,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-27",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Community Run ab dem JONNY M. Club, danach Cool-down und Get-together"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/1464058",
+  "beschreibung_de": "Kostenloser Community-Lauf des Fitnessstudios JONNY M. in Bietigheim-Bissingen: gemeinsam los, danach Cool-down und Zusammensitzen. Die Termine werden einzeln im Strava-Club angekündigt.",
+  "beschreibung_en": "Free community run by the JONNY M. gym in Bietigheim-Bissingen: start together, then cool down and hang out. Dates are announced individually in the Strava club.",
+  "land": "Deutschland",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2026-12-21",
+  "zuletzt_aktiv": "2026-12-21",
+  "quelle": [
+   "https://www.strava.com/clubs/1464058",
+   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ]
  }
 ]
