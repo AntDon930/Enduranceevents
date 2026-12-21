@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-volkslauf-um-den-altwarmbuchener-see-7-2km-isernhagen@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Volkslauf um den Altwarmbüchener See – 7\,2 km Lauf in 2 Runden
+LOCATION:Isernhagen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.2 km\nhttps://portal.run-t
+ iming.de/1079/registration
+TRANSP:TRANSPARENT
+URL:https://portal.run-timing.de/1079/registration
+END:VEVENT
+END:VCALENDAR

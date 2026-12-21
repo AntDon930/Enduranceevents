@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-cyclosportive-des-portes-du-soleil-53km-morgins@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Cyclosportive des Portes du Soleil – Gravel Ride 53 km
+LOCATION:Morgins\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 53 km\nhttps://chatelchabla
+ islemanrace.com/en/
+TRANSP:TRANSPARENT
+URL:https://chatelchablaislemanrace.com/en/
+END:VEVENT
+END:VCALENDAR

@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Westumer Murre-Lauf – Halbmarathon und Vorlauf Halbmarathon
 LOCATION:Sinzig\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://my.raceresu
- lt.com/399878/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://lauftreff-w
+ estum.de/volkslauf/volkslauf.html
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/399878/
+URL:https://lauftreff-westum.de/volkslauf/volkslauf.html
 END:VEVENT
 END:VCALENDAR

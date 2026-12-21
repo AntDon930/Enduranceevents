@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Neuenstadter Lindenlauf – 5 km Lauf
 LOCATION:Neuenstadt am Kocher\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/436077/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://tsv-neuenstadt
+ .de/lindenlauf/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/436077/
+URL:https://tsv-neuenstadt.de/lindenlauf/
 END:VEVENT
 END:VCALENDAR

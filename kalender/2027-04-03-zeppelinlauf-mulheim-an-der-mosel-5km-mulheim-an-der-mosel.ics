@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-03-zeppelinlauf-mulheim-an-der-mosel-5km-mulheim-an-der-mosel@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Zeppelinlauf - Mülheim an der Mosel
+LOCATION:Mülheim an der Mosel\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.zeppelinla
+ uf.de/
+TRANSP:TRANSPARENT
+URL:https://www.zeppelinlauf.de/
+END:VEVENT
+END:VCALENDAR

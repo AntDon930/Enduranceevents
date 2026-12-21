@@ -10,8 +10,8 @@ DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Spiezathlon
 LOCATION:Spiez\, Schweiz
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 52 km\nhttps://spiezathlo
- n.ch/
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 52 km\nhttps://spiezath
+ lon.ch/
 TRANSP:TRANSPARENT
 URL:https://spiezathlon.ch/
 END:VEVENT

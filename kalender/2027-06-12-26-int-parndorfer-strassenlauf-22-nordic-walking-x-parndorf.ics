@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-26-int-parndorfer-strassenlauf-22-nordic-walking-x-parndorf
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:26. Int. Parndorfer Straßenlauf & 22. Nordic Walking Bewerb (Laufc
+ up Ost + Österr. Volkslaufcup)
+LOCATION:Parndorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.lc-parndorf.co
+ m
+TRANSP:TRANSPARENT
+URL:http://www.lc-parndorf.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-ele-triathlon-gladbeck-x-gladbeck-freibad-nahe-schloss-witt
+ ringen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:ELE-Triathlon Gladbeck
+LOCATION:Gladbeck (Freibad\, Nähe Schloss Wittringen)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://sv13.de/index.
+ php/ele-triathlon/ele-triathlon-01
+TRANSP:TRANSPARENT
+URL:https://sv13.de/index.php/ele-triathlon/ele-triathlon-01
+END:VEVENT
+END:VCALENDAR

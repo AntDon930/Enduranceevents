@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-mtb-race-series-eschenbach-27-6km-eschenbach@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:MTB Race Series Eschenbach – Cross-Country 27.6 km
+LOCATION:Eschenbach\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 27.6 km\nhttps://mtbr
+ aceseries.ch/eschenbach/
+TRANSP:TRANSPARENT
+URL:https://mtbraceseries.ch/eschenbach/
+END:VEVENT
+END:VCALENDAR

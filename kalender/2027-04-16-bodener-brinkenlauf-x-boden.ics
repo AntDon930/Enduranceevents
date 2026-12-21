@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Bodener Brinkenlauf
 LOCATION:Boden\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.ergebnisliste
- .de/wlc-laufveranstaltungen/brinkenlauf-boden
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.brinkenlauf.de
+ /
 TRANSP:TRANSPARENT
-URL:https://www.ergebnisliste.de/wlc-laufveranstaltungen/brinkenlauf-boden
+URL:http://www.brinkenlauf.de/
 END:VEVENT
 END:VCALENDAR

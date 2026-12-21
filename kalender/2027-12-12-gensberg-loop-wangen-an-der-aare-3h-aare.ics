@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-12-gensberg-loop-wangen-an-der-aare-3h-aare@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Gensberg Loop Wangen an der Aare
+LOCATION:Aare\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 3 h\nhttps://www.lauflust.ch
+ /
+TRANSP:TRANSPARENT
+URL:https://www.lauflust.ch/
+END:VEVENT
+END:VCALENDAR

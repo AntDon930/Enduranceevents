@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-plankenfelser-waldlauf-21-1km-plankenfels@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Plankenfelser Waldlauf – Halbmarathon
+LOCATION:Plankenfels\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://my.raceresu
+ lt.com/440823/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/440823/
+END:VEVENT
+END:VCALENDAR

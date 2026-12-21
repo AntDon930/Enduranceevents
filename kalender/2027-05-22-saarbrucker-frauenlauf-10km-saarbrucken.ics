@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Saarbrücker Frauenlauf
 LOCATION:Saarbrücken\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/436109/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://frauenlauf.sa
+ arbruecken.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/436109/
+URL:https://frauenlauf.saarbruecken.de/
 END:VEVENT
 END:VCALENDAR

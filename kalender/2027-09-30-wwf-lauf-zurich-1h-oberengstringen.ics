@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-30-wwf-lauf-zurich-1h-oberengstringen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:WWF-Lauf Zürich – 1 hr
+LOCATION:Oberengstringen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 1 h\nhttps://www.wwf-zh.ch/d
+ as-koennen-sie-tun/wwf-laeufe/laufen-als-privatperson
+TRANSP:TRANSPARENT
+URL:https://www.wwf-zh.ch/das-koennen-sie-tun/wwf-laeufe/laufen-als-privat
+ person
+END:VEVENT
+END:VCALENDAR

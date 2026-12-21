@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-10-lcc-summer-night-race-team-und-firmenlauf-5km-wien@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:LCC Summer Night Race Team- und Firmenlauf – 5 km Lauf in Dreierte
+ ams
+LOCATION:Wien\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lcc-wien.a
+ t/index.php?option=com_content&view=article&id=312%3A300611-firmenlauf&ca
+ tid=42%3Alauf
+TRANSP:TRANSPARENT
+URL:https://www.lcc-wien.at/index.php?option=com_content&view=article&id=3
+ 12%3A300611-firmenlauf&catid=42%3Alauf
+END:VEVENT
+END:VCALENDAR

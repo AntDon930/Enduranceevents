@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-mayener-winterzauber-lauf-8-4km-mayen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Mayener Winterzauber-Lauf – 8400 m Langstrecke für alle Altersklas
+ sen
+LOCATION:Mayen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8.4 km\nhttps://www.latus-ma
+ yen.de/winterl%C3%A4ufe/
+TRANSP:TRANSPARENT
+URL:https://www.latus-mayen.de/winterl%C3%A4ufe/
+END:VEVENT
+END:VCALENDAR

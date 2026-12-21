@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-silvester-ctf-33km-hannover@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvester CTF – CTF 33 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 33 km\nhttp://www.rad
+ sportgemeinschaft-hannover/termine/veranstaltungen
+TRANSP:TRANSPARENT
+URL:http://www.radsportgemeinschaft-hannover/termine/veranstaltungen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-drei-flusse-cup-10km-neuenstadt-am-kocher@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270926
+SUMMARY:Drei-Flüsse-Cup
+LOCATION:Neuenstadt am Kocher\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://tsv-neuenstad
+ t.de/drei-fluesse-cup/
+TRANSP:TRANSPARENT
+URL:https://tsv-neuenstadt.de/drei-fluesse-cup/
+END:VEVENT
+END:VCALENDAR

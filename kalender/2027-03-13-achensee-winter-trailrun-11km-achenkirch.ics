@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-achensee-winter-trailrun-11km-achenkirch@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Achensee Winter Trailrun
+LOCATION:Achenkirch\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 11 km\nhttps://www.achensee.c
+ om/de/winter-events-tirol/achensee-winter-trailrun/
+TRANSP:TRANSPARENT
+URL:https://www.achensee.com/de/winter-events-tirol/achensee-winter-trailr
+ un/
+END:VEVENT
+END:VCALENDAR

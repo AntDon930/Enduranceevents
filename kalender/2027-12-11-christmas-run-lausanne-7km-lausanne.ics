@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-11-christmas-run-lausanne-7km-lausanne@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Christmas Run Lausanne – 7 km für Elite\, Volkslauf und Mixed Staf
+ fel
+LOCATION:Lausanne\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttps://christmasrun.c
+ h/
+TRANSP:TRANSPARENT
+URL:https://christmasrun.ch/
+END:VEVENT
+END:VCALENDAR

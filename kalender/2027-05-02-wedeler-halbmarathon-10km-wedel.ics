@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Wedeler Halbmarathon – 10 km Lauf
 LOCATION:Wedel\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/425648/registration
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.wedel-hal
+ bmarathon.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/425648/registration
+URL:https://www.wedel-halbmarathon.de/
 END:VEVENT
 END:VCALENDAR

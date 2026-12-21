@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-tannaer-silvesterlauf-10km-tanna@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Tannaer Silvesterlauf – Langstrecke
+LOCATION:Tanna\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://silvesterlauf
+ -tanna.de/
+TRANSP:TRANSPARENT
+URL:https://silvesterlauf-tanna.de/
+END:VEVENT
+END:VCALENDAR

@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Ortenauer Laufnacht
 LOCATION:Willstätt\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ladv.de/aussc
- hreibung/detail/50106/13.-Ortenauer-Laufnacht-Willst%C3%A4tt.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.running-t
+ eam-ortenau.de/ortenauer-laufnacht/
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/50106/13.-Ortenauer-Laufnacht-Wil
- lst%C3%A4tt.htm
+URL:https://www.running-team-ortenau.de/ortenauer-laufnacht/
 END:VEVENT
 END:VCALENDAR

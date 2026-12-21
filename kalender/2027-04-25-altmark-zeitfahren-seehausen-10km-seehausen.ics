@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-altmark-zeitfahren-seehausen-10km-seehausen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Altmark Zeitfahren Seehausen – Einzelzeitfahren 10 km
+LOCATION:Seehausen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Zeitfahren\nLänge: 10 km\nhttps://kersten-
+ friedrich-events.com/altmark-zeitfahren-seehausen/
+TRANSP:TRANSPARENT
+URL:https://kersten-friedrich-events.com/altmark-zeitfahren-seehausen/
+END:VEVENT
+END:VCALENDAR

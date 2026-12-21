@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-44-horner-stadtlauf-waldviertelcup-schmidatalcup-10km-horn@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:44. Horner Stadtlauf (Waldviertelcup\, Schmidatalcup)
+LOCATION:Horn\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.ulc-horn.a
+ t
+TRANSP:TRANSPARENT
+URL:http://www.ulc-horn.at
+END:VEVENT
+END:VCALENDAR

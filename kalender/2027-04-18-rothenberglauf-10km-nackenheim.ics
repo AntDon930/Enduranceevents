@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Rothenberglauf
 LOCATION:Nackenheim\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10 km\nhttps://ladv.de/aussch
- reibung/detail/49111/19.-Rothenberglauf-Nackenheim.htm
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10 km\nhttps://www.tus-nacken
+ heim.de/rothenberglauf.html
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/49111/19.-Rothenberglauf-Nackenhe
- im.htm
+URL:https://www.tus-nackenheim.de/rothenberglauf.html
 END:VEVENT
 END:VCALENDAR

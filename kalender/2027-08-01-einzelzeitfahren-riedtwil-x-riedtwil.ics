@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-einzelzeitfahren-riedtwil-x-riedtwil@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Einzelzeitfahren Riedtwil – Einzelzeitfahren
+LOCATION:Riedtwil\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Zeitfahren\nLänge: -\nhttps://vmcaarwangen
+ .ch/clubrennen?b=1000830&c=ED1000119&s=djEtknJNaE2XFJ0vtUCDOunzGBcRqpULwl
+ QOpSV9f4vQV3U=
+TRANSP:TRANSPARENT
+URL:https://vmcaarwangen.ch/clubrennen?b=1000830&c=ED1000119&s=djEtknJNaE2
+ XFJ0vtUCDOunzGBcRqpULwlQOpSV9f4vQV3U=
+END:VEVENT
+END:VCALENDAR

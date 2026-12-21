@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-23-ckw-cup-mtb-schotz-x-schotz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:CKW-Cup MTB Schötz – Cross-Country
+LOCATION:Schötz\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.ckw-cu
+ p.ch/
+TRANSP:TRANSPARENT
+URL:https://www.ckw-cup.ch/
+END:VEVENT
+END:VCALENDAR

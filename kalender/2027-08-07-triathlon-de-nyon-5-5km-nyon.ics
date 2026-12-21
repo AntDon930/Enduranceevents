@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
 SUMMARY:Triathlon de Nyon – Aquathlon (Sprint)
 LOCATION:Nyon\, Schweiz
-DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: 5.5 km\nhttps://datasp
- ort.com/de/events/triathlon-de-nyon-2027
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: 5.5 km\nhttps://www.tr
+ inyon.ch/
 TRANSP:TRANSPARENT
-URL:https://datasport.com/de/events/triathlon-de-nyon-2027
+URL:https://www.trinyon.ch/
 END:VEVENT
 END:VCALENDAR

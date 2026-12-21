@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Clarholzer Volkslauf
 LOCATION:Herzebrock-Clarholz\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/419717/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://volldampf-cla
+ rholz.de/aktuell/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/419717/
+URL:https://volldampf-clarholz.de/aktuell/
 END:VEVENT
 END:VCALENDAR

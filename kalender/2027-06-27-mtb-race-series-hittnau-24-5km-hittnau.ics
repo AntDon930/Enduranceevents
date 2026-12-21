@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-mtb-race-series-hittnau-24-5km-hittnau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:MTB Race Series Hittnau – Cross-Country 24.5 km
+LOCATION:Hittnau\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 24.5 km\nhttps://mtbr
+ aceseries.ch/hittnau/
+TRANSP:TRANSPARENT
+URL:https://mtbraceseries.ch/hittnau/
+END:VEVENT
+END:VCALENDAR

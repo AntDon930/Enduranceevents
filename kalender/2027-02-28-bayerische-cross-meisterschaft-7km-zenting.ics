@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-bayerische-cross-meisterschaft-7km-zenting@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bayerische Cross Meisterschaft – 7000 m für Männer und Frauen Lang
+ strecke
+LOCATION:Zenting\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://ladv.de/ausschr
+ eibung/detail/49321/Bayerische-Cross-Meisterschaft-Zenting.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/49321/Bayerische-Cross-Meistersch
+ aft-Zenting.htm
+END:VEVENT
+END:VCALENDAR

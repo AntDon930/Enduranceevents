@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-29-grand-prix-mobiliar-43km-kiesen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Grand Prix Mobiliar – Jedermannrennen 43 km
+LOCATION:Kiesen\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 43 km\nhttps://www.gp-rscaa
+ retal.ch/
+TRANSP:TRANSPARENT
+URL:https://www.gp-rscaaretal.ch/
+END:VEVENT
+END:VCALENDAR

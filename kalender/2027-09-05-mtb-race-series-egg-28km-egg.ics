@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-mtb-race-series-egg-28km-egg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:MTB Race Series Egg – Cross-Country 28 km
+LOCATION:Egg\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 28 km\nhttps://mtbrac
+ eseries.ch/egg/
+TRANSP:TRANSPARENT
+URL:https://mtbraceseries.ch/egg/
+END:VEVENT
+END:VCALENDAR

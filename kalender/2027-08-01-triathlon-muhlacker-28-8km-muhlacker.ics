@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-triathlon-muhlacker-28-8km-muhlacker@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Triathlon Mühlacker – Sprintdistanz
+LOCATION:Mühlacker\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 28.8 km\nhttps://www.data
+ sport.de/anmeldeservice/trimuehlacker2027
+TRANSP:TRANSPARENT
+URL:https://www.datasport.de/anmeldeservice/trimuehlacker2027
+END:VEVENT
+END:VCALENDAR

@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
 SUMMARY:Triathlon de Nyon – Duathlon (Sprint)
 LOCATION:Nyon\, Schweiz
-DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 21 km\nhttps://dataspor
- t.com/de/events/triathlon-de-nyon-2027
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 21 km\nhttps://www.trin
+ yon.ch/
 TRANSP:TRANSPARENT
-URL:https://datasport.com/de/events/triathlon-de-nyon-2027
+URL:https://www.trinyon.ch/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-2-miteinander-magdeburg-inklusionswanderung-2027-15km-magde
+ burg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:2. Miteinander Magdeburg – Inklusionswanderung 2027
+LOCATION:Magdeburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 15 km\nhttps://www.miteinand
+ er-magdeburg.de/miteinander-magdeburg
+TRANSP:TRANSPARENT
+URL:https://www.miteinander-magdeburg.de/miteinander-magdeburg
+END:VEVENT
+END:VCALENDAR

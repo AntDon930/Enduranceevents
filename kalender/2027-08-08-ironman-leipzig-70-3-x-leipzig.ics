@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-ironman-leipzig-70-3-x-leipzig@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Ironman Leipzig 70.3 – Triathlon
+LOCATION:Leipzig\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.ironman.co
+ m/races/im703-leipzig
+TRANSP:TRANSPARENT
+URL:https://www.ironman.com/races/im703-leipzig
+END:VEVENT
+END:VCALENDAR

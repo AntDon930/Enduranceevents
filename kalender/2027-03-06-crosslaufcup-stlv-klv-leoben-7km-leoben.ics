@@ -10,9 +10,11 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Crosslaufcup STLV-KLV - Leoben
 LOCATION:Leoben\, Österreich
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://ergebnisliste.a
- t/Event/1262
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://crosslaufcup.gk
+ net.at/docs/ausschreibungen/Ausschreibung2027CrosslaufLeobenper20.11.2026
+ .pdf
 TRANSP:TRANSPARENT
-URL:https://ergebnisliste.at/Event/1262
+URL:https://crosslaufcup.gknet.at/docs/ausschreibungen/Ausschreibung2027Cr
+ osslaufLeobenper20.11.2026.pdf
 END:VEVENT
 END:VCALENDAR
