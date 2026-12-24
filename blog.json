@@ -1,5 +1,22 @@
 [
  {
+  "slug": "erster-trailrun",
+  "titel": "Dein erster Trailrun: Was anders ist als auf der Straße",
+  "titel_en": "Your first trail run: what is different from the road",
+  "teaser": "Tempo vergessen, bergauf gehen, bergab üben: Was im Gelände anders läuft als auf Asphalt – und wie du das passende erste Rennen findest.",
+  "teaser_en": "Forget pace, walk the climbs, practise the descents: what works differently off-road – and how to find the right first race.",
+  "datum": "2026-12-24",
+  "sportart": "Laufen",
+  "kategorie": "Training",
+  "lesezeit_min": 6,
+  "bild": "bilder/blog/erster-trailrun.webp",
+  "bild_klein": "bilder/blog/erster-trailrun-480.webp",
+  "bild_alt": "Läuferinnen und Läufer auf einer matschigen Crossstrecke über eine Wiese im Winter, im Hintergrund kahle Bäume",
+  "bild_alt_en": "Runners on a muddy cross-country course across a meadow in winter, with bare trees in the background",
+  "bild_nachweis": "Manchester Area Cross Country League, Heaton Park, Februar 2026. Foto: King Februarius, <a href=\"https://commons.wikimedia.org/wiki/File:Cross-country_runners_at_Heaton_Park_MACCL.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" rel=\"noopener\">CC0</a>",
+  "bild_nachweis_en": "Manchester Area Cross Country League, Heaton Park, February 2026. Photo: King Februarius, <a href=\"https://commons.wikimedia.org/wiki/File:Cross-country_runners_at_Heaton_Park_MACCL.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" rel=\"noopener\">CC0</a>"
+ },
+ {
   "slug": "koppeltraining",
   "titel": "Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen",
   "titel_en": "Brick training: why your legs feel so strange after the bike",
