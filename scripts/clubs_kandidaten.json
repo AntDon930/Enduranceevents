@@ -2863,6 +2863,17 @@
   "strava": "https://www.strava.com/clubs/dc-cycling-club"
  },
  {
+  "schluessel": "club:freiburg-salty-collective-run",
+  "name": "SALTY Collective Run Freiburg",
+  "stadt": "Freiburg im Breisgau",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1228075",
+  "letzter_beleg": "2026-12-22",
+  "geprueft": "2026-12-24",
+  "grund": "Collective Run Freiburg #12 am 22.12.2026 (Kanonenplatz) war der letzte Termin. Der Lauf findet am letzten Dienstag im Monat statt (Startort wechselt) – wieder anlegen, sobald der nächste angekündigt ist.",
+  "hinweis": "aus clubs.json übernommen am 24.12.2026"
+ },
+ {
   "schluessel": "web:genf-hash-house-harriers",
   "name": "Geneva Hash House Harriers",
   "stadt": "Genf",

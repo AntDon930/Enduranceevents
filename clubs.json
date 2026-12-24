@@ -746,12 +746,6 @@
      40,
      40
     ]
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-22",
-    "uhrzeit": "18:30",
-    "bezeichnung": "FAR GRWD: Feierabendrunde im Grunewald (Startpunkt im Strava-Termin)"
    }
   ],
   "distanz_km": [
@@ -780,11 +774,15 @@
    "https://roter-stern.berlin/radsport/",
    "https://www.strava.com/clubs/1111046/group_events/3545444106864399036",
    "https://www.strava.com/clubs/RSBRSG",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Deutschland",
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17"
+  "geprueft": "2026-12-24",
+  "zuletzt_aktiv": "2026-12-24",
+  "pause": {
+   "hinweis_de": "Winterpause seit der letzten Feierabendrunde am 22.12.2026",
+   "hinweis_en": "Winter break since the last after-work ride on 22 Dec 2026"
+  }
  },
  {
   "id": "berlin-grx-bande-shake-out-ride",
@@ -1676,6 +1674,12 @@
      "von": "5:30",
      "bis": "6:00"
     }
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-27",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Post-Christmas Long Run: 16 km in 5:30–5:45 min/km ab KAFFEEMITTE, Weinmeisterstraße 9a"
    }
   ],
   "distanz_km": [
@@ -1701,17 +1705,19 @@
    "https://nomovo.fit/nomovorunners-berlin/",
    "https://www.run-clubs.eu/cities/berlin",
    "https://rareform030.substack.com/p/lets-shake-it-out-june-1st-to-7th",
-   "https://www.strava.com/clubs/nomovorunners"
+   "https://www.strava.com/clubs/nomovorunners",
+   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
   ],
   "pruefung_offen": true,
   "pruefung_grund": "Sonntag bestätigt (Strava: 'Weekly Sunday Runs'), Uhrzeit und Treffpunkt aber je Event (Luma-Kalender luma.com/nomovorunners derzeit ohne Termine; runningclubsberlin.de: 'event-specific'); Angaben widersprüchlich: Sammelseite So 9:30 Soul of Coffee, Listings 2025 So 10:00 Schillerpark",
   "land": "Deutschland",
-  "geprueft": "2026-10-20",
+  "geprueft": "2026-12-24",
   "kosten": {
    "gratis": true,
    "betrag_eur": null,
    "text": "die meisten Läufe kostenlos"
-  }
+  },
+  "zuletzt_aktiv": "2026-12-24"
  },
  {
   "id": "leipzig-kraft-runners",
@@ -14398,6 +14404,12 @@
     "uhrzeit": "10:15",
     "ab": "2026-10-31",
     "bezeichnung": "Saturday Legends Run, 7 km am Main (~6:00 min/km), ab Kunstverein Familie Montez, danach Kaffee und Kuchen"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-26",
+    "uhrzeit": "10:15",
+    "bezeichnung": "Legends Brunch Run: 10 km in 5:30 oder 7 km in 6:30 min/km, danach gemeinsamer Brunch (Treffpunkt im Strava-Termin, 60314 Frankfurt)"
    }
   ],
   "pace": {
@@ -14414,11 +14426,11 @@
   "quelle": [
    "https://socialrunclubs.de/frankfurt-am-main/local-legends-run-club/",
    "https://www.strava.com/clubs/1647549",
-   "Strava-Club-Termine, abgerufen am 23.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Deutschland",
   "art": "Laufen",
-  "geprueft": "2026-11-23",
+  "geprueft": "2026-12-24",
   "sprachen": [
    "de"
   ],
@@ -14427,7 +14439,7 @@
    10
   ],
   "strava": "https://www.strava.com/clubs/1647549",
-  "zuletzt_aktiv": "2026-11-23"
+  "zuletzt_aktiv": "2026-12-24"
  },
  {
   "id": "frankfurt-main-runners",
@@ -17511,12 +17523,6 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-21",
-    "uhrzeit": "18:30",
-    "bezeichnung": "Pre Christmas Run"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2027-01-03",
     "uhrzeit": "09:30",
     "bezeichnung": "New Years Run"
@@ -19442,6 +19448,12 @@
     "wochentag": 6,
     "uhrzeit": "10:00",
     "bezeichnung": "Social Road Ride"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-12",
+    "uhrzeit": "19:00",
+    "bezeichnung": "January Resolution Challenge: Night Ride ab dem Store, nur für erfahrene Fahrer, Licht vorn und hinten Pflicht; Anmeldung im Strava-Termin"
    }
   ],
   "strava": "https://www.strava.com/clubs/1149891",
@@ -19449,15 +19461,15 @@
   "beschreibung_en": "Road rides from the Pas Normal Studios store: Thursday training ride and Saturday social road ride.",
   "quelle": [
    "https://www.strava.com/clubs/1149891",
-   "Strava-Club-Termine, abgerufen am 14.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-14",
+  "geprueft": "2026-12-24",
   "rad_typ": "Rennrad",
   "sprachen": [
    "de",
    "en"
   ],
-  "zuletzt_aktiv": "2026-12-14"
+  "zuletzt_aktiv": "2026-12-24"
  },
  {
   "id": "muenchen-cato-interval-session",
@@ -23671,6 +23683,12 @@
      6,
      6
     ]
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-31",
+    "uhrzeit": "10:00",
+    "bezeichnung": "MUVE Silvester Run: 10 km in 6:15 min/km ab dem RYZON Store an der Isar entlang, Taschenabgabe möglich, danach Kaffee und Kuchen"
    }
   ],
   "instagram": "https://www.instagram.com/munichmove/",
@@ -23681,9 +23699,9 @@
   "quelle": [
    "https://www.strava.com/clubs/1515602",
    "https://socialrunclubs.de/muenchen/munich-move/",
-   "Strava-Club-Termine, abgerufen am 09.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-09",
+  "geprueft": "2026-12-24",
   "distanz_km": [
    6.5,
    7
@@ -23692,7 +23710,7 @@
    "von": "6:15",
    "bis": "6:20"
   },
-  "zuletzt_aktiv": "2026-11-09"
+  "zuletzt_aktiv": "2026-12-24"
  },
  {
   "id": "muenchen-munich-run-collective",
@@ -27739,6 +27757,12 @@
     "nter": 2,
     "wochentag": 6,
     "uhrzeit": "10:00"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-23",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Chill/Rookie Permanente: Wochenendtour für Einsteiger im entspannten Tempo"
    }
   ],
   "distanz_km": [
@@ -27773,13 +27797,13 @@
    "https://www.grouprides.cc/rides/chillrookie-ride-2026-11-14",
    "https://gravel-club.com/ausfahrten/berlin/",
    "https://www.strava.com/clubs/540499",
-   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-05",
+  "geprueft": "2026-12-24",
   "pruefung_offen": true,
   "pruefung_grund": "gravel-club.com bestätigt 'unser monatlicher Chill/Rookie Ride' (Anfänger, 48 km), aber nur ein Termin (Sa 14.11.2026, 10:00, S-Bhf Buch); ob immer 2. Samstag und immer ab Buch, nicht belegt",
   "strava": "https://www.strava.com/clubs/540499",
-  "zuletzt_aktiv": "2026-12-05"
+  "zuletzt_aktiv": "2026-12-24"
  },
  {
   "id": "bocholt-fritz-brauser-gravel-social-ride",
@@ -32123,12 +32147,6 @@
   "termine": [
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-22",
-    "uhrzeit": "18:30",
-    "bezeichnung": "BALLERN: Intervalle auf der Laufbahn in Rohr i. NB (Kleinfeldweg), jedes Tempo, auch für Einsteiger"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-24",
     "uhrzeit": "10:00",
     "bezeichnung": "5K Social ab dem Freibad Abensberg: ca. 5 km in 7:00 min/km, niemand wird zurückgelassen"
@@ -32231,46 +32249,6 @@
   "anmeldung": "pflicht",
   "pruefung_offen": true,
   "pruefung_grund": "Strava (07.12.2026): „Ein Proberun mit unserem Team ist immer möglich“ nach Nachricht/Anruf – das klingt nach festem Team mit Mitgliedschaft; Kosten und genaue Adresse des Treffpunkts prüfen"
- },
- {
-  "id": "freiburg-salty-collective-run",
-  "name": "SALTY Collective Run Freiburg",
-  "art": "Laufen",
-  "stadt": "Freiburg im Breisgau",
-  "treffpunkt": "Kanonenplatz (Schlossberg), Freiburg",
-  "lat": 47.99335,
-  "lon": 7.85728,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-22",
-    "uhrzeit": "17:45",
-    "bezeichnung": "Collective Run #12: Treffen 17:45, Start 18:00, ca. 8 km / 350 hm hinauf nach St. Ottilien, ca. 6:30 min/km; Stirnlampe mitbringen"
-   }
-  ],
-  "distanz_km": [
-   8,
-   8
-  ],
-  "pace": {
-   "von": "6:30",
-   "bis": "6:30"
-  },
-  "strava": "https://www.strava.com/clubs/1228075",
-  "beschreibung_de": "Gemeinsamer Traillauf der SALTY-Community am letzten Dienstag im Monat, ohne Anmeldung – der Startort wechselt.",
-  "beschreibung_en": "Community trail run by SALTY on the last Tuesday of the month, no sign-up needed – the start location changes.",
-  "land": "Deutschland",
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "geprueft": "2026-12-17",
-  "zuletzt_aktiv": "2026-12-17",
-  "quelle": [
-   "https://www.strava.com/clubs/1228075",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
-  ]
  },
  {
   "id": "leipzig-the-syn-gravel-ride",
