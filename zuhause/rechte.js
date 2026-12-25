@@ -41,7 +41,7 @@
     hausDokument: (d) => !d.wohnung && !d.meldung,
     dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle !== 'mieter' || d.fuer === 'alle') : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
-    termin: (S, ich, t) => haus(S, ich, t.haus) && (ich.rolle !== 'mieter' || t.fuer === 'alle'),
+    termin: (S, ich, t) => sieht(S, ich, t) && (ich.rolle !== 'mieter' || t.fuer === 'alle'),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
@@ -52,8 +52,8 @@
     verwalten: (ich) => ich.rolle === 'verwaltung',
     freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
     /* Über der Grenze fragt die App zuerst den Vermieter. Notfälle, eigene
-     * Aufträge des Vermieters und Arbeiten am Haus gehen direkt in Bearbeitung. */
-    naechsterStatus: (S, m, kosten, notfall) => (m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'bearbeitung')
+     * Aufträge des Vermieters und Arbeiten am Haus werden direkt beauftragt. */
+    naechsterStatus: (S, m, kosten, notfall) => (m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'beauftragt')
   };
   if (typeof module !== 'undefined') module.exports = R; else G.ZuhauseRechte = R;
 })(typeof window !== 'undefined' ? window : globalThis);

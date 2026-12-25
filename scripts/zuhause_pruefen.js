@@ -69,10 +69,10 @@ assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.le
 
 /* Freigabegrenze */
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 251, false), 'freigabe');
-assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'bearbeitung');
-assert.strictEqual(R.naechsterStatus(S, m('m2'), 900, true), 'bearbeitung');
-assert.strictEqual(R.naechsterStatus(S, m('m4'), 900, false), 'bearbeitung');
-assert.strictEqual(R.naechsterStatus(S, m('m3'), 900, false), 'bearbeitung');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 900, true), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m4'), 900, false), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m3'), 900, false), 'beauftragt');
 
 /* Rhythmen: 2026-12-25 ist ein Freitag */
 const w = (t) => ({ art: 'woche', tage: t }), q = (a, s) => ({ art: 'monat', alle: a, seit: s });
@@ -85,6 +85,8 @@ assert.strictEqual(D.naechster(q(1, '2026-01-31'), '2026-12-25'), '2026-12-31');
 assert.strictEqual(D.naechster(null, '2026-12-25'), null);
 
 /* Termine: Eigentümerversammlung nur für Vermieter im Haus */
+/* Der Termin mit einer Firma in der Wohnung geht nur deren Mieter und Vermieter etwas an. */
+{ const t = { haus: 'l', wohnung: 'l3', fuer: 'alle' }; assert(R.termin(S, p('seidl'), t) && R.termin(S, p('brandt'), t) && !R.termin(S, p('wirth'), t) && !R.termin(S, p('falk'), t)); }
 assert.deepStrictEqual(ids(S.termine, R.termin, 'hartmann'), ['e2', 'e4']);
 assert.deepStrictEqual(ids(S.termine, R.termin, 'seidl'), ['e1', 'e2', 'e4', 'e3']);
 assert.deepStrictEqual(ids(S.termine, R.termin, 'winter'), []);
