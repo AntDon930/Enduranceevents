@@ -134,24 +134,24 @@
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
     ];
-    const mieter = (id, name, wohnung, geboren, seit, kalt, neben) => {
-      personen.push({ id: id, name: name, rolle: 'mieter', wohnung: wohnung, geboren: geboren, seit: seit, kalt: kalt, neben: neben, kaution: kalt * 3,
+    const mieter = (id, name, wohnung, geboren, seit, kalt, neben, haushalt) => {
+      personen.push({ id: id, name: name, rolle: 'mieter', haushalt: haushalt, wohnung: wohnung, geboren: geboren, seit: seit, kalt: kalt, neben: neben, kaution: kalt * 3,
         mail: name.toLowerCase().replace(/\s+/g, '.') + '@example.org', tel: '0171 39200 ' + (20 + personen.length) });
     };
-    mieter('hartmann', 'Julia Hartmann', 'l3', '1991-03-14', '2023-05-01', 1180, 240);
-    mieter('berger', 'Anna Berger', 'l6', '1978-06-21', '2021-02-15', 1390, 265);
-    mieter('peters', 'Jonas Peters', 'a2', '1988-12-17', '2020-07-01', 1210, 235);
-    mieter('wirth', 'Paul Wirth', 'l1', '1969-02-08', '2015-04-01', 990, 230);
-    mieter('kaltenbach', 'Ines Kaltenbach', 'l2', '1994-10-11', '2022-09-01', 1360, 260);
-    mieter('fendt', 'Omar Fendt', 'l4', '1983-01-25', '2019-03-01', 1290, 255);
-    mieter('lohse', 'Greta Lohse', 'l5', '1957-07-03', '2009-11-01', 870, 230);
-    mieter('novak', 'Petr Novak', 'l8', '1996-01-30', '2024-08-01', 1420, 260);
-    mieter('lang', 'Christine Lang', 'a1', '1959-09-08', '2012-04-01', 760, 185);
-    mieter('yilmaz', 'Deniz Yilmaz', 'a3', '1984-11-02', '2019-10-01', 890, 190);
-    mieter('sommer', 'Ruth Sommer', 'a4', '1972-05-19', '2018-06-01', 1120, 230);
-    mieter('grau', 'Felix Grau', 'k1', '1990-08-27', '2021-12-01', 1010, 210);
-    mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225);
-    mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225);
+    mieter('hartmann', 'Julia Hartmann', 'l3', '1991-03-14', '2023-05-01', 1180, 240, 'frau');
+    mieter('berger', 'Anna Berger', 'l6', '1978-06-21', '2021-02-15', 1390, 265, 'familie');
+    mieter('peters', 'Jonas Peters', 'a2', '1988-12-17', '2020-07-01', 1210, 235, 'mann');
+    mieter('wirth', 'Paul Wirth', 'l1', '1969-02-08', '2015-04-01', 990, 230, 'mann');
+    mieter('kaltenbach', 'Ines Kaltenbach', 'l2', '1994-10-11', '2022-09-01', 1360, 260, 'paar');
+    mieter('fendt', 'Omar Fendt', 'l4', '1983-01-25', '2019-03-01', 1290, 255, 'familie');
+    mieter('lohse', 'Greta Lohse', 'l5', '1957-07-03', '2009-11-01', 870, 230, 'frau');
+    mieter('novak', 'Petr Novak', 'l8', '1996-01-30', '2024-08-01', 1420, 260, 'paar');
+    mieter('lang', 'Christine Lang', 'a1', '1959-09-08', '2012-04-01', 760, 185, 'frau');
+    mieter('yilmaz', 'Deniz Yilmaz', 'a3', '1984-11-02', '2019-10-01', 890, 190, 'familie');
+    mieter('sommer', 'Ruth Sommer', 'a4', '1972-05-19', '2018-06-01', 1120, 230, 'paar');
+    mieter('grau', 'Felix Grau', 'k1', '1990-08-27', '2021-12-01', 1010, 210, 'mann');
+    mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225, 'familie');
+    mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225, '');
 
     return {
       haeuser: [
