@@ -194,4 +194,7 @@ assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6'
 { const roh = Buffer.from(D.pdf('Prüfung', [{ t: 'Straße (Grün) č €', x: 50, y: 700, g: 11 }, { linie: [50, 600, 200] }])).toString('latin1');
   [...roh.matchAll(/^(\d{10}) 00000 n /gm)].forEach((m, i) => assert(roh.slice(+m[1]).startsWith((i + 1) + ' 0 obj')));
   assert(roh.includes('Stra\u00dfe \\(Gr\u00fcn\\) c \u0080') && roh.startsWith('%PDF-')); }
+/* Arbeiten außerhalb der Wohnungen sind für Mieter und Vermieter kein Termin. */
+['hartmann', 'seidl'].forEach((w) => assert(!R.termin(S, p(w), { haus: 'l', fuer: 'info' })));
+['brandt', 'huber'].forEach((w) => assert(R.termin(S, p(w), { haus: 'l', fuer: 'info' })));
 console.log('zuhause: alle Prüfungen bestanden');

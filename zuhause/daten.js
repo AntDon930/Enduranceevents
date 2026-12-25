@@ -124,12 +124,12 @@
       { id: 'adler', name: 'Thomas Adler', firma: 'Schlosserei Adler', rolle: 'handwerker', beruf: 'Schlosser', art: 'sub', haeuser: ['l', 'k'], mail: 'adler@example.org', tel: '089 99998 150' },
       { id: 'weiss', name: 'Peter Weiß', firma: 'Kaminkehrerei Weiß', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'weiss@example.org', tel: '089 99998 170' },
       { id: 'klein', name: 'Sabine Klein', firma: 'Heizungsbau Klein', rolle: 'handwerker', beruf: 'Heizungsbauer', art: 'sub', haeuser: ['a'], mail: 'klein@example.org', tel: '089 99998 160' },
-      { id: 'vogt', name: 'Karin Vogt', firma: 'Schreinerei Vogt', rolle: 'handwerker', beruf: 'Schreiner', art: 'sub', haeuser: ['l'], mail: 'vogt@example.org', tel: '089 99998 180' },
+      { id: 'vogt', name: 'Karin Vogt', firma: 'Schreinerei Vogt', rolle: 'handwerker', beruf: 'Schreiner', art: 'sub', haeuser: ['l'], ohneApp: true, mail: 'vogt@example.org', tel: '089 99998 180' },
       { id: 'moser', name: 'Paul Moser', firma: 'Sanitär Moser', rolle: 'handwerker', beruf: 'Sanitär', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'moser@example.org', tel: '089 99998 185' },
       { id: 'lang', name: 'Eva Lang', firma: 'Elektro Lang', rolle: 'handwerker', beruf: 'Elektriker', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'lang@example.org', tel: '089 99998 190' },
       { id: 'brandl', name: 'Max Brandl', firma: 'Kaminkehrerei Brandl', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: [], mail: 'brandl@example.org', tel: '089 99998 172' },
       { id: 'kern', name: 'Nina Kern', firma: 'Messdienst Kern', rolle: 'handwerker', beruf: 'Messdienst', art: 'sub', haeuser: ['l', 'a'], mail: 'kern@example.org', tel: '089 99998 194' },
-      { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], mail: 'sommer@example.org', tel: '089 99998 196' },
+      { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'sommer@example.org', tel: '089 99998 196' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112', anschrift: 'Musterallee 7, 20000 Hamburg' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119', anschrift: 'Musterstraße 21, 80000 München' }
@@ -246,6 +246,7 @@
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
         { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'mieter' },
         { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'mieter' },
+        { id: 'e5', haus: 'l', titel: 'Prüfung der Feuerlöscher', start: werktag(5, '10:00'), minuten: 60, ort: '', text: 'Im Treppenhaus und im Keller.', fuer: 'info' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' },
         /* Frühere Besuche: Daran sieht die Hausverwaltung, wer zuletzt da war. */
         ...[['e10', 'k', 'weiss', 'Schornsteinfeger', -323], ['e11', 'k', 'brandl', 'Schornsteinfeger', -688], ['e12', 'l', 'weiss', 'Schornsteinfeger', -347], ['e13', 'a', 'weiss', 'Schornsteinfeger', -293],
