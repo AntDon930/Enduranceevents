@@ -200,6 +200,9 @@
         { id: 'd9', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Angebot Heizungsbau Klein, neue Therme', art: 'Angebot', datum: tag(-1), von: 'brandt' },
         { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt' },
         { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
+        { id: 'd18', haus: 'l', thema: 'Dach erneuern', titel: 'Vergleich der Angebote mit Empfehlung', art: 'Empfehlung', fuer: 'vermieter', datum: tag(-6), von: 'brandt' },
+        { id: 'd19', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Dachdeckerei Nord', art: 'Angebot', fuer: 'vermieter', datum: tag(-12), von: 'brandt' },
+        { id: 'd20', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Zimmerei Holzmann', art: 'Angebot', fuer: 'vermieter', datum: tag(-14), von: 'brandt' },
         { id: 'd16', haus: 'a', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' }
       ],

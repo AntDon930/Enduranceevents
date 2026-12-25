@@ -59,6 +59,7 @@ assert(R.dokument(S, p('brandt'), hausUnterlage) && !R.dokument(S, p('hartmann')
 
 /* Dokumente fürs ganze Haus: alle im Haus, außer sie sind nur für Vermieter. */
 assert(ids(S.dokumente, R.dokument, 'seidl').includes('d17') && !ids(S.dokumente, R.dokument, 'peters').includes('d17') && ids(S.dokumente, R.dokument, 'peters').includes('d16'));
+assert(!ids(S.dokumente, R.dokument, 'hartmann').includes('d19'), 'Angebote fürs Haus');
 assert(!ids(S.dokumente, R.dokument, 'winter').includes('d14'), 'fremdes Haus');
 
 /* Verwaltung: alles */
