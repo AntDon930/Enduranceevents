@@ -366,7 +366,7 @@
     if (bevoll.verwaltung) absatz('Über ihre eigene Entlastung stimmt die Hausverwaltung nicht selbst ab. Sie darf dafür einem anderen Eigentümer Untervollmacht erteilen.', {});
     absatz('Weisungen (freiwillig)', { fett: true, g: 12, ab: 18 }); absatz('Zum Beispiel: Punkt 3 der Tagesordnung ablehnen', { g: 9, ab: 0 });
     for (let i = 0; i < 3; i++) { y -= 24; aus.push({ linie: [L, y, RAND] }); }
-    y -= 58; aus.push({ linie: [L, y, 270] }, { linie: [300, y, RAND] }, { t: 'Ort, Datum', x: L, y: y - 13, g: 9 }, { t: ('Unterschrift ' + wer.name).trim(), x: 300, y: y - 13, g: 9 }); y -= 24;
+    y -= 58; aus.push({ linie: [L, y, 270] }, { linie: [300, y, RAND] }, { t: 'Ort, Datum', x: L, y: y - 13, g: 9 }, { t: 'Unterschrift ' + wer.name, x: 300, y: y - 13, g: 9 }); y -= 24;
     absatz('Bitte vor der Versammlung zurück an: ' + [v.firma || v.name, v.anschrift, v.mail].filter(Boolean).join(', ') + '. Die Gemeinschaftsordnung kann einschränken, wer Eigentümer vertreten darf.', { g: 9, ab: 6 });
     absatz('Muster aus einer Vorführung, alle Angaben sind erfunden.', { g: 9, ab: 2 });
     return D.pdf('Vollmacht für die Eigentümerversammlung', aus.map((e) => (e.linie ? { linie: e.linie.map((n) => Math.round(n * 10) / 10) } : Object.assign(e, { y: Math.round(e.y * 10) / 10 }))));
@@ -1152,23 +1152,22 @@
         '<h3 class="kalender-titel">In den Kalender eintragen</h3><div class="knoepfe"><a class="knopf zwei" href="' + esc(l.google) + '" target="_blank" rel="noopener noreferrer">Google</a><a class="knopf zwei" href="' + esc(l.outlook) + '" target="_blank" rel="noopener noreferrer">Outlook</a>' + knopf('ics', 'Apple und andere', { id: t.id, k: 'knopf zwei' }) + '</div>' +
         '<p class="klein leise">„Apple und andere“ lädt eine Kalenderdatei. Auf iPhone und iPad danach unter Downloads antippen.</p>' + (R.verwalten(ich) ? knopf('termin-weg', 'Termin löschen', { id: t.id, k: 'textknopf' }) : ''));
     },
-    /* Alles ist ausgefüllt; offen bleiben nur Weisungen und Unterschrift. Blanko lässt Linien für die Personen, die Angaben zur Versammlung stehen drin. */
+    /* Alles ist ausgefüllt; offen bleiben nur Weisungen und Unterschrift. Was leer bleibt, ist im PDF eine leere Zeile. */
     vollmacht(id) {
       const t = finde(S.termine, id); if (!t || !R.termin(S, ich, t) || !istVersammlung(t)) return;
       const v = S.personen.find((p) => p.rolle === 'verwaltung'), wer = R.verwalten(ich) ? S.personen.filter((p) => p.rolle === 'vermieter' && S.wohnungen.some((w) => w.haus === t.haus && w.vermieter === p.id)) : [ich];
       if (!wer.length) { hinweis('In diesem Haus ist noch kein Vermieter eingetragen.'); return; }
-      formular('Vollmacht zum ' + datum(t.start), (R.verwalten(ich) ? [{ n: 'wer', typ: 'wahl', label: 'Für welchen Eigentümer?', opt: wer.map((p) => [p.id, p.name]).concat([['blanko', 'Blanko für alle Eigentümer']]) }] : []).concat([
-        { n: 'anschrift', label: 'Anschrift des Eigentümers', wert: wer[0].anschrift || '', pflicht: true }, { n: 'an', typ: 'wahl', label: 'Wer wird bevollmächtigt?', opt: [['person', 'Eine andere Person'], ['verwaltung', 'Die Hausverwaltung'], ['blanko', 'Blanko, später ausfüllen']] },
-        { n: 'name', label: 'Name der Person', pflicht: true }, { n: 'ort', label: 'Anschrift der Person', pflicht: true }]), 'PDF herunterladen', (f) => {
-        const alle = f.wer === 'blanko', p = alle ? { name: '' } : finde(S.personen, f.wer || wer[0].id); if (!p) return VERALTET;
-        const hv = f.an === 'verwaltung', bytes = vollmachtPdf(t, { id: p.id, name: p.name, anschrift: alle ? '' : f.anschrift }, hv ? { name: v.firma || v.name, anschrift: v.anschrift, verwaltung: true } : f.an === 'blanko' ? {} : { name: f.name, anschrift: f.ort });
+      formular('Vollmacht zum ' + datum(t.start), (wer.length > 1 ? [{ n: 'wer', typ: 'wahl', label: 'Für welchen Eigentümer?', opt: wer.map((p) => [p.id, p.name]) }] : []).concat([
+        { n: 'anschrift', label: 'Anschrift des Eigentümers', wert: wer[0].anschrift || '', pflicht: true }, { n: 'an', typ: 'wahl', label: 'Wer wird bevollmächtigt?', opt: [['person', 'Eine andere Person'], ['verwaltung', 'Die Hausverwaltung']] },
+        { n: 'name', label: 'Name der Person' }, { n: 'ort', label: 'Anschrift der Person' }]), 'PDF herunterladen', (f) => {
+        const p = finde(S.personen, f.wer || wer[0].id); if (!p) return VERALTET;
+        const hv = f.an === 'verwaltung', bytes = vollmachtPdf(t, { id: p.id, name: p.name, anschrift: f.anschrift }, hv ? { name: v.firma || v.name, anschrift: v.anschrift, verwaltung: true } : { name: f.name, anschrift: f.ort });
         const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })), l = document.createElement('a');
         l.href = url; l.download = 'Vollmacht-Eigentuemerversammlung-' + t.start.slice(0, 10) + '.pdf'; l.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
-        if (!alle && p.anschrift !== f.anschrift) aendern(() => { p.anschrift = f.anschrift; }, 'Vollmacht heruntergeladen, Anschrift gespeichert'); else hinweis('Vollmacht heruntergeladen');
+        if (p.anschrift !== f.anschrift) aendern(() => { p.anschrift = f.anschrift; }, 'Vollmacht heruntergeladen, Anschrift gespeichert'); else hinweis('Vollmacht heruntergeladen');
       }, (form) => {
-        const x = form.elements, alle = !!x.wer && x.wer.value === 'blanko'; ['name', 'ort'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = x.an.value !== 'person'; });
-        form.querySelector('[data-feld=anschrift]').hidden = alle;
-        if (x.wer && form.dataset.wer !== x.wer.value) { form.dataset.wer = x.wer.value; x.anschrift.value = (finde(S.personen, x.wer.value) || {}).anschrift || ''; }
+        const x = form.elements, hv = x.an.value === 'verwaltung'; ['name', 'ort'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = hv; });
+        if (x.wer && form.dataset.wer !== x.wer.value) { form.dataset.wer = x.wer.value; x.anschrift.value = finde(S.personen, x.wer.value).anschrift || ''; }
       });
     },
     ics(id) {
