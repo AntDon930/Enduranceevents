@@ -15,7 +15,7 @@
     if (ich.rolle === 'vermieter') return w.vermieter === ich.id;
     return ich.rolle === 'verwaltung';
   }
-  const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || S.wohnungen.some((w) => w.haus === hId && meine(S, ich, w.id));
+  const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' ? (finde(S.haeuser, hId) || {}).hausmeister === ich.id : S.wohnungen.some((w) => w.haus === hId && meine(S, ich, w.id)));
   /* Wohnungsbezogenes sieht nur, wem die Wohnung gehört oder wer dort wohnt;
    * was das ganze Haus betrifft, sehen alle im Haus. */
   const sieht = (S, ich, x) => (x.wohnung ? meine(S, ich, x.wohnung) : haus(S, ich, x.haus));
@@ -23,7 +23,11 @@
   const R = {
     meine: meine,
     haus: haus,
+    /* Der Hausmeister sieht das Haus, aber keine Mieter, Vermieter, Kosten oder Verläufe:
+     * nur die Meldungen, die ihm gegeben wurden, seine To-dos und was er selbst eingetragen hat. */
+    todo: (S, ich, t) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' && t.fuer === 'hausmeister' && haus(S, ich, t.haus)),
     meldung(S, ich, m) {
+      if (ich.rolle === 'hausmeister') return m.hausmeister === ich.id && haus(S, ich, m.haus);
       /* Aufträge des Vermieters gehen den Mieter nichts an. */
       if (ich.rolle === 'mieter' && m.art === 'auftrag') return false;
       /* Zur Wohnung nur die eigenen: Der Nachmieter sieht nichts vom Vorgänger. */
@@ -31,6 +35,7 @@
       return sieht(S, ich, m);
     },
     protokoll(S, ich, p) {
+      if (ich.rolle === 'hausmeister' && p.wer === ich.id) return haus(S, ich, p.haus);
       if (ich.rolle === 'mieter' && p.wohnung) return false;
       return sieht(S, ich, p);
     },
@@ -39,9 +44,9 @@
      * sie nur, wenn der Mieter sie selbst angehängt hat. */
     /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
     hausDokument: (d) => !d.wohnung && !d.meldung,
-    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle !== 'mieter' || d.fuer === 'alle') : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || d.fuer === 'alle') : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
-    termin: (S, ich, t) => sieht(S, ich, t) && (ich.rolle !== 'mieter' || t.fuer === 'alle'),
+    termin: (S, ich, t) => (ich.rolle === 'hausmeister' && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),

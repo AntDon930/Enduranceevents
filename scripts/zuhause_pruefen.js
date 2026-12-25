@@ -25,8 +25,8 @@ S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); ass
 [...S.meldungen, ...S.protokoll, ...S.dokumente].forEach((x) => { if (x.wohnung) assert.strictEqual(S.wohnungen.find((w) => w.id === x.wohnung).haus, x.haus, x.id); });
 
 /* Mieter: nur Eigenes und das Haus */
-assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3']);
-assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3', 'm6']);
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3', 'm6'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');
 assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'hartmann'), ['d1', 'd2', 'd10', 'd11', 'd12', 'd13', 'd3', 'd4', 'd14', 'd15']);
 assert(!ids(S.protokoll, R.protokoll, 'berger').includes('p3'));
 assert(!R.haus(S, p('hartmann'), 'a'));
@@ -38,7 +38,7 @@ assert.deepStrictEqual(S.personen.filter((x) => R.person(S, p('hartmann'), x)).m
 p('hartmann').wohnung = null;
 S.personen.push({ id: 'neu', name: 'Neu', rolle: 'mieter', wohnung: 'l3' });
 assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'neu'), ['d14', 'd15']);
-assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'neu'), ['m3']);
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'neu'), ['m3', 'm6']);
 S.personen.pop(); p('hartmann').wohnung = 'l3';
 
 /* Vermieter: eigene Wohnungen und das Haus, nicht die des anderen */
@@ -62,6 +62,20 @@ assert(R.dokument(S, p('brandt'), hausUnterlage) && !R.dokument(S, p('hartmann')
 assert(ids(S.dokumente, R.dokument, 'seidl').includes('d17') && !ids(S.dokumente, R.dokument, 'peters').includes('d17') && ids(S.dokumente, R.dokument, 'peters').includes('d16'));
 assert(!ids(S.dokumente, R.dokument, 'hartmann').includes('d19'), 'Angebote fürs Haus');
 assert(!ids(S.dokumente, R.dokument, 'winter').includes('d14'), 'fremdes Haus');
+
+/* Hausmeister: seine Häuser, seine Aufträge, seine To-dos - keine Personen, Kosten, Verträge. */
+{
+  const h = p('huber');
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'huber'), ['m6']);
+  assert.deepStrictEqual(S.todos.filter((t) => R.todo(S, h, t)).map((t) => t.id), ['t1', 't2', 't3', 't5']);
+  assert(R.haus(S, h, 'l') && !R.haus(S, h, 'k'));
+  assert.deepStrictEqual(ids(S.personen, R.person, 'huber'), ['huber']);
+  assert(S.dokumente.filter((d) => R.dokument(S, h, d)).every((d) => R.hausDokument(d) && d.fuer === 'alle'));
+  assert(S.meldungen.every((x) => !R.kosten(S, h, x) && !R.anhaengen(S, h, x) && !R.freigeben(S, h, x)));
+  assert(S.protokoll.filter((x) => R.protokoll(S, h, x)).every((x) => !x.wohnung) && R.protokoll(S, h, { haus: 'l', wohnung: 'l3', wer: 'huber' }));
+  assert(S.termine.filter((t) => R.termin(S, h, t)).every((t) => t.fuer === 'alle' && t.haus !== 'k'));
+  assert(!R.todo(S, p('seidl'), S.todos[0]) && !R.todo(S, p('hartmann'), S.todos[0]));
+}
 
 /* Verwaltung: alles */
 assert.strictEqual(ids(S.meldungen, R.meldung, 'brandt').length, S.meldungen.length);

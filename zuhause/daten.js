@@ -43,9 +43,9 @@
    * mit dem vereinbarten Termin erledigt, bis der nächste organisiert werden muss. */
   const WOCHE = { w1: [1], w2: [1, 4], w3: [1, 3, 5] };
   const LEISTUNGEN = [
-    { k: 'treppe', name: 'Treppenhaus reinigen', opt: ['w1', 'w2', 'w3', '1', '0'], std: 'w1' },
-    { k: 'dampf', name: 'Eingang dampfstrahlen', opt: ['1', '3', '6', '12', '0'], std: '3', foto: true },
-    { k: 'muell', name: 'Mülltonnen zur Straße stellen', opt: ['d1', 'd2', 'd3', 'd4', 'd5', '0'], std: '0' },
+    { k: 'treppe', name: 'Treppenhaus reinigen', hausmeister: true, opt: ['w1', 'w2', 'w3', '1', '0'], std: 'w1' },
+    { k: 'dampf', name: 'Eingang dampfstrahlen', hausmeister: true, opt: ['1', '3', '6', '12', '0'], std: '3', foto: true },
+    { k: 'muell', name: 'Mülltonnen zur Straße stellen', hausmeister: true, opt: ['d1', 'd2', 'd3', 'd4', 'd5', '0'], std: '0' },
     { k: 'streu', name: 'Streudienst', todo: 'Streudienst für den Winter beauftragen', opt: ['ja', '0'], std: 'ja' },
     { k: 'schorn', name: 'Schornsteinfeger', opt: ['12', '6', '0'], std: '12', termin: true },
     { k: 'ablesung', name: 'Ablesung der Heizkostenverteiler', opt: ['12', '0'], std: '12', termin: true },
@@ -58,6 +58,7 @@
   const naechstesOrganisieren = (d, monate) => plusTage(plusMonate(d.slice(0, 10), monate), -VORLAUF);
   function leistungsTodo(l, wert, hausId, heute) {
     const t = { haus: hausId, leistung: l.k, text: l.todo || (l.termin ? l.name + ' organisieren' : l.name), foto: !!l.foto };
+    if (l.hausmeister) t.fuer = 'hausmeister';
     if (WOCHE[wert] || wert[0] === 'd') {
       t.rhythmus = { art: 'woche', tage: WOCHE[wert] || [+wert[1]] };
       t.faellig = naechster(t.rhythmus, plusTage(heute, -1));
@@ -115,6 +116,7 @@
     haus('k', [55, 68, 55, 68, 55, 68], ['falk', 'falk', 'falk', 'falk', 'falk', 'falk']);
 
     const personen = [
+      { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', mail: 'huber@example.org', tel: '089 99998 140' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
@@ -140,8 +142,8 @@
 
     return {
       haeuser: [
-        { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28, leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
-        { id: 'a', strasse: 'Ahornzeile', nr: '3', ort: 'München', gebuehr: 30, leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
+        { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
+        { id: 'a', strasse: 'Ahornzeile', nr: '3', ort: 'München', gebuehr: 30, hausmeister: 'huber', leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
         { id: 'k', strasse: 'Kastanienhof', nr: '11', ort: 'München', gebuehr: 28, leistungen: { treppe: '0', dampf: '0', muell: 'd' + heuteTag, streu: '0', schorn: '12', ablesung: '0', rauch: '0' } }
       ],
       wohnungen: wohnungen,
@@ -156,15 +158,17 @@
           verlauf: [{ zeit: zeit(-2, '19:05'), wer: 'hartmann', text: 'Gemeldet' }, { zeit: zeit(-1, '09:20'), wer: 'brandt', text: 'Beauftragt: Schlosserei Adler' }] },
         { id: 'm4', art: 'auftrag', haus: 'l', wohnung: 'l6', titel: 'Bad streichen', text: 'Bitte Decke und Wände weiß streichen, der Termin ist mit Anna Berger abgestimmt.', von: 'seidl', zeit: zeit(-12, '10:30'), status: 'abgeschlossen', kosten: 640, firma: 'Malerbetrieb Horn', fotos: ['bsp:bad'],
           verlauf: [{ zeit: zeit(-12, '10:30'), wer: 'seidl', text: 'Beauftragt' }, { zeit: zeit(-10, '08:45'), wer: 'brandt', text: 'Beauftragt: Malerbetrieb Horn' }, { zeit: zeit(-5, '15:30'), wer: 'brandt', text: 'Geschlossen. Decke und Wände sind zweimal gestrichen.' }] },
+        { id: 'm6', art: 'schaden', haus: 'l', wohnung: null, titel: 'Licht im Treppenhaus flackert', text: 'Im zweiten Stock geht das Licht immer wieder aus.', von: 'wirth', zeit: zeit(-2, '17:20'), status: 'beauftragt', kosten: null, firma: 'Hausmeister', hausmeister: 'huber', fotos: [],
+          verlauf: [{ zeit: zeit(-2, '17:20'), wer: 'wirth', text: 'Gemeldet' }, { zeit: zeit(-1, '08:30'), wer: 'brandt', text: 'Beauftragt: Hausmeister' }] },
         { id: 'm5', art: 'schaden', haus: 'k', wohnung: null, titel: 'Müll wurde nicht abgeholt', text: 'Die Papiertonne ist seit letzter Woche voll.', von: 'winter', zeit: zeit(-1, '07:35'), status: 'beantragt', kosten: null, firma: '', fotos: [],
           verlauf: [{ zeit: zeit(-1, '07:35'), wer: 'winter', text: 'Gemeldet' }] }
       ],
       todos: [
-        { id: 't1', haus: 'l', leistung: 'treppe', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [heuteTag, andererTag].sort() }, faellig: tag(0), foto: false },
-        { id: 't2', haus: 'l', leistung: 'dampf', text: 'Eingang dampfstrahlen', rhythmus: { art: 'monat', alle: 3, seit: tag(6) }, faellig: tag(6), foto: true },
-        { id: 't3', haus: 'a', leistung: 'treppe', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [(heuteTag % 7) + 1] }, faellig: tag(1), foto: false },
-        { id: 't4', haus: 'k', leistung: 'muell', text: 'Mülltonnen zur Straße stellen', rhythmus: { art: 'woche', tage: [heuteTag] }, faellig: tag(0), foto: false },
-        { id: 't5', haus: 'a', text: 'Kellerlicht mit Bewegungsmelder nachrüsten', rhythmus: null, faellig: tag(4), foto: true },
+        { id: 't1', haus: 'l', leistung: 'treppe', fuer: 'hausmeister', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [heuteTag, andererTag].sort() }, faellig: tag(0), foto: false },
+        { id: 't2', haus: 'l', leistung: 'dampf', fuer: 'hausmeister', text: 'Eingang dampfstrahlen', rhythmus: { art: 'monat', alle: 3, seit: tag(6) }, faellig: tag(6), foto: true },
+        { id: 't3', haus: 'a', leistung: 'treppe', fuer: 'hausmeister', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [(heuteTag % 7) + 1] }, faellig: tag(1), foto: false },
+        { id: 't4', haus: 'k', leistung: 'muell', fuer: 'hausmeister', text: 'Mülltonnen zur Straße stellen', rhythmus: { art: 'woche', tage: [heuteTag] }, faellig: tag(0), foto: false },
+        { id: 't5', haus: 'a', fuer: 'hausmeister', text: 'Kellerlicht mit Bewegungsmelder nachrüsten', rhythmus: null, faellig: tag(4), foto: true },
         { id: 't6', haus: 'a', text: 'Dachrinne reinigen lassen', rhythmus: { art: 'monat', alle: 12, seit: tag(-2) }, faellig: tag(-2), foto: false },
         { id: 't7', haus: 'k', leistung: 'schorn', text: 'Schornsteinfeger organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(0) }, faellig: tag(0), foto: false },
         { id: 't8', haus: 'l', leistung: 'schorn', text: 'Schornsteinfeger organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(18) }, faellig: naechstesOrganisieren(werktag(18, '08:00'), 12), foto: false },
