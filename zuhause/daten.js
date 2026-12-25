@@ -92,7 +92,7 @@
   /* Ein vereinbarter Termin erledigt das Organisieren bis zum nächsten Mal. */
   function terminVereinbart(S, termin) {
     const l = LEISTUNGEN.find((x) => x.termin && x.name === termin.titel), t = l && S.todos.find((x) => x.haus === termin.haus && x.leistung === l.k);
-    if (t) t.faellig = naechstesOrganisieren(termin.start, t.rhythmus.alle);
+    if (t) { t.faellig = naechstesOrganisieren(termin.start, t.rhythmus.alle); delete t.zeitraum; }
     S.termine.push(termin);
   }
   /* Fällt der Termin aus, muss wieder organisiert werden. */
@@ -127,6 +127,9 @@
       { id: 'vogt', name: 'Karin Vogt', firma: 'Schreinerei Vogt', rolle: 'handwerker', beruf: 'Schreiner', art: 'sub', haeuser: ['l'], mail: 'vogt@example.org', tel: '089 99998 180' },
       { id: 'moser', name: 'Paul Moser', firma: 'Sanitär Moser', rolle: 'handwerker', beruf: 'Sanitär', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'moser@example.org', tel: '089 99998 185' },
       { id: 'lang', name: 'Eva Lang', firma: 'Elektro Lang', rolle: 'handwerker', beruf: 'Elektriker', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'lang@example.org', tel: '089 99998 190' },
+      { id: 'brandl', name: 'Max Brandl', firma: 'Kaminkehrerei Brandl', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: [], mail: 'brandl@example.org', tel: '089 99998 172' },
+      { id: 'kern', name: 'Nina Kern', firma: 'Messdienst Kern', rolle: 'handwerker', beruf: 'Messdienst', art: 'sub', haeuser: ['l', 'a'], mail: 'kern@example.org', tel: '089 99998 194' },
+      { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], mail: 'sommer@example.org', tel: '089 99998 196' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
@@ -192,11 +195,11 @@
       ],
       protokoll: [
         { id: 'p1', haus: 'l', zeit: zeit(-1, '07:10'), text: 'Gehweg gestreut', wer: 'huber', fotos: [] },
-        { id: 'p2', haus: 'l', zeit: zeit(-3, '09:30'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
+        { id: 'p2', todo: 't1', haus: 'l', zeit: zeit(-3, '09:30'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p3', haus: 'l', wohnung: 'l6', meldung: 'm4', zeit: zeit(-5, '15:30'), text: 'Bad streichen', wer: 'brandt', fotos: ['bsp:bad'] },
         { id: 'p4', haus: 'l', zeit: zeit(-8, '14:10'), text: 'Eingangsbereich gestrichen', wer: 'huber', fotos: ['bsp:eingang'] },
-        { id: 'p5', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
-        { id: 'p6', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
+        { id: 'p5', todo: 't1', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
+        { id: 'p6', todo: 't3', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p7', haus: 'a', zeit: zeit(-20, '10:45'), text: 'Rauchmelder in allen Wohnungen geprüft', wer: 'brandt', fotos: [] },
         { id: 'p8', haus: 'k', zeit: zeit(-2, '08:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] }
       ],
@@ -239,7 +242,11 @@
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
         { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
         { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
-        { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' }
+        { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' },
+        /* Frühere Besuche: Daran sieht die Hausverwaltung, wer zuletzt da war. */
+        ...[['e10', 'k', 'weiss', 'Schornsteinfeger', -323], ['e11', 'k', 'brandl', 'Schornsteinfeger', -688], ['e12', 'l', 'weiss', 'Schornsteinfeger', -347], ['e13', 'a', 'weiss', 'Schornsteinfeger', -293],
+          ['e14', 'l', 'kern', 'Prüfung der Rauchmelder', -311], ['e15', 'a', 'kern', 'Prüfung der Rauchmelder', -18], ['e16', 'l', 'kern', 'Ablesung der Heizkostenverteiler', -356], ['e17', 'a', 'sommer', 'Dachrinne reinigen lassen', -367]]
+          .map((x) => ({ id: x[0], haus: x[1], handwerker: x[2], titel: x[3], start: werktag(x[4], '08:00'), minuten: 120, ort: '', text: '', fuer: 'alle' }))
       ]
     };
   }
@@ -268,6 +275,6 @@
       outlook: 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=' + e(t.titel) + '&startdt=' + e(start.toISOString()) + '&enddt=' + e(ende.toISOString()) + '&location=' + e(ort) + '&body=' + e(t.text || '')
     };
   }
-  const D = { LEISTUNGEN: LEISTUNGEN, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
+  const D = { VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

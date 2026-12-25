@@ -99,7 +99,8 @@ D.beispieldaten().meldungen.forEach((x) => {
 });
 
 /* Der Schornsteinfeger sieht genau seinen Termin, sonst nichts vom Haus. */
-assert.deepStrictEqual(ids(S.termine, R.termin, 'weiss'), ['e4']);
+const kommende = S.termine.filter((t) => t.start.slice(0, 10) >= D.tag(0));
+assert.deepStrictEqual(ids(kommende, R.termin, 'weiss'), ['e4']);
 assert(!ids(S.meldungen, R.meldung, 'weiss').length && !S.haeuser.some((h) => R.haus(S, p('weiss'), h.id)));
 
 /* Handwerker: nur eigene Aufträge, und erst wenn sie beauftragt sind (m1 wartet noch auf Freigabe). */
@@ -136,9 +137,9 @@ assert.strictEqual(D.naechster(null, '2026-12-25'), null);
 /* Termine: Eigentümerversammlung nur für Vermieter im Haus */
 /* Der Termin mit einer Firma in der Wohnung geht nur deren Mieter und Vermieter etwas an. */
 { const t = { haus: 'l', wohnung: 'l3', fuer: 'alle' }; assert(R.termin(S, p('seidl'), t) && R.termin(S, p('brandt'), t) && !R.termin(S, p('wirth'), t) && !R.termin(S, p('falk'), t)); }
-assert.deepStrictEqual(ids(S.termine, R.termin, 'hartmann'), ['e2', 'e4']);
-assert.deepStrictEqual(ids(S.termine, R.termin, 'seidl'), ['e1', 'e2', 'e4', 'e3']);
-assert.deepStrictEqual(ids(S.termine, R.termin, 'winter'), []);
+assert.deepStrictEqual(ids(kommende, R.termin, 'hartmann'), ['e2', 'e4']);
+assert.deepStrictEqual(ids(kommende, R.termin, 'seidl'), ['e1', 'e2', 'e4', 'e3']);
+assert.deepStrictEqual(ids(kommende, R.termin, 'winter'), []);
 
 /* ---------- Leistungen: Festlegen -> To-do -> Termin -> nächstes Jahr ---------- */
 {
@@ -174,4 +175,13 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
 
 /* Nichts von fremden Servern */
 ['index.html', 'app.css', 'app.js'].forEach((f) => { const t = fs.readFileSync(path.join(ORT, f), 'utf8').replace(/http:\/\/www\.w3\.org/g, ''); assert(!/https?:\/\//.test(t), f + ' verweist nach außen'); });
+
+/* To-do organisieren: frühere Besuche liegen vor, ein neuer Termin schiebt die Frist und löscht den gewünschten Zeitraum. */
+{
+  const X = D.beispieldaten(), t = X.todos.find((x) => x.id === 't7');
+  assert(X.termine.filter((x) => x.haus === 'k' && x.titel === 'Schornsteinfeger' && x.handwerker).length >= 2);
+  t.zeitraum = { von: D.tag(3), bis: D.tag(9) };
+  D.terminVereinbart(X, { id: 'neu', haus: 'k', titel: 'Schornsteinfeger', start: D.tag(5) + 'T08:00', minuten: 60 });
+  assert(t.faellig > D.tag(200) && !t.zeitraum);
+}
 console.log('zuhause: alle Prüfungen bestanden');
