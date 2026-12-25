@@ -87,6 +87,17 @@ S.haeuser.forEach((h) => {
   S.personen.forEach((x) => { if (['mieter', 'hausmeister', 'handwerker'].includes(x.rolle)) assert(!R.dokument(S, x, d) && !R.dokument(S, x, offen), x.id); if (x.rolle === 'vermieter') assert.strictEqual(R.dokument(S, x, d), R.haus(S, x, h.id)); });
 });
 
+/* Lückenloser Verlauf: jeder Schritt bis zum heutigen Status steht drin, in der richtigen Reihenfolge. */
+D.beispieldaten().meldungen.forEach((x) => {
+  const t = x.verlauf.map((v) => v.text), hat = (a) => t.some((y) => y.startsWith(a));
+  assert(hat(x.art === 'auftrag' ? 'Auftrag erteilt' : 'Gemeldet'), x.id);
+  if (x.status !== 'beantragt') assert(hat('Gesehen und in Bearbeitung'), x.id);
+  if (x.status === 'freigabe') assert(hat('Freigabe beim Vermieter angefragt'), x.id);
+  if (['beauftragt', 'abgeschlossen'].includes(x.status)) assert(hat('Beauftragt: '), x.id);
+  if (x.status === 'abgeschlossen') assert(hat('Geschlossen'), x.id);
+  x.verlauf.forEach((v, i) => assert(v.wer && v.zeit && (!i || x.verlauf[i - 1].zeit <= v.zeit), x.id));
+});
+
 /* Der Schornsteinfeger sieht genau seinen Termin, sonst nichts vom Haus. */
 assert.deepStrictEqual(ids(S.termine, R.termin, 'weiss'), ['e4']);
 assert(!ids(S.meldungen, R.meldung, 'weiss').length && !S.haeuser.some((h) => R.haus(S, p('weiss'), h.id)));
