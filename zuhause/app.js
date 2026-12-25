@@ -1152,14 +1152,14 @@
         '<h3 class="kalender-titel">In den Kalender eintragen</h3><div class="knoepfe"><a class="knopf zwei" href="' + esc(l.google) + '" target="_blank" rel="noopener noreferrer">Google</a><a class="knopf zwei" href="' + esc(l.outlook) + '" target="_blank" rel="noopener noreferrer">Outlook</a>' + knopf('ics', 'Apple und andere', { id: t.id, k: 'knopf zwei' }) + '</div>' +
         '<p class="klein leise">„Apple und andere“ lädt eine Kalenderdatei. Auf iPhone und iPad danach unter Downloads antippen.</p>' + (R.verwalten(ich) ? knopf('termin-weg', 'Termin löschen', { id: t.id, k: 'textknopf' }) : ''));
     },
-    /* Alles ist ausgefüllt; offen bleiben nur Weisungen, Unterschrift und, wenn gewünscht, die bevollmächtigte Person. */
+    /* Alles ist ausgefüllt; offen bleiben nur Weisungen und Unterschrift. */
     vollmacht(id) {
       const t = finde(S.termine, id); if (!t || !R.termin(S, ich, t) || !istVersammlung(t)) return;
       const v = S.personen.find((p) => p.rolle === 'verwaltung'), wer = R.verwalten(ich) ? S.personen.filter((p) => p.rolle === 'vermieter' && S.wohnungen.some((w) => w.haus === t.haus && w.vermieter === p.id)) : [ich];
       if (!wer.length) { hinweis('In diesem Haus ist noch kein Vermieter eingetragen.'); return; }
       formular('Vollmacht zum ' + datum(t.start), (wer.length > 1 ? [{ n: 'wer', typ: 'wahl', label: 'Für welchen Eigentümer?', opt: wer.map((p) => [p.id, p.name]) }] : []).concat([
         { n: 'anschrift', label: 'Anschrift des Eigentümers', wert: wer[0].anschrift || '', pflicht: true }, { n: 'an', typ: 'wahl', label: 'Wer wird bevollmächtigt?', opt: [['person', 'Eine andere Person'], ['verwaltung', 'Die Hausverwaltung']] },
-        { n: 'name', label: 'Name der Person (freiwillig)' }, { n: 'ort', label: 'Anschrift der Person (freiwillig)', hilfe: 'Noch nicht entschieden? Dann bleiben im PDF Linien frei, auf denen Name und Anschrift nach dem Ausdrucken mit dem Stift eingetragen werden.' }]), 'PDF herunterladen', (f) => {
+        { n: 'name', label: 'Name der Person', pflicht: true }, { n: 'ort', label: 'Anschrift der Person', pflicht: true }]), 'PDF herunterladen', (f) => {
         const p = finde(S.personen, f.wer || wer[0].id); if (!p) return VERALTET;
         const hv = f.an === 'verwaltung', bytes = vollmachtPdf(t, { id: p.id, name: p.name, anschrift: f.anschrift }, hv ? { name: v.firma || v.name, anschrift: v.anschrift, verwaltung: true } : { name: f.name, anschrift: f.ort });
         const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })), l = document.createElement('a');
