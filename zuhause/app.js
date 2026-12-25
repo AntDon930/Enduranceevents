@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-18', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-19', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -74,11 +74,12 @@
   const finde = (liste, id) => liste.find((x) => x.id === id);
   const hausName = (h) => h.strasse + ' ' + h.nr;
   const hausVon = (id) => finde(S.haeuser, id);
-  const mieterVon = (w) => S.personen.find((p) => p.rolle === 'mieter' && p.wohnung === w);
+  const istGarage = (w) => !!w && w.art === 'garage';
+  const mieterVon = (wId) => { const w = finde(S.wohnungen, wId); return istGarage(w) ? (w.vertrag && finde(S.personen, w.vertrag.mieter)) || undefined : S.personen.find((p) => p.rolle === 'mieter' && p.wohnung === wId); };
   const neuesteZuerst = (feld) => (a, b) => (a[feld] < b[feld] ? 1 : a[feld] > b[feld] ? -1 : 0);
   const BERUFE = ['Hausmeister', 'Schornsteinfeger', 'Heizungsbauer', 'Sanitär', 'Elektriker', 'Schlosser', 'Maler', 'Dachdecker', 'Schreiner', 'Gärtner', 'Reinigung', 'Winterdienst', 'Messdienst', 'Andere Handwerker'];
   /* Welcher Beruf zu einer Meldung passt. Bestimmt nur, welche Kontakte zuerst stehen; alle anderen bleiben erreichbar. */
-  const PASST = [['Schlosser', /schloss|schlüssel|(?<!na)tür|ausgesperrt/i], ['Messdienst', /ablesung|heizkosten|rauchmelder/i], ['Heizungsbauer', /heiz(?!kosten)|therme|warmwasser|wasser wird .*kalt/i], ['Sanitär', /wasser|tropf|abfluss|rohr|toilette|dusche|\bwc\b|hahn|spül|verstopf|waschbecken/i],
+  const PASST = [['Schlosser', /schloss|schlüssel|(?<!na)tür|\btor\b|garagentor|ausgesperrt/i], ['Messdienst', /ablesung|heizkosten|rauchmelder/i], ['Heizungsbauer', /heiz(?!kosten)|therme|warmwasser|wasser wird .*kalt/i], ['Sanitär', /wasser|tropf|abfluss|rohr|toilette|dusche|\bwc\b|hahn|spül|verstopf|waschbecken/i],
     ['Elektriker', /licht|lampe|strom|steckdose|sicherung|elektr|klingel/i], ['Schreiner', /fenster|schrank|parkett|holz/i], ['Maler', /streich|farbe|schimmel|tapete/i], ['Dachdecker', /dach|regenrinne/i], ['Gärtner', /garten|hecke|baum|rasen/i], ['Schornsteinfeger', /kamin|schornstein/i], ['Winterdienst', /streudienst|winterdienst|schnee/i], ['Reinigung', /schmutz|reinig/i]];
   const berufeFuer = (m) => PASST.filter((x) => x[1].test(m.titel)).concat(PASST.filter((x) => !x[1].test(m.titel) && x[1].test(m.text || ''))).map((x) => x[0]);
   /* Nach außen steht die Firma, bei Angestellten der Name. */
@@ -101,7 +102,8 @@
   const offeneIn = (wId) => S.meldungen.filter((m) => m.wohnung === wId && offen(m) && R.meldung(S, ich, m)).length;
   const freigaben = () => S.meldungen.filter((m) => R.freigeben(S, ich, m));
   const meineHaeuser = () => S.haeuser.filter((h) => R.haus(S, ich, h.id));
-  const wohnungen = (hId) => S.wohnungen.filter((w) => w.haus === hId);
+  const wohnungen = (hId) => S.wohnungen.filter((w) => w.haus === hId && !istGarage(w));
+  const garagen = (hId) => S.wohnungen.filter((w) => w.haus === hId && istGarage(w));
   /* Hausmeister und Handwerker sehen vom Mieter nur den Nachnamen, wie am Klingelschild. */
   const klingel = (w) => { const p = mieterVon(w.id); return w.lage + (p ? ', ' + p.name.split(' ').pop() : ''); };
   /* Bei einem Besuch in mehreren Wohnungen sieht der Vermieter nur seine eigenen aufgezählt. */
@@ -125,6 +127,7 @@
     telefon: strich('<path d="M7 4h3l1.500 4-2 1.500a11 11 0 0 0 5 5l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 5 6a2 2 0 0 1 2-2z"/>'),
     mail: strich('<rect x="4" y="6" width="16" height="12" rx="1.500"/><path d="m4.500 7.500 7.500 6 7.500-6"/>'),
     start: strich('<path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/>'),
+    garage: strich('<path d="M3.5 20V10L12 5l8.5 5v10M7 20v-8h10v8M7 15h10M7 17.5h10"/>'),
     haus: strich('<path d="M5 21V4h14v17M3 21h18"/><path d="M9 8h1.5M13.5 8H15M9 12h1.5M13.5 12H15M10.5 21v-4h3v4"/>'),
     meldung: strich('<path d="M14.5 6.5a4 4 0 0 0-5.3 5L4 16.700V20h3.300l5.200-5.200a4 4 0 0 0 5-5.300L15 12l-3-3z"/>'),
     todo: strich('<path d="M4 6l1.500 1.500L8 5M4 12l1.500 1.500L8 11M4 18l1.500 1.500L8 17M12 6h8M12 12h8M12 18h8"/>'),
@@ -180,6 +183,7 @@
   const KIND = '<circle cx="0" cy="11.4" r="2.1"/><path d="M-2.4 19v-1.7a2 2 0 0 1 2-2h.8a2 2 0 0 1 2 2V19zM-1.1 19v3M1.1 19v3"/>';
   const HAUSHALTBILD = { frau: [[FRAU, 17]], mann: [[MANN, 17]], paar: [[MANN, 11], [FRAU, 22.5]], familie: [[MANN, 6], [KIND, 16.5], [FRAU, 27.5]] };
   const haushaltName = (p) => (HAUSHALTE.find((x) => x[0] === (p && p.haushalt)) || HAUSHALTE[0])[1];
+  const garageBild = '<span class="haushalt" aria-hidden="true">' + I.garage + '</span>';
   const haushaltBild = (p) => '<span class="haushalt"' + (p && HAUSHALTBILD[p.haushalt] ? ' role="img" aria-label="' + haushaltName(p) + '"' : ' aria-hidden="true"') + '><svg viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
     (p ? (HAUSHALTBILD[p.haushalt] || []).map((x) => '<g transform="translate(' + x[1] + ' 0)">' + x[0] + '</g>').join('') || '<circle cx="17" cy="8" r="4"/><path d="M9.5 20c1-4 4-5.5 7.5-5.5s6.5 1.5 7.5 5.5"/>' : '') + '</svg></span>';
   const MARKE = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 31 32 16l18 15v18H14z" fill="#fff"/><path d="M10 33 32 14l22 19" fill="none" stroke="#639CC5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 49V37h10v12z" fill="#EB2F33"/></svg>';
@@ -277,7 +281,7 @@
       return '<div class="kontakt"><div class="angebot"><b>' + esc(a.firma) + '</b><span class="zahl">' + (a.kosten == null ? 'Angefragt' : esc(euro(a.kosten))) + '</span></div><div class="wege">' + (d ? knopf('dokument', 'Ansehen', { id: d.id, k: 'kontaktweg' }) : '') + (v ? (a.kosten == null ? knopf('angebot-eintragen', 'Angebot eintragen', { id: id, k: 'kontaktweg' }) : knopf('bearbeiten', 'Beauftragen', { id: id, k: 'kontaktweg' })) : '') + '</div></div>'; }), ''), v ? plus('angebot-eintragen', 'Angebot', m.id) : '');
   }
   const besuchZu = (m) => S.termine.find((t) => t.meldung === m.id && D.terminEnde(t) >= jetzt());
-  const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + zeitVon(m)) + '</small></div>' + marke(m) + '</a>';
+  const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? istGarage(finde(S.wohnungen, m.wohnung)) ? finde(S.wohnungen, m.wohnung).lage : 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + zeitVon(m)) + '</small></div>' + marke(m) + '</a>';
   /* In Listen steht nur, DASS es Fotos gibt. Zu sehen sind sie nach dem Anklicken. */
   const inWohnung = (p) => !!(p.wohnung || p.wohnungen);
   function protokollZeile(p, mitOrt) {
@@ -390,7 +394,7 @@
   }
   /* Je Haus links die Mieter, rechts was für das ganze Haus gilt. Angebote und Aushänge stehen auf der Seite des Hauses. */
   const dokumenteJeMieter = () => seite('Dokumente', 'Links die Mieter, rechts Haus und Rechnungen', '<a class="knopf" href="#/rechnungen">' + I.abrechnung + 'Alle Rechnungen</a>') + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
-    teil('Mieter', wohnungen(h.id).filter((w) => R.meine(S, ich, w.id) && mieterVon(w.id)).map((w) => '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '">' + haushaltBild(mieterVon(w.id)) + '<div><b>' + esc(mieterVon(w.id).name) + '</b><small>' + esc(w.lage) + '</small></div>' + I.weiter + '</a>'), 'Zurzeit kein Mieter.') + '</div><div>' +
+    teil('Mieter', wohnungen(h.id).concat(garagen(h.id)).filter((w) => R.meine(S, ich, w.id) && mieterVon(w.id)).map((w) => '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '">' + (istGarage(w) ? garageBild : haushaltBild(mieterVon(w.id))) + '<div><b>' + esc(mieterVon(w.id).name) + '</b><small>' + esc(w.lage) + '</small></div>' + I.weiter + '</a>'), 'Zurzeit kein Mieter.') + '</div><div>' +
     teil('Haus', termine(h.id).filter(istVersammlung).map(vollmachtZeile).concat(hausDokumente(h.id).filter((d) => !d.thema && d.art !== 'Bekanntmachung').map((d) => dokumentZeile(d))), 'Noch keine Dokumente.') + rechnungenVerweis(h.id) + '</div></div>')).join('');
   const istVersammlung = (t) => t.titel === 'Eigentümerversammlung' && ['vermieter', 'verwaltung'].includes(ich.rolle);
   const vollmachtZeile = (t) => '<button type="button" class="zeile" data-a="vollmacht" data-id="' + esc(t.id) + '">' + I.dokument + '<div><b>Vollmacht für die Eigentümerversammlung</b><small>' + esc('Am ' + datum(t.start) + ' · fertig ausgefüllt zum Unterschreiben') + '</small></div></button>';
@@ -398,7 +402,7 @@
    * Bei der eigenen Entlastung darf die Verwaltung nicht selbst abstimmen, deshalb der Satz zur Untervollmacht. */
   function vollmachtPdf(t, wer, bevoll) {
     const h = hausVon(t.haus), aus = [], stift = document.createElement('canvas').getContext('2d'), L = 62, RAND = 533;
-    const eigene = S.wohnungen.filter((w) => w.haus === t.haus && w.vermieter === wer.id).map((w) => w.lage), v = S.personen.find((p) => p.rolle === 'verwaltung') || {};
+    const eigene = S.wohnungen.filter((w) => w.haus === t.haus && w.vermieter === wer.id).map((w) => w.lage), mitGarage = garagen(t.haus).some((w) => w.vermieter === wer.id), v = S.personen.find((p) => p.rolle === 'verwaltung') || {};
     let y = 772;
     const absatz = (text, o) => {
       o = Object.assign({ g: 11, x: L, ab: 8 }, o); stift.font = (o.fett ? 'bold ' : '') + o.g + 'px Helvetica, Arial, sans-serif'; y -= o.ab;
@@ -408,7 +412,7 @@
     const feld = (name, wert) => { y -= 23; aus.push({ t: name, x: L, y: y, g: 11 }); if (wert) { const y0 = y; y += 11 * 1.4; absatz(wert, { x: 190, ab: 0, fett: true }); if (y > y0) y = y0; } else aus.push({ linie: [190, y - 3, RAND] }); };
     absatz('Vollmacht für die Eigentümerversammlung', { g: 18, fett: true, ab: 0 });
     absatz('Wohnungseigentümergemeinschaft ' + hausName(h) + ', ' + h.ort, { ab: 4 });
-    absatz('Eigentümer', { fett: true, g: 12, ab: 18 }); feld('Name', wer.name); feld('Anschrift', wer.anschrift); feld(eigene.length === 1 ? 'Wohnung' : 'Wohnungen', eigene.join(', '));
+    absatz('Eigentümer', { fett: true, g: 12, ab: 18 }); feld('Name', wer.name); feld('Anschrift', wer.anschrift); feld(mitGarage ? 'Einheiten' : eigene.length === 1 ? 'Wohnung' : 'Wohnungen', eigene.join(', '));
     absatz('Bevollmächtigt wird', { fett: true, g: 12, ab: 18 }); feld('Name', bevoll.name); feld('Anschrift', bevoll.anschrift);
     absatz('Ich bevollmächtige die genannte Person, mich in der Eigentümerversammlung am ' + alsDatum(t.start).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) + ' um ' + t.start.slice(11, 16) + ' Uhr' + (t.ort ? ' (' + t.ort + ')' : '') + ' zu vertreten und dort für mich abzustimmen. Sie darf alle Erklärungen abgeben, die zur Tagesordnung gehören.', { ab: 20 });
     absatz('Die Vollmacht gilt nur für diese Versammlung. Ich kann sie jederzeit widerrufen.', {});
@@ -452,7 +456,7 @@
         const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id || betrifft(m)), neueDokumente = hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30));
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
           '<div class="spalten"><div class="melden">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') + knopf('melden', 'Schaden melden', { k: 'knopf zwei' }) + '</div>' +
-          '<div>' + (termine().length ? terminListe(w.haus) : '') + hausprotokoll(w.haus, 5, meine) + (neueDokumente.length ? abschnitt('Aktuelle Dokumente', liste(neueDokumente.map((d) => dokumentZeile(d)), '')) : '') + '</div></div>';
+          '<div>' + (termine().length ? terminListe(w.haus) : '') + (R.haus(S, ich, w.haus) ? hausprotokoll(w.haus, 5, meine) : '') + (neueDokumente.length ? abschnitt('Aktuelle Dokumente', liste(neueDokumente.map((d) => dokumentZeile(d)), '')) : '') + '</div></div>';
       }
       if (ich.rolle === 'handwerker') {
         const ms = meldungen();
@@ -568,7 +572,7 @@
     },
     daten() {
       const w = finde(S.wohnungen, ich.wohnung);
-      return seite('Meine Daten', w ? ortVon({ haus: w.haus, wohnung: w.id }) + ', ' + w.qm + ' m²' : '', knopf('kontakt', 'Telefon oder E-Mail ändern', { k: 'knopf zwei' })) + '<section>' + personAngaben(ich) + '</section>' + '<p class="leise">Stimmt etwas am Vertrag nicht? Dann bitte bei der Hausverwaltung melden.</p>';
+      return seite('Meine Daten', w ? ortVon({ haus: w.haus, wohnung: w.id }) + (w.qm ? ', ' + w.qm + ' m²' : '') : '', knopf('kontakt', 'Telefon oder E-Mail ändern', { k: 'knopf zwei' })) + '<section>' + (istGarage(w) ? angaben([['Name', ich.name], ['Telefon', ich.tel || 'nicht angegeben'], ['E-Mail', ich.mail || 'nicht angegeben']]) : personAngaben(ich)) + '</section>' + meineGaragen().map((g) => abschnitt(g.lage, garageAngaben(g))).join('') + '<p class="leise">Stimmt etwas am Vertrag nicht? Dann bitte bei der Hausverwaltung melden.</p>';
     },
     /* Alle, die am Haus arbeiten, mit Profil und Historie. */
     personal(id, beruf) {
@@ -600,7 +604,7 @@
       const hm = ich.rolle === 'hausmeister', v = R.verwalten(ich) || hm, hs = meineHaeuser(), eigene = (h) => wohnungen(h.id).filter((w) => hm || R.meine(S, ich, w.id)).length;
       const offene = (h) => (v ? todos((t) => t.haus === h.id) : meldungen().filter((m) => m.haus === h.id && offen(m) && !nurInfo(m))).length;
       const was = v ? 'offene To-dos' : 'offene Meldungen', einheiten = hs.reduce((n, h) => n + eigene(h), 0);
-      return seite(v ? 'Häuser' : 'Häuser und Mieter', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten'), R.verwalten(ich) ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
+      return seite(v ? 'Häuser' : 'Häuser und Mieter', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten') + (n => n ? ', ' + n + (n === 1 ? ' Garage oder Stellplatz' : ' Garagen und Stellplätze') : '')(hs.reduce((k, h) => k + garagen(h.id).filter((g) => R.meine(S, ich, g.id)).length, 0)), R.verwalten(ich) ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
         '<section class="tabelle"><div class="reihe kopfreihe" aria-hidden="true"><span>Nr.</span><span>Adresse</span><span>Wohn&shy;einheiten</span><span>' + (v ? 'Offene To&#8209;dos' : 'Offene Meldungen') + '</span><span></span></div><ul>' +
         hs.map((h, i) => '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" target="_blank" aria-label="' + esc((i + 1) + ': ' + hausName(h) + ', ' + h.ort + ', ' + eigene(h) + ' Wohneinheiten, ' + offene(h) + ' ' + was + ', öffnet einen neuen Tab') + '"><span>' + (i + 1) + '</span><span><b>' + esc(hausName(h)) + '</b><small>' + esc(h.ort) + '</small></span><span>' + eigene(h) + '</span><span>' + offene(h) + '</span>' + I.weiter + '</a></li>').join('') + '</ul></section>';
     },
@@ -612,7 +616,7 @@
       const hier = (f) => meldungen().filter((m) => m.haus === id && offen(m) && f(m));
       return zurueck('#/haeuser', 'Alle Häuser') + seiteHaus(h, hausName(h), h.ort, v ? knopf('eintrag', 'Eintrag ins Protokoll', { i: I.plus, id: h.id }) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id })) +
         /* Links alles rund um Wohnungen und Mieter, rechts alles, was das Haus betrifft. */
-        '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section>' +
+        '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section>' + garagenListe(h) +
         (v ? meldungsListe('Meldungen aus den Wohnungen', hier((m) => m.wohnung), 'Nichts offen.') + abschnitt('Wohnungsprotokoll', liste(protokoll((p) => p.haus === id && inWohnung(p)).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : inWohnungen(id, 20)) + '</div><div>' +
         (v ? terminListe(id, plus('termin-neu', 'Termin', h.id)) + meldungsListe('Meldungen im Haus', hier((m) => !m.wohnung), 'Nichts offen.') +
           abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) +
@@ -624,6 +628,11 @@
       const w = finde(S.wohnungen, id);
       if (!w || !R.meine(S, ich, id) || ich.rolle === 'mieter') return SEITEN.fehlt();
       const h = hausVon(w.haus), p = mieterVon(id), v = R.verwalten(ich), e = finde(S.personen, w.vermieter);
+      if (istGarage(w)) return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, w.lage, hausName(h) + (v && e ? ', Eigentümer: ' + e.name : ''), v ? (w.vertrag ? knopf('garage-frei', 'Mietende eintragen', { id: id, k: 'knopf zwei' }) : knopf('garage-vermieten', 'Vermieten', { i: I.plus, id: id })) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id + '/' + id })) +
+        '<div class="spalten"><div>' + abschnitt('Vertrag', garageAngaben(w) + '<p>' + esc(p ? '' : garageStand(w)) + '</p>', v && p ? knopf('garage-vermieten', 'Ändern', { id: id, k: 'textknopf' }) : '') +
+        (p ? abschnitt('Mieter', angaben([['Name', p.name], ['Wohnt', wohntIn(p) ? 'Im Haus, ' + wohntIn(p) : 'Nicht im Haus']]) + '<div class="wege">' + anrufen(p) + mailen(p) + '</div>') : '') + '</div><div>' +
+        (p ? abschnitt('Dokumente', kacheln(id), plus('hochladen', 'Hochladen', id), '#/dokumente/alle/' + esc(id)) : '') +
+        meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') + '</div></div>';
       const kopf = v ? (p ? knopf('auszug', 'Auszug eintragen', { id: id, k: 'knopf zwei' }) : knopf('mieter-neu', 'Mieter eintragen', { i: I.plus, id: id })) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id + '/' + id });
       return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, p ? p.name : 'Zurzeit frei', w.lage + ', ' + w.qm + ' m²' + (v && e ? ', Vermieter: ' + e.name : ''), kopf) +
         '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p), v ? knopf('haushalt', 'Haushalt ändern', { id: p.id, k: 'textknopf' }) : '') : '') + '</div><div>' +
@@ -638,10 +647,10 @@
     },
     geld() {
       if (!R.verwalten(ich)) return SEITEN.fehlt();
-      const miete = (h) => wohnungen(h.id).map((w) => mieterVon(w.id)).filter(Boolean).reduce((s, p) => s + p.kalt + p.neben, 0);
+      const miete = (h) => wohnungen(h.id).map((w) => mieterVon(w.id)).filter(Boolean).reduce((s, p) => s + p.kalt + p.neben, 0) + garagen(h.id).reduce((s, g) => s + ((g.vertrag || {}).miete || 0), 0);
       const gebuehr = (h) => wohnungen(h.id).length * h.gebuehr, summe = (l, f) => l.reduce((s, x) => s + f(x), 0), offenR = S.rechnungen.filter((r) => !r.bezahlt);
       return seite('Finanzen', 'Übersicht je Haus, ohne Verbindung zu einem Bankkonto', knopf('rechnung', 'Rechnung eintragen', { i: I.plus })) +
-        '<div class="summen"><div><b>' + esc(euro(summe(offenR, (r) => r.betrag))) + '</b><span>offene Rechnungen</span></div><div><b>' + esc(euro(summe(S.haeuser, gebuehr))) + '</b><span>Verwaltungsgebühr im Monat</span></div><div><b>' + esc(euro(summe(S.haeuser, miete))) + '</b><span>vereinbarte Mieten im Monat</span></div><div><b>' + S.wohnungen.filter((w) => !mieterVon(w.id)).length + '</b><span>freie Wohnungen</span></div></div>' +
+        '<div class="summen"><div><b>' + esc(euro(summe(offenR, (r) => r.betrag))) + '</b><span>offene Rechnungen</span></div><div><b>' + esc(euro(summe(S.haeuser, gebuehr))) + '</b><span>Verwaltungsgebühr im Monat</span></div><div><b>' + esc(euro(summe(S.haeuser, miete))) + '</b><span>vereinbarte Mieten im Monat</span></div><div><b>' + S.wohnungen.filter((w) => !istGarage(w) && !mieterVon(w.id)).length + '</b><span>freie Wohnungen</span></div></div>' +
         S.haeuser.map((h) => abschnitt(hausName(h), '<p class="leise klein" style="padding-top:10px">' + esc('Gebühr ' + euro(gebuehr(h)) + ' im Monat (' + wohnungen(h.id).length + ' × ' + euro(h.gebuehr) + '), Mieten ' + euro(miete(h))) + '</p>' + rechnungen(h), plus('gebuehr', 'Gebühr ändern', h.id).replace(I.plus, ''))).join('');
     },
     fehlt: () => seite('Hier gibt es nichts zu sehen', 'Die Seite existiert nicht oder gehört zu einem anderen Zugang.') + '<a class="knopf" href="#/start">Zur Startseite</a>'
@@ -664,6 +673,16 @@
   function rechnungen(h) {
     const rs = S.rechnungen.filter((r) => r.haus === h.id).sort((a, b) => a.bezahlt - b.bezahlt || neuesteZuerst('datum')(a, b));
     return liste(rs.map((r) => '<div class="kontakt eine">' + rechnungZeile(r) + (r.bezahlt ? '' : knopf('bezahlt', 'Als bezahlt', { id: r.id, k: 'textknopf' })) + '</div>'), 'Keine Rechnungen.');
+  }
+  /* Garagen und Stellplätze je Haus: wer sie hat und was sie kostet. */
+  const garageStand = (g) => { const p = mieterVon(g.id); return p ? p.name + (wohntIn(p) ? ', ' + wohntIn(p) : ', nicht im Haus') + ' · ' + euro(g.vertrag.miete) : g.vertrag && g.vertrag.selbst ? 'Eigentümer nutzt ihn selbst'.replace('ihn', /^Garage/.test(g.typ) ? 'sie' : 'ihn') : 'Zurzeit frei'; };
+  const wohntIn = (p) => { const w = finde(S.wohnungen, p.wohnung); return w && !istGarage(w) ? w.lage : ''; };
+  const meineGaragen = () => S.wohnungen.filter((w) => istGarage(w) && w.vertrag && w.vertrag.mieter === ich.id);
+  const garageAngaben = (g) => { const x = g.vertrag || {}; return angaben([['Art', g.typ], x.seit ? ['Vermietet seit', datum(x.seit)] : null, x.miete ? ['Miete im Monat', euro(x.miete)] : null, x.schluessel ? ['Schlüssel', x.schluessel] : null]); };
+  function garagenListe(h) {
+    const v = R.verwalten(ich), gs = garagen(h.id).filter((g) => R.meine(S, ich, g.id));
+    if (!v && !gs.length) return '';
+    return abschnitt('Garagen und Stellplätze', liste(gs.map((g) => { const n = offeneIn(g.id); return '<a class="zeile" href="#/wohnung/' + esc(g.id) + '">' + garageBild + '<div><b>' + esc(g.lage) + '</b><small>' + esc(garageStand(g)) + '</small></div>' + (n ? '<span class="punkt" role="img" aria-label="' + n + ' offen">' + n + '</span>' : '') + I.weiter + '</a>'; }), 'Noch keine angelegt.'), v ? plus('garage-neu', 'Hinzufügen', h.id) : '');
   }
   function wohnungsListe(h) {
     return liste(wohnungen(h.id).filter((w) => R.meine(S, ich, w.id)).map((w) => { const p = mieterVon(w.id), n = offeneIn(w.id); return '<a class="zeile" href="#/wohnung/' + esc(w.id) + '">' + haushaltBild(p) + '<div><b>' + esc(p ? p.name : 'Zurzeit frei') + '</b><small>' + esc(w.lage + ', ' + w.qm + ' m²') + '</small></div>' + (n ? '<span class="punkt" role="img" aria-label="' + n + ' offen">' + n + '</span>' : '') + I.weiter + '</a>'; }), 'Noch keine Wohnungen.');
@@ -827,8 +846,8 @@
   const WAEHLEN = ['', 'Bitte wählen'];
   function einheiten(hId, nurWohnung) {
     const o = nurWohnung ? [] : [[hId, 'Ganzes Haus oder draußen']];
-    if (ich.rolle === 'hausmeister') return o.concat(wohnungen(hId).map((w) => [hId + '/' + w.id, klingel(w)]));
-    wohnungen(hId).filter((w) => R.meine(S, ich, w.id)).forEach((w) => { const p = mieterVon(w.id); if (p || !nurWohnung) o.push([hId + '/' + w.id, w.lage + ', ' + (p ? p.name : 'zurzeit frei')]); });
+    if (ich.rolle === 'hausmeister') return o.concat(wohnungen(hId).concat(garagen(hId)).map((w) => [hId + '/' + w.id, klingel(w)]));
+    wohnungen(hId).concat(garagen(hId)).filter((w) => R.meine(S, ich, w.id)).forEach((w) => { const p = mieterVon(w.id); if (p || !nurWohnung) o.push([hId + '/' + w.id, w.lage + ', ' + (p ? p.name : istGarage(w) ? garageStand(w).toLowerCase() : 'zurzeit frei')]); });
     return o;
   }
   const hausOptionen = (nurWohnung) => meineHaeuser().filter((h) => einheiten(h.id, nurWohnung).length).map((h) => [h.id, hausName(h)]);
@@ -882,7 +901,7 @@
       const m = ich.rolle === 'mieter', w = m && finde(S.wohnungen, ich.wohnung);
       if (ich.rolle === 'vermieter' || (m && !w)) return;
       formular(m ? 'Schaden melden' : 'Meldung anlegen', [
-        ...(m ? [{ n: 'ort', typ: 'wahl', label: 'Wo ist es?', opt: [[w.haus + '/' + w.id, 'In meiner Wohnung'], [w.haus, 'Im Haus oder draußen']], pflicht: true }] : ortsfelder()),
+        ...(m ? [{ n: 'ort', typ: 'wahl', label: 'Wo ist es?', opt: (istGarage(w) ? [] : [[w.haus + '/' + w.id, 'In meiner Wohnung'], [w.haus, 'Im Haus oder draußen']]).concat(meineGaragen().map((g) => [g.haus + '/' + g.id, g.lage])), pflicht: true }] : ortsfelder()),
         { n: 'schon', typ: 'html', versteckt: true }, { n: 'titel', label: 'Was ist los?', pflicht: true, hilfe: 'Zum Beispiel: Haustür schließt nicht' },
         { n: 'text', typ: 'lang', label: 'Beschreibung' }, FOTOFELD, { n: 'notfall', typ: 'haken', label: 'Notfall, zum Beispiel Wasser läuft aus oder die Heizung ist aus' }, { n: 'anders', typ: 'haken', label: 'Es ist etwas anderes', versteckt: true }], m ? 'Absenden' : 'Anlegen', async (f) => {
         const gleich = !f.ort.includes('/') && !f.anders && offenImHaus(f.ort).find((x) => klingtWie(f.titel + ' ' + f.text, x));
@@ -1482,7 +1501,40 @@
         aendern(() => S.personen.push({ id: neueId('u'), name: f.name, rolle: 'mieter', haushalt: f.haushalt, wohnung: wId, geboren: f.geboren, seit: f.seit, kalt: f.kalt, neben: f.neben || 0, kaution: f.kaution || 0, tel: f.tel, mail: f.mail }), 'Eingetragen. Der Zugang steht bei der Anmeldung unter „Als andere Person ansehen“.');
       });
     },
-    auszug(wId) { const p = mieterVon(wId); if (p && darfVerwalten()) aendern(() => { p.wohnung = null; }, p.name + ' ist ausgezogen, die Wohnung ist frei'); },
+    auszug(wId) {
+      const p = mieterVon(wId); if (!p || !darfVerwalten()) return;
+      const g = S.wohnungen.find((w) => istGarage(w) && w.vertrag && w.vertrag.mieter === p.id); /* eine gemietete Garage läuft weiter */
+      aendern(() => { p.wohnung = g ? g.id : null; }, p.name + ' ist ausgezogen, die Wohnung ist frei' + (g ? '. ' + g.lage + ' bleibt gemietet.' : ''));
+    },
+    'garage-neu'(hId) {
+      if (!darfVerwalten() || !hausVon(hId)) return;
+      formular('Garage oder Stellplatz', [{ n: 'typ', typ: 'wahl', label: 'Was ist es?', opt: ['Garage', 'Stellplatz in der Tiefgarage', 'Stellplatz im Freien'].map((a) => [a, a]) }, { n: 'n', typ: 'number', label: 'Wie viele davon?', wert: 1, pflicht: true, hilfe: 'Sie werden fortlaufend nummeriert.' }, { n: 'v', typ: 'wahl', label: 'Eigentümer', opt: S.personen.filter((p) => p.rolle === 'vermieter').map((p) => [p.id, p.name]), pflicht: true }], 'Hinzufügen', (f) => {
+        const n = +f.n, wort = f.typ.split(' ')[0]; if (!(Number.isInteger(n) && n > 0 && n <= 200)) return 'Bitte eine Anzahl zwischen 1 und 200 angeben.';
+        aendern(() => { const ab = garagen(hId).filter((g) => g.lage.startsWith(wort)).reduce((k, g) => Math.max(k, +g.lage.split(' ').pop() || 0), 0); for (let i = 1; i <= n; i++) S.wohnungen.push({ id: neueId('g'), haus: hId, art: 'garage', lage: wort + ' ' + (ab + i), typ: f.typ, vermieter: f.v }); }, n === 1 ? 'Hinzugefügt' : n + ' hinzugefügt');
+      });
+    },
+    /* An Mieter im Haus, an Leute von außerhalb oder vom Eigentümer selbst genutzt. */
+    'garage-vermieten'(gId) {
+      const g0 = finde(S.wohnungen, gId); if (!istGarage(g0) || !darfVerwalten()) return;
+      const x0 = g0.vertrag || {}, p0 = x0.mieter && finde(S.personen, x0.mieter), leute = S.personen.filter((p) => p.rolle === 'mieter' && p.wohnung && (p === p0 || wohnungen(g0.haus).some((w) => w.id === p.wohnung)));
+      formular(g0.lage + (p0 ? ' ändern' : ' vermieten'), [{ n: 'wer', typ: 'wahl', label: 'An wen?', opt: leute.map((p) => [p.id, p.name + (wohntIn(p) ? ', ' + wohntIn(p) : '')]).concat([['neu', 'Jemand von außerhalb']], p0 ? [] : [['selbst', 'Der Eigentümer nutzt sie selbst']]), wert: x0.mieter || '' },
+        { n: 'name', label: 'Name', pflicht: true, versteckt: true }, { n: 'tel', typ: 'tel', label: 'Telefon', versteckt: true }, { n: 'mail', typ: 'email', label: 'E-Mail', versteckt: true },
+        { n: 'miete', typ: 'geld', label: 'Miete im Monat in Euro', wert: x0.miete == null ? '' : x0.miete, pflicht: true }, { n: 'seit', typ: 'date', label: 'Mietbeginn', wert: x0.seit || heute(), pflicht: true }, { n: 'schluessel', label: 'Schlüssel oder Handsender', wert: x0.schluessel || '', hilfe: 'Zum Beispiel: 2 Handsender' }], 'Speichern', (f) => {
+        const g = finde(S.wohnungen, gId); if (!g) return VERALTET;
+        aendern(() => {
+          const alt = g.vertrag && g.vertrag.mieter, von = alt && finde(S.personen, alt);
+          if (f.wer === 'selbst') { g.vertrag = { selbst: true }; return; }
+          let wer = f.wer;
+          if (wer === 'neu') { wer = neueId('u'); S.personen.push({ id: wer, name: f.name, rolle: 'mieter', wohnung: g.id, tel: f.tel, mail: f.mail, seit: f.seit, kalt: f.miete, neben: 0, kaution: 0 }); }
+          if (von && von.id !== wer && von.wohnung === g.id) von.wohnung = null;
+          g.vertrag = { mieter: wer, miete: f.miete, seit: f.seit, schluessel: f.schluessel || undefined };
+        }, 'Gespeichert');
+      }, (form) => { const w = form.elements.wer.value; ['name', 'tel', 'mail'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = w !== 'neu'; }); ['miete', 'seit', 'schluessel'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = w === 'selbst'; }); });
+    },
+    'garage-frei'(gId) {
+      const g = finde(S.wohnungen, gId), p = mieterVon(gId); if (!istGarage(g) || !darfVerwalten() || !g.vertrag) return;
+      aendern(() => { delete g.vertrag; if (p && p.wohnung === gId) p.wohnung = null; }, g.lage + ' ist frei');
+    },
 
     rechnung(hId) {
       if (!darfVerwalten()) return;

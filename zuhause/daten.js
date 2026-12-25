@@ -153,6 +153,14 @@
     mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225, 'familie');
     mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225, '');
 
+    /* Garagen und Stellplätze: eigener Eigentümer, eigener Mietvertrag, auch an Leute von außerhalb. */
+    mieter('reuter', 'Tobias Reuter', 'lg2', '1981-05-09', '2024-03-01', 85, 0, '');
+    const garage = (id, haus, lage, typ, vermieter, vertrag) => wohnungen.push(Object.assign({ id: id, haus: haus, art: 'garage', lage: lage, typ: typ, vermieter: vermieter }, vertrag ? { vertrag: vertrag } : {}));
+    garage('lg1', 'l', 'Garage 1', 'Garage', 'seidl', { mieter: 'hartmann', miete: 75, seit: '2023-05-01', schluessel: '2 Handsender' });
+    garage('lg2', 'l', 'Garage 2', 'Garage', 'falk', { mieter: 'reuter', miete: 85, seit: '2024-03-01', schluessel: '1 Handsender' });
+    garage('lg3', 'l', 'Stellplatz 1', 'Stellplatz im Freien', 'seidl');
+    garage('ag1', 'a', 'Stellplatz 1', 'Stellplatz in der Tiefgarage', 'falk', { selbst: true });
+
     return {
       haeuser: [
         { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },

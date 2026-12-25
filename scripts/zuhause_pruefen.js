@@ -42,7 +42,10 @@ assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'neu'), ['m3', 'm6']);
 S.personen.pop(); p('hartmann').wohnung = 'l3';
 
 /* Vermieter: eigene Wohnungen und das Haus, nicht die des anderen */
-assert.deepStrictEqual(ids(S.wohnungen, (s, i, w) => R.meine(s, i, w.id), 'seidl'), ['l3', 'l6', 'a2']);
+assert.deepStrictEqual(ids(S.wohnungen, (s, i, w) => R.meine(s, i, w.id), 'seidl'), ['l3', 'l6', 'a2', 'lg1', 'lg3']);
+/* Wer nur eine Garage gemietet hat, sieht sie, aber nichts vom Haus. */
+assert(R.meine(S, p('reuter'), 'lg2') && !R.haus(S, p('reuter'), 'l') && !R.meine(S, p('reuter'), 'lg1') && R.meine(S, p('hartmann'), 'lg1') && R.haus(S, p('hartmann'), 'l'));
+assert(!S.protokoll.some((x) => R.protokoll(S, p('reuter'), x)) && !S.meldungen.some((x) => R.meldung(S, p('reuter'), x)) && !S.termine.some((x) => R.termin(S, p('reuter'), x)));
 assert(!ids(S.meldungen, R.meldung, 'seidl').includes('m5') && !ids(S.dokumente, R.dokument, 'seidl').includes('d8'));
 assert(!ids(S.meldungen, R.meldung, 'falk').includes('m1') && !R.freigeben(S, p('falk'), m('m1')));
 assert(R.freigeben(S, p('seidl'), m('m1')) && !R.freigeben(S, p('brandt'), m('m1')));

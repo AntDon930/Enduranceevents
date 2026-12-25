@@ -11,11 +11,13 @@
   function meine(S, ich, wId) {
     const w = wId && finde(S.wohnungen, wId);
     if (!w) return false;
-    if (ich.rolle === 'mieter') return ich.wohnung === wId;
+    /* Garagen und Stellplätze sind Einheiten wie Wohnungen (art: 'garage'), ihr Mietvertrag steht an der Einheit. */
+    if (ich.rolle === 'mieter') return ich.wohnung === wId || (!!w.vertrag && w.vertrag.mieter === ich.id);
     if (ich.rolle === 'vermieter') return w.vermieter === ich.id;
     return ich.rolle === 'verwaltung';
   }
-  const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' ? (finde(S.haeuser, hId) || {}).hausmeister === ich.id : S.wohnungen.some((w) => w.haus === hId && meine(S, ich, w.id)));
+  /* Wer nur eine Garage gemietet hat, wohnt nicht im Haus und sieht dort nichts weiter. */
+  const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' ? (finde(S.haeuser, hId) || {}).hausmeister === ich.id : S.wohnungen.some((w) => w.haus === hId && !(ich.rolle === 'mieter' && w.art === 'garage') && meine(S, ich, w.id)));
   /* Wohnungsbezogenes sieht nur, wem die Wohnung gehört oder wer dort wohnt;
    * was das ganze Haus betrifft, sehen alle im Haus. */
   const sieht = (S, ich, x) => (x.wohnung ? meine(S, ich, x.wohnung) : haus(S, ich, x.haus));
