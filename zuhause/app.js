@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-13', WER = 'zuhause-wer-1';
+  const SPEICHER = 'zuhause-demo-14', WER = 'zuhause-wer-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -340,9 +340,9 @@
       themen.map((t) => teil(esc(t), da.filter((d) => d.thema === t).map((d) => dokumentZeile(d)), '')).join('');
   }
   /* Je Haus links die Mieter, rechts was für das ganze Haus gilt. Angebote und Aushänge stehen auf der Seite des Hauses. */
-  const dokumenteJeMieter = () => seite('Dokumente', 'Links die Mieter, rechts alles zum Haus') + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
+  const dokumenteJeMieter = () => seite('Dokumente', 'Links die Mieter, rechts Haus und Rechnungen') + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
     teil('Mieter', wohnungen(h.id).filter((w) => R.meine(S, ich, w.id) && mieterVon(w.id)).map((w) => '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '">' + haushaltBild(mieterVon(w.id)) + '<div><b>' + esc(mieterVon(w.id).name) + '</b><small>' + esc(w.lage) + '</small></div>' + I.weiter + '</a>'), 'Zurzeit kein Mieter.') + '</div><div>' +
-    teil('Haus', hausDokumente(h.id).filter((d) => !d.thema && d.art !== 'Bekanntmachung').map((d) => dokumentZeile(d)), 'Noch keine Dokumente.') + '</div></div>')).join('');
+    teil('Haus', hausDokumente(h.id).filter((d) => !d.thema && d.art !== 'Bekanntmachung').map((d) => dokumentZeile(d)), 'Noch keine Dokumente.') + teil('Rechnungen', S.rechnungen.filter((r) => r.haus === h.id && R.rechnung(S, ich, r)).sort(neuesteZuerst('datum')).map(rechnungZeile), 'Noch keine Rechnungen für die eigenen Wohnungen.') + '</div></div>')).join('');
   const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const n = ordnerInhalt(o[0], wId).length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
   /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
   const freigabeZeile = (m) => '<a class="wartet" href="#/meldung/' + esc(m.id) + '"><b>Freigabe nötig</b><span>' + esc(m.titel) + '</span><b class="preis">' + esc(euro(m.kosten)) + '</b>' + I.weiter + '</a>';
@@ -520,7 +520,7 @@
       if (!R.verwalten(ich)) return SEITEN.fehlt();
       const miete = (h) => wohnungen(h.id).map((w) => mieterVon(w.id)).filter(Boolean).reduce((s, p) => s + p.kalt + p.neben, 0);
       const gebuehr = (h) => wohnungen(h.id).length * h.gebuehr, summe = (l, f) => l.reduce((s, x) => s + f(x), 0), offenR = S.rechnungen.filter((r) => !r.bezahlt);
-      return seite('Geld', 'Übersicht je Haus, ohne Verbindung zu einem Bankkonto', knopf('rechnung', 'Rechnung eintragen', { i: I.plus })) +
+      return seite('Finanzen', 'Übersicht je Haus, ohne Verbindung zu einem Bankkonto', knopf('rechnung', 'Rechnung eintragen', { i: I.plus })) +
         '<div class="summen"><div><b>' + esc(euro(summe(offenR, (r) => r.betrag))) + '</b><span>offene Rechnungen</span></div><div><b>' + esc(euro(summe(S.haeuser, gebuehr))) + '</b><span>Verwaltungsgebühr im Monat</span></div><div><b>' + esc(euro(summe(S.haeuser, miete))) + '</b><span>vereinbarte Mieten im Monat</span></div><div><b>' + S.wohnungen.filter((w) => !mieterVon(w.id)).length + '</b><span>freie Wohnungen</span></div></div>' +
         S.haeuser.map((h) => abschnitt(hausName(h), '<p class="leise klein" style="padding-top:10px">' + esc('Gebühr ' + euro(gebuehr(h)) + ' im Monat (' + wohnungen(h.id).length + ' × ' + euro(h.gebuehr) + '), Mieten ' + euro(miete(h))) + '</p>' + rechnungen(h), plus('gebuehr', 'Gebühr ändern', h.id).replace(I.plus, ''))).join('');
     },
@@ -537,9 +537,13 @@
     return abschnitt('Überfällig', liste(spaet.map((t) => todoZeile(t, true)), 'Nichts überfällig.'), spaet.length ? '<span class="punkt">' + spaet.length + '</span>' : '') +
       abschnitt('Heute', liste(todos((t) => t.faellig === heute()).map((t) => todoZeile(t, true)), 'Für heute ist alles erledigt.'), rechts);
   }
+  function rechnungZeile(r) {
+    const ort = r.wohnung ? (finde(S.wohnungen, r.wohnung) || {}).lage : R.verwalten(ich) ? 'Ganzes Haus' : '';
+    return '<button type="button" class="zeile" data-a="rechnung-zeigen" data-id="' + esc(r.id) + '">' + I.abrechnung + '<div><b>' + esc(r.text) + '</b><small>' + esc([ort, datum(r.datum)].filter(Boolean).join(' · ')) + '</small></div><span class="rechnungswert"><span class="zahl">' + esc(euro(r.betrag)) + '</span><small>' + (r.bezahlt ? 'Bezahlt' : 'Offen') + '</small></span></button>';
+  }
   function rechnungen(h) {
     const rs = S.rechnungen.filter((r) => r.haus === h.id).sort((a, b) => a.bezahlt - b.bezahlt || neuesteZuerst('datum')(a, b));
-    return liste(rs.map((r) => '<div class="zeile"><div><b>' + esc(r.text) + '</b><small>' + esc(datum(r.datum)) + '</small></div><span class="zahl">' + esc(euro(r.betrag)) + '</span>' + (r.bezahlt ? '<span class="status fertig">Bezahlt</span>' : knopf('bezahlt', 'Als bezahlt', { id: r.id, k: 'textknopf' })) + '</div>'), 'Keine Rechnungen.');
+    return liste(rs.map((r) => '<div class="kontakt eine">' + rechnungZeile(r) + (r.bezahlt ? '' : knopf('bezahlt', 'Als bezahlt', { id: r.id, k: 'textknopf' })) + '</div>'), 'Keine Rechnungen.');
   }
   function wohnungsListe(h) {
     return liste(wohnungen(h.id).filter((w) => R.meine(S, ich, w.id)).map((w) => { const p = mieterVon(w.id), n = offeneIn(w.id); return '<a class="zeile" href="#/wohnung/' + esc(w.id) + '">' + haushaltBild(p) + '<div><b>' + esc(p ? p.name : 'Zurzeit frei') + '</b><small>' + esc(w.lage + ', ' + w.qm + ' m²') + '</small></div>' + (n ? '<span class="punkt" role="img" aria-label="' + n + ' offen">' + n + '</span>' : '') + I.weiter + '</a>'; }), 'Noch keine Wohnungen.');
@@ -550,7 +554,7 @@
     vermieter: [['start', 'Start', I.start], ['haeuser', 'Häuser', I.haus], ['meldungen', 'Aufträge', I.meldung], ['dokumente', 'Dokumente', I.dokument]],
     handwerker: [['start', 'Aufträge', I.meldung]],
     hausmeister: [['start', 'Heute', I.start], ['haeuser', 'Häuser', I.haus]],
-    verwaltung: [['start', 'Heute', I.start], ['meldungen', 'Meldungen', I.meldung], ['todos', 'To-dos', I.todo], ['haeuser', 'Häuser', I.haus], ['geld', 'Geld', I.geld], ['personal', 'Personal', I.person]]
+    verwaltung: [['start', 'Heute', I.start], ['meldungen', 'Meldungen', I.meldung], ['todos', 'To-dos', I.todo], ['haeuser', 'Häuser', I.haus], ['geld', 'Finanzen', I.geld], ['personal', 'Personal', I.person]]
   };
   const GEHOERT = { todo: 'todos', dokumente: 'haeuser', meldung: 'meldungen', haus: 'haeuser', wohnung: 'haeuser' };
 
@@ -897,18 +901,18 @@
       let m = finde(S.meldungen, id); if (!m || !darfVerwalten() || !['bearbeitung', 'beauftragt'].includes(m.status)) return;
       formular('Meldung schließen', [
         { n: 'text', typ: 'lang', label: 'Was wurde gemacht?', pflicht: true, wert: m.fertig || '' }, m.fertig ? Object.assign({}, FOTOFELD, { hilfe: 'Freiwillig, die Arbeit ist schon gemeldet' }) : Object.assign({}, FOTOFELD, { hilfe: m.wohnung ? 'Ein Foto als Nachweis ist nötig' : 'Freiwillig' }), BEISPIEL,
-        { n: 'betrag', typ: 'geld', label: 'Rechnungsbetrag in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: 'Landet als offene Rechnung unter Geld' }, { n: 'datei', typ: 'datei', label: 'Protokoll oder Rechnung der Firma', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Mieter sehen es nicht.' }], 'Schließen', async (f) => {
+        { n: 'betrag', typ: 'geld', label: 'Rechnungsbetrag in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: 'Landet als offene Rechnung unter Finanzen' }, { n: 'datei', typ: 'datei', label: 'Protokoll oder Rechnung der Firma', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Mieter sehen es nicht.' }], 'Schließen', async (f) => {
         const bilder = await beleg(f, !!m.wohnung && !m.fertig, m.wohnung ? 'bsp:bad' : 'bsp:eingang'), datei = f.datei && await dateiInhalt(f.datei);
         m = finde(S.meldungen, id);
         if (!m || !['bearbeitung', 'beauftragt'].includes(m.status)) return VERALTET;
         aendern(() => {
-          if (datei) anheften(m, 'Protokoll', '', datei);
+          const dok = datei && anheften(m, 'Protokoll', '', datei);
           S.termine = S.termine.filter((t) => t.meldung !== m.id || t.start < jetzt());
           m.status = 'abgeschlossen'; delete m.ablehnung; delete m.ungeloest; m.fotos = m.fotos.concat(bilder); eintrag(m, 'Geschlossen. ' + f.text);
           const p = { id: neueId('p'), haus: m.haus, meldung: m.id, zeit: jetzt(), text: m.titel + ': erledigt', wer: ich.id, fotos: bilder };
           if (m.wohnung) p.wohnung = m.wohnung;
           S.protokoll.push(p);
-          if (f.betrag) { m.kosten = f.betrag; S.rechnungen.push({ id: neueId('r'), haus: m.haus, text: (m.firma ? m.firma + ', ' : '') + m.titel, betrag: f.betrag, datum: heute(), bezahlt: false }); }
+          if (f.betrag) { m.kosten = f.betrag; S.rechnungen.push({ id: neueId('r'), haus: m.haus, wohnung: m.wohnung || undefined, meldung: m.id, dokument: dok || undefined, text: (m.firma ? m.firma + ', ' : '') + m.titel, betrag: f.betrag, datum: heute(), bezahlt: false }); }
         }, 'Geschlossen und im Protokoll vermerkt');
       });
     },
@@ -1059,10 +1063,16 @@
       oeffne(d.titel, angaben([['Art', d.art], d.thema ? ['Maßnahme', d.thema] : null, ['Datum', datum(d.datum)], ['Abgelegt von', von ? (von.rolle === 'verwaltung' ? 'Hausverwaltung' : von.name) : 'Hausverwaltung'], ich.rolle !== 'mieter' ? ['Gehört zu', ortVon(d)] : null, R.hausDokument(d) && ich.rolle !== 'mieter' ? ['Sichtbar für', d.fuer === 'alle' ? 'Alle im Haus' : 'Vermieter und Hausverwaltung'] : null]) + datei + (darfEntfernen(d) ? knopf('dokument-weg', 'Dokument entfernen', { id: d.id, k: 'textknopf' }) : '') + (d.meldung && location.hash !== '#/meldung/' + d.meldung ? '<a class="textknopf" href="#/meldung/' + esc(d.meldung) + '">Zur Meldung</a>' : ''));
     },
     oeffnen(id) {
-      const d = finde(S.dokumente, id); if (!d || !d.inhalt || !R.dokument(S, ich, d)) return;
+      const d = finde(S.dokumente, id) || finde(S.rechnungen, id); if (!d || !d.inhalt || !(S.rechnungen.includes(d) ? R.rechnung : R.dokument)(S, ich, d)) return;
       const roh = atob(d.inhalt.split(',')[1]), b = new Uint8Array(roh.length); for (let i = 0; i < roh.length; i++) b[i] = roh.charCodeAt(i);
       const url = URL.createObjectURL(new Blob([b], { type: 'application/pdf' }));
       const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+    },
+    'rechnung-zeigen'(id) {
+      const r = finde(S.rechnungen, id); if (!r || !R.rechnung(S, ich, r)) return;
+      const d = r.dokument && finde(S.dokumente, r.dokument), m = r.meldung && finde(S.meldungen, r.meldung);
+      const datei = d && R.dokument(S, ich, d) ? knopf('dokument', 'Datei ansehen', { id: d.id }) : r.inhalt ? (/^data:image/.test(r.inhalt) ? '<div class="gross">' + bild(r.inhalt) + '</div>' : knopf('oeffnen', 'PDF öffnen', { id: r.id })) : '<p class="leise">' + (r.datei ? esc(r.datei) + ' ist größer als 1 MB. Die Vorführung merkt sich nur den Namen.' : 'Zu dieser Rechnung ist keine Datei abgelegt.') + '</p>';
+      oeffne('Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], ['Datum', datum(r.datum)], ['Betrag', euro(r.betrag)], ['Status', r.bezahlt ? 'Bezahlt' : 'Offen']]) + datei + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
     },
     'eintrag-zeigen'(id) {
       const p = finde(S.protokoll, id); if (!p || !R.protokoll(S, ich, p)) return;
@@ -1202,7 +1212,10 @@
 
     rechnung(hId) {
       if (!darfVerwalten()) return;
-      formular('Rechnung eintragen', [{ n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '' }, { n: 'text', label: 'Firma und Leistung', pflicht: true }, { n: 'betrag', typ: 'geld', label: 'Betrag in Euro', pflicht: true }, { n: 'datum', typ: 'date', label: 'Rechnungsdatum', wert: heute(), pflicht: true }, { n: 'bezahlt', typ: 'haken', label: 'Schon bezahlt' }], 'Eintragen', (f) => { aendern(() => S.rechnungen.push({ id: neueId('r'), haus: f.haus, text: f.text, betrag: f.betrag, datum: f.datum, bezahlt: f.bezahlt }), 'Rechnung eingetragen'); });
+      formular('Rechnung eintragen', ortsfelder(hId).concat([{ n: 'text', label: 'Firma und Leistung', pflicht: true }, { n: 'betrag', typ: 'geld', label: 'Betrag in Euro', pflicht: true }, { n: 'datum', typ: 'date', label: 'Rechnungsdatum', wert: heute(), pflicht: true }, { n: 'datei', typ: 'datei', label: 'Rechnung als Datei', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Gehört sie zu einer Wohnung, sieht deren Vermieter sie.' }, { n: 'bezahlt', typ: 'haken', label: 'Schon bezahlt' }]), 'Eintragen', async (f) => {
+        const datei = f.datei && await dateiInhalt(f.datei), o = f.ort.split('/');
+        aendern(() => S.rechnungen.push(Object.assign({ id: neueId('r'), haus: o[0], text: f.text, betrag: f.betrag, datum: f.datum, bezahlt: f.bezahlt }, o[1] ? { wohnung: o[1] } : {}, datei ? { datei: datei.name, inhalt: datei.inhalt } : {})), 'Rechnung eingetragen');
+      }, ortNachHaus());
     },
     bezahlt(id) { const r = finde(S.rechnungen, id); if (r && darfVerwalten()) aendern(() => { r.bezahlt = true; }, 'Als bezahlt vermerkt'); },
     gebuehr(hId) { const h = hausVon(hId); if (h && darfVerwalten()) formular('Gebühr für ' + hausName(h), [{ n: 'g', typ: 'geld', label: 'Je Wohnung und Monat in Euro', wert: h.gebuehr, pflicht: true }], 'Speichern', (f) => { aendern(() => { hausVon(hId).gebuehr = f.g; }, 'Gespeichert'); }); }

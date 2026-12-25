@@ -60,6 +60,8 @@
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
     /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
     kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
+    /* Rechnungen: Verwaltung alle, Vermieter nur die für eigene Wohnungen, alle anderen keine. */
+    rechnung: (S, ich, r) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && meine(S, ich, r.wohnung)),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     verwalten: (ich) => ich.rolle === 'verwaltung',

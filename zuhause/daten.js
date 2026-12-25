@@ -232,10 +232,12 @@
         { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' }
       ],
       rechnungen: [
-        { id: 'r1', haus: 'l', text: 'Malerbetrieb Horn, Bad 2. OG rechts', betrag: 640, datum: tag(-4), bezahlt: false },
+        { id: 'r1', haus: 'l', wohnung: 'l6', meldung: 'm4', text: 'Malerbetrieb Horn, Bad streichen', betrag: 640, datum: tag(-4), bezahlt: false },
         { id: 'r2', haus: 'l', text: 'Reinigungsmittel und Streugut', betrag: 86.4, datum: tag(-9), bezahlt: true },
         { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true },
-        { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false }
+        { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false },
+        { id: 'r5', haus: 'a', wohnung: 'a2', meldung: 'm1', text: 'Heizungsbau Klein, Untersuchung der Therme', betrag: 95, datum: tag(-2), bezahlt: false },
+        { id: 'r6', haus: 'l', wohnung: 'l3', text: 'Sanitär Moser, Wasserhahn erneuert', betrag: 148.5, datum: tag(-120), bezahlt: true }
       ],
       gesehen: {}, mitgeteilt: {},
       termine: [

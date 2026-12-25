@@ -187,4 +187,7 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
   D.terminVereinbart(X, { id: 'neu', haus: 'k', titel: 'Schornsteinfeger', start: D.tag(5) + 'T08:00', minuten: 60 });
   assert(t.faellig > D.tag(200) && !t.zeitraum);
 }
+/* Rechnungen: Vermieter nur für eigene Wohnungen, nie die des Hauses; Mieter und Handwerker keine. */
+assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6']);
+['hartmann', 'huber', 'klein', 'falk'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).some((x) => ['r1', 'r2', 'r5', 'r6'].includes(x))));
 console.log('zuhause: alle Prüfungen bestanden');
