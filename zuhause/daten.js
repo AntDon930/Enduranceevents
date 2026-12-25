@@ -130,9 +130,9 @@
       { id: 'brandl', name: 'Max Brandl', firma: 'Kaminkehrerei Brandl', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: [], mail: 'brandl@example.org', tel: '089 99998 172' },
       { id: 'kern', name: 'Nina Kern', firma: 'Messdienst Kern', rolle: 'handwerker', beruf: 'Messdienst', art: 'sub', haeuser: ['l', 'a'], mail: 'kern@example.org', tel: '089 99998 194' },
       { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], mail: 'sommer@example.org', tel: '089 99998 196' },
-      { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
-      { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
-      { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
+      { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
+      { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112', anschrift: 'Musterallee 7, 20000 Hamburg' },
+      { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119', anschrift: 'Musterstraße 21, 80000 München' }
     ];
     const mieter = (id, name, wohnung, geboren, seit, kalt, neben, haushalt) => {
       personen.push({ id: id, name: name, rolle: 'mieter', haushalt: haushalt, wohnung: wohnung, geboren: geboren, seit: seit, kalt: kalt, neben: neben, kaution: kalt * 3,
@@ -280,6 +280,27 @@
       outlook: 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=' + e(t.titel) + '&startdt=' + e(start.toISOString()) + '&enddt=' + e(ende.toISOString()) + '&location=' + e(ort) + '&body=' + e(t.text || '')
     };
   }
-  const D = { VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
+  /* ---------- PDF: eine Seite A4 mit Text und Linien, ohne fremde Bibliothek ----------
+   * inhalt: [{ t: Text, x, y, g: Größe, fett }] oder [{ linie: [x1, y, x2] }], gemessen in Punkt von links unten.
+   * Die Schrift ist die eingebaute Helvetica, sie kennt westeuropäische Zeichen; andere verlieren ihr Häkchen. */
+  const WIN = { '€': 0x80, '„': 0x84, '–': 0x96, '“': 0x93, '”': 0x94, '’': 0x92, '…': 0x85 };
+  const pdfText = (t) => [...String(t)].map((c) => {
+    if (WIN[c]) return String.fromCharCode(WIN[c]);
+    if (c.charCodeAt(0) > 255 || c.length > 1) { const roh = c.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); return roh.length === 1 && roh.charCodeAt(0) < 128 ? roh : '?'; }
+    return c < ' ' ? ' ' : c;
+  }).join('').replace(/[\\()]/g, '\\$&');
+  function pdf(titel, inhalt) {
+    const z = inhalt.map((e) => (e.linie ? '0.6 w ' + e.linie[0] + ' ' + e.linie[1] + ' m ' + e.linie[2] + ' ' + e.linie[1] + ' l S' : 'BT /F' + (e.fett ? 2 : 1) + ' ' + e.g + ' Tf ' + e.x + ' ' + e.y + ' Td (' + pdfText(e.t) + ') Tj ET')).join('\n');
+    const schrift = (n) => '<< /Type /Font /Subtype /Type1 /BaseFont /' + n + ' /Encoding /WinAnsiEncoding >>';
+    const teile = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>', '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>',
+      schrift('Helvetica'), schrift('Helvetica-Bold'), '<< /Length ' + z.length + ' >>\nstream\n' + z + '\nendstream', '<< /Title (' + pdfText(titel) + ') >>'];
+    let aus = '%PDF-1.4\n'; const stellen = [];
+    teile.forEach((t, i) => { stellen.push(aus.length); aus += (i + 1) + ' 0 obj\n' + t + '\nendobj\n'; });
+    const ende = aus.length;
+    aus += 'xref\n0 ' + (teile.length + 1) + '\n0000000000 65535 f \n' + stellen.map((s) => String(s).padStart(10, '0') + ' 00000 n \n').join('') + 'trailer\n<< /Size ' + (teile.length + 1) + ' /Root 1 0 R /Info 7 0 R >>\nstartxref\n' + ende + '\n%%EOF\n';
+    return Uint8Array.from(aus, (c) => c.charCodeAt(0));
+  }
+
+  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

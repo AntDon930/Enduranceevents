@@ -190,4 +190,8 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
 /* Rechnungen: Vermieter nur für eigene Wohnungen, nie die des Hauses; Mieter und Handwerker keine. */
 assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6', 'r7', 'r8']);
 ['hartmann', 'huber', 'klein', 'falk'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).some((x) => ['r1', 'r2', 'r5', 'r6'].includes(x))));
+/* PDF: Die Verweistabelle muss auf den Anfang jedes Objekts zeigen, Umlaute und Klammern müssen stimmen. */
+{ const roh = Buffer.from(D.pdf('Prüfung', [{ t: 'Straße (Grün) č €', x: 50, y: 700, g: 11 }, { linie: [50, 600, 200] }])).toString('latin1');
+  [...roh.matchAll(/^(\d{10}) 00000 n /gm)].forEach((m, i) => assert(roh.slice(+m[1]).startsWith((i + 1) + ' 0 obj')));
+  assert(roh.includes('Stra\u00dfe \\(Gr\u00fcn\\) c \u0080') && roh.startsWith('%PDF-')); }
 console.log('zuhause: alle Prüfungen bestanden');
