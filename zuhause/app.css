@@ -107,6 +107,8 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .wartet + .spalten { margin-top: 24px; }
 @media (max-width: 480px) { .wartet .preis { display: none; } }
 .teil { margin-top: 16px; font-size: .875rem; font-weight: 600; color: var(--grau); }
+.filter { min-height: 36px; max-width: 55%; padding: 0 6px; border: 1px solid var(--stein); border-radius: 8px; background: #fff; font-size: .875rem; font-weight: 600; }
+@media (pointer: coarse) { .filter { font-size: 1rem; min-height: 40px; } } /* unter 16 px zoomt das iPhone hinein */
 .spalte { font-size: .875rem; font-weight: 600; color: var(--grau); }
 
 .info-zeile { min-height: 54px; color: var(--grau); font-size: .9375rem; }

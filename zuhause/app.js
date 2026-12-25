@@ -206,7 +206,13 @@
   const kuemmert = (m) => (m.status === 'beantragt' ? 'Die Hausverwaltung ist informiert' : 'Die Hausverwaltung kümmert sich');
   const infoZeile = (m) => '<a class="zeile info-zeile" href="#/meldung/' + esc(m.id) + '"><div>' + esc(m.titel) + '<small>' + esc((ich.rolle === 'mieter' ? '' : ortVon(m) + ' · ') + kuemmert(m)) + '</small></div></a>';
   const infoListe = () => { const ms = meldungen().filter((m) => nurInfo(m) && offen(m)); return ms.length ? abschnitt('Im Haus', liste(ms.map(infoZeile), '')) : ''; };
-  const meldungsListe = (titel, ms, leer) => abschnitt(titel, liste(ms.map(meldungZeile), leer), ms.length ? '<span class="spalte">Status</span>' : '');
+  /* Stehen mehrere Status in einer Liste, wird die Spaltenüberschrift zum Filter. Er gilt, bis die Seite wechselt. */
+  let statusFilter = {};
+  function meldungsListe(titel, ms, leer) {
+    const alle = [...new Set(ms.map((m) => statusVon(m)[0]))], wahl = alle.includes(statusFilter[titel]) ? statusFilter[titel] : '';
+    const rechts = alle.length > 1 ? '<select class="filter" data-filter="' + esc(titel) + '" aria-label="' + esc(titel) + ' nach Status filtern"><option value="">Status: alle</option>' + alle.map((a) => '<option' + (a === wahl ? ' selected' : '') + '>' + esc(a) + '</option>').join('') + '</select>' : ms.length ? '<span class="spalte">Status</span>' : '';
+    return abschnitt(titel, liste(ms.filter((m) => !wahl || statusVon(m)[0] === wahl).map(meldungZeile), leer), rechts);
+  }
   const angaben = (paare) => '<dl class="angaben">' + paare.filter(Boolean).map((p) => '<div' + (p[2] ? ' class="summe"' : '') + '><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>';
   const personAngaben = (p) => angaben([['Name', p.name], ['Geboren am', datum(p.geboren)], ['Telefon', p.tel || 'nicht angegeben'], ['E-Mail', p.mail || 'nicht angegeben'], ['Mietbeginn', datum(p.seit)], ['Kaltmiete', euro(p.kalt)], ['Nebenkosten', euro(p.neben)], ['Miete gesamt', euro(p.kalt + p.neben), 1], ['Kaution', euro(p.kaution)]]);
 
@@ -388,6 +394,7 @@
   function zeichne() {
     const teile = (location.hash.slice(2) || 'start').split('/').map((t) => { try { return decodeURIComponent(t); } catch (e) { return ''; } });
     const wo = ich ? ich.id + location.hash : 'tuer', neu = wo !== letzteSeite;
+    if (neu) statusFilter = {};
     if (!ich) { app.innerHTML = anmeldung(); document.title = 'Zuhause'; } else {
       const name = Object.prototype.hasOwnProperty.call(SEITEN, teile[0]) ? teile[0] : 'fehlt', punkte = NAV[ich.rolle];
       const erlaubt = punkte.some((p) => p[0] === name) || (name === 'dokumente' ? teile[2] : GEHOERT[name]);
@@ -819,7 +826,11 @@
     const el = ev.target.closest('[data-a]');
     if (el && A[el.dataset.a]) A[el.dataset.a](el.dataset.id, el);
   });
-  document.addEventListener('change', (ev) => { if (ev.target.id === 'andere' && ev.target.value) A.rein(ev.target.value); });
+  document.addEventListener('change', (ev) => {
+    const titel = ev.target.dataset.filter;
+    if (ev.target.id === 'andere' && ev.target.value) A.rein(ev.target.value);
+    if (titel) { statusFilter[titel] = ev.target.value; zeichne(); app.querySelector('[data-filter="' + CSS.escape(titel) + '"]').focus({ preventScroll: true }); }
+  });
   window.addEventListener('hashchange', () => { if (blatt.open) blatt.close(); zeichne(); });
   zeichne();
 })();
