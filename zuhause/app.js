@@ -178,9 +178,11 @@
     if (m.status === 'abgeschlossen') return ['Erledigt', 'fertig'];
     if (m.status === 'freigabe') return ich.rolle === 'mieter' ? ['In Prüfung', ''] : [R.freigeben(S, ich, m) ? 'Freigabe nötig' : 'Wartet auf Freigabe', R.freigeben(S, ich, m) ? 'rot' : ''];
     if (m.status === 'bearbeitung') return ['In Bearbeitung', ''];
-    return v ? [m.ablehnung ? 'Abgelehnt' : 'Neu', 'rot'] : [m.art === 'auftrag' ? 'Beauftragt' : 'Gemeldet', ''];
+    if (m.ablehnung && ich.rolle !== 'mieter') return ['Nicht einverstanden', v ? 'rot' : ''];
+    return v ? ['Neu', 'rot'] : [m.art === 'auftrag' ? 'Beauftragt' : 'Gemeldet', ''];
   }
-  const marke = (m) => { const s = statusVon(m); return '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; };
+  const ungelesen = (m) => (m.neuFuer || []).includes(ich.id);
+  const marke = (m) => { if (ungelesen(m)) return '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); return '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; };
   const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '"><div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + wann(m.zeit)) + '</small></div>' + marke(m) + '</a>';
   /* In Listen steht nur, DASS es Fotos gibt. Zu sehen sind sie nach dem Anklicken. */
   function protokollZeile(p, mitOrt) {
@@ -260,7 +262,7 @@
   const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const n = ordnerInhalt(o[0], wId).length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
   /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
   const freigabeZeile = (m) => '<a class="wartet" href="#/meldung/' + esc(m.id) + '"><b>Freigabe nötig</b><span>' + esc(m.titel) + '</span><b class="preis">' + esc(euro(m.kosten)) + '</b>' + I.weiter + '</a>';
-  const freigabeFrage = (m) => '<p>Die Hausverwaltung bittet um Freigabe von <b>' + esc(euro(m.kosten)) + '</b>' + (m.firma ? ' für ' + esc(m.firma) : '') + '.</p><div class="knoepfe">' + knopf('freigeben', 'Freigeben', { id: m.id }) + knopf('ablehnen', 'Ablehnen', { id: m.id, k: 'knopf zwei' }) + '</div>';
+  const freigabeFrage = (m) => '<p>Die Hausverwaltung bittet um Freigabe von <b>' + esc(euro(m.kosten)) + '</b>' + (m.firma ? ' für ' + esc(m.firma) : '') + '.</p><div class="knoepfe">' + knopf('freigeben', 'Freigeben', { id: m.id }) + knopf('ablehnen', 'Nicht einverstanden', { id: m.id, k: 'knopf zwei' }) + '</div>';
 
   /* ---------- Seiten ---------- */
   const SEITEN = {
@@ -296,7 +298,7 @@
       const v = R.verwalten(ich), kosten = R.kosten(S, ich, m) && m.kosten;
       let tun = '';
       if (R.freigeben(S, ich, m)) tun = freigabeFrage(m);
-      else if (v && m.status === 'beantragt') tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter hat abgelehnt: ' + esc(m.ablehnung) + '</p>' : '') + '<div class="knoepfe">' + knopf('bearbeiten', 'In Bearbeitung nehmen', { id: m.id }) + '</div>';
+      else if (v && m.status === 'beantragt') tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter ist nicht einverstanden: ' + esc(m.ablehnung) + '</p>' : '') + '<div class="knoepfe">' + knopf('bearbeiten', m.ablehnung ? 'Neuen Vorschlag machen' : 'In Bearbeitung nehmen', { id: m.id }) + '</div>';
       else if (v && m.status === 'bearbeitung') tun = '<div class="knoepfe">' + knopf('abschliessen', 'Abschließen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
       else if (v && m.status === 'freigabe') tun = '<p class="leise">Der Vermieter ist um Freigabe gebeten. Kommt sie per E-Mail oder Telefon, hier eintragen.</p><div class="knoepfe">' + knopf('freigabe-eintragen', 'Freigabe eintragen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
       else if (!v && offen(m)) tun = '<p class="beruhigt">' + I.haken + '<span>' + esc(kuemmert(m)) + '. Es ist nichts weiter zu tun.</span></p>';
@@ -305,7 +307,7 @@
         '<section>' + tun + '</section><div class="spalten"><div><section>' + (m.text ? '<p class="beschreibung">' + esc(m.text) + '</p>' : '') + fotos('meldung', m.id, m.fotos) + '</section><section>' +
         angaben([nurInfo(m) ? null : ['Stand', statusVon(m)[0]], nurInfo(m) ? null : [m.art === 'auftrag' ? 'Beauftragt von' : 'Gemeldet von', akteur(m, m.von)], m.firma ? ['Firma', m.firma] : null, kosten ? ['Kosten', euro(kosten)] : null]) + '</section>' +
         abschnitt('Dokumente', liste(unterlagen(m).map((d) => dokumentZeile(d)), v ? 'Noch keine. Zum Beispiel das Angebot der Firma anhängen.' : 'Noch keine Dokumente.'), R.anhaengen(S, ich, m) ? plus('anhaengen', 'Dokument', m.id) : '') + '</div>' +
-        abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small>' + vorOrtProtokoll(m, x) + '</li>').join('') + '</ul>', v ? plus('vor-ort', 'Vor-Ort-Termin', m.id) : '') + '</div>';
+        abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small>' + vorOrtProtokoll(m, x) + '</li>').join('') + '</ul>', R.anhaengen(S, ich, m) ? plus(v ? 'verlauf-neu' : 'nachricht', v ? 'Eintrag' : 'Nachricht', m.id) : '') + '</div>';
     },
     /* Drei Ordner als Kacheln, dahinter je eine Liste. Mit der Kennung einer
      * Wohnung zeigt derselbe Weg nur, was zu diesem Mieter gehört. */
@@ -416,12 +418,14 @@
     if (!ich) { app.innerHTML = anmeldung(); document.title = 'Zuhause'; } else {
       const name = Object.prototype.hasOwnProperty.call(SEITEN, teile[0]) ? teile[0] : 'fehlt', punkte = NAV[ich.rolle];
       const erlaubt = punkte.some((p) => p[0] === name) || (name === 'dokumente' ? teile[2] : GEHOERT[name]);
-      const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => m.status === 'beantragt').length : 0, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
+      const post = meldungen().filter(ungelesen);
+      const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : ich.rolle === 'mieter' ? post.length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => m.status === 'beantragt' || ungelesen(m)).length : post.length, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
       const offeneSeite = name === 'meldung' && finde(S.meldungen, teile[1]);
       const aktiv = ich.rolle === 'mieter' && name === 'meldung' ? 'start' : offeneSeite && nurInfo(offeneSeite) ? 'haeuser' : name === 'dokumente' && !teile[2] ? name : GEHOERT[name] || name;
       app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/start">' + MARKE + 'Zuhause</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + ROLLEN[ich.rolle] + '</small></span></button></header><div class="seite"><nav class="nav" aria-label="Hauptmenü">' +
         punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : '') + '</a>').join('') +
         '</nav></div><main>' + (erlaubt ? SEITEN[name](teile[1], teile[2]) : SEITEN.fehlt()) + '</main></div>';
+      if (offeneSeite && ungelesen(offeneSeite)) { offeneSeite.neuFuer = offeneSeite.neuFuer.filter((p) => p !== ich.id); schreib(SPEICHER, JSON.stringify(S)); }
       const h1 = app.querySelector('h1');
       document.title = (h1 ? h1.textContent + ' · ' : '') + 'Zuhause';
     }
@@ -516,6 +520,14 @@
     if (!l.length && w.beispiel) l.push(zeichnung);
     if (!l.length && noetig) throw klage('Hier gehört ein Foto als Nachweis dazu.');
     return l;
+  }
+  /* Ein Eintrag, von dem die anderen Beteiligten erfahren: Sie sehen „Neue Nachricht“, bis sie die Meldung öffnen. */
+  function eintragen(m, x) {
+    const w = m.wohnung && finde(S.wohnungen, m.wohnung), mieter = m.mieter || m.von;
+    const alle = S.personen.filter((p) => p.rolle === 'verwaltung').map((p) => p.id).concat(w ? w.vermieter : [], x.intern ? [] : mieter);
+    m.verlauf.push(Object.assign({ zeit: jetzt(), wer: ich.id }, x));
+    m.verlauf.sort((a, b) => (a.zeit < b.zeit ? -1 : a.zeit > b.zeit ? 1 : 0));
+    m.neuFuer = [...new Set((m.neuFuer || []).concat(alle))].filter((p) => p !== ich.id);
   }
   const eintrag = (m, text, intern) => m.verlauf.push(Object.assign({ zeit: jetzt(), wer: ich.id, text: text }, intern ? { intern: true } : {}));
   /* Erst das Haus, dann die Wohneinheit mit Namen. Werte von ort: 'haus' (ganzes Haus) oder 'haus/wohnung'. */
@@ -618,14 +630,14 @@
     'freigabe-eintragen'(id) {
       const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || m0.status !== 'freigabe') return;
       formular('Freigabe eintragen', [
-        { n: 'wie', typ: 'wahl', label: 'Was hat der Vermieter gesagt?', opt: [['per E-Mail', 'Freigabe per E-Mail'], ['am Telefon', 'Freigabe am Telefon'], ['persönlich', 'Freigabe persönlich'], ['nein', 'Abgelehnt'], ['ohne', 'Keine Antwort, trotzdem weitermachen']] },
+        { n: 'wie', typ: 'wahl', label: 'Was hat der Vermieter gesagt?', opt: [['per E-Mail', 'Freigabe per E-Mail'], ['am Telefon', 'Freigabe am Telefon'], ['persönlich', 'Freigabe persönlich'], ['nein', 'Nicht einverstanden'], ['ohne', 'Keine Antwort, trotzdem weitermachen']] },
         { n: 'grund', typ: 'lang', label: 'Begründung', pflicht: true, versteckt: true },
         { n: 'datei', typ: 'datei', label: 'Nachweis', hilfe: 'Freiwillig, zum Beispiel die E-Mail. ' + DATEIHILFE }], 'Eintragen', async (f) => {
         const datei = f.datei && await dateiInhalt(f.datei), m = finde(S.meldungen, id);
         if (!m || m.status !== 'freigabe') return VERALTET;
         aendern(() => {
           if (datei) anheften(m, 'Freigabe', '', datei);
-          if (f.wie === 'nein') { m.status = 'beantragt'; m.ablehnung = f.grund; eintrag(m, 'Vermieter hat abgelehnt: ' + f.grund, true); return; }
+          if (f.wie === 'nein') { m.status = 'beantragt'; m.ablehnung = f.grund; eintrag(m, 'Vermieter nicht einverstanden: ' + f.grund, true); return; }
           m.status = 'bearbeitung'; m.freigegeben = f.wie !== 'ohne';
           eintrag(m, f.wie === 'ohne' ? 'Ohne Freigabe weitergemacht: ' + f.grund : 'Freigabe ' + f.wie + ' erhalten', true);
           eintrag(m, 'In Bearbeitung' + (m.firma ? ', beauftragt: ' + m.firma : ''));
@@ -634,10 +646,12 @@
     },
     ablehnen(id) {
       let m = finde(S.meldungen, id); if (!m || !R.freigeben(S, ich, m)) return;
-      formular('Freigabe ablehnen', [{ n: 'grund', typ: 'lang', label: 'Begründung für die Hausverwaltung', pflicht: true }], 'Ablehnen', (f) => {
+      formular('Nicht einverstanden', [
+        { n: 'wunsch', typ: 'wahl', label: 'Was soll stattdessen passieren?', opt: ['Zweite Begutachtung', 'Weiteres Angebot', 'Vorerst nichts machen', 'Etwas anderes'].map((a) => [a, a]) },
+        { n: 'grund', typ: 'lang', label: 'Nachricht an die Hausverwaltung', pflicht: true }], 'Absenden', (f) => {
         m = finde(S.meldungen, id);
         if (!m || !R.freigeben(S, ich, m)) return 'Diese Freigabe ist schon entschieden.';
-        aendern(() => { m.status = 'beantragt'; m.ablehnung = f.grund; eintrag(m, 'Freigabe abgelehnt: ' + f.grund, true); }, 'Abgelehnt. Die Hausverwaltung schlägt etwas Neues vor.');
+        aendern(() => { m.status = 'beantragt'; m.ablehnung = f.wunsch + '. ' + f.grund; eintragen(m, { text: 'Nicht einverstanden. Wunsch: ' + m.ablehnung, intern: true }); }, 'Die Hausverwaltung ist informiert');
       });
     },
     abschliessen(id) {
@@ -728,19 +742,37 @@
         if (form.dataset.art !== art) { form.dataset.art = art; form.elements.fuer.value = massnahme || art === 'Protokoll' ? 'vermieter' : 'alle'; }
       });
     },
-    'vor-ort'(id) {
+    /* Der Austausch zu einer Meldung läuft über ihren Verlauf: Vermieter und Mieter schreiben eine Nachricht,
+     * die Hausverwaltung trägt auch ein, was am Telefon oder vor Ort war. */
+    nachricht(id) {
+      const m0 = finde(S.meldungen, id), mieter = ich.rolle === 'mieter'; if (!m0 || !R.anhaengen(S, ich, m0)) return;
+      formular('Nachricht an die Hausverwaltung', [{ n: 'text', typ: 'lang', label: 'Nachricht', pflicht: true, hilfe: mieter ? 'Der Vermieter sieht sie auch.' : 'Der Mieter sieht sie nicht.' }], 'Absenden', (f) => {
+        const m = finde(S.meldungen, id); if (!m) return 'Diese Meldung gibt es nicht mehr.';
+        aendern(() => eintragen(m, { text: f.text, intern: !mieter }), 'Nachricht gesendet');
+      });
+    },
+    'verlauf-neu'(id) {
       const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten()) return;
-      formular('Vor-Ort-Termin eintragen', [
-        { n: 'wer', label: 'Wer war da?', wert: m0.firma, pflicht: true }, { n: 'tag', typ: 'date', label: 'Wann?', wert: heute(), pflicht: true }, { n: 'text', typ: 'lang', label: 'Was kam heraus?', pflicht: true },
-        { n: 'datei', typ: 'datei', label: 'Protokoll der Firma', hilfe: 'Freiwillig, geht auch später. ' + DATEIHILFE + ' Mieter sehen das Protokoll nicht.' }], 'Eintragen', async (f) => {
-        if (f.tag > heute()) return 'Der Termin liegt in der Zukunft. Bitte erst danach eintragen.';
+      formular('Eintrag in den Verlauf', [
+        { n: 'art', typ: 'wahl', label: 'Was gibt es?', opt: [['nachricht', 'Nachricht'], ['vorort', 'Jemand war vor Ort'], ['rueck', 'Rückmeldung vom Vermieter']] },
+        { n: 'wer', label: 'Wer war da?', wert: m0.firma, pflicht: true, versteckt: true }, { n: 'tag', typ: 'date', label: 'Wann?', wert: heute(), pflicht: true, versteckt: true },
+        { n: 'text', typ: 'lang', label: 'Text', pflicht: true }, { n: 'fuer', typ: 'wahl', label: 'Wer sieht es?', opt: (m0.art === 'auftrag' ? [] : [['alle', 'Vermieter und Mieter']]).concat([['vermieter', 'Nur der Vermieter']]) },
+        { n: 'datei', typ: 'datei', label: 'Dokument', hilfe: 'Freiwillig, zum Beispiel das Protokoll der Firma. Geht auch später. ' + DATEIHILFE + ' Mieter sehen es nicht.' }], 'Eintragen', async (f) => {
+        const vorort = f.art === 'vorort', tag = f.art === 'nachricht' ? heute() : f.tag;
+        if (tag > heute()) return 'Der Tag liegt in der Zukunft. Bitte erst danach eintragen.';
         const datei = f.datei && await dateiInhalt(f.datei), m = finde(S.meldungen, id);
         if (!m) return 'Diese Meldung gibt es nicht mehr.';
         aendern(() => {
-          const x = { id: neueId('v'), vorort: true, zeit: f.tag === heute() ? jetzt() : f.tag, wer: ich.id, text: f.wer + ' war vor Ort. ' + f.text };
-          if (datei) x.dokument = anheften(m, 'Protokoll', 'Protokoll ' + f.wer, datei, true);
-          m.verlauf.push(x); m.verlauf.sort((a, b) => (a.zeit < b.zeit ? -1 : a.zeit > b.zeit ? 1 : 0));
+          const x = { id: neueId('v'), vorort: vorort, zeit: tag === heute() ? jetzt() : tag, intern: f.fuer !== 'alle', text: (vorort ? f.wer + ' war vor Ort. ' : f.art === 'rueck' ? 'Rückmeldung vom Vermieter: ' : '') + f.text };
+          if (datei) x.dokument = anheften(m, vorort ? 'Protokoll' : 'Sonstiges', vorort ? 'Protokoll ' + f.wer : '', datei, true);
+          eintragen(m, x);
         }, 'Eingetragen');
+      }, (form) => {
+        const x = form.elements, art = x.art.value;
+        form.querySelector('[data-feld=wer]').hidden = art !== 'vorort';
+        form.querySelector('[data-feld=tag]').hidden = art === 'nachricht';
+        form.querySelector('[data-feld=text] label').textContent = { nachricht: 'Nachricht', vorort: 'Was kam heraus?', rueck: 'Was hat der Vermieter gesagt?' }[art];
+        if (form.dataset.art !== art) { form.dataset.art = art; x.fuer.value = art === 'rueck' || m0.art === 'auftrag' ? 'vermieter' : 'alle'; }
       });
     },
     'vor-ort-protokoll'(kennung) {
