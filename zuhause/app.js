@@ -205,11 +205,23 @@
   const nurInfo = (m) => !R.verwalten(ich) && !m.wohnung && m.von !== ich.id && m.mieter !== ich.id;
   const kuemmert = (m) => (m.status === 'beantragt' ? 'Die Hausverwaltung ist informiert' : 'Die Hausverwaltung kümmert sich');
   const infoZeile = (m) => '<a class="zeile info-zeile" href="#/meldung/' + esc(m.id) + '"><div>' + esc(m.titel) + '<small>' + esc((ich.rolle === 'mieter' ? '' : ortVon(m) + ' · ') + kuemmert(m)) + '</small></div></a>';
-  const infoListe = (hId) => { const ms = meldungen().filter((m) => nurInfo(m) && offen(m) && (!hId || m.haus === hId)); return ms.length ? abschnitt('Zur Information', liste(ms.map(infoZeile), '')) : ''; };
+  const infoListe = () => { const ms = meldungen().filter((m) => nurInfo(m) && offen(m)); return ms.length ? abschnitt('Im Haus', liste(ms.map(infoZeile), '')) : ''; };
   const meldungsListe = (titel, ms, leer) => abschnitt(titel, liste(ms.map(meldungZeile), leer), ms.length ? '<span class="spalte">Status</span>' : '');
   const angaben = (paare) => '<dl class="angaben">' + paare.filter(Boolean).map((p) => '<div' + (p[2] ? ' class="summe"' : '') + '><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>';
   const personAngaben = (p) => angaben([['Name', p.name], ['Geboren am', datum(p.geboren)], ['Telefon', p.tel || 'nicht angegeben'], ['E-Mail', p.mail || 'nicht angegeben'], ['Mietbeginn', datum(p.seit)], ['Kaltmiete', euro(p.kalt)], ['Nebenkosten', euro(p.neben)], ['Miete gesamt', euro(p.kalt + p.neben), 1], ['Kaution', euro(p.kaution)]]);
 
+  /* Für den Vermieter getrennt: was in den eigenen Wohnungen und was im Haus ansteht oder erledigt ist. */
+  const teil = (titel, zeilen, leer) => '<h3 class="teil">' + titel + '</h3>' + liste(zeilen, leer);
+  function inWohnungen(hId, n) {
+    const im = (x) => x.wohnung && (!hId || x.haus === hId);
+    return abschnitt('Wohnungsprotokoll', teil('Steht an', meldungen().filter((m) => im(m) && offen(m) && (hId || !R.freigeben(S, ich, m))).map(meldungZeile), 'Nichts offen.') +
+      teil('Erledigt', protokoll(im).slice(0, n).map((p) => protokollZeile(p, true)), 'Noch nichts erledigt.'));
+  }
+  function imHaus(hId, n) {
+    const im = (x) => !x.wohnung && (!hId || x.haus === hId);
+    return abschnitt('Hausprotokoll', teil('Steht an', meldungen().filter((m) => im(m) && offen(m)).map((m) => (nurInfo(m) ? infoZeile(m) : meldungZeile(m))).concat(termine(hId).slice(0, n).map((t) => terminZeile(t, !hId))), 'Nichts geplant.') +
+      teil('Erledigt', protokoll(im).slice(0, n).map((p) => protokollZeile(p, !hId)), 'Noch nichts erledigt.'));
+  }
   const protokoll = (filter) => S.protokoll.filter((p) => R.protokoll(S, ich, p) && (!filter || filter(p))).sort(neuesteZuerst('zeit'));
   const dokumente = (filter) => S.dokumente.filter((d) => R.dokument(S, ich, d) && (!filter || filter(d))).sort(neuesteZuerst('datum'));
   const todos = (filter) => S.todos.filter((t) => !filter || filter(t)).sort((a, b) => (a.faellig < b.faellig ? -1 : a.faellig > b.faellig ? 1 : 0));
@@ -243,8 +255,7 @@
         const f = freigaben();
         return seite('Hallo ' + vorname, f.length ? (f.length === 1 ? 'Eine Freigabe wartet.' : f.length + ' Freigaben warten.') : 'Gerade wartet nichts auf eine Entscheidung.', knopf('auftrag', 'Auftrag erteilen', { i: I.plus })) +
           f.map(freigabeZeile).join('') +
-          '<div class="spalten">' + meldungsListe('In meinen Wohnungen', meldungen().filter((m) => offen(m) && !nurInfo(m) && !f.includes(m)), 'Nichts offen.') +
-          '<div>' + terminListe() + abschnitt('Zuletzt erledigt', liste(protokoll().slice(0, 6).map((p) => protokollZeile(p, true)), 'Noch nichts eingetragen.')) + infoListe() + '</div></div>';
+          '<div class="spalten">' + inWohnungen('', 5) + imHaus('', 5) + '</div>';
       }
       const neu = S.meldungen.filter((m) => m.status === 'beantragt').sort(neuesteZuerst('zeit')), rest = S.meldungen.filter((m) => offen(m) && m.status !== 'beantragt').sort(neuesteZuerst('zeit'));
       return seite('Heute', alsDatum(heute()).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }), knopf('melden', 'Meldung anlegen', { i: I.plus, k: 'knopf zwei' })) +
@@ -309,11 +320,9 @@
       return zurueck('#/haeuser', 'Alle Häuser') + seiteHaus(h, hausName(h), h.ort, v ? knopf('eintrag', 'Eintrag ins Protokoll', { i: I.plus, id: h.id }) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id })) +
         '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section>' +
         (v ? abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben(D.LEISTUNGEN.filter((l) => h.leistungen[l.k] !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])])) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) : '') + '</div><div>' +
-        meldungsListe(v ? 'Offene Meldungen' : 'In meinen Wohnungen', meldungen().filter((m) => m.haus === id && offen(m) && !nurInfo(m)), 'Nichts offen.') +
-        (v ? abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) : '') + terminListe(id, v ? plus('termin-neu', 'Termin', h.id) : '') +
+        (v ? meldungsListe('Offene Meldungen', meldungen().filter((m) => m.haus === id && offen(m)), 'Nichts offen.') + abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) + terminListe(id, plus('termin-neu', 'Termin', h.id)) : inWohnungen(id, 20) + imHaus(id, 20)) +
         abschnitt('Dokumente', kacheln(id), '', '#/dokumente/alle/' + esc(id)) +
-        (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') +
-        abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + infoListe(id) + '</div></div>';
+        (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) + abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id && !p.wohnung).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + abschnitt('Wohnungsprotokoll', liste(protokoll((p) => p.haus === id && p.wohnung).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : '') + '</div></div>';
     },
     wohnung(id) {
       const w = finde(S.wohnungen, id);
@@ -324,7 +333,7 @@
         '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p)) : '') + '</div><div>' +
         abschnitt('Dokumente', kacheln(id), p ? plus('hochladen', 'Hochladen', id) : '', '#/dokumente/alle/' + esc(id)) +
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') +
-        abschnitt('Erledigt in der Wohnung', liste(protokoll((x) => x.wohnung === id).map((x) => protokollZeile(x)), 'Noch nichts eingetragen.')) + '</div></div>';
+        abschnitt('Wohnungsprotokoll', liste(protokoll((x) => x.wohnung === id).map((x) => protokollZeile(x)), 'Noch nichts eingetragen.')) + '</div></div>';
     },
     todos() {
       if (!R.verwalten(ich)) return SEITEN.fehlt();

@@ -106,6 +106,7 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .wartet svg { width: 20px; flex: none; color: var(--stein); }
 .wartet + .spalten { margin-top: 24px; }
 @media (max-width: 480px) { .wartet .preis { display: none; } }
+.teil { margin-top: 16px; font-size: .875rem; font-weight: 600; color: var(--grau); }
 .spalte { font-size: .875rem; font-weight: 600; color: var(--grau); }
 
 .info-zeile { min-height: 54px; color: var(--grau); font-size: .9375rem; }
