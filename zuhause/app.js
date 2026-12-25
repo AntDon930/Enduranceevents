@@ -338,12 +338,15 @@
       const h = hausVon(id);
       if (!h || !R.haus(S, ich, id) || ich.rolle === 'mieter') return SEITEN.fehlt();
       const v = R.verwalten(ich);
+      const hier = (f) => meldungen().filter((m) => m.haus === id && offen(m) && f(m));
       return zurueck('#/haeuser', 'Alle Häuser') + seiteHaus(h, hausName(h), h.ort, v ? knopf('eintrag', 'Eintrag ins Protokoll', { i: I.plus, id: h.id }) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id })) +
+        /* Links alles rund um Wohnungen und Mieter, rechts alles, was das Haus betrifft. */
         '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section>' +
-        (v ? abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben(D.LEISTUNGEN.filter((l) => h.leistungen[l.k] !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])])) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) : '') + '</div><div>' +
-        (v ? meldungsListe('Offene Meldungen', meldungen().filter((m) => m.haus === id && offen(m)), 'Nichts offen.') + abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) + terminListe(id, plus('termin-neu', 'Termin', h.id)) : imHaus(id, 20)) +
-        abschnitt('Dokumente fürs Haus', hausAblage(id), plus('haus-dokument', 'Dokument', id)) + (v ? '' : inWohnungen(id, 20)) +
-        (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) + abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id && !p.wohnung).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + abschnitt('Wohnungsprotokoll', liste(protokoll((p) => p.haus === id && p.wohnung).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : '') + '</div></div>';
+        (v ? meldungsListe('Meldungen aus den Wohnungen', hier((m) => m.wohnung), 'Nichts offen.') + abschnitt('Wohnungsprotokoll', liste(protokoll((p) => p.haus === id && p.wohnung).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : inWohnungen(id, 20)) + '</div><div>' +
+        (v ? meldungsListe('Meldungen im Haus', hier((m) => !m.wohnung), 'Nichts offen.') + abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) + terminListe(id, plus('termin-neu', 'Termin', h.id)) +
+          abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben(D.LEISTUNGEN.filter((l) => h.leistungen[l.k] !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])])) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) : imHaus(id, 20)) +
+        abschnitt('Dokumente fürs Haus', hausAblage(id), plus('haus-dokument', 'Dokument', id)) +
+        (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) + abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id && !p.wohnung).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : '') + '</div></div>';
     },
     wohnung(id) {
       const w = finde(S.wohnungen, id);
