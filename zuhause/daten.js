@@ -124,6 +124,9 @@
       { id: 'adler', name: 'Thomas Adler', firma: 'Schlosserei Adler', rolle: 'handwerker', beruf: 'Schlosser', art: 'sub', haeuser: ['l', 'k'], mail: 'adler@example.org', tel: '089 99998 150' },
       { id: 'weiss', name: 'Peter Weiß', firma: 'Kaminkehrerei Weiß', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'weiss@example.org', tel: '089 99998 170' },
       { id: 'klein', name: 'Sabine Klein', firma: 'Heizungsbau Klein', rolle: 'handwerker', beruf: 'Heizungsbauer', art: 'sub', haeuser: ['a'], mail: 'klein@example.org', tel: '089 99998 160' },
+      { id: 'vogt', name: 'Karin Vogt', firma: 'Schreinerei Vogt', rolle: 'handwerker', beruf: 'Schreiner', art: 'sub', haeuser: ['l'], mail: 'vogt@example.org', tel: '089 99998 180' },
+      { id: 'moser', name: 'Paul Moser', firma: 'Sanitär Moser', rolle: 'handwerker', beruf: 'Sanitär', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'moser@example.org', tel: '089 99998 185' },
+      { id: 'lang', name: 'Eva Lang', firma: 'Elektro Lang', rolle: 'handwerker', beruf: 'Elektriker', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'lang@example.org', tel: '089 99998 190' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
