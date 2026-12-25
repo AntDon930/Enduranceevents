@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-6', WER = 'zuhause-wer-1';
+  const SPEICHER = 'zuhause-demo-7', WER = 'zuhause-wer-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -135,6 +135,22 @@
     zu: strich('<path d="M6 6l12 12M18 6L6 18"/>'),
     foto: strich('<path d="M4 8h4l1.500-2.500h5L16 8h4v11H4z"/><circle cx="12" cy="13" r="3.200"/>')
   };
+  /* Ein Zeichen je Tätigkeit, aus dem Text erkannt. Was nichts davon trifft, bekommt den Schraubenschlüssel. */
+  const TAETIGKEITEN = [
+    [/streu|schnee|winterdienst|glatteis/i, '<path d="M12 3v18M4.200 7.500l15.600 9M19.800 7.500l-15.600 9"/><path d="M9.500 4.500 12 7l2.500-2.500M9.500 19.500 12 17l2.500 2.500"/>'],
+    [/rauchmelder/i, '<circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3"/><path d="M12 6.300v.01M17.700 12h.01M12 17.700v.01M6.300 12h.01"/>'],
+    [/licht|lampe|glühbirne|strom|elektr/i, '<path d="M9 16.500c0-2-3-3.300-3-7a6 6 0 0 1 12 0c0 3.700-3 5-3 7zM9.500 20h5"/>'],
+    [/therme|heiz|kessel|schornstein|kamin/i, '<path d="M12 3c.5 4 5.500 5.500 5.500 11a5.500 5.500 0 0 1-11 0c0-2.500 1.500-4 2.500-5.500.5 1.500 1.200 2 2 2.500 0-3-.5-5.500 1-8z"/>'],
+    [/dampfstrahl|wasser|rohr|abfluss|undicht|tropf/i, '<path d="M12 3.500c3 4 5.500 6.800 5.500 10.500a5.500 5.500 0 0 1-11 0c0-3.700 2.500-6.500 5.500-10.500z"/>'],
+    [/müll|tonne|abfall|sperrmüll/i, '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/>'],
+    [/streich|gestrichen|maler|farbe/i, '<rect x="4" y="4" width="13" height="5" rx="1"/><path d="M17 6.500h3V12h-8v3"/><path d="M10.500 15h3v5.500h-3z"/>'],
+    [/reinig|putz|kehr|sauber|aufgeräumt/i, '<path d="M19 4l-7.500 7.500"/><path d="M9 10l5 5-2 5.500c-3.500 0-7-3.500-8.500-7z"/><path d="M7.500 15.500l1.500-1.500M10 18l1.500-1.500"/>'],
+    [/garten|grün|hecke|rasen|baum/i, '<path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14z"/><path d="M5 19l8-8"/>'],
+    [/fenster|scheibe/i, '<rect x="5" y="3.500" width="14" height="17" rx="1"/><path d="M12 3.500v17M5 12h14"/>'],
+    [/schloss|schlüssel|tür/i, '<circle cx="8" cy="15.500" r="4"/><path d="M11 12.500l8-8M16 7.500l2.500 2.500M13.500 10l1.500 1.500"/>'],
+    [/dach|rinne/i, '<path d="M3 13 12 5l9 8"/><path d="M6 11v8h12v-8"/>']
+  ].map(([wort, bild]) => [wort, strich(bild)]);
+  const zeichen = (text) => (TAETIGKEITEN.find((t) => t[0].test(text)) || [0, I.meldung])[1];
   const MARKE = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 31 32 16l18 15v18H14z" fill="#fff"/><path d="M10 33 32 14l22 19" fill="none" stroke="#639CC5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 49V37h10v12z" fill="#EB2F33"/></svg>';
 
   /* Die Fassade: zwei Wohnungen je Stockwerk, dazwischen das Treppenhaus.
@@ -195,10 +211,10 @@
   }
   const ungelesen = (m) => (m.neuFuer || []).includes(ich.id);
   const marke = (m) => { if (ungelesen(m)) return '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); return '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; };
-  const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '"><div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + wann(m.zeit)) + '</small></div>' + marke(m) + '</a>';
+  const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + wann(m.zeit)) + '</small></div>' + marke(m) + '</a>';
   /* In Listen steht nur, DASS es Fotos gibt. Zu sehen sind sie nach dem Anklicken. */
   function protokollZeile(p, mitOrt) {
-    const n = p.fotos.length, text = '<div><b>' + esc(p.text) + '</b><small>' + esc((mitOrt || p.wohnung ? ortVon(p) + ' · ' : '') + wann(p.zeit)) + '</small></div>';
+    const n = p.fotos.length, text = zeichen(p.text) + '<div><b>' + esc(p.text) + '</b><small>' + esc((mitOrt || p.wohnung ? ortVon(p) + ' · ' : '') + wann(p.zeit)) + '</small></div>';
     return n ? '<button type="button" class="zeile" data-a="eintrag-zeigen" data-id="' + esc(p.id) + '">' + text + '<span class="mit-foto">' + I.foto + (n === 1 ? '1 Foto' : n + ' Fotos') + '</span></button>' : '<div class="zeile">' + text + '</div>';
   }
   const termine = (hId) => S.termine.filter((t) => R.termin(S, ich, t) && (!hId || t.haus === hId) && D.terminEnde(t) >= jetzt()).sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
@@ -218,7 +234,7 @@
    * Vermieter und Mieter erfahren davon, aber leise und ohne Status, der nach Handeln aussieht. */
   const nurInfo = (m) => !R.verwalten(ich) && !m.wohnung && m.von !== ich.id && m.mieter !== ich.id;
   const kuemmert = (m) => (m.status === 'beantragt' ? 'Die Hausverwaltung ist informiert' : 'Die Hausverwaltung kümmert sich');
-  const infoZeile = (m) => '<a class="zeile info-zeile" href="#/meldung/' + esc(m.id) + '"><div>' + esc(m.titel) + '<small>' + esc((ich.rolle === 'mieter' ? '' : ortVon(m) + ' · ') + kuemmert(m)) + '</small></div></a>';
+  const infoZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? '' : ortVon(m) + ' · ') + wann(m.zeit)) + '</small></div>' + marke(m) + '</a>';
   const infoListe = () => { const ms = meldungen().filter((m) => nurInfo(m) && offen(m)); return ms.length ? abschnitt('Im Haus', liste(ms.map(infoZeile), '')) : ''; };
   /* Stehen mehrere Status in einer Liste, wird die Spaltenüberschrift zum Filter. Er gilt, bis die Seite wechselt. */
   let statusFilter = {};
@@ -265,6 +281,8 @@
   const ORDNER = [['mietvertrag', 'Mietvertrag', I.vertrag, 'Mietvertrag'], ['jahresabrechnung', 'Jahresabrechnung', I.abrechnung, 'Jahresabrechnung'], ['sonstige', 'Sonstige Dokumente', I.ordner, 'Sonstiges']];
   const ordnerVon = (d) => (VERTRAG.includes(d.art) ? 'mietvertrag' : d.art === 'Jahresabrechnung' ? 'jahresabrechnung' : 'sonstige');
   const ordnerInhalt = (o, bereich) => dokumente((d) => !R.hausDokument(d) && ordnerVon(d) === o && (!bereich || d.wohnung === bereich));
+  /* Gilt dauerhaft und steht beim Mieter unter „Allgemeine Dokumente“, alles andere unter „Aktuelle“. */
+  const DAUERHAFT = ['Hausordnung', 'Brandschutz'];
   const istVertrag = (d) => d.art === 'Verwaltervertrag';
   const hausDokumente = (hId) => { const ds = dokumente((d) => R.hausDokument(d) && d.haus === hId); return ds.filter(istVertrag).concat(ds.filter((d) => !istVertrag(d))); };
   /* Das Abrechnungsjahr, nicht das Jahr der Zustellung. */
@@ -293,7 +311,7 @@
         const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id), haus = meldungen().filter((m) => !meine.includes(m) && offen(m));
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
           '<div class="spalten"><div class="melden">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') + knopf('melden', 'Schaden melden', { k: 'knopf zwei' }) + '</div>' +
-          '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Hausprotokoll', liste(haus.map((m) => infoZeile(m)).concat(hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30)).map((d) => dokumentZeile(d)), protokoll().slice(0, 5).map((p) => protokollZeile(p))), 'Noch nichts eingetragen.')) + '</div></div>';
+          '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Hausprotokoll', liste(haus.map((m) => [m.zeit, infoZeile(m)]).concat(hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30)).map((d) => [d.datum, dokumentZeile(d)]), protokoll().slice(0, 5).map((p) => [p.zeit, protokollZeile(p)])).sort((a, b) => (a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0)).map((x) => x[1]), 'Noch nichts eingetragen.')) + '</div></div>';
       }
       if (ich.rolle === 'handwerker') {
         const ms = meldungen();
@@ -355,7 +373,7 @@
       if (!o) {
         const vomHaus = mieter && w ? hausDokumente(w.haus) : [];
         return (mieter ? '' : zurueck('#/wohnung/' + esc(w.id), p ? p.name : w.lage)) + seite('Dokumente', mieter ? 'Alles zur Wohnung an einem Ort' : ort, neu) + kacheln(bereich) +
-          (vomHaus.length ? abschnitt('Für das ganze Haus', liste(vomHaus.map((d) => dokumentZeile(d)), '')) : '');
+          (mieter && w ? '<div class="spalten">' + abschnitt('Aktuelle Dokumente', liste(vomHaus.filter((d) => !DAUERHAFT.includes(d.art)).map((d) => dokumentZeile(d)), 'Zurzeit nichts Neues.')) + abschnitt('Allgemeine Dokumente', liste(vomHaus.filter((d) => DAUERHAFT.includes(d.art)).map((d) => dokumentZeile(d)), 'Noch keine.')) + '</div>' : '');
       }
       const ds = ordnerInhalt(o[0], bereich), zeile = (d) => dokumentZeile(d);
       let inhalt = '<section>' + liste(ds.map(zeile), 'Hier liegt noch nichts.') + '</section>';
@@ -379,7 +397,7 @@
       const p = finde(S.personen, id); if (!p || !R.arbeitet(p)) return SEITEN.fehlt();
       /* Historie: selbst Eingetragenes und geschlossene Aufträge, das Neueste zuerst. */
       const historie = S.protokoll.filter((x) => x.wer === p.id).map((x) => [x.zeit, protokollZeile(x, true)])
-        .concat(auftraege(p, (m) => !offen(m)).map((m) => { const zeit = m.verlauf[m.verlauf.length - 1].zeit; return [zeit, '<a class="zeile" href="#/meldung/' + esc(m.id) + '"><div><b>' + esc(m.titel) + '</b><small>' + esc(ortVon(m) + ' · ' + wann(zeit)) + '</small></div>' + I.weiter + '</a>']; }))
+        .concat(auftraege(p, (m) => !offen(m)).map((m) => { const zeit = m.verlauf[m.verlauf.length - 1].zeit; return [zeit, '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc(ortVon(m) + ' · ' + wann(zeit)) + '</small></div>' + I.weiter + '</a>']; }))
         .sort((a, b) => (a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0));
       const besuche = termine().filter((t) => t.handwerker === p.id || (t.meldung && (finde(S.meldungen, t.meldung) || {}).auftragnehmer === p.id));
       return zurueck('#/personal', 'Personal') + seite(p.name, rolleVon(p) + (p.firma ? ', ' + p.firma : ''), knopf('handwerker', 'Profil ändern', { id: p.id, k: 'knopf zwei' })) + '<div class="spalten"><div>' +
@@ -847,7 +865,7 @@
       const h = hausVon(hId); if (!h || ich.rolle === 'mieter' || !R.haus(S, ich, hId)) return;
       const themen = [...new Set(hausDokumente(hId).filter((d) => d.thema).map((d) => d.thema))];
       formular('Dokument für das ganze Haus', [
-        { n: 'art', typ: 'wahl', label: 'Art', opt: ['Bekanntmachung', 'Verwaltervertrag', 'Angebot', 'Empfehlung', 'Protokoll', 'Hausordnung', 'Sonstiges'].map((a) => [a, a]) },
+        { n: 'art', typ: 'wahl', label: 'Art', opt: ['Bekanntmachung', 'Verwaltervertrag', 'Angebot', 'Empfehlung', 'Protokoll', 'Hausordnung', 'Brandschutz', 'Sonstiges'].map((a) => [a, a]) },
         { n: 'thema', label: 'Für welche Maßnahme?', hilfe: 'Zum Beispiel: Dach erneuern. Alles zur gleichen Maßnahme steht zusammen.', vorschlaege: themen, pflicht: true, versteckt: true }, { n: 'titel', label: 'Bezeichnung', hilfe: 'Leer lassen, dann gilt der Dateiname' },
         { n: 'fuer', typ: 'wahl', label: 'Wer sieht es?', opt: [['alle', 'Alle im Haus, auch die Mieter'], ['vermieter', 'Nur Vermieter und Verwaltung']] }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE }], 'Hochladen', async (f) => {
         const datei = await dateiInhalt(f.datei);

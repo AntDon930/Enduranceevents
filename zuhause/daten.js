@@ -220,6 +220,8 @@
         { id: 'd18', haus: 'l', thema: 'Dach erneuern', titel: 'Vergleich der Angebote mit Empfehlung', art: 'Empfehlung', fuer: 'vermieter', datum: tag(-6), von: 'brandt' },
         { id: 'd19', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Dachdeckerei Nord', art: 'Angebot', fuer: 'vermieter', datum: tag(-12), von: 'brandt' },
         { id: 'd20', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Zimmerei Holzmann', art: 'Angebot', fuer: 'vermieter', datum: tag(-14), von: 'brandt' },
+        { id: 'd25', haus: 'l', titel: 'Brandschutzbestimmungen', art: 'Brandschutz', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
+        { id: 'd26', haus: 'a', titel: 'Brandschutzbestimmungen', art: 'Brandschutz', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd16', haus: 'a', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' }
       ],

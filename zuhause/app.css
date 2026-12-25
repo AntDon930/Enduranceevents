@@ -113,8 +113,6 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .filterzeile { display: flex; justify-content: flex-end; padding: 10px 0 0; }
 .spalte { font-size: .875rem; font-weight: 600; color: var(--grau); }
 
-.info-zeile { min-height: 54px; color: var(--grau); font-size: .9375rem; }
-.info-zeile:hover { color: var(--blau); }
 .beruhigt { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: var(--rund); background: var(--stein-hell); }
 .beruhigt svg { width: 22px; flex: none; }
 
