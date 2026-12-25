@@ -231,11 +231,11 @@
         { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true },
         { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false }
       ],
-      gesehen: {},
+      gesehen: {}, mitgeteilt: {},
       termine: [
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
         { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
-        { id: 'e4', haus: 'l', handwerker: 'weiss', titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
+        { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' }
       ]
     };

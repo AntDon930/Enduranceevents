@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-7', WER = 'zuhause-wer-1';
+  const SPEICHER = 'zuhause-demo-8', WER = 'zuhause-wer-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -218,8 +218,8 @@
     return n ? '<button type="button" class="zeile" data-a="eintrag-zeigen" data-id="' + esc(p.id) + '">' + text + '<span class="mit-foto">' + I.foto + (n === 1 ? '1 Foto' : n + ' Fotos') + '</span></button>' : '<div class="zeile">' + text + '</div>';
   }
   const termine = (hId) => S.termine.filter((t) => R.termin(S, ich, t) && (!hId || t.haus === hId) && D.terminEnde(t) >= jetzt()).sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
-  /* Mieter sehen an einem frisch eingetragenen Termin „Neu“, bis sie ihn geöffnet haben. */
-  const neuFuerMich = (t) => ich.rolle === 'mieter' && !!t.angelegt && !(S.gesehen[ich.id] || []).includes(t.id);
+  /* Mieter und Vermieter sehen an einem frisch eingetragenen Termin „Neu“, bis sie ihn geöffnet haben. */
+  const neuFuerMich = (t) => ['mieter', 'vermieter'].includes(ich.rolle) && !!t.angelegt && !(S.gesehen[ich.id] || []).includes(t.id);
   function terminZeile(t, mitHaus) {
     const d = alsDatum(t.start);
     return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start)) + '</small></div>' + (neuFuerMich(t) ? '<span class="status">Neu</span>' : '') + I.weiter + '</button>';
@@ -506,6 +506,16 @@
     }
     if (neu) { window.scrollTo(0, 0); if (letzteSeite !== null) { const h = app.querySelector('h1'); if (h) h.focus({ preventScroll: true }); } }
     letzteSeite = wo;
+    mitteilen();
+  }
+  /* Ein neuer Termin meldet sich einmal von selbst, auch in einem schon offenen Tab. Eine Mitteilung
+   * aufs Handy braucht später den Server. */
+  function mitteilen() {
+    if (!ich || blatt.open) return;
+    const schon = S.mitgeteilt[ich.id] || [], neu = termine().filter((t) => neuFuerMich(t) && !schon.includes(t.id));
+    if (!neu.length) return;
+    S.mitgeteilt[ich.id] = schon.concat(neu.map((t) => t.id)); schreib(SPEICHER, JSON.stringify(S));
+    oeffne(neu.length === 1 ? 'Neuer Termin' : neu.length + ' neue Termine', liste(neu.map((t) => terminZeile(t, ich.rolle === 'vermieter')), '') + '<div class="knoepfe mitteilung">' + (neu.length === 1 ? knopf('termin', 'Termin ansehen', { id: neu[0].id }) : '') + knopf('zu', 'Später', { k: 'knopf zwei' }) + '</div>');
   }
 
   /* ---------- Blatt mit Formular ---------- */
