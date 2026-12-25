@@ -79,8 +79,8 @@ assert.strictEqual(D.naechster(q(1, '2026-01-31'), '2026-12-25'), '2026-12-31');
 assert.strictEqual(D.naechster(null, '2026-12-25'), null);
 
 /* Termine: Eigentümerversammlung nur für Vermieter im Haus */
-assert.deepStrictEqual(ids(S.termine, R.termin, 'hartmann'), ['e2']);
-assert.deepStrictEqual(ids(S.termine, R.termin, 'seidl'), ['e1', 'e2', 'e3']);
+assert.deepStrictEqual(ids(S.termine, R.termin, 'hartmann'), ['e2', 'e4']);
+assert.deepStrictEqual(ids(S.termine, R.termin, 'seidl'), ['e1', 'e2', 'e4', 'e3']);
 assert.deepStrictEqual(ids(S.termine, R.termin, 'winter'), []);
 const termin = (start) => ({ id: 'x', titel: 'Versammlung; Haus 4, EG', start: start, minuten: 120, text: 'Zeile 1\nZeile 2 ' + 'lang '.repeat(30) });
 const winter = D.ics(termin('2027-01-18T18:30'), 'Saal'), sommer = D.ics(termin('2027-07-18T23:00'), 'Saal');

@@ -31,8 +31,6 @@ svg { display: block; }
 .knopf:hover { background: #0B3157; }
 .knopf.zwei { background: #fff; color: var(--blau); border-color: var(--stein); }
 .knopf.zwei:hover { background: var(--stein-hell); }
-.knopf.rot { background: #D3262A; border-color: #D3262A; }
-.knopf.rot:hover { background: #B71D21; }
 .knopf svg, .textknopf svg { width: 20px; height: 20px; flex: none; }
 .knoepfe { display: flex; flex-wrap: wrap; gap: 10px; }
 p + .knoepfe { margin-top: 14px; }
@@ -99,10 +97,8 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .status.fertig { background: none; color: var(--grau); padding-right: 0; }
 .rot-text { color: var(--rot-text) !important; font-weight: 600; }
 .spalten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 44px; }
-.melden { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-bottom: 32px; color: var(--grau); }
-.gross-knopf { min-height: 58px; padding: 14px 28px; font-size: 1.1875rem; font-weight: 650; box-shadow: 0 3px 0 #96171A; }
-.gross-knopf:active { transform: translateY(3px); box-shadow: none; }
-.knopf.gross-knopf svg { width: 24px; height: 24px; }
+.melden { margin-bottom: 36px; }
+.melden section { margin-bottom: 18px; }
 .spalte { font-size: .875rem; font-weight: 600; color: var(--grau); }
 .wartet .zeile { border-top: 1px solid var(--stein-linie); margin-bottom: 12px; }
 .wartet { padding: 18px; margin-bottom: 14px; border: 1.5px solid var(--rot); border-radius: 14px; }
@@ -205,9 +201,6 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 #hinweis:empty { display: none; }
 #hinweis button { min-height: 32px; border: 0; background: none; color: #fff; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 
-@media (max-width: 480px) {
-  .gross-knopf { width: 100%; }
-}
 @media (min-width: 640px) {
   .kacheln { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   dialog { margin: auto; border-radius: 18px; }

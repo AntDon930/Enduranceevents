@@ -228,8 +228,7 @@
         if (!w) return seite('Hallo ' + vorname, 'Dieser Zugang gehört zu keiner Wohnung mehr.');
         const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id), haus = meldungen().filter((m) => !meine.includes(m) && offen(m));
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
-          '<div class="melden">' + knopf('melden', 'Schaden melden', { k: 'knopf rot gross-knopf', i: I.plus }) + '<span>In der Wohnung oder im Haus</span></div>' +
-          '<div class="spalten">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') +
+          '<div class="spalten"><div class="melden">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') + knopf('melden', 'Schaden melden', { k: 'knopf zwei' }) + '</div>' +
           '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Neues im Haus', liste(haus.map((m) => infoZeile(m)).concat(protokoll().slice(0, 5).map((p) => protokollZeile(p))), 'Noch nichts eingetragen.')) + '</div></div>';
       }
       if (ich.rolle === 'vermieter') {
@@ -490,6 +489,16 @@
     form.querySelector('[data-feld=ort]').hidden = false;
   };
 
+  const ANDERER = 'Anderer Termin';
+  const TERMINARTEN = [
+    ['Eigentümerversammlung', '18:30', 120, 'vermieter', ''],
+    ['Schornsteinfeger', '08:00', 120, 'alle', 'Bitte den Zugang zur Therme frei machen.'],
+    ['Ablesung der Heizkostenverteiler', '09:00', 180, 'alle', 'Bitte den Zugang zu den Heizkörpern frei machen.'],
+    ['Prüfung der Rauchmelder', '09:00', 180, 'alle', 'Bitte den Zugang zu allen Zimmern ermöglichen.'],
+    ['Handwerker im Haus', '08:00', 480, 'alle', ''],
+    [ANDERER, '09:00', 60, 'alle', '']
+  ];
+
   /* ---------- Aktionen ---------- */
   const VERALTET = 'Das wurde inzwischen in einem anderen Tab geändert. Bitte schließen und neu öffnen.';
   const darfVerwalten = () => R.verwalten(ich);
@@ -691,14 +700,20 @@
       a.href = url; a.download = t.titel.replace(/[^\wäöüÄÖÜß-]+/g, '-') + '-' + t.start.slice(0, 10) + '.ics'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
     },
     'termin-weg'(id) { if (!darfVerwalten()) return; blatt.close(); aendern(() => { S.termine = S.termine.filter((t) => t.id !== id); }, 'Termin gelöscht'); },
+    /* Die Art füllt Uhrzeit, Dauer, Hinweis und wer den Termin sieht; alles bleibt änderbar. */
     'termin-neu'(hId) {
       if (!darfVerwalten()) return;
       formular('Termin anlegen', [
-        { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'titel', label: 'Was steht an?', wert: 'Eigentümerversammlung', pflicht: true },
+        { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'art', typ: 'wahl', label: 'Was steht an?', opt: TERMINARTEN.map((a) => [a[0], a[0]]) }, { n: 'titel', label: 'Bezeichnung', pflicht: true, versteckt: true },
         { n: 'tag', typ: 'date', label: 'Tag', pflicht: true }, { n: 'uhr', typ: 'time', label: 'Beginn', wert: '18:30', pflicht: true }, { n: 'minuten', typ: 'wahl', label: 'Dauer', opt: [[30, '30 Minuten'], [60, '1 Stunde'], [120, '2 Stunden'], [180, '3 Stunden'], [480, 'Ganzer Arbeitstag']], wert: 120 },
         { n: 'ort', label: 'Ort', hilfe: 'Leer lassen, wenn es im Haus stattfindet' }, { n: 'text', typ: 'lang', label: 'Hinweise' }, { n: 'fuer', typ: 'wahl', label: 'Wer sieht den Termin?', opt: [['vermieter', 'Nur die Vermieter im Haus'], ['alle', 'Alle im Haus, auch die Mieter']] }], 'Anlegen', (f) => {
         if (f.tag + 'T' + f.uhr < jetzt()) return 'Dieser Termin liegt in der Vergangenheit.';
-        aendern(() => S.termine.push({ id: neueId('e'), haus: f.haus, titel: f.titel, start: f.tag + 'T' + f.uhr, minuten: +f.minuten, ort: f.ort, text: f.text, fuer: f.fuer }), 'Termin angelegt. Im Haus ist er jetzt zu sehen.');
+        aendern(() => S.termine.push({ id: neueId('e'), haus: f.haus, titel: f.art === ANDERER ? f.titel : f.art, start: f.tag + 'T' + f.uhr, minuten: +f.minuten, ort: f.ort, text: f.text, fuer: f.fuer }), 'Termin angelegt. Im Haus ist er jetzt zu sehen.');
+      }, (form) => {
+        const x = form.elements, a = TERMINARTEN.find((t) => t[0] === x.art.value);
+        form.querySelector('[data-feld=titel]').hidden = a[0] !== ANDERER;
+        if (form.dataset.art === a[0]) return;
+        form.dataset.art = a[0]; x.uhr.value = a[1]; x.minuten.value = a[2]; x.fuer.value = a[3]; x.text.value = a[4];
       });
     },
     foto(id, el) {

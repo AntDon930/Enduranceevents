@@ -13,6 +13,8 @@
   const vonIso = (s) => new Date(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), 12);
   function tag(n) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return iso(d); }
   const zeit = (n, uhr) => tag(n) + 'T' + uhr;
+  /* Hausbesuche fallen nicht aufs Wochenende. */
+  const werktag = (n, uhr) => { const w = new Date(tag(n) + 'T12:00').getDay(); return zeit(n + (w === 6 ? 2 : w === 0 ? 1 : 0), uhr); };
 
   /* Nächster Termin einer wiederkehrenden Aufgabe, immer nach `nach`.
    * rhythmus: { art: 'woche', tage: [1..7] } (1 = Montag) | { art: 'monat', alle: 1|3|6|12, seit: Datum } | null */
@@ -131,7 +133,8 @@
       ],
       termine: [
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
-        { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: zeit(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
+        { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
+        { id: 'e4', haus: 'l', titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' }
       ]
     };
