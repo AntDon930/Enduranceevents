@@ -257,7 +257,7 @@
       if (R.freigeben(S, ich, m)) tun = freigabeKarte(m, true);
       else if (v && m.status === 'beantragt') tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter hat abgelehnt: ' + esc(m.ablehnung) + '</p>' : '') + '<div class="knoepfe">' + knopf('bearbeiten', 'In Bearbeitung nehmen', { id: m.id }) + '</div>';
       else if (v && m.status === 'bearbeitung') tun = '<div class="knoepfe">' + knopf('abschliessen', 'Abschließen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
-      else if (v && m.status === 'freigabe') tun = '<p class="leise">Der Vermieter muss die Kosten freigeben. Danach geht es weiter.</p>';
+      else if (v && m.status === 'freigabe') tun = '<p class="leise">Der Vermieter ist um Freigabe gebeten. Kommt sie per E-Mail oder Telefon, hier eintragen.</p><div class="knoepfe">' + knopf('freigabe-eintragen', 'Freigabe eintragen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
       else if (!v && offen(m)) tun = '<p class="beruhigt">' + I.haken + '<span>' + esc(kuemmert(m)) + '. Es ist nichts weiter zu tun.</span></p>';
       const h = hausVon(m.haus), ziel = m.wohnung && ich.rolle !== 'mieter' ? ['#/wohnung/' + m.wohnung, finde(S.wohnungen, m.wohnung).lage] : ich.rolle === 'mieter' ? ['#/start', 'Start'] : ['#/haus/' + h.id, hausName(h)];
       return zurueck(ziel[0], ziel[1]) + seite(m.titel, ortVon(m)) +
@@ -469,10 +469,25 @@
     return l;
   }
   const eintrag = (m, text, intern) => m.verlauf.push(Object.assign({ zeit: jetzt(), wer: ich.id, text: text }, intern ? { intern: true } : {}));
-  const ortswahl = (nurWohnung) => {
-    const o = [];
-    meineHaeuser().forEach((h) => { if (!nurWohnung) o.push([h.id, hausName(h) + ', ganzes Haus']); wohnungen(h.id).filter((w) => R.meine(S, ich, w.id)).forEach((w) => { const p = mieterVon(w.id); if (nurWohnung && !p) return; o.push([h.id + '/' + w.id, hausName(h) + ', ' + w.lage + (p ? ', ' + p.name : '')]); }); });
+  /* Erst das Haus, dann die Wohneinheit mit Namen. Werte von ort: 'haus' (ganzes Haus) oder 'haus/wohnung'. */
+  const WAEHLEN = ['', 'Bitte wählen'];
+  function einheiten(hId, nurWohnung) {
+    const o = nurWohnung ? [] : [[hId, 'Ganzes Haus oder draußen']];
+    wohnungen(hId).filter((w) => R.meine(S, ich, w.id)).forEach((w) => { const p = mieterVon(w.id); if (p || !nurWohnung) o.push([hId + '/' + w.id, w.lage + ', ' + (p ? p.name : 'zurzeit frei')]); });
     return o;
+  }
+  const hausOptionen = (nurWohnung) => meineHaeuser().filter((h) => einheiten(h.id, nurWohnung).length).map((h) => [h.id, hausName(h)]);
+  function ortsfelder(vorgabe, nurWohnung) {
+    const haeuser = hausOptionen(nurWohnung), haus = (vorgabe || '').split('/')[0] || (haeuser.length === 1 ? haeuser[0][0] : '');
+    return [
+      { n: 'haus', typ: 'wahl', label: 'Haus', opt: haus ? haeuser : [WAEHLEN].concat(haeuser), wert: haus, pflicht: true },
+      { n: 'ort', typ: 'wahl', label: 'Wohneinheit', opt: haus ? [WAEHLEN].concat(einheiten(haus, nurWohnung)) : [WAEHLEN], wert: vorgabe || '', pflicht: true, versteckt: !haus }];
+  }
+  const ortNachHaus = (nurWohnung) => (form) => {
+    const haus = form.elements.haus, ort = form.elements.ort;
+    if (!haus.value || [...ort.options].some((o) => o.value.split('/')[0] === haus.value)) return;
+    ort.replaceChildren(...[WAEHLEN].concat(einheiten(haus.value, nurWohnung)).map(([wert, text]) => new Option(text, wert)));
+    form.querySelector('[data-feld=ort]').hidden = false;
   };
 
   /* ---------- Aktionen ---------- */
@@ -491,7 +506,7 @@
       const m = ich.rolle === 'mieter', w = m && finde(S.wohnungen, ich.wohnung);
       if (ich.rolle === 'vermieter' || (m && !w)) return;
       formular(m ? 'Schaden melden' : 'Meldung anlegen', [
-        { n: 'ort', typ: 'wahl', label: 'Wo ist es?', opt: m ? [[w.haus + '/' + w.id, 'In meiner Wohnung'], [w.haus, 'Im Haus oder draußen']] : ortswahl(), pflicht: true },
+        ...(m ? [{ n: 'ort', typ: 'wahl', label: 'Wo ist es?', opt: [[w.haus + '/' + w.id, 'In meiner Wohnung'], [w.haus, 'Im Haus oder draußen']], pflicht: true }] : ortsfelder()),
         { n: 'titel', label: 'Was ist los?', pflicht: true, hilfe: 'Zum Beispiel: Haustür schließt nicht' },
         { n: 'text', typ: 'lang', label: 'Beschreibung' }, FOTOFELD], m ? 'Absenden' : 'Anlegen', async (f) => {
         const bilder = await alleFotos(f.fotos), o = f.ort.split('/'), bew = o[1] && mieterVon(o[1]);
@@ -499,21 +514,21 @@
         if (bew) neu.mieter = bew.id;
         eintrag(neu, 'Gemeldet');
         aendern(() => S.meldungen.push(neu), m ? 'Gemeldet. Die Hausverwaltung ist informiert.' : 'Meldung angelegt');
-      });
+      }, m ? null : ortNachHaus());
     },
     auftrag(id) {
       if (ich.rolle !== 'vermieter') return;
       formular('Auftrag erteilen', [
-        { n: 'ort', typ: 'wahl', label: 'Wo?', opt: ortswahl(), wert: id || '', pflicht: true }, { n: 'titel', label: 'Was soll gemacht werden?', pflicht: true, hilfe: 'Zum Beispiel: Bad streichen' },
+        ...ortsfelder(id), { n: 'titel', label: 'Was soll gemacht werden?', pflicht: true, hilfe: 'Zum Beispiel: Bad streichen' },
         { n: 'text', typ: 'lang', label: 'Hinweise' }, FOTOFELD], 'Beauftragen', async (f) => {
         const bilder = await alleFotos(f.fotos), o = f.ort.split('/');
         const neu = { id: neueId('m'), art: 'auftrag', haus: o[0], wohnung: o[1] || null, titel: f.titel, text: f.text, von: ich.id, zeit: jetzt(), status: 'beantragt', kosten: null, firma: '', fotos: bilder, verlauf: [] };
         eintrag(neu, 'Beauftragt');
         aendern(() => S.meldungen.push(neu), 'Auftrag ist bei der Hausverwaltung');
-      });
+      }, ortNachHaus());
     },
     bearbeiten(id) {
-      let m = finde(S.meldungen, id); const war = m && m.status; if (!m || !darfVerwalten() || !['beantragt', 'bearbeitung'].includes(war)) return;
+      let m = finde(S.meldungen, id); const war = m && m.status; if (!m || !darfVerwalten() || !offen(m)) return;
       const frei = m.art === 'schaden' && m.wohnung && !m.freigegeben;
       formular(m.status === 'beantragt' ? 'In Bearbeitung nehmen' : 'Firma oder Kosten ändern', [
         { n: 'firma', label: 'Beauftragte Firma', wert: m.firma, hilfe: 'Leer lassen, wenn wir es selbst machen' },
@@ -527,7 +542,7 @@
         aendern(() => {
           m.firma = f.firma; m.kosten = f.kosten; m.status = ziel; delete m.ablehnung;
           if (angebot) anheften(m, 'Angebot', '', angebot);
-          if (ziel === 'freigabe') eintrag(m, 'Freigabe beim Vermieter angefragt', true);
+          if (ziel === 'freigabe') eintrag(m, war === 'freigabe' ? 'Firma oder Kosten geändert, Freigabe neu angefragt' : 'Freigabe beim Vermieter angefragt', true);
           else eintrag(m, (f.notfall ? 'Notfall: ' : '') + (f.firma ? 'In Bearbeitung, beauftragt: ' + f.firma : 'In Bearbeitung, macht die Hausverwaltung selbst'));
         }, ziel === 'freigabe' ? 'Der Vermieter wird um Freigabe gebeten' : 'In Bearbeitung');
       });
@@ -535,6 +550,24 @@
     freigeben(id) {
       const m = finde(S.meldungen, id); if (!m || !R.freigeben(S, ich, m)) return;
       aendern(() => { m.status = 'bearbeitung'; m.freigegeben = true; eintrag(m, 'Kosten freigegeben', true); m.verlauf.push({ zeit: jetzt(), wer: ich.id, text: 'In Bearbeitung' + (m.firma ? ', beauftragt: ' + m.firma : '') }); }, 'Freigegeben');
+    },
+    /* Die Hausverwaltung kann immer weitermachen: Der Vermieter antwortet auch per E-Mail oder gar nicht. */
+    'freigabe-eintragen'(id) {
+      const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || m0.status !== 'freigabe') return;
+      formular('Freigabe eintragen', [
+        { n: 'wie', typ: 'wahl', label: 'Was hat der Vermieter gesagt?', opt: [['per E-Mail', 'Freigabe per E-Mail'], ['am Telefon', 'Freigabe am Telefon'], ['persönlich', 'Freigabe persönlich'], ['nein', 'Abgelehnt'], ['ohne', 'Keine Antwort, trotzdem weitermachen']] },
+        { n: 'grund', typ: 'lang', label: 'Begründung', pflicht: true, versteckt: true },
+        { n: 'datei', typ: 'datei', label: 'Nachweis', hilfe: 'Freiwillig, zum Beispiel die E-Mail. ' + DATEIHILFE }], 'Eintragen', async (f) => {
+        const datei = f.datei && await dateiInhalt(f.datei), m = finde(S.meldungen, id);
+        if (!m || m.status !== 'freigabe') return VERALTET;
+        aendern(() => {
+          if (datei) anheften(m, 'Freigabe', '', datei);
+          if (f.wie === 'nein') { m.status = 'beantragt'; m.ablehnung = f.grund; eintrag(m, 'Vermieter hat abgelehnt: ' + f.grund, true); return; }
+          m.status = 'bearbeitung'; m.freigegeben = f.wie !== 'ohne';
+          eintrag(m, f.wie === 'ohne' ? 'Ohne Freigabe weitergemacht: ' + f.grund : 'Freigabe ' + f.wie + ' erhalten', true);
+          eintrag(m, 'In Bearbeitung' + (m.firma ? ', beauftragt: ' + m.firma : ''));
+        }, f.wie === 'nein' ? 'Ablehnung eingetragen' : 'Eingetragen, jetzt in Bearbeitung');
+      }, (form) => { form.querySelector('[data-feld=grund]').hidden = !['nein', 'ohne'].includes(form.elements.wie.value); });
     },
     ablehnen(id) {
       let m = finde(S.meldungen, id); if (!m || !R.freigeben(S, ich, m)) return;
@@ -603,17 +636,17 @@
 
     hochladen(vorgabe) {
       const teile = (vorgabe || '').split('/'), wId = teile[0], art0 = teile[1];
-      const m = ich.rolle === 'mieter', eigene = m && finde(S.wohnungen, ich.wohnung), opt = m ? [] : ortswahl(true);
-      if (m ? !eigene : !opt.length) { hinweis('Es gibt noch keinen Mieter, für den ein Dokument abgelegt werden kann.'); return; }
+      const m = ich.rolle === 'mieter', eigene = m && finde(S.wohnungen, ich.wohnung), ortNeu = ortNachHaus(true);
+      if (m ? !eigene : !hausOptionen(true).length) { hinweis('Es gibt noch keinen Mieter, für den ein Dokument abgelegt werden kann.'); return; }
       const w0 = wId && finde(S.wohnungen, wId);
-      formular('Dokument hochladen', (m ? [] : [{ n: 'ort', typ: 'wahl', label: 'Für wen?', opt: opt, wert: w0 ? w0.haus + '/' + w0.id : '', pflicht: true }]).concat([
+      formular('Dokument hochladen', (m ? [] : ortsfelder(w0 ? w0.haus + '/' + w0.id : '', true)).concat([
         { n: 'art', typ: 'wahl', label: 'Art', opt: VERTRAG.concat(['Jahresabrechnung', 'Sonstiges']).map((a) => [a, a]), wert: art0 || (m ? 'Sonstiges' : '') }, { n: 'jahr', typ: 'number', label: 'Für welches Jahr?', wert: +heute().slice(0, 4) - 1, pflicht: true, versteckt: true }, { n: 'titel', label: 'Bezeichnung', hilfe: 'Leer lassen, dann gilt die Art' }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE }]), 'Hochladen', async (f) => {
         const abrechnung = f.art === 'Jahresabrechnung', jahr = +f.jahr;
         if (abrechnung && !(Number.isInteger(jahr) && jahr >= 1990 && jahr <= 2100)) return 'Bitte das Jahr prüfen.';
         const datei = await dateiInhalt(f.datei);
         const w = finde(S.wohnungen, m ? ich.wohnung : f.ort.split('/')[1]);
         aendern(() => S.dokumente.push({ id: neueId('d'), haus: w.haus, wohnung: w.id, mieter: m ? ich.id : mieterVon(w.id).id, titel: f.titel || f.art + (abrechnung ? ' ' + jahr : ''), art: f.art, jahr: abrechnung ? jahr : undefined, datum: heute(), von: ich.id, datei: datei.name, inhalt: datei.inhalt }), m ? 'Hochgeladen' : 'Hochgeladen. Der Mieter sieht es unter Dokumente.');
-      }, (form) => { form.querySelector('[data-feld=jahr]').hidden = form.elements.art.value !== 'Jahresabrechnung'; });
+      }, (form) => { if (!m) ortNeu(form); form.querySelector('[data-feld=jahr]').hidden = form.elements.art.value !== 'Jahresabrechnung'; });
     },
     /* Unterlagen zu einer Meldung, zum Beispiel das Angebot der Firma. */
     anhaengen(id) {
