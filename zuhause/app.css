@@ -106,6 +106,11 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .wartet p { margin: 4px 0 14px; }
 .wartet .preis { font-size: 1.5rem; font-weight: 650; margin: 8px 0 14px; }
 
+.info-zeile { min-height: 54px; color: var(--grau); font-size: .9375rem; }
+.info-zeile:hover { color: var(--blau); }
+.beruhigt { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: var(--rund); background: var(--stein-hell); }
+.beruhigt svg { width: 22px; flex: none; }
+
 /* Fassade */
 .fassade svg { width: 100%; height: auto; }
 .fassade a { cursor: pointer; }

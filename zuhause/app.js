@@ -192,6 +192,12 @@
     const spaet = t.faellig < heute();
     return '<div class="zeile"><button type="button" class="abhaken" data-a="todo-fertig" data-id="' + esc(t.id) + '" aria-label="' + esc(t.text) + ' erledigt"><span>' + I.haken + '</span></button><div><b>' + esc(t.text) + '</b><small>' + (mitHaus ? esc(hausName(hausVon(t.haus))) + ' · ' : '') + '<span class="' + (spaet ? 'rot-text' : '') + '">' + esc((spaet ? 'Überfällig seit ' : '') + wann(t.faellig)) + '</span> · ' + esc(rhythmusText(t.rhythmus)) + (t.foto ? ' · mit Foto' : '') + '</small></div><button type="button" class="weg" data-a="todo-weg" data-id="' + esc(t.id) + '" aria-label="' + esc(t.text) + ' löschen">' + I.zu + '</button></div>';
   }
+  /* Was das ganze Haus betrifft und von anderen kommt, ist Sache der Hausverwaltung.
+   * Vermieter und Mieter erfahren davon, aber leise und ohne Status, der nach Handeln aussieht. */
+  const nurInfo = (m) => !R.verwalten(ich) && !m.wohnung && m.von !== ich.id && m.mieter !== ich.id;
+  const kuemmert = (m) => (m.status === 'beantragt' ? 'Die Hausverwaltung ist informiert' : 'Die Hausverwaltung kümmert sich');
+  const infoZeile = (m) => '<a class="zeile info-zeile" href="#/meldung/' + esc(m.id) + '"><div>' + esc(m.titel) + '<small>' + esc((ich.rolle === 'mieter' ? '' : ortVon(m) + ' · ') + kuemmert(m)) + '</small></div></a>';
+  const infoListe = (hId) => { const ms = meldungen().filter((m) => nurInfo(m) && offen(m) && (!hId || m.haus === hId)); return ms.length ? abschnitt('Zur Information', liste(ms.map(infoZeile), '')) : ''; };
   const meldungsListe = (titel, ms, leer) => abschnitt(titel, liste(ms.map(meldungZeile), leer), ms.length ? '<span class="spalte">Status</span>' : '');
   const angaben = (paare) => '<dl class="angaben">' + paare.filter(Boolean).map((p) => '<div' + (p[2] ? ' class="summe"' : '') + '><dt>' + esc(p[0]) + '</dt><dd>' + esc(p[1]) + '</dd></div>').join('') + '</dl>';
   const personAngaben = (p) => angaben([['Name', p.name], ['Geboren am', datum(p.geboren)], ['Telefon', p.tel || 'nicht angegeben'], ['E-Mail', p.mail || 'nicht angegeben'], ['Mietbeginn', datum(p.seit)], ['Kaltmiete', euro(p.kalt)], ['Nebenkosten', euro(p.neben)], ['Miete gesamt', euro(p.kalt + p.neben), 1], ['Kaution', euro(p.kaution)]]);
@@ -224,14 +230,14 @@
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
           '<div class="melden">' + knopf('melden', 'Schaden melden', { k: 'knopf rot gross-knopf', i: I.plus }) + '<span>In der Wohnung oder im Haus</span></div>' +
           '<div class="spalten">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') +
-          '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Neues im Haus', liste(haus.map(meldungZeile).concat(protokoll().slice(0, 5).map((p) => protokollZeile(p))), 'Noch nichts eingetragen.')) + '</div></div>';
+          '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Neues im Haus', liste(haus.map((m) => infoZeile(m)).concat(protokoll().slice(0, 5).map((p) => protokollZeile(p))), 'Noch nichts eingetragen.')) + '</div></div>';
       }
       if (ich.rolle === 'vermieter') {
         const f = freigaben();
         return seite('Hallo ' + vorname, f.length ? (f.length === 1 ? 'Eine Freigabe wartet.' : f.length + ' Freigaben warten.') : 'Gerade wartet nichts auf eine Entscheidung.', knopf('auftrag', 'Auftrag erteilen', { i: I.plus })) +
           f.map((m) => freigabeKarte(m)).join('') +
-          '<div class="spalten">' + meldungsListe('Offen', meldungen().filter((m) => offen(m) && !f.includes(m)), 'Keine offenen Meldungen.') +
-          '<div>' + terminListe() + abschnitt('Zuletzt erledigt', liste(protokoll().slice(0, 6).map((p) => protokollZeile(p, true)), 'Noch nichts eingetragen.')) + '</div></div>';
+          '<div class="spalten">' + meldungsListe('In meinen Wohnungen', meldungen().filter((m) => offen(m) && !nurInfo(m) && !f.includes(m)), 'Nichts offen.') +
+          '<div>' + terminListe() + abschnitt('Zuletzt erledigt', liste(protokoll().slice(0, 6).map((p) => protokollZeile(p, true)), 'Noch nichts eingetragen.')) + infoListe() + '</div></div>';
       }
       const neu = S.meldungen.filter((m) => m.status === 'beantragt').sort(neuesteZuerst('zeit')), rest = S.meldungen.filter((m) => offen(m) && m.status !== 'beantragt').sort(neuesteZuerst('zeit'));
       return seite('Heute', alsDatum(heute()).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }), knopf('melden', 'Meldung anlegen', { i: I.plus, k: 'knopf zwei' })) +
@@ -241,7 +247,7 @@
     meldungen() {
       const alle = meldungen(), v = R.verwalten(ich);
       return seite(v ? 'Meldungen' : 'Aufträge und Meldungen', '', v ? knopf('melden', 'Meldung anlegen', { i: I.plus }) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus })) +
-        meldungsListe('Offen', alle.filter(offen), 'Nichts offen.') + meldungsListe('Erledigt', alle.filter((m) => !offen(m)), 'Noch nichts erledigt.');
+        meldungsListe('Offen', alle.filter((m) => offen(m) && !nurInfo(m)), 'Nichts offen.') + meldungsListe('Erledigt', alle.filter((m) => !offen(m) && !nurInfo(m)), 'Noch nichts erledigt.') + infoListe();
     },
     meldung(id) {
       const m = finde(S.meldungen, id);
@@ -252,10 +258,11 @@
       else if (v && m.status === 'beantragt') tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter hat abgelehnt: ' + esc(m.ablehnung) + '</p>' : '') + '<div class="knoepfe">' + knopf('bearbeiten', 'In Bearbeitung nehmen', { id: m.id }) + '</div>';
       else if (v && m.status === 'bearbeitung') tun = '<div class="knoepfe">' + knopf('abschliessen', 'Abschließen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
       else if (v && m.status === 'freigabe') tun = '<p class="leise">Der Vermieter muss die Kosten freigeben. Danach geht es weiter.</p>';
+      else if (!v && offen(m)) tun = '<p class="beruhigt">' + I.haken + '<span>' + esc(kuemmert(m)) + '. Es ist nichts weiter zu tun.</span></p>';
       const h = hausVon(m.haus), ziel = m.wohnung && ich.rolle !== 'mieter' ? ['#/wohnung/' + m.wohnung, finde(S.wohnungen, m.wohnung).lage] : ich.rolle === 'mieter' ? ['#/start', 'Start'] : ['#/haus/' + h.id, hausName(h)];
       return zurueck(ziel[0], ziel[1]) + seite(m.titel, ortVon(m)) +
         '<section>' + tun + '</section><div class="spalten"><div><section>' + (m.text ? '<p class="beschreibung">' + esc(m.text) + '</p>' : '') + fotos('meldung', m.id, m.fotos) + '</section><section>' +
-        angaben([['Stand', statusVon(m)[0]], [m.art === 'auftrag' ? 'Beauftragt von' : 'Gemeldet von', akteur(m, m.von)], m.firma ? ['Firma', m.firma] : null, kosten ? ['Kosten', euro(kosten)] : null]) + '</section>' +
+        angaben([nurInfo(m) ? null : ['Stand', statusVon(m)[0]], nurInfo(m) ? null : [m.art === 'auftrag' ? 'Beauftragt von' : 'Gemeldet von', akteur(m, m.von)], m.firma ? ['Firma', m.firma] : null, kosten ? ['Kosten', euro(kosten)] : null]) + '</section>' +
         abschnitt('Dokumente', liste(unterlagen(m).map((d) => dokumentZeile(d)), v ? 'Noch keine. Zum Beispiel das Angebot der Firma anhängen.' : 'Noch keine Dokumente.'), R.anhaengen(S, ich, m) ? plus('anhaengen', 'Dokument', m.id) : '') + '</div>' +
         abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small></li>').join('') + '</ul>') + '</div>';
     },
@@ -280,7 +287,7 @@
     /* Eine Zeile je Haus, das Haus öffnet sich in einem eigenen Tab. */
     haeuser() {
       const v = R.verwalten(ich), hs = meineHaeuser(), eigene = (h) => wohnungen(h.id).filter((w) => R.meine(S, ich, w.id)).length;
-      const offene = (h) => (v ? todos((t) => t.haus === h.id) : meldungen().filter((m) => m.haus === h.id && offen(m))).length;
+      const offene = (h) => (v ? todos((t) => t.haus === h.id) : meldungen().filter((m) => m.haus === h.id && offen(m) && !nurInfo(m))).length;
       const was = v ? 'offene To-dos' : 'offene Meldungen', einheiten = hs.reduce((n, h) => n + eigene(h), 0);
       return seite(v ? 'Häuser' : 'Häuser und Mieter', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten'), v ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
         '<section class="tabelle"><div class="reihe kopfreihe" aria-hidden="true"><span>Nr.</span><span>Adresse</span><span>Wohn&shy;einheiten</span><span>' + (v ? 'Offene To&#8209;dos' : 'Offene Meldungen') + '</span><span></span></div><ul>' +
@@ -292,11 +299,11 @@
       const v = R.verwalten(ich);
       return zurueck('#/haeuser', 'Alle Häuser') + seiteHaus(h, hausName(h), h.ort, v ? knopf('eintrag', 'Eintrag ins Protokoll', { i: I.plus, id: h.id }) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id })) +
         '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section></div><div>' +
-        meldungsListe('Offene Meldungen', meldungen().filter((m) => m.haus === id && offen(m)), 'Nichts offen.') +
+        meldungsListe(v ? 'Offene Meldungen' : 'In meinen Wohnungen', meldungen().filter((m) => m.haus === id && offen(m) && !nurInfo(m)), 'Nichts offen.') +
         (v ? abschnitt('To-dos', liste(todos((t) => t.haus === id).map((t) => todoZeile(t)), 'Keine To-dos.'), plus('todo', 'To-do', h.id)) : '') + terminListe(id, v ? plus('termin-neu', 'Termin', h.id) : '') +
         abschnitt('Dokumente', kacheln(id)) +
         (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') +
-        abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + '</div></div>';
+        abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + infoListe(id) + '</div></div>';
     },
     wohnung(id) {
       const w = finde(S.wohnungen, id);
@@ -360,7 +367,8 @@
       const name = Object.prototype.hasOwnProperty.call(SEITEN, teile[0]) ? teile[0] : 'fehlt', punkte = NAV[ich.rolle];
       const erlaubt = punkte.some((p) => p[0] === name) || (name === 'dokumente' ? teile[2] : GEHOERT[name]);
       const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => m.status === 'beantragt').length : 0, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
-      const aktiv = ich.rolle === 'mieter' && name === 'meldung' ? 'start' : name === 'dokumente' && !teile[2] ? name : GEHOERT[name] || name;
+      const offeneSeite = name === 'meldung' && finde(S.meldungen, teile[1]);
+      const aktiv = ich.rolle === 'mieter' && name === 'meldung' ? 'start' : offeneSeite && nurInfo(offeneSeite) ? 'haeuser' : name === 'dokumente' && !teile[2] ? name : GEHOERT[name] || name;
       app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/start">' + MARKE + 'Zuhause</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + ROLLEN[ich.rolle] + '</small></span></button></header><div class="seite"><nav class="nav" aria-label="Hauptmenü">' +
         punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : '') + '</a>').join('') +
         '</nav></div><main>' + (erlaubt ? SEITEN[name](teile[1], teile[2]) : SEITEN.fehlt()) + '</main></div>';
