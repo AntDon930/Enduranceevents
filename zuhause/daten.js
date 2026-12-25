@@ -117,6 +117,8 @@
 
     const personen = [
       { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', mail: 'huber@example.org', tel: '089 99998 140' },
+      { id: 'adler', name: 'Schlosserei Adler', rolle: 'handwerker', mail: 'adler@example.org', tel: '089 99998 150' },
+      { id: 'klein', name: 'Heizungsbau Klein', rolle: 'handwerker', mail: 'klein@example.org', tel: '089 99998 160' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
@@ -150,15 +152,15 @@
       personen: personen,
       grenze: 250,
       meldungen: [
-        { id: 'm1', art: 'schaden', haus: 'a', wohnung: 'a2', titel: 'Therme fällt immer wieder aus', text: 'Seit drei Tagen wird das Wasser nach wenigen Minuten kalt. Ein Neustart hilft nur kurz.', von: 'peters', zeit: zeit(-3, '18:42'), status: 'freigabe', kosten: 3400, firma: 'Heizungsbau Klein', fotos: [],
+        { id: 'm1', art: 'schaden', haus: 'a', wohnung: 'a2', titel: 'Therme fällt immer wieder aus', text: 'Seit drei Tagen wird das Wasser nach wenigen Minuten kalt. Ein Neustart hilft nur kurz.', von: 'peters', zeit: zeit(-3, '18:42'), status: 'freigabe', kosten: 3400, firma: 'Heizungsbau Klein', auftragnehmer: 'klein', fotos: [],
           verlauf: [{ zeit: zeit(-3, '18:42'), wer: 'peters', text: 'Gemeldet' }, { zeit: zeit(-2, '09:10'), wer: 'brandt', id: 'v1', vorort: true, dokument: 'd21', text: 'Heizungsbau Klein war vor Ort. Die Therme ist 22 Jahre alt, eine Reparatur lohnt sich nicht mehr.' }, { zeit: zeit(-1, '11:25'), wer: 'brandt', text: 'Freigabe beim Vermieter angefragt', intern: true }] },
         { id: 'm2', art: 'schaden', haus: 'l', wohnung: 'l3', titel: 'Fenster im Schlafzimmer schließt nicht', text: 'Der Griff dreht durch, das Fenster bleibt einen Spalt offen.', von: 'hartmann', zeit: zeit(-1, '08:15'), status: 'beantragt', kosten: null, firma: '', fotos: [],
           verlauf: [{ zeit: zeit(-1, '08:15'), wer: 'hartmann', text: 'Gemeldet' }] },
-        { id: 'm3', art: 'schaden', haus: 'l', wohnung: null, titel: 'Haustür fällt nicht mehr ins Schloss', text: 'Man muss sie von Hand zuziehen, sonst steht sie nachts offen.', von: 'hartmann', zeit: zeit(-2, '19:05'), status: 'beauftragt', kosten: 120, firma: 'Schlosserei Adler', fotos: [],
+        { id: 'm3', art: 'schaden', haus: 'l', wohnung: null, titel: 'Haustür fällt nicht mehr ins Schloss', text: 'Man muss sie von Hand zuziehen, sonst steht sie nachts offen.', von: 'hartmann', zeit: zeit(-2, '19:05'), status: 'beauftragt', kosten: 120, firma: 'Schlosserei Adler', auftragnehmer: 'adler', fotos: [],
           verlauf: [{ zeit: zeit(-2, '19:05'), wer: 'hartmann', text: 'Gemeldet' }, { zeit: zeit(-1, '09:20'), wer: 'brandt', text: 'Beauftragt: Schlosserei Adler' }] },
         { id: 'm4', art: 'auftrag', haus: 'l', wohnung: 'l6', titel: 'Bad streichen', text: 'Bitte Decke und Wände weiß streichen, der Termin ist mit Anna Berger abgestimmt.', von: 'seidl', zeit: zeit(-12, '10:30'), status: 'abgeschlossen', kosten: 640, firma: 'Malerbetrieb Horn', fotos: ['bsp:bad'],
           verlauf: [{ zeit: zeit(-12, '10:30'), wer: 'seidl', text: 'Beauftragt' }, { zeit: zeit(-10, '08:45'), wer: 'brandt', text: 'Beauftragt: Malerbetrieb Horn' }, { zeit: zeit(-5, '15:30'), wer: 'brandt', text: 'Geschlossen. Decke und Wände sind zweimal gestrichen.' }] },
-        { id: 'm6', art: 'schaden', haus: 'l', wohnung: null, titel: 'Licht im Treppenhaus flackert', text: 'Im zweiten Stock geht das Licht immer wieder aus.', von: 'wirth', zeit: zeit(-2, '17:20'), status: 'beauftragt', kosten: null, firma: 'Hausmeister', hausmeister: 'huber', fotos: [],
+        { id: 'm6', art: 'schaden', haus: 'l', wohnung: null, titel: 'Licht im Treppenhaus flackert', text: 'Im zweiten Stock geht das Licht immer wieder aus.', von: 'wirth', zeit: zeit(-2, '17:20'), status: 'beauftragt', kosten: null, firma: 'Hausmeister', auftragnehmer: 'huber', fotos: [],
           verlauf: [{ zeit: zeit(-2, '17:20'), wer: 'wirth', text: 'Gemeldet' }, { zeit: zeit(-1, '08:30'), wer: 'brandt', text: 'Beauftragt: Hausmeister' }] },
         { id: 'm5', art: 'schaden', haus: 'k', wohnung: null, titel: 'Müll wurde nicht abgeholt', text: 'Die Papiertonne ist seit letzter Woche voll.', von: 'winter', zeit: zeit(-1, '07:35'), status: 'beantragt', kosten: null, firma: '', fotos: [],
           verlauf: [{ zeit: zeit(-1, '07:35'), wer: 'winter', text: 'Gemeldet' }] }

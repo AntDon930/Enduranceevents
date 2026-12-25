@@ -74,7 +74,20 @@ assert(!ids(S.dokumente, R.dokument, 'winter').includes('d14'), 'fremdes Haus');
   assert(S.meldungen.every((x) => !R.kosten(S, h, x) && !R.anhaengen(S, h, x) && !R.freigeben(S, h, x)));
   assert(S.protokoll.filter((x) => R.protokoll(S, h, x)).every((x) => !x.wohnung) && R.protokoll(S, h, { haus: 'l', wohnung: 'l3', wer: 'huber' }));
   assert(S.termine.filter((t) => R.termin(S, h, t)).every((t) => t.fuer === 'alle' && t.haus !== 'k'));
+  const auftrag = { haus: 'l', wohnung: 'l3', auftragnehmer: 'huber', status: 'beauftragt' };
+  assert(R.telefon(S, h, auftrag) && !R.telefon(S, h, Object.assign({}, auftrag, { status: 'abgeschlossen' })));
+  assert(!R.telefon(S, h, Object.assign({}, auftrag, { auftragnehmer: null })) && !R.telefon(S, h, m('m6')));
   assert(!R.todo(S, p('seidl'), S.todos[0]) && !R.todo(S, p('hartmann'), S.todos[0]));
+}
+
+/* Handwerker: nur eigene Aufträge, und erst wenn sie beauftragt sind (m1 wartet noch auf Freigabe). */
+{
+  const a = p('adler'), k = p('klein'), frei = Object.assign({}, m('m1'), { status: 'beauftragt' });
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'adler'), ['m3']);
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'klein'), []);
+  assert(R.meldung(S, k, frei) && R.telefon(S, k, frei) && !R.kosten(S, k, frei) && !R.telefon(S, a, m('m3')));
+  assert(!S.haeuser.some((h) => R.haus(S, a, h.id)) && !S.todos.some((t) => R.todo(S, a, t)) && !S.termine.some((t) => R.termin(S, a, t)));
+  assert(!S.dokumente.some((d) => R.dokument(S, a, d)) && !S.protokoll.some((x) => R.protokoll(S, a, x)));
 }
 
 /* Verwaltung: alles */

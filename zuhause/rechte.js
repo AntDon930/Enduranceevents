@@ -23,17 +23,21 @@
   const R = {
     meine: meine,
     haus: haus,
+    /* Handwerker und Firmen sehen nur ihre Aufträge, nicht das Haus. */
+    arbeitet: (ich) => ['hausmeister', 'handwerker'].includes(ich.rolle),
     /* Der Hausmeister sieht das Haus, aber keine Kosten, Verläufe oder Personen (nur Nachnamen wie am Klingelschild):
      * nur die Meldungen, die ihm gegeben wurden, seine To-dos und was er selbst eingetragen hat. */
     todo: (S, ich, t) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' && t.fuer === 'hausmeister' && haus(S, ich, t.haus)),
     meldung(S, ich, m) {
-      if (ich.rolle === 'hausmeister') return m.hausmeister === ich.id && haus(S, ich, m.haus);
+      if (R.arbeitet(ich)) return m.auftragnehmer === ich.id && ['beauftragt', 'abgeschlossen'].includes(m.status);
       /* Aufträge des Vermieters gehen den Mieter nichts an. */
       if (ich.rolle === 'mieter' && m.art === 'auftrag') return false;
       /* Zur Wohnung nur die eigenen: Der Nachmieter sieht nichts vom Vorgänger. */
       if (ich.rolle === 'mieter' && m.wohnung) return (m.mieter || m.von) === ich.id;
       return sieht(S, ich, m);
     },
+    /* Zum Abstimmen braucht er die Nummer: nur bei einem Auftrag in dieser Wohnung und nur, bis er geschlossen ist. */
+    telefon: (S, ich, m) => R.arbeitet(ich) && !!m.wohnung && m.status !== 'abgeschlossen' && R.meldung(S, ich, m),
     protokoll(S, ich, p) {
       if (ich.rolle === 'hausmeister' && p.wer === ich.id) return haus(S, ich, p.haus);
       if (ich.rolle === 'mieter' && p.wohnung) return false;
@@ -46,7 +50,7 @@
     hausDokument: (d) => !d.wohnung && !d.meldung,
     dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || d.fuer === 'alle') : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
-    termin: (S, ich, t) => (ich.rolle === 'hausmeister' && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
+    termin: (S, ich, t) => (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
