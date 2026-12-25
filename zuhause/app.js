@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-3', WER = 'zuhause-wer-1';
+  const SPEICHER = 'zuhause-demo-4', WER = 'zuhause-wer-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -261,7 +261,8 @@
   const ORDNER = [['mietvertrag', 'Mietvertrag', I.vertrag, 'Mietvertrag'], ['jahresabrechnung', 'Jahresabrechnung', I.abrechnung, 'Jahresabrechnung'], ['sonstige', 'Sonstige Dokumente', I.ordner, 'Sonstiges']];
   const ordnerVon = (d) => (VERTRAG.includes(d.art) ? 'mietvertrag' : d.art === 'Jahresabrechnung' ? 'jahresabrechnung' : 'sonstige');
   const ordnerInhalt = (o, bereich) => dokumente((d) => !R.hausDokument(d) && ordnerVon(d) === o && (!bereich || d.wohnung === bereich));
-  const hausDokumente = (hId) => dokumente((d) => R.hausDokument(d) && d.haus === hId);
+  const istVertrag = (d) => d.art === 'Verwaltervertrag';
+  const hausDokumente = (hId) => { const ds = dokumente((d) => R.hausDokument(d) && d.haus === hId); return ds.filter(istVertrag).concat(ds.filter((d) => !istVertrag(d))); };
   /* Das Abrechnungsjahr, nicht das Jahr der Zustellung. */
   const jahrVon = (d) => +(d.jahr || (/\b20\d\d\b/.exec(d.titel) || [d.datum.slice(0, 4)])[0]);
   /* Eine Liste mit der Art an jeder Zeile. Was zu einer Maßnahme gehört, etwa mehrere Angebote fürs Dach, steht zusammen. */
@@ -272,7 +273,7 @@
       (ohne.length || !themen.length ? liste(ohne.map((d) => dokumentZeile(d)), 'Noch keine. Zum Beispiel eine Bekanntmachung oder ein Angebot.') : '') +
       themen.map((t) => teil(esc(t), da.filter((d) => d.thema === t).map((d) => dokumentZeile(d)), '')).join('');
   }
-  const dokumenteJeMieter = () => seite('Dokumente', 'Von welchem Mieter?') + meineHaeuser().map((h) => abschnitt(hausName(h), liste(wohnungen(h.id).filter((w) => R.meine(S, ich, w.id) && mieterVon(w.id)).map((w) => '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '"><div><b>' + esc(mieterVon(w.id).name) + '</b><small>' + esc(w.lage) + '</small></div>' + I.weiter + '</a>'), 'Zurzeit kein Mieter.'))).join('');
+  const dokumenteJeMieter = () => seite('Dokumente', 'Mieter auswählen oder den Verwaltervertrag ansehen') + meineHaeuser().map((h) => abschnitt(hausName(h), liste(wohnungen(h.id).filter((w) => R.meine(S, ich, w.id) && mieterVon(w.id)).map((w) => '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '"><div><b>' + esc(mieterVon(w.id).name) + '</b><small>' + esc(w.lage) + '</small></div>' + I.weiter + '</a>').concat(hausDokumente(h.id).filter(istVertrag).map((d) => dokumentZeile(d))), 'Zurzeit kein Mieter.'))).join('');
   const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const n = ordnerInhalt(o[0], wId).length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
   /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
   const freigabeZeile = (m) => '<a class="wartet" href="#/meldung/' + esc(m.id) + '"><b>Freigabe nötig</b><span>' + esc(m.titel) + '</span><b class="preis">' + esc(euro(m.kosten)) + '</b>' + I.weiter + '</a>';
@@ -816,7 +817,7 @@
       const h = hausVon(hId); if (!h || ich.rolle === 'mieter' || !R.haus(S, ich, hId)) return;
       const themen = [...new Set(hausDokumente(hId).filter((d) => d.thema).map((d) => d.thema))];
       formular('Dokument für das ganze Haus', [
-        { n: 'art', typ: 'wahl', label: 'Art', opt: ['Bekanntmachung', 'Angebot', 'Empfehlung', 'Protokoll', 'Hausordnung', 'Sonstiges'].map((a) => [a, a]) },
+        { n: 'art', typ: 'wahl', label: 'Art', opt: ['Bekanntmachung', 'Verwaltervertrag', 'Angebot', 'Empfehlung', 'Protokoll', 'Hausordnung', 'Sonstiges'].map((a) => [a, a]) },
         { n: 'thema', label: 'Für welche Maßnahme?', hilfe: 'Zum Beispiel: Dach erneuern. Alles zur gleichen Maßnahme steht zusammen.', vorschlaege: themen, pflicht: true, versteckt: true }, { n: 'titel', label: 'Bezeichnung', hilfe: 'Leer lassen, dann gilt der Dateiname' },
         { n: 'fuer', typ: 'wahl', label: 'Wer sieht es?', opt: [['alle', 'Alle im Haus, auch die Mieter'], ['vermieter', 'Nur Vermieter und Verwaltung']] }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE }], 'Hochladen', async (f) => {
         const datei = await dateiInhalt(f.datei);
@@ -825,8 +826,9 @@
       }, (form) => {
         const art = form.elements.art.value, massnahme = art === 'Angebot' || art === 'Empfehlung';
         form.querySelector('[data-feld=thema]').hidden = !massnahme;
+        form.querySelector('[data-feld=fuer]').hidden = art === 'Verwaltervertrag'; /* nie für Mieter */
         /* Angebote nennen Preise: vorgeschlagen wird, dass nur die Vermieter sie sehen. */
-        if (form.dataset.art !== art) { form.dataset.art = art; form.elements.fuer.value = massnahme || art === 'Protokoll' ? 'vermieter' : 'alle'; }
+        if (form.dataset.art !== art) { form.dataset.art = art; form.elements.fuer.value = massnahme || art === 'Protokoll' || art === 'Verwaltervertrag' ? 'vermieter' : 'alle'; }
       });
     },
     /* Der Austausch zu einer Meldung läuft über ihren Verlauf: Vermieter und Mieter schreiben eine Nachricht,
@@ -887,6 +889,7 @@
       const d = finde(S.dokumente, id); if (!d || !R.dokument(S, ich, d)) return;
       const von = finde(S.personen, d.von);
       let datei = '<p class="leise">Beispiel ohne Datei. Selbst hochgeladene Dokumente lassen sich hier öffnen.</p>';
+      if (d.auszug) datei = '<h3 class="kalender-titel">Das Wichtigste</h3>' + angaben(d.auszug) + '<p class="klein leise">Muster für die Vorführung, kein echter Vertrag.</p>';
       if (d.inhalt) datei = /^data:image/.test(d.inhalt) ? '<div class="gross">' + bild(d.inhalt) + '</div>' : knopf('oeffnen', 'PDF öffnen', { id: d.id });
       else if (d.datei) datei = '<p class="leise">' + esc(d.datei) + ' ist größer als 1 MB. Die Vorführung merkt sich nur den Namen.</p>';
       oeffne(d.titel, angaben([['Art', d.art], d.thema ? ['Maßnahme', d.thema] : null, ['Datum', datum(d.datum)], ['Abgelegt von', von ? (von.rolle === 'verwaltung' ? 'Hausverwaltung' : von.name) : 'Hausverwaltung'], ich.rolle !== 'mieter' ? ['Gehört zu', ortVon(d)] : null, R.hausDokument(d) && ich.rolle !== 'mieter' ? ['Sichtbar für', d.fuer === 'alle' ? 'Alle im Haus' : 'Vermieter und Hausverwaltung'] : null]) + datei + (darfEntfernen(d) ? knopf('dokument-weg', 'Dokument entfernen', { id: d.id, k: 'textknopf' }) : '') + (d.meldung && location.hash !== '#/meldung/' + d.meldung ? '<a class="textknopf" href="#/meldung/' + esc(d.meldung) + '">Zur Meldung</a>' : ''));

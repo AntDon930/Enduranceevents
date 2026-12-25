@@ -103,6 +103,10 @@
     if (t) t.faellig = heute;
   }
 
+  /* Nur ein Platzhalter für die Vorführung, keine Vorlage für einen echten Vertrag. */
+  const vertrag = (gebuehr) => [['Laufzeit', '3 Jahre, danach jährlich kündbar'], ['Vergütung', gebuehr + ' je Wohnung und Monat'], ['Aufgaben', 'Meldungen, Handwerker, Hausreinigung, Winterdienst, Termine und Abrechnung'],
+    ['Freigabe', 'Bis 250 € beauftragt die Verwaltung selbst, darüber gibt der Vermieter frei'], ['Freigabeweg', 'Über die App oder in Textform, zum Beispiel per E-Mail'], ['Notfälle', 'Die Verwaltung darf sofort beauftragen und informiert danach']];
+
   function beispieldaten() {
     const jahr = new Date().getFullYear();
     const vj = jahr - 1;
@@ -204,6 +208,9 @@
         { id: 'd7', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
         { id: 'd8', haus: 'k', wohnung: 'k2', mieter: 'winter', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2017-04-11', von: 'brandt' },
         { id: 'd9', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Angebot Heizungsbau Klein, neue Therme', art: 'Angebot', datum: tag(-1), von: 'brandt' },
+        { id: 'd22', haus: 'l', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-01-01', von: 'brandt', auszug: vertrag('28 €') },
+        { id: 'd23', haus: 'a', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-01-01', von: 'brandt', auszug: vertrag('30 €') },
+        { id: 'd24', haus: 'k', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-04-01', von: 'brandt', auszug: vertrag('28 €') },
         { id: 'd21', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Protokoll Heizungsbau Klein', art: 'Protokoll', datum: tag(-2), von: 'brandt' },
         { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt' },
         { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },

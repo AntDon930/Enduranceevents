@@ -48,7 +48,7 @@
      * sie nur, wenn der Mieter sie selbst angehängt hat. */
     /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
     hausDokument: (d) => !d.wohnung && !d.meldung,
-    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || d.fuer === 'alle') : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
     termin: (S, ich, t) => (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */

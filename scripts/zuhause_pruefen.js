@@ -80,6 +80,13 @@ assert(!ids(S.dokumente, R.dokument, 'winter').includes('d14'), 'fremdes Haus');
   assert(!R.todo(S, p('seidl'), S.todos[0]) && !R.todo(S, p('hartmann'), S.todos[0]));
 }
 
+/* Den Verwaltervertrag jedes Hauses sehen nur die Vermieter dort und die Verwaltung, selbst wenn er falsch markiert ist. */
+S.haeuser.forEach((h) => {
+  const d = S.dokumente.find((x) => x.haus === h.id && x.art === 'Verwaltervertrag'), offen = Object.assign({}, d, { fuer: 'alle' });
+  assert(d && R.dokument(S, p('brandt'), d));
+  S.personen.forEach((x) => { if (['mieter', 'hausmeister', 'handwerker'].includes(x.rolle)) assert(!R.dokument(S, x, d) && !R.dokument(S, x, offen), x.id); if (x.rolle === 'vermieter') assert.strictEqual(R.dokument(S, x, d), R.haus(S, x, h.id)); });
+});
+
 /* Handwerker: nur eigene Aufträge, und erst wenn sie beauftragt sind (m1 wartet noch auf Freigabe). */
 {
   const a = p('adler'), k = p('klein'), frei = Object.assign({}, m('m1'), { status: 'beauftragt' });
