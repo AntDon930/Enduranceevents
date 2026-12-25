@@ -251,7 +251,7 @@
         const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id), haus = meldungen().filter((m) => !meine.includes(m) && offen(m));
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
           '<div class="spalten"><div class="melden">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') + knopf('melden', 'Schaden melden', { k: 'knopf zwei' }) + '</div>' +
-          '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Neues im Haus', liste(haus.map((m) => infoZeile(m)).concat(hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30)).map((d) => dokumentZeile(d)), protokoll().slice(0, 5).map((p) => protokollZeile(p))), 'Noch nichts eingetragen.')) + '</div></div>';
+          '<div>' + (termine().length ? terminListe(w.haus) : '') + abschnitt('Hausprotokoll', liste(haus.map((m) => infoZeile(m)).concat(hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30)).map((d) => dokumentZeile(d)), protokoll().slice(0, 5).map((p) => protokollZeile(p))), 'Noch nichts eingetragen.')) + '</div></div>';
       }
       if (ich.rolle === 'vermieter') {
         const f = freigaben();
