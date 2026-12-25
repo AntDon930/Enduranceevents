@@ -61,15 +61,15 @@
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
     /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
     kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
-    /* Rechnungen: Verwaltung alle, Vermieter nur die für eigene Wohnungen, alle anderen keine. */
-    rechnung: (S, ich, r) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && meine(S, ich, r.wohnung)),
+    /* Rechnungen: Verwaltung alle, Vermieter nur die für eigene Wohnungen, die sie selbst zahlen, alle anderen keine. */
+    rechnung: (S, ich, r) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     verwalten: (ich) => ich.rolle === 'verwaltung',
     freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
     /* Über der Grenze fragt die App zuerst den Vermieter. Notfälle, eigene
-     * Aufträge des Vermieters und Arbeiten am Haus werden direkt beauftragt. */
-    naechsterStatus: (S, m, kosten, notfall) => (m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'beauftragt')
+     * Aufträge des Vermieters, Arbeiten am Haus und was jemand anderes zahlt, werden direkt beauftragt. */
+    naechsterStatus: (S, m, kosten, notfall, zahlt) => ((zahlt || 'vermieter') === 'vermieter' && m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'beauftragt')
   };
   if (typeof module !== 'undefined') module.exports = R; else G.ZuhauseRechte = R;
 })(typeof window !== 'undefined' ? window : globalThis);

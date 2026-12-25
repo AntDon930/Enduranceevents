@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-17', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-18', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -167,6 +167,12 @@
     Elektriker: strich('<path d="M13 3 5.500 13.500H11L10 21l8-11h-5.500z"/>'), Schlosser: zeichen('schloss'), Maler: zeichen('maler'), Dachdecker: zeichen('dach'), Schreiner: strich('<path d="M5 8V5h9l4 3h-4v0H5z"/><path d="M9 8h3.500v12a1.700 1.700 0 0 1-3.500 0z"/>'), 'Gärtner': zeichen('garten'),
     Reinigung: zeichen('reinig'), Winterdienst: zeichen('schnee'), Messdienst: strich('<path d="M4 17a8 8 0 1 1 16 0z"/><path d="M12 17l3.500-5M7 14.500h.01M9 11.500h.01M12 10.500h.01"/>'), 'Andere Handwerker': strich('<path d="M3.500 9h17v10h-17zM9 9V6h6v3M3.500 13.500h17M12 12v3"/>')
   };
+  /* Klingt wie eine Meldung, die schon offen ist: gleiches Thema (Tür, Licht, Heizung …) oder ein gemeinsames längeres Wort. */
+  const thema = (text) => TAETIGKEITEN.findIndex((t) => t[0].test(text));
+  const woerter = (text) => text.toLowerCase().split(/[^a-zäöüß]+/).filter((w) => w.length > 5);
+  const klingtWie = (text, m) => { const a = thema(text); return (a >= 0 && a === thema(m.titel)) || woerter(text).some((w) => woerter(m.titel).includes(w)); };
+  /* Offene Meldungen zum ganzen Haus, damit nicht 24 Leute dieselbe Haustür melden. */
+  const offenImHaus = (hId) => S.meldungen.filter((m) => m.haus === hId && !m.wohnung && offen(m) && m.art === 'schaden').sort(neuesteZuerst('zeit'));
   /* Wer in der Wohnung lebt, als kleines Bild. Die Hausverwaltung wählt es aus, die App rät nie nach dem Namen. */
   const HAUSHALTE = [['', 'Keine Angabe'], ['frau', 'Eine Frau'], ['mann', 'Ein Mann'], ['paar', 'Ein Paar'], ['familie', 'Eine Familie']];
   const FRAU = '<circle cx="0" cy="4.8" r="2.7"/><path d="M0 9.2c-1.6 0-2.3.8-2.7 2L-4.9 17.2H4.9L2.7 11.2c-.4-1.2-1.1-2-2.7-2zM-1.7 17.2V22M1.7 17.2V22"/>';
@@ -215,7 +221,7 @@
 
   /* ---------- Bausteine ---------- */
   const anrufen = (p) => (p.tel ? '<a class="kontaktweg" href="tel:' + esc(p.tel.replace(/[^+\d]/g, '')) + '" aria-label="' + esc(firmaVon(p) + ' anrufen, ' + p.tel) + '">' + I.telefon + esc(p.tel) + '</a>' : '');
-  const mailen = (p) => (p.mail ? '<a class="kontaktweg" href="mailto:' + esc(p.mail) + '" aria-label="' + esc(firmaVon(p) + ' eine E-Mail schreiben') + '">' + I.mail + '<span>E-Mail</span></a>' : '');
+  const mailen = (p, inhalt) => (p.mail ? '<a class="kontaktweg" href="mailto:' + esc(p.mail + (inhalt || '')) + '" aria-label="' + esc(firmaVon(p) + ' eine E-Mail schreiben') + '">' + I.mail + '<span>E-Mail</span></a>' : '');
   const abschnitt = (titel, inhalt, rechts, ziel) => '<section><div class="abschnitt"><h2>' + (ziel ? '<a href="' + ziel + '">' + esc(titel) + I.weiter + '</a>' : esc(titel)) + '</h2>' + (rechts || '') + '</div>' + inhalt + '</section>';
   const liste = (zeilen, leer) => (zeilen.length ? '<ul class="liste">' + zeilen.map((z) => '<li>' + z + '</li>').join('') + '</ul>' : '<p class="leer">' + esc(leer) + '</p>');
   const seite = (titel, unter, rechts) => '<div class="titel"><div><h1 tabindex="-1">' + esc(titel) + '</h1>' + (unter ? '<p>' + esc(unter) + '</p>' : '') + '</div>' + (rechts ? '<div class="knoepfe">' + rechts + '</div>' : '') + '</div>';
@@ -229,20 +235,47 @@
   function statusVon(m) {
     const v = R.verwalten(ich);
     if (m.status === 'abgeschlossen') return ['Geschlossen', 'fertig'];
-    if (m.status === 'beantragt') return ['Offen', v ? 'rot' : ''];
+    if (m.rueckfrage) { if (m.rueckfrage.an === ich.id) return ['Rückfrage', 'rot']; if (v) return ['Wartet auf Antwort', '']; }
+    if (v && m.notfall && ['beantragt', 'bearbeitung'].includes(m.status)) return ['Notfall', 'rot'];
+    if (m.status === 'beantragt') return [m.wieder && v ? 'Wieder offen' : 'Offen', v ? 'rot' : ''];
+    if (v && m.terminNeu) return ['Neuer Termin nötig', 'rot'];
+    if (v && ohneAntwort(m)) return ['Vermieter anrufen', 'rot'];
     if (m.status === 'beauftragt' && R.arbeitet(ich)) return m.fertig ? ['Erledigt gemeldet', ''] : ['Zu erledigen', 'rot'];
     if (m.status === 'beauftragt') return m.fertig && v ? ['Erledigt gemeldet', 'rot'] : ['Beauftragt', ''];
     if (m.ungeloest && v) return ['Nicht gelöst', 'rot'];
     if (m.ablehnung && ich.rolle !== 'mieter') return ['Nicht einverstanden', v ? 'rot' : ''];
     if (m.status === 'freigabe' && ich.rolle !== 'mieter') return R.freigeben(S, ich, m) ? ['Freigabe nötig', 'rot'] : ['Wartet auf Freigabe', ''];
+    if (ich.rolle !== 'mieter' && (m.angebote || []).some((a) => a.kosten == null)) return ['Angebote angefragt', ''];
     return ['In Bearbeitung', ''];
   }
+  /* Antwortet der Vermieter so viele Tage nicht auf die Freigabe, ruft die Hausverwaltung an oder schreibt eine E-Mail. */
+  const GEDULD = 3;
+  const ohneAntwort = (m) => { if (m.status !== 'freigabe') return false; const x = m.angefragt || (m.verlauf.filter((e) => e.text.startsWith('Freigabe beim Vermieter angefragt')).pop() || { zeit: m.zeit }).zeit; return x.slice(0, 10) <= D.tag(-GEDULD); };
+  /* Hier muss die Hausverwaltung selbst etwas tun. Wartet sie auf eine Antwort, gehört die Meldung nicht dazu. */
+  const dran = (m) => offen(m) && !m.rueckfrage && (m.status === 'beantragt' || !!(m.ablehnung || m.ungeloest || m.fertig || m.terminNeu) || (!!m.notfall && m.status === 'bearbeitung') || ohneAntwort(m));
+  const ZAHLT = [['vermieter', 'Vermieter'], ['gemeinschaft', 'Eigentümergemeinschaft'], ['mieter', 'Mieter, selbst verschuldet'], ['versicherung', 'Versicherung']];
+  const zahltName = (k) => (ZAHLT.find((z) => z[0] === k) || ZAHLT[0])[1];
+  const zahltFeld = (m, label) => ({ n: 'zahlt', typ: 'wahl', label: label, opt: ZAHLT.filter((z) => m.wohnung || z[0] !== 'vermieter'), wert: m.zahlt || (m.wohnung ? 'vermieter' : 'gemeinschaft') });
   const ungelesen = (m) => (m.neuFuer || []).includes(ich.id);
   const marke = (m) => { if (ungelesen(m)) return nurInfo(m) ? '<span class="status">Neu</span>' : '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); return '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; };
   /* Steht fest, wann jemand kommt, lesen es alle, die die Meldung sehen. */
   const zeitVon = (m) => { const t = offen(m) && !m.fertig && besuchZu(m); return t ? 'Termin ' + wann(t.start) : wann(m.zeit); };
   /* Firmen ohne Zugang können nichts melden, dann nimmt die Hausverwaltung die Arbeit ab. */
   const ohneApp = (m) => { const p = finde(S.personen, m.auftragnehmer); return !p || !!p.ohneApp; };
+  /* Der jüngste Termin zu einem laufenden Auftrag, auch wenn er schon vorbei ist. */
+  const terminZu = (m) => (m.status === 'beauftragt' && !m.fertig && !m.terminNeu ? S.termine.filter((t) => t.meldung === m.id).sort(neuesteZuerst('start'))[0] : null);
+  /* Wen die Hausverwaltung bei Unklarheiten fragt: wer gemeldet hat oder in der Wohnung wohnt. */
+  const gefragter = (m) => { const p = finde(S.personen, m.art === 'auftrag' ? m.von : m.mieter || m.von); return p && ['mieter', 'vermieter'].includes(p.rolle) ? p : null; };
+  const notfallHilfe = () => { const v = S.personen.find((p) => p.rolle === 'verwaltung'); return '<p style="margin-top:14px">Bei Gefahr für Menschen zuerst die <a href="tel:112"><b>112</b></a> anrufen. Die Hausverwaltung ist auch am Telefon erreichbar:</p><div class="wege">' + (v ? anrufen(v) : '') + '</div>'; };
+  const freigabeMail = (m, p) => '?subject=' + encodeURIComponent('Freigabe nötig: ' + m.titel + ', ' + ortVon(m)) + '&body=' + encodeURIComponent('Guten Tag ' + p.name + ',\n\nfür „' + m.titel + '“ (' + ortVon(m) + ') brauchen wir eine Freigabe über ' + euro(m.kosten) + (m.firma ? ', Firma ' + m.firma : '') + '.\n\nEine kurze Antwort auf diese E-Mail genügt.\n\nViele Grüße\n' + ich.name);
+  const zumZusammenlegen = (m) => S.meldungen.filter((x) => x !== m && x.haus === m.haus && offen(x) && x.art === 'schaden').sort((a, b) => klingtWie(m.titel, b) - klingtWie(m.titel, a) || neuesteZuerst('zeit')(a, b));
+  /* Angebote sehen nur Hausverwaltung und Vermieter, das günstigste zuerst, offene Anfragen am Ende. */
+  function angeboteListe(m) {
+    if (!(m.angebote || []).length || !R.kosten(S, ich, m)) return '';
+    const v = R.verwalten(ich) && ['bearbeitung', 'freigabe'].includes(m.status), as = m.angebote.slice().sort((a, b) => (a.kosten == null) - (b.kosten == null) || a.kosten - b.kosten);
+    return abschnitt('Angebote', liste(as.map((a) => { const d = a.dokument && finde(S.dokumente, a.dokument), id = m.id + '/a:' + a.id;
+      return '<div class="kontakt"><div class="angebot"><b>' + esc(a.firma) + '</b><span class="zahl">' + (a.kosten == null ? 'Angefragt' : esc(euro(a.kosten))) + '</span></div><div class="wege">' + (d ? knopf('dokument', 'Ansehen', { id: d.id, k: 'kontaktweg' }) : '') + (v ? (a.kosten == null ? knopf('angebot-eintragen', 'Angebot eintragen', { id: id, k: 'kontaktweg' }) : knopf('bearbeiten', 'Beauftragen', { id: id, k: 'kontaktweg' })) : '') + '</div></div>'; }), ''), v ? plus('angebot-eintragen', 'Angebot', m.id) : '');
+  }
   const besuchZu = (m) => S.termine.find((t) => t.meldung === m.id && D.terminEnde(t) >= jetzt());
   const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + zeitVon(m)) + '</small></div>' + marke(m) + '</a>';
   /* In Listen steht nur, DASS es Fotos gibt. Zu sehen sind sie nach dem Anklicken. */
@@ -266,7 +299,8 @@
   }
   /* Was das ganze Haus betrifft und von anderen kommt, ist Sache der Hausverwaltung.
    * Vermieter und Mieter erfahren davon, aber leise und ohne Status, der nach Handeln aussieht. */
-  const nurInfo = (m) => !R.verwalten(ich) && !m.wohnung && m.von !== ich.id && m.mieter !== ich.id;
+  const nurInfo = (m) => !R.verwalten(ich) && !m.wohnung && m.von !== ich.id && m.mieter !== ich.id && !betrifft(m);
+  const betrifft = (m) => (m.auch || []).some((x) => x.wer === ich.id);
   const kuemmert = (m) => (m.status === 'beantragt' ? 'Die Hausverwaltung ist informiert' : 'Die Hausverwaltung kümmert sich');
   const infoZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? '' : ortVon(m) + ' · ') + zeitVon(m)) + '</small></div>' + marke(m) + '</a>';
   const infoListe = () => { const ms = meldungen().filter((m) => nurInfo(m) && offen(m)); return ms.length ? abschnitt('Im Haus', liste(ms.map(infoZeile), '')) : ''; };
@@ -415,7 +449,7 @@
       if (ich.rolle === 'mieter') {
         const w = finde(S.wohnungen, ich.wohnung);
         if (!w) return seite('Hallo ' + vorname, 'Dieser Zugang gehört zu keiner Wohnung mehr.');
-        const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id), neueDokumente = hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30));
+        const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id || betrifft(m)), neueDokumente = hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30));
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
           '<div class="spalten"><div class="melden">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') + knopf('melden', 'Schaden melden', { k: 'knopf zwei' }) + '</div>' +
           '<div>' + (termine().length ? terminListe(w.haus) : '') + hausprotokoll(w.haus, 5, meine) + (neueDokumente.length ? abschnitt('Aktuelle Dokumente', liste(neueDokumente.map((d) => dokumentZeile(d)), '')) : '') + '</div></div>';
@@ -431,7 +465,7 @@
           f.map(freigabeZeile).join('') +
           '<div class="spalten"><div>' + inWohnungen('', 5) + '</div><div>' + imHaus('', 5) + '</div></div>';
       }
-      const dran = (m) => offen(m) && (m.status === 'beantragt' || !!m.ablehnung || !!m.ungeloest || !!m.fertig), neu = S.meldungen.filter(dran).sort(neuesteZuerst('zeit')), rest = S.meldungen.filter((m) => offen(m) && !dran(m)).sort(neuesteZuerst('zeit'));
+      const neu = S.meldungen.filter(dran).sort((a, b) => !!b.notfall - !!a.notfall || neuesteZuerst('zeit')(a, b)), rest = S.meldungen.filter((m) => offen(m) && !dran(m)).sort(neuesteZuerst('zeit'));
       return seite('Heute', alsDatum(heute()).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }), knopf('melden', 'Meldung anlegen', { i: I.plus, k: 'knopf zwei' })) +
         '<div class="spalten"><div>' + meldungsListe('Neue Meldungen', neu, 'Alles angenommen.') + meldungsListe('In Arbeit', rest, 'Nichts in Arbeit.') + '</div><div>' +
         vergangeneBesuche() + faelligeTodos(plus('todo', 'To-do')) + terminListe('', plus('termin-neu', 'Termin')) + '</div></div>';
@@ -447,28 +481,38 @@
       if (R.arbeitet(ich)) {
         const wann1 = termine().find((t) => t.meldung === m.id), mieter = R.telefon(S, ich, m) && mieterVon(m.wohnung);
         return zurueck('#/start', ich.rolle === 'handwerker' ? 'Aufträge' : 'Heute') + seite(m.titel, ortVon(m)) + '<section>' +
-          (!offen(m) || m.fertig ? '<p class="beruhigt">' + I.haken + '<span>' + (offen(m) ? 'Erledigt gemeldet' : 'Erledigt') + '. Es ist nichts weiter zu tun.</span></p>' : (m.nacharbeit ? '<p class="rot-text">Noch nicht fertig: ' + esc(m.nacharbeit) + '</p>' : '') + '<div class="knoepfe">' + knopf('erledigt-melden', m.klein ? 'Erledigt und schließen' : 'Erledigt melden', { id: m.id }) + knopf('nicht-geloest', 'Kann ich nicht lösen', { id: m.id, k: 'knopf zwei' }) + knopf('firmen-termin', 'Termin eintragen', { id: m.id, k: 'knopf zwei' }) + '</div>') +
+          (!offen(m) || m.fertig ? '<p class="beruhigt">' + I.haken + '<span>' + (offen(m) ? 'Erledigt gemeldet' : 'Erledigt') + '. Es ist nichts weiter zu tun.</span></p>' : (m.nacharbeit ? '<p class="rot-text">Noch nicht fertig: ' + esc(m.nacharbeit) + '</p>' : '') + '<div class="knoepfe">' + knopf('erledigt-melden', m.klein ? 'Erledigt und schließen' : 'Erledigt melden', { id: m.id }) + knopf('nicht-geloest', 'Kann ich nicht lösen', { id: m.id, k: 'knopf zwei' }) + knopf('firmen-termin', wann1 ? 'Termin ändern' : 'Termin eintragen', { id: m.id, k: 'knopf zwei' }) + (terminZu(m) ? knopf('termin-geplatzt', 'Termin geplatzt', { id: m.id, k: 'knopf zwei' }) : '') + '</div>') +
           '</section><section>' + (m.text ? '<p class="beschreibung">' + esc(m.text) + '</p>' : '') + (mieter && mieter.tel ? '<p>Zum Abstimmen: ' + esc(mieter.name.split(' ').pop()) + ', <a href="tel:' + esc(mieter.tel.replace(/[^+\d]/g, '')) + '">' + esc(mieter.tel) + '</a></p>' : '') + (wann1 ? '<p>Termin: <b>' + esc(wann(wann1.start)) + '</b></p>' : '') + fotos('meldung', m.id, m.fotos) + '</section>';
       }
       const v = R.verwalten(ich), kosten = R.kosten(S, ich, m) && m.kosten;
       const besuch = besuchZu(m);
       let tun = '';
+      const zwei = (a, text) => knopf(a, text, { id: m.id, k: 'knopf zwei' }), knoepfe = (...k) => '<div class="knoepfe">' + k.join('') + '</div>', rot = (t) => '<p class="rot-text">' + esc(t) + '</p>', leise = (t) => '<p class="leise">' + esc(t) + '</p>';
+      const mehr = (...k) => (k.filter(Boolean).length ? '<details class="mehr"><summary>Weitere Schritte</summary>' + knoepfe(...k) + '</details>' : '');
+      const fragen = v && gefragter(m) ? zwei('rueckfrage', 'Rückfrage stellen') : '', keine = zwei('keine-reparatur', 'Keine Reparatur nötig'), legen = v && offen(m) && zumZusammenlegen(m).length ? zwei('zusammenlegen', 'Mit anderer Meldung zusammenlegen') : '', geplatzt = v && terminZu(m) ? zwei('termin-geplatzt', 'Termin geplatzt') : '';
+      const eilig = m.notfall && !nurInfo(m) && m.status !== 'beauftragt';
+      const eigentuemer = v && m.wohnung && finde(S.personen, (finde(S.wohnungen, m.wohnung) || {}).vermieter);
       if (R.freigeben(S, ich, m)) tun = freigabeFrage(m);
-      else if (v && m.status === 'beantragt') tun = '<div class="knoepfe">' + knopf('annehmen', 'In Bearbeitung nehmen', { id: m.id }) + '</div>';
+      else if (offen(m) && m.rueckfrage && m.rueckfrage.an === ich.id) tun = '<p>Die Hausverwaltung fragt: <b>' + esc(m.rueckfrage.text) + '</b></p>' + knoepfe(knopf('antworten', 'Antworten', { id: m.id }));
+      else if (v && m.status === 'beantragt') tun = (m.wieder ? rot('Wieder da: ' + m.wieder) + (m.zuletzt ? leise('Zuletzt war ' + m.zuletzt + ' dort. Vielleicht ist es ein Fall für eine Nachbesserung.') : '') : '') + knoepfe(knopf('annehmen', 'In Bearbeitung nehmen', { id: m.id }), fragen, keine) + mehr(legen);
       /* Hausmeister oder Firma: Das entscheidet die Hausverwaltung bei jeder Meldung frei. */
       else if (v && m.status === 'bearbeitung') {
-        const hmDa = hausVon(m.haus).hausmeister && !m.ungeloest && !m.ablehnung, firma = (k) => knopf('bearbeiten', m.ablehnung ? 'Neuen Vorschlag machen' : 'Firma beauftragen', { id: m.id, k: k });
-        tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter ist nicht einverstanden: ' + esc(m.ablehnung) + '</p>' : '') + (m.ungeloest ? '<p class="rot-text">' + esc(m.ungeloest) + '</p>' : '') +
-          '<div class="knoepfe">' + (hmDa ? knopf('an-hausmeister', 'Hausmeister beauftragen', { id: m.id }) : '') + firma('') + knopf('abschliessen', 'Schließen', { id: m.id, k: 'knopf zwei' }) + '</div>';
+        const hmDa = hausVon(m.haus).hausmeister && !m.ungeloest && !m.ablehnung;
+        tun = (m.ablehnung ? rot('Der Vermieter ist nicht einverstanden: ' + m.ablehnung) : '') + (m.ungeloest ? rot(m.ungeloest) : '') + (m.wieder ? rot('Wieder da: ' + m.wieder) : '') + (m.rueckfrage ? leise('Rückfrage gestellt: ' + m.rueckfrage.text) : '') +
+          knoepfe(hmDa ? knopf('an-hausmeister', 'Hausmeister beauftragen', { id: m.id }) : '', knopf('bearbeiten', m.ablehnung ? 'Neuen Vorschlag machen' : 'Firma beauftragen', { id: m.id }), zwei('abschliessen', 'Schließen')) +
+          mehr(zwei('angebote-anfragen', 'Angebote einholen'), fragen, legen, keine);
       }
-      else if (v && m.fertig) tun = '<p>' + esc(m.firma) + ' meldet: <b>' + esc(m.fertig) + '</b></p><div class="knoepfe">' + knopf('abschliessen', 'Schließen', { id: m.id }) + knopf('nacharbeit', 'Noch nicht fertig', { id: m.id, k: 'knopf zwei' }) + '</div>';
-      else if (v && m.status === 'beauftragt') tun = '<p class="leise">' + esc(m.klein ? 'Kleine Aufgabe: Der Hausmeister schließt sie selbst, sobald sie erledigt ist.' : ohneApp(m) ? (m.firma || 'Die Firma') + ' nutzt die App nicht. Ist die Arbeit erledigt, hier abnehmen und schließen.' : m.firma + ' meldet hier, wenn die Arbeit erledigt ist.') + '</p><div class="knoepfe">' + knopf('abschliessen', ohneApp(m) ? 'Abnehmen und schließen' : 'Schließen', { id: m.id }) + knopf('firmen-termin', 'Termin eintragen', { id: m.id, k: 'knopf zwei' }) + knopf('nicht-geloest', 'Nicht gelöst', { id: m.id, k: 'knopf zwei' }) + knopf('bearbeiten', m.firma === 'Hausmeister' ? 'Firma beauftragen' : 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
-      else if (v && m.status === 'freigabe') tun = '<p class="leise">Der Vermieter ist um Freigabe gebeten. Kommt sie per E-Mail oder Telefon, hier eintragen.</p><div class="knoepfe">' + knopf('freigabe-eintragen', 'Freigabe eintragen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
-      else if (!v && offen(m)) tun = '<p class="beruhigt">' + I.haken + '<span>' + esc(kuemmert(m)) + '. Es ist nichts weiter zu tun.</span></p>';
+      else if (v && m.fertig) tun = '<p>' + esc(m.firma) + ' meldet: <b>' + esc(m.fertig) + '</b></p>' + knoepfe(knopf('abschliessen', 'Schließen', { id: m.id }), zwei('nacharbeit', 'Noch nicht fertig'));
+      else if (v && m.status === 'beauftragt') tun = (m.terminNeu ? rot(m.terminNeu + ' Bitte einen neuen Termin vereinbaren.') : leise(m.klein ? 'Kleine Aufgabe: Der Hausmeister schließt sie selbst, sobald sie erledigt ist.' : ohneApp(m) ? (m.firma || 'Die Firma') + ' nutzt die App nicht. Ist die Arbeit erledigt, hier abnehmen und schließen.' : m.firma + ' meldet hier, wenn die Arbeit erledigt ist.')) +
+        knoepfe(knopf('abschliessen', ohneApp(m) ? 'Abnehmen und schließen' : 'Schließen', { id: m.id }), zwei('firmen-termin', besuch ? 'Termin ändern' : 'Termin eintragen'), geplatzt) + mehr(zwei('nicht-geloest', 'Nicht gelöst'), zwei('bearbeiten', m.firma === 'Hausmeister' ? 'Firma beauftragen' : 'Firma oder Kosten ändern'), fragen);
+      else if (v && m.status === 'freigabe') tun = (ohneAntwort(m) ? rot('Der Vermieter antwortet nicht. Bitte anrufen oder eine E-Mail schreiben.') : leise('Der Vermieter ist um Freigabe gebeten. Kommt sie per E-Mail oder Telefon, hier eintragen.')) +
+        (eigentuemer ? '<div class="kontakt"><b>' + esc(eigentuemer.name) + '</b><div class="wege">' + anrufen(eigentuemer) + mailen(eigentuemer, freigabeMail(m, eigentuemer)) + '</div></div>' : '') + knoepfe(knopf('freigabe-eintragen', 'Freigabe eintragen', { id: m.id })) + mehr(zwei('bearbeiten', 'Firma oder Kosten ändern'), zwei('angebote-anfragen', 'Angebote einholen'));
+      else if (!v && offen(m)) tun = '<p class="beruhigt">' + I.haken + '<span>' + esc(kuemmert(m)) + '.' + (eilig ? '' : ' Es ist nichts weiter zu tun.') + '</span></p>' + (ich.rolle === 'mieter' && nurInfo(m) && m.art === 'schaden' ? knoepfe(zwei('betrifft-auch', 'Betrifft mich auch')) : '') + (eilig ? notfallHilfe() : '') + (ich.rolle === 'mieter' && !nurInfo(m) && terminZu(m) && terminZu(m).start <= jetzt() ? knoepfe(zwei('termin-geplatzt', 'Termin hat nicht geklappt')) : '');
+      else if (!offen(m) && R.anhaengen(S, ich, m)) tun = (m.ohneReparatur ? leise(m.ohneReparatur) : '') + knoepfe(zwei('wieder-da', 'Problem ist wieder da'));
       const h = hausVon(m.haus), ziel = m.wohnung && ich.rolle !== 'mieter' ? ['#/wohnung/' + m.wohnung, finde(S.wohnungen, m.wohnung).lage] : ich.rolle === 'mieter' ? ['#/start', 'Start'] : ['#/haus/' + h.id, hausName(h)];
       return zurueck(ziel[0], ziel[1]) + seite(m.titel, ortVon(m)) +
         '<section>' + tun + '</section><div class="spalten"><div><section>' + (m.text ? '<p class="beschreibung">' + esc(m.text) + '</p>' : '') + fotos('meldung', m.id, m.fotos) + '</section><section>' +
-        angaben([nurInfo(m) ? null : ['Status', statusVon(m)[0]], nurInfo(m) ? null : [m.art === 'auftrag' ? 'Beauftragt von' : 'Gemeldet von', akteur(m, m.von)], m.firma ? ['Firma', m.firma] : null, besuch ? ['Termin', wann(besuch.start)] : null, kosten ? ['Kosten', euro(kosten)] : null]) + '</section>' + (v && ['beantragt', 'bearbeitung'].includes(m.status) ? kontakteFuer(m, (p) => knopf('bearbeiten', 'Beauftragen', { id: m.id + '/' + p.id, k: 'kontaktweg' })) : '') +
+        angaben([nurInfo(m) ? null : ['Status', statusVon(m)[0]], nurInfo(m) ? null : [m.art === 'auftrag' ? 'Beauftragt von' : 'Gemeldet von', akteur(m, m.von)], m.firma ? ['Firma', m.firma] : null, besuch ? ['Termin', wann(besuch.start)] : null, kosten ? ['Kosten', euro(kosten)] : null, m.zahlt && R.kosten(S, ich, m) ? ['Zahlt', zahltName(m.zahlt)] : null, (m.auch || []).length ? ['Auch betroffen', v ? m.auch.map((x) => (finde(S.personen, x.wer) || {}).name || 'Ehemals im Haus').join(', ') : m.auch.length === 1 ? '1 weitere Person' : m.auch.length + ' weitere Personen'] : null]) + '</section>' + angeboteListe(m) + (v && ['beantragt', 'bearbeitung'].includes(m.status) ? kontakteFuer(m, (p) => knopf('bearbeiten', 'Beauftragen', { id: m.id + '/' + p.id, k: 'kontaktweg' }), m.zuletztWer ? [{ handwerker: m.zuletztWer }] : null) : '') +
         abschnitt('Dokumente', liste(unterlagen(m).map((d) => dokumentZeile(d)), v ? 'Noch keine. Zum Beispiel das Angebot der Firma anhängen.' : 'Noch keine Dokumente.'), R.anhaengen(S, ich, m) ? plus('anhaengen', 'Dokument', m.id) : '') + '</div>' +
         abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text + (x.grund && ich.rolle !== 'mieter' ? ': ' + x.grund : '')) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small>' + vorOrtProtokoll(m, x) + '</li>').join('') + '</ul>', R.anhaengen(S, ich, m) ? plus(v ? 'verlauf-neu' : 'nachricht', v ? 'Eintrag' : 'Nachricht', m.id) : '') + '</div>';
     },
@@ -649,8 +693,8 @@
     if (!ich) { app.innerHTML = anmeldung(); document.title = 'Zuhause'; } else {
       const name = Object.prototype.hasOwnProperty.call(SEITEN, teile[0]) ? teile[0] : 'fehlt', punkte = NAV[ich.rolle];
       const erlaubt = punkte.some((p) => p[0] === name) || (name === 'dokumente' ? teile[2] : GEHOERT[name]);
-      const post = meldungen().filter((m) => ungelesen(m) && !nurInfo(m));
-      const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : ich.rolle === 'mieter' ? post.length : R.arbeitet(ich) ? todos((t) => t.faellig < heute()).length + meldungen().filter((m) => offen(m) && !m.fertig).length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => offen(m) && (m.status === 'beantragt' || m.ablehnung || m.ungeloest || m.fertig) || ungelesen(m)).length : post.length, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
+      const post = meldungen().filter((m) => (ungelesen(m) && !nurInfo(m)) || (offen(m) && m.rueckfrage && m.rueckfrage.an === ich.id));
+      const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : ich.rolle === 'mieter' ? post.length : R.arbeitet(ich) ? todos((t) => t.faellig < heute()).length + meldungen().filter((m) => offen(m) && !m.fertig).length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => dran(m) || ungelesen(m)).length : post.length, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
       const offeneSeite = name === 'meldung' && finde(S.meldungen, teile[1]);
       const aktiv = (ich.rolle === 'mieter' || R.arbeitet(ich)) && name === 'meldung' ? 'start' : offeneSeite && nurInfo(offeneSeite) ? 'haeuser' : name === 'dokumente' && !teile[2] ? name : GEHOERT[name] || name;
       app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/start">' + MARKE + 'Zuhause</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + rolleVon(ich) + '</small></span></button></header><div class="seite"><nav class="nav" aria-label="Hauptmenü">' +
@@ -685,6 +729,7 @@
     const huelle = (x) => '<div class="feld" data-feld="' + f.n + '"' + (f.versteckt ? ' hidden' : '') + '><label for="' + id + '">' + esc(f.label) + '</label>' + x + (f.hilfe ? '<small>' + esc(f.hilfe) + '</small>' : '') + '</div>';
     if (f.typ === 'wahl') return huelle('<select id="' + id + '" name="' + f.n + '"' + pf + '>' + f.opt.map((o) => '<option value="' + esc(o[0]) + '"' + (String(o[0]) === String(w) ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select>');
     if (f.typ === 'lang') return huelle('<textarea id="' + id + '" name="' + f.n + '" maxlength="2000"' + pf + '>' + esc(w) + '</textarea>');
+    if (f.typ === 'html') return '<div data-feld="' + f.n + '"' + (f.versteckt ? ' hidden' : '') + '>' + (f.html || '') + '</div>';
     if (f.typ === 'haken') return '<label class="haken" data-feld="' + f.n + '"' + (f.versteckt ? ' hidden' : '') + '><input type="checkbox" name="' + f.n + '"' + (w ? ' checked' : '') + '><span>' + esc(f.label) + '</span></label>';
     if (f.typ === 'tage') return '<fieldset class="feld" data-feld="' + f.n + '"' + (f.versteckt ? ' hidden' : '') + '><legend>' + esc(f.label) + '</legend><div class="tage">' + TAGE.map((t, i) => '<label><input type="checkbox" name="' + f.n + '" value="' + (i + 1) + '" aria-label="' + t + '"><span>' + t + '</span></label>').join('') + '</div></fieldset>';
     if (f.typ === 'fotos') return huelle('<input id="' + id + '" name="' + f.n + '" type="file" accept="image/*" multiple>');
@@ -711,6 +756,7 @@
       sag('');
       const w = {};
       for (const f of felder) {
+        if (f.typ === 'html') continue;
         const huelle = form.querySelector('[data-feld="' + f.n + '"]'), sichtbar = !huelle || !huelle.hidden;
         if (f.typ === 'haken') w[f.n] = sichtbar && form.elements[f.n].checked;
         else if (f.typ === 'tage') w[f.n] = [...form.querySelectorAll('[name="' + f.n + '"]:checked')].map((x) => +x.value);
@@ -766,7 +812,7 @@
   /* Schließen darf die Hausverwaltung immer, der Hausmeister nur, was sie ihm als kleine Aufgabe gegeben hat. */
   function schliesse(m, text, bilder) {
     S.termine = S.termine.filter((t) => t.meldung !== m.id || t.start < jetzt());
-    m.status = 'abgeschlossen'; delete m.ablehnung; delete m.ungeloest; delete m.nacharbeit; m.fotos = m.fotos.concat(bilder); eintrag(m, text);
+    m.status = 'abgeschlossen'; ['ablehnung', 'ungeloest', 'nacharbeit', 'rueckfrage', 'terminNeu', 'wieder', 'ohneReparatur'].forEach((k) => delete m[k]); m.fotos = m.fotos.concat(bilder); eintrag(m, text);
     S.protokoll.push(Object.assign({ id: neueId('p'), haus: m.haus, meldung: m.id, zeit: jetzt(), text: m.titel + ': erledigt', wer: ich.id, fotos: bilder }, m.wohnung ? { wohnung: m.wohnung } : {}));
   }
   function eintragen(m, x) {
@@ -837,12 +883,15 @@
       if (ich.rolle === 'vermieter' || (m && !w)) return;
       formular(m ? 'Schaden melden' : 'Meldung anlegen', [
         ...(m ? [{ n: 'ort', typ: 'wahl', label: 'Wo ist es?', opt: [[w.haus + '/' + w.id, 'In meiner Wohnung'], [w.haus, 'Im Haus oder draußen']], pflicht: true }] : ortsfelder()),
-        { n: 'titel', label: 'Was ist los?', pflicht: true, hilfe: 'Zum Beispiel: Haustür schließt nicht' },
-        { n: 'text', typ: 'lang', label: 'Beschreibung' }, FOTOFELD], m ? 'Absenden' : 'Anlegen', async (f) => {
+        { n: 'schon', typ: 'html', versteckt: true }, { n: 'titel', label: 'Was ist los?', pflicht: true, hilfe: 'Zum Beispiel: Haustür schließt nicht' },
+        { n: 'text', typ: 'lang', label: 'Beschreibung' }, FOTOFELD, { n: 'notfall', typ: 'haken', label: 'Notfall, zum Beispiel Wasser läuft aus oder die Heizung ist aus' }, { n: 'anders', typ: 'haken', label: 'Es ist etwas anderes', versteckt: true }], m ? 'Absenden' : 'Anlegen', async (f) => {
+        const gleich = !f.ort.includes('/') && !f.anders && offenImHaus(f.ort).find((x) => klingtWie(f.titel + ' ' + f.text, x));
+        if (gleich) { blatt.querySelector('[data-feld=anders]').hidden = false; return 'Das klingt wie „' + gleich.titel + '“ und ist schon gemeldet. ' + (m ? 'Oben auf „Betrifft mich auch“ tippen oder ankreuzen, dass es etwas anderes ist.' : 'Bitte dort weitermachen oder ankreuzen, dass es etwas anderes ist.'); }
         const bilder = await alleFotos(f.fotos), o = f.ort.split('/'), bew = o[1] && mieterVon(o[1]);
         const neu = { id: neueId('m'), art: 'schaden', haus: o[0], wohnung: o[1] || null, titel: f.titel, text: f.text, von: ich.id, zeit: jetzt(), status: 'beantragt', kosten: null, firma: '', fotos: bilder, verlauf: [] };
         if (bew) neu.mieter = bew.id;
-        if (m) eintrag(neu, 'Gemeldet');
+        if (f.notfall) neu.notfall = true;
+        if (m) eintrag(neu, f.notfall ? 'Als Notfall gemeldet' : 'Gemeldet');
         else {
           /* Eröffnet die Hausverwaltung selbst, ist sie schon dran. Alle, die es betrifft, sehen die Meldung als neu. */
           neu.status = 'bearbeitung'; eintrag(neu, 'Von der Hausverwaltung eröffnet und in Bearbeitung');
@@ -850,7 +899,11 @@
           neu.neuFuer = [...new Set(ws.flatMap((x) => [x.vermieter, (mieterVon(x.id) || {}).id]).filter(Boolean))];
         }
         aendern(() => S.meldungen.push(neu), m ? 'Gemeldet. Die Hausverwaltung ist informiert.' : o[1] ? 'Angelegt. Mieter und Vermieter sehen die Meldung.' : 'Angelegt. Alle im Haus sehen die Meldung.');
-      }, m ? null : ortNachHaus());
+      }, (form) => {
+        if (!m) ortNachHaus()(form);
+        const ort = form.elements.ort.value, da = ort && !ort.includes('/') ? offenImHaus(ort) : [], box = form.querySelector('[data-feld=schon]'); box.hidden = !da.length;
+        box.innerHTML = da.length ? '<b>Schon gemeldet</b>' + liste(da.map((x) => '<div class="zeile"><div><b>' + esc(x.titel) + '</b><small>' + esc(wann(x.zeit)) + '</small></div>' + (m ? x.von === ich.id || betrifft(x) ? '<span class="status">Von mir</span>' : knopf('betrifft-auch', 'Betrifft mich auch', { id: x.id, k: 'textknopf' }) : knopf('zur-meldung', 'Ansehen', { id: x.id, k: 'textknopf' })) + '</div>'), '') : '';
+      });
     },
     auftrag(id) {
       if (ich.rolle !== 'vermieter') return;
@@ -877,6 +930,7 @@
         aendern(() => {
           S.termine = S.termine.filter((t) => t.meldung !== id || t.start < jetzt());
           S.termine.push({ id: neueId('e'), angelegt: jetzt(), haus: m.haus, wohnung: m.wohnung || undefined, meldung: id, titel: (m.firma ? m.firma + ': ' : '') + m.titel, start: start, minuten: +f.minuten, ort: m.wohnung ? hausName(hausVon(m.haus)) + ', ' + finde(S.wohnungen, m.wohnung).lage : '', text: f.text, fuer: m.wohnung ? 'mieter' : 'info' });
+          delete m.terminNeu;
           eintragen(m, { text: 'Termin' + (m.firma ? ' mit ' + m.firma : '') + ': ' + wann(start) });
         }, 'Termin eingetragen');
       });
@@ -885,7 +939,101 @@
       const m = finde(S.meldungen, id), wer = m && hausVon(m.haus).hausmeister; if (!wer || !darfVerwalten() || m.status !== 'bearbeitung') return;
       formular('Hausmeister beauftragen', [{ n: 'klein', typ: 'haken', label: 'Kleine Aufgabe, er darf sie selbst schließen', wert: KLEIN.test(m.titel + ' ' + m.text) }], 'Beauftragen', (f) => {
         const m1 = finde(S.meldungen, id); if (!m1 || m1.status !== 'bearbeitung') return VERALTET;
-        aendern(() => { m1.status = 'beauftragt'; m1.firma = 'Hausmeister'; m1.auftragnehmer = wer; m1.klein = f.klein || undefined; m1.kosten = null; delete m1.ablehnung; delete m1.fertig; delete m1.nacharbeit; delete m1.ungeloest; eintrag(m1, 'Beauftragt: Hausmeister'); }, 'Der Hausmeister hat den Auftrag');
+        aendern(() => { m1.status = 'beauftragt'; m1.firma = 'Hausmeister'; m1.auftragnehmer = wer; m1.klein = f.klein || undefined; m1.kosten = null; delete m1.ablehnung; delete m1.fertig; delete m1.nacharbeit; delete m1.ungeloest; delete m1.rueckfrage; delete m1.wieder; eintrag(m1, 'Beauftragt: Hausmeister'); }, 'Der Hausmeister hat den Auftrag');
+      });
+    },
+    /* Statt einer zweiten Meldung: anschließen und denselben Stand verfolgen. */
+    'betrifft-auch'(id) {
+      const m = finde(S.meldungen, id); if (!m || ich.rolle !== 'mieter' || m.wohnung || !offen(m) || !R.meldung(S, ich, m) || m.von === ich.id || betrifft(m)) return;
+      if (blatt.open) blatt.close();
+      aendern(() => { m.auch = (m.auch || []).concat({ wer: ich.id, zeit: jetzt() }); }, 'Vermerkt. Die Meldung steht jetzt bei „Meine Meldungen“.', '#/meldung/' + id);
+    },
+    'zur-meldung'(id) { blatt.close(); location.hash = '#/meldung/' + id; },
+    zusammenlegen(id) {
+      const m0 = finde(S.meldungen, id), andere = m0 && darfVerwalten() && offen(m0) ? zumZusammenlegen(m0) : []; if (!andere.length) return;
+      formular('Zusammenlegen', [{ n: 'ziel', typ: 'wahl', label: 'Welche Meldung bleibt?', opt: andere.map((x) => [x.id, x.titel + ', ' + ortVon(x)]), hilfe: 'Diese Meldung hier wird geschlossen. Wer sie geschrieben hat, sieht dann die andere.' }], 'Zusammenlegen', (f) => {
+        const m = finde(S.meldungen, id), z = finde(S.meldungen, f.ziel); if (!m || !z || !offen(m) || !offen(z)) return VERALTET;
+        aendern(() => {
+          const wer = [m.mieter || m.von].concat((m.auch || []).map((x) => x.wer)).filter((w) => (finde(S.personen, w) || {}).rolle === 'mieter' && w !== (z.mieter || z.von) && !(z.auch || []).some((x) => x.wer === w));
+          if (!z.wohnung) z.auch = (z.auch || []).concat(wer.map((w) => ({ wer: w, zeit: jetzt() })));
+          z.fotos = z.fotos.concat(m.fotos); eintrag(z, 'Weitere Meldung dazugelegt: ' + m.titel, true);
+          m.status = 'abgeschlossen'; m.ohneReparatur = 'Zusammengelegt mit „' + z.titel + '“'; ['rueckfrage', 'ablehnung', 'ungeloest', 'wieder'].forEach((k) => delete m[k]);
+          eintragen(m, { text: m.ohneReparatur });
+        }, 'Zusammengelegt', '#/meldung/' + f.ziel);
+      });
+    },
+    /* Eine Frage an Mieter oder Auftraggeber. Bis zur Antwort liegt die Meldung nicht mehr bei der Hausverwaltung. */
+    rueckfrage(id) {
+      const m0 = finde(S.meldungen, id), an = m0 && gefragter(m0); if (!an || !darfVerwalten() || !offen(m0)) return;
+      formular('Rückfrage an ' + an.name, [{ n: 'text', typ: 'lang', label: 'Was fehlt noch?', pflicht: true, hilfe: 'Zum Beispiel: Bitte ein Foto vom Typenschild schicken' }], 'Absenden', (f) => {
+        const m = finde(S.meldungen, id); if (!m || !offen(m)) return VERALTET;
+        aendern(() => {
+          if (m.status === 'beantragt') { m.status = 'bearbeitung'; eintrag(m, 'Gesehen und in Bearbeitung'); }
+          m.rueckfrage = { an: an.id, text: f.text }; eintragen(m, { text: 'Rückfrage: ' + f.text, intern: an.rolle !== 'mieter' });
+        }, 'Rückfrage gesendet');
+      });
+    },
+    antworten(id) {
+      const wartet = (m) => m && offen(m) && m.rueckfrage && m.rueckfrage.an === ich.id, m0 = finde(S.meldungen, id); if (!wartet(m0)) return;
+      formular('Antworten', [{ n: 'text', typ: 'lang', label: m0.rueckfrage.text, pflicht: true }, FOTOFELD], 'Absenden', async (f) => {
+        const bilder = await alleFotos(f.fotos), m = finde(S.meldungen, id); if (!wartet(m)) return VERALTET;
+        aendern(() => { delete m.rueckfrage; m.fotos = m.fotos.concat(bilder); eintragen(m, { text: 'Antwort: ' + f.text, intern: ich.rolle !== 'mieter' }); }, 'Antwort gesendet');
+      });
+    },
+    /* Geschlossen, ohne dass jemand arbeitet. Wer gemeldet hat, liest die Begründung. */
+    'keine-reparatur'(id) {
+      const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || !['beantragt', 'bearbeitung'].includes(m0.status)) return;
+      formular('Keine Reparatur nötig', [{ n: 'grund', typ: 'wahl', label: 'Warum?', opt: ['Schon gemeldet', 'Kein Mangel', 'Hat sich erledigt', 'Der Vermieter möchte nichts machen', 'Etwas anderes'].map((a) => [a, a]) }, { n: 'text', typ: 'lang', label: 'Begründung', pflicht: true, hilfe: 'Alle Beteiligten lesen sie.' }], 'Schließen', (f) => {
+        const m = finde(S.meldungen, id); if (!m || !['beantragt', 'bearbeitung'].includes(m.status)) return VERALTET;
+        aendern(() => { m.status = 'abgeschlossen'; ['ablehnung', 'ungeloest', 'rueckfrage', 'wieder'].forEach((k) => delete m[k]); m.ohneReparatur = 'Ohne Reparatur geschlossen: ' + f.grund + '. ' + f.text; eintragen(m, { text: m.ohneReparatur }); }, 'Geschlossen');
+      });
+    },
+    /* Dieselbe Meldung geht wieder auf, der alte Verlauf bleibt. */
+    'wieder-da'(id) {
+      const m0 = finde(S.meldungen, id); if (!m0 || offen(m0) || !R.anhaengen(S, ich, m0)) return;
+      formular('Problem ist wieder da', [{ n: 'text', typ: 'lang', label: 'Was ist passiert?', pflicht: true }, FOTOFELD], 'Wieder öffnen', async (f) => {
+        const bilder = await alleFotos(f.fotos), m = finde(S.meldungen, id); if (!m || offen(m)) return VERALTET;
+        aendern(() => {
+          m.zuletzt = m.firma; m.zuletztWer = m.auftragnehmer; m.wieder = f.text; m.fotos = m.fotos.concat(bilder); m.status = R.verwalten(ich) ? 'bearbeitung' : 'beantragt';
+          m.firma = ''; m.kosten = null; ['auftragnehmer', 'fertig', 'klein', 'ohneReparatur', 'freigegeben', 'angebote', 'zahlt', 'notfall', 'angefragt'].forEach((k) => delete m[k]);
+          eintragen(m, { text: 'Wieder geöffnet: ' + f.text });
+        }, 'Wieder geöffnet. Die Hausverwaltung kümmert sich.');
+      });
+    },
+    'termin-geplatzt'(id) {
+      const m0 = finde(S.meldungen, id), darf = (m) => m && terminZu(m) && (darfVerwalten() || m.auftragnehmer === ich.id || (ich.rolle === 'mieter' && (m.mieter || m.von) === ich.id)); if (!darf(m0)) return;
+      const mieter = ich.rolle === 'mieter', firma = m0.firma || 'Die Firma';
+      formular('Termin hat nicht geklappt', [{ n: 'wer', typ: 'wahl', label: 'Was ist passiert?', opt: (m0.wohnung ? [['Der Mieter war nicht da.', mieter ? 'Ich war nicht da' : 'Der Mieter war nicht da']] : []).concat([[firma + ' ist nicht gekommen.', firma + ' ist nicht gekommen'], ['Der Termin musste verschoben werden.', 'Er musste verschoben werden']]) }].concat(mieter ? [] : [{ n: 'tag', typ: 'date', label: 'Neuer Tag', hilfe: 'Leer lassen, wenn er noch nicht feststeht' }, { n: 'uhr', typ: 'time', label: 'Beginn', wert: '09:00' }]), 'Eintragen', (f) => {
+        const m = finde(S.meldungen, id), start = f.tag && f.tag + 'T' + f.uhr; if (!darf(m)) return VERALTET;
+        if (start && start < jetzt()) return 'Der neue Termin liegt in der Vergangenheit.';
+        aendern(() => {
+          const alt = terminZu(m); S.termine = S.termine.filter((t) => t !== alt);
+          eintragen(m, { text: 'Termin am ' + datum(alt.start) + ' geplatzt: ' + f.wer });
+          if (start) { S.termine.push(Object.assign({}, alt, { id: neueId('e'), angelegt: jetzt(), start: start })); eintragen(m, { text: 'Neuer Termin: ' + wann(start) }); } else m.terminNeu = 'Der letzte Termin ist geplatzt: ' + f.wer;
+        }, start ? 'Neuer Termin eingetragen' : 'Eingetragen. Die Hausverwaltung vereinbart einen neuen Termin.');
+      });
+    },
+    /* Bei größeren Arbeiten erst mehrere Firmen fragen, dann vergleichen. */
+    'angebote-anfragen'(id) {
+      const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || !['bearbeitung', 'freigabe'].includes(m0.status)) return;
+      const b = berufeFuer(m0), schon = (m0.angebote || []).map((a) => a.firma), ps = S.personen.filter((p) => p.rolle === 'handwerker' && !schon.includes(firmaVon(p))).sort((x, y) => b.includes(y.beruf) - b.includes(x.beruf) || firmaVon(x).localeCompare(firmaVon(y), 'de')).slice(0, 8);
+      formular('Angebote einholen', ps.map((p) => ({ n: 'p-' + p.id, typ: 'haken', label: firmaVon(p) + ', ' + rolleVon(p), wert: b.includes(p.beruf) })).concat([{ n: 'andere', label: 'Andere Firma' }]), 'Als angefragt eintragen', (f) => {
+        const m = finde(S.meldungen, id), neu = ps.filter((p) => f['p-' + p.id]).map((p) => ({ id: neueId('a'), firma: firmaVon(p), kosten: null })).concat(f.andere ? [{ id: neueId('a'), firma: f.andere, kosten: null }] : []);
+        if (!m || !['bearbeitung', 'freigabe'].includes(m.status)) return VERALTET;
+        if (!neu.length) return 'Bitte mindestens eine Firma auswählen.';
+        aendern(() => { m.status = 'bearbeitung'; m.angebote = (m.angebote || []).concat(neu); delete m.ablehnung; delete m.rueckfrage; eintrag(m, 'Angebote angefragt: ' + neu.map((a) => a.firma).join(', '), true); }, 'Eingetragen. Die Angebote stehen jetzt in der Meldung.');
+      });
+    },
+    'angebot-eintragen'(kennung) {
+      const [id, rest] = kennung.split('/'), m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || !offen(m0)) return;
+      const a0 = rest && (m0.angebote || []).find((a) => a.id === rest.slice(2));
+      formular('Angebot eintragen', [{ n: 'firma', label: 'Firma', wert: a0 ? a0.firma : '', pflicht: true, vorschlaege: S.personen.filter((p) => p.rolle === 'handwerker').map(firmaVon) }, { n: 'kosten', typ: 'geld', label: 'Betrag in Euro', pflicht: true }, { n: 'datei', typ: 'datei', label: 'Angebot als Datei', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Der Vermieter sieht es, der Mieter nicht.' }], 'Eintragen', async (f) => {
+        const datei = f.datei && await dateiInhalt(f.datei), m = finde(S.meldungen, id); if (!m || !offen(m)) return VERALTET;
+        aendern(() => {
+          m.angebote = m.angebote || []; let a = a0 && m.angebote.find((x) => x.id === a0.id); if (!a) { a = { id: neueId('a') }; m.angebote.push(a); }
+          a.firma = f.firma; a.kosten = f.kosten; if (datei) a.dokument = anheften(m, 'Angebot', 'Angebot ' + f.firma, datei, true);
+          eintrag(m, 'Angebot von ' + f.firma + ': ' + euro(f.kosten), true);
+        }, 'Angebot eingetragen');
       });
     },
     /* Zurück an die Hausverwaltung, damit sie den Nächsten beauftragt. Sie kann es auch selbst eintragen. */
@@ -897,7 +1045,7 @@
         aendern(() => {
           const kurz = (m.firma || 'Die Firma') + ' konnte es nicht lösen';
           m.ungeloest = kurz + ': ' + f.text; m.status = 'bearbeitung'; m.fotos = m.fotos.concat(bilder);
-          m.firma = ''; m.kosten = null; delete m.auftragnehmer; delete m.nacharbeit; delete m.klein;
+          m.firma = ''; m.kosten = null; delete m.auftragnehmer; delete m.nacharbeit; delete m.klein; delete m.terminNeu;
           S.termine = S.termine.filter((t) => t.meldung !== m.id || t.start < jetzt());
           m.verlauf.push({ zeit: jetzt(), wer: ich.id, text: kurz, grund: f.text }); /* den Grund liest der Mieter nicht */
         }, darfVerwalten() ? 'Eingetragen. Jetzt den Nächsten beauftragen.' : 'Gemeldet. Die Hausverwaltung beauftragt jemand anderen.', darfVerwalten() ? null : '#/start');
@@ -931,30 +1079,36 @@
     },
     /* „Meldung/Person“ kommt aus der Kontaktliste: Die Firma steht dann schon im Formular. */
     bearbeiten(kennung) {
-      const id = kennung.split('/')[0], kontakt = finde(S.personen, kennung.split('/')[1]);
+      const [id, rest] = kennung.split('/');
       let m = finde(S.meldungen, id); const war = m && m.status; if (!m || !darfVerwalten() || !offen(m)) return;
+      const angebot1 = /^a:/.test(rest || '') && (m.angebote || []).find((a) => a.id === rest.slice(2)), kontakt = angebot1 ? { name: angebot1.firma } : finde(S.personen, rest);
       const frei = m.art === 'schaden' && m.wohnung && !m.freigegeben, firmen = S.personen.filter((p) => p.rolle === 'handwerker'), firmaMit = (name) => firmen.find((p) => firmaVon(p).toLowerCase() === name.trim().toLowerCase());
       formular(['beantragt', 'bearbeitung'].includes(war) || m.firma === 'Hausmeister' ? 'Firma beauftragen' : 'Firma oder Kosten ändern', [
         { n: 'firma', label: 'Welche Firma?', wert: kontakt ? firmaVon(kontakt) : m.firma === 'Hausmeister' ? '' : m.firma, pflicht: true, vorschlaege: firmen.map(firmaVon) },
         { n: 'zugang', typ: 'haken', label: 'Neue Firma unter Personal anlegen', wert: true, versteckt: true }, { n: 'beruf', typ: 'wahl', label: 'Beruf', opt: BERUFE.slice(1).map((b) => [b, b]), wert: berufeFuer(m)[0] || 'Andere Handwerker', versteckt: true }, { n: 'tel', typ: 'tel', label: 'Telefon der Firma', versteckt: true },
-        { n: 'kosten', typ: 'geld', label: 'Voraussichtliche Kosten in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: frei ? 'Über ' + euro(S.grenze) + ' fragt die App zuerst den Vermieter.' : '' },
-        { n: 'datei', typ: 'datei', label: 'Angebot der Firma', hilfe: 'Freiwillig. PDF, JPG oder PNG. Bitte nichts Echtes. Der Mieter sieht es nicht.' }
-      ].concat(frei ? [{ n: 'notfall', typ: 'haken', label: 'Notfall, sofort beauftragen' }] : []), 'Speichern', async (f) => {
+        { n: 'kosten', typ: 'geld', label: 'Voraussichtliche Kosten in Euro', wert: angebot1 ? angebot1.kosten : m.kosten == null ? '' : m.kosten, hilfe: frei ? 'Über ' + euro(S.grenze) + ' fragt die App zuerst den Vermieter.' : '' },
+        zahltFeld(m, 'Wer zahlt voraussichtlich?')
+      ].concat(angebot1 ? [] : [{ n: 'datei', typ: 'datei', label: 'Angebot der Firma', hilfe: 'Freiwillig. PDF, JPG oder PNG. Bitte nichts Echtes. Der Mieter sieht es nicht.' }], frei ? [{ n: 'notfall', typ: 'haken', label: 'Notfall, sofort beauftragen. Der Vermieter wird informiert.', wert: !!m.notfall }] : []), 'Speichern', async (f) => {
         const angebot = f.datei && await dateiInhalt(f.datei);
         m = finde(S.meldungen, id);
         if (!m || m.status !== war) return VERALTET;
-        const ziel = R.naechsterStatus(S, m, f.kosten || 0, f.notfall);
+        const ziel = R.naechsterStatus(S, m, f.kosten || 0, f.notfall, f.zahlt);
         aendern(() => {
           const nurKosten = war === 'beauftragt' && f.firma === m.firma, vorher = m.kosten;
           if (war === 'beantragt') eintrag(m, 'Gesehen und in Bearbeitung');
           let p = firmaMit(f.firma);
           if (!p && f.zugang) { p = { id: neueId('f'), name: f.firma, firma: f.firma, art: 'sub', rolle: 'handwerker', beruf: f.beruf, ohneApp: true, mail: '', tel: f.tel || '' }; S.personen.push(p); }
-          if (f.firma !== m.firma) { delete m.klein; delete m.auftragnehmer; delete m.fertig; delete m.nacharbeit; }
+          if (f.firma !== m.firma) { delete m.klein; delete m.auftragnehmer; delete m.fertig; delete m.nacharbeit; delete m.terminNeu; }
           if (p) m.auftragnehmer = p.id;
-          m.firma = p ? firmaVon(p) : f.firma; m.kosten = f.kosten; m.status = ziel; delete m.ablehnung; delete m.ungeloest;
+          m.firma = p ? firmaVon(p) : f.firma; m.kosten = f.kosten; m.status = ziel; m.zahlt = f.zahlt; delete m.ablehnung; delete m.ungeloest; delete m.rueckfrage; delete m.wieder;
+          if (f.notfall) m.notfall = true;
+          if (ziel === 'freigabe') m.angefragt = jetzt();
           if (angebot) anheften(m, 'Angebot', '', angebot);
           if (ziel === 'freigabe') eintrag(m, war === 'freigabe' ? 'Firma oder Kosten geändert, Freigabe neu angefragt' : 'Freigabe beim Vermieter angefragt', true);
-          else if (nurKosten) { if (vorher !== f.kosten) eintrag(m, 'Kosten geändert: ' + (f.kosten ? euro(f.kosten) : 'offen'), true); } else eintrag(m, (f.notfall ? 'Notfall, beauftragt: ' : 'Beauftragt: ') + f.firma);
+          else if (nurKosten) { if (vorher !== f.kosten) eintrag(m, 'Kosten geändert: ' + (f.kosten ? euro(f.kosten) : 'offen'), true); } else {
+            eintrag(m, (f.notfall ? 'Notfall, beauftragt: ' : 'Beauftragt: ') + f.firma);
+            if (f.notfall) eintragen(m, { text: 'Vermieter informiert: Wegen des Notfalls ohne Freigabe beauftragt' + (f.kosten ? ', voraussichtlich ' + euro(f.kosten) : ''), intern: true });
+          }
         }, ziel === 'freigabe' ? 'Der Vermieter wird um Freigabe gebeten' : 'Beauftragt');
       }, (form) => { const name = form.elements.firma.value.trim(), feld = (n) => form.querySelector('[data-feld=' + n + ']'); form.elements.firma.oninput = () => form.dispatchEvent(new Event('change')); feld('zugang').hidden = !name || !!firmaMit(name) || name === 'Hausmeister'; feld('beruf').hidden = feld('tel').hidden = feld('zugang').hidden || !form.elements.zugang.checked; });
     },
@@ -966,18 +1120,19 @@
     'freigabe-eintragen'(id) {
       const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || m0.status !== 'freigabe') return;
       formular('Freigabe eintragen', [
-        { n: 'wie', typ: 'wahl', label: 'Was hat der Vermieter gesagt?', opt: [['per E-Mail', 'Freigabe per E-Mail'], ['am Telefon', 'Freigabe am Telefon'], ['persönlich', 'Freigabe persönlich'], ['nein', 'Nicht einverstanden'], ['ohne', 'Keine Antwort, trotzdem weitermachen']] },
+        { n: 'wie', typ: 'wahl', label: 'Was hat der Vermieter gesagt?', opt: [['per E-Mail', 'Freigabe per E-Mail'], ['am Telefon', 'Freigabe am Telefon'], ['persönlich', 'Freigabe persönlich'], ['nein', 'Nicht einverstanden'], ['versucht', 'Nicht erreicht, später noch einmal'], ['ohne', 'Keine Antwort, trotzdem weitermachen']] },
         { n: 'grund', typ: 'lang', label: 'Begründung', pflicht: true, versteckt: true },
         { n: 'datei', typ: 'datei', label: 'Nachweis', hilfe: 'Freiwillig, zum Beispiel die E-Mail. ' + DATEIHILFE }], 'Eintragen', async (f) => {
         const datei = f.datei && await dateiInhalt(f.datei), m = finde(S.meldungen, id);
         if (!m || m.status !== 'freigabe') return VERALTET;
         aendern(() => {
           if (datei) anheften(m, 'Freigabe', '', datei);
+          if (f.wie === 'versucht') { m.angefragt = jetzt(); eintrag(m, 'Vermieter angerufen oder angeschrieben, nicht erreicht', true); return; }
           if (f.wie === 'nein') { m.status = 'bearbeitung'; m.ablehnung = f.grund; eintrag(m, 'Vermieter nicht einverstanden: ' + f.grund, true); return; }
           m.status = 'beauftragt'; m.freigegeben = f.wie !== 'ohne';
           eintrag(m, f.wie === 'ohne' ? 'Ohne Freigabe weitergemacht: ' + f.grund : 'Freigabe ' + f.wie + ' erhalten', true);
           eintrag(m, 'Beauftragt' + (m.firma ? ': ' + m.firma : ''));
-        }, f.wie === 'nein' ? 'Ablehnung eingetragen' : 'Eingetragen, die Firma ist beauftragt');
+        }, f.wie === 'versucht' ? 'Eingetragen' : f.wie === 'nein' ? 'Ablehnung eingetragen' : 'Eingetragen, die Firma ist beauftragt');
       }, (form) => { form.querySelector('[data-feld=grund]').hidden = !['nein', 'ohne'].includes(form.elements.wie.value); });
     },
     ablehnen(id) {
@@ -995,7 +1150,7 @@
       formular('Meldung schließen', [
         { n: 'text', typ: 'lang', label: 'Was wurde gemacht?', pflicht: true, wert: m.fertig || '' }, m.fertig ? Object.assign({}, FOTOFELD, { hilfe: 'Freiwillig, die Arbeit ist schon gemeldet' }) : Object.assign({}, FOTOFELD, { hilfe: m.wohnung ? 'Ein Foto als Nachweis ist nötig' : 'Freiwillig' }), BEISPIEL,
         m.firma && m.firma !== 'Hausmeister' ? { n: 'abnahme', typ: 'haken', label: 'Wir haben die Arbeit vor Ort abgenommen' } : null,
-        { n: 'betrag', typ: 'geld', label: 'Rechnungsbetrag in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: 'Landet als offene Rechnung unter Finanzen' }, { n: 'datei', typ: 'datei', label: 'Protokoll oder Rechnung der Firma', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Mieter sehen es nicht.' }].filter(Boolean), 'Schließen', async (f) => {
+        { n: 'betrag', typ: 'geld', label: 'Rechnungsbetrag in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: 'Landet als offene Rechnung unter Finanzen' }, zahltFeld(m, 'Wer zahlt?'), { n: 'datei', typ: 'datei', label: 'Protokoll oder Rechnung der Firma', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Mieter sehen es nicht.' }].filter(Boolean), 'Schließen', async (f) => {
         const bilder = await beleg(f, !!m.wohnung && !m.fertig, m.wohnung ? 'bsp:bad' : 'bsp:eingang'), datei = f.datei && await dateiInhalt(f.datei);
         m = finde(S.meldungen, id);
         if (!m || !['bearbeitung', 'beauftragt'].includes(m.status)) return VERALTET;
@@ -1003,7 +1158,7 @@
           const dok = datei && anheften(m, 'Protokoll', '', datei);
           if (f.abnahme) eintrag(m, 'Arbeit vor Ort abgenommen');
           schliesse(m, 'Geschlossen. ' + f.text, bilder);
-          if (f.betrag) { m.kosten = f.betrag; S.rechnungen.push({ id: neueId('r'), haus: m.haus, wohnung: m.wohnung || undefined, meldung: m.id, dokument: dok || undefined, text: (m.firma ? m.firma + ', ' : '') + m.titel, betrag: f.betrag, datum: heute(), bezahlt: false }); }
+          if (f.betrag) { m.kosten = f.betrag; m.zahlt = f.zahlt; S.rechnungen.push({ id: neueId('r'), zahlt: f.zahlt, haus: m.haus, wohnung: m.wohnung || undefined, meldung: m.id, dokument: dok || undefined, text: (m.firma ? m.firma + ', ' : '') + m.titel, betrag: f.betrag, datum: heute(), bezahlt: false }); }
         }, 'Geschlossen und im Protokoll vermerkt');
       });
     },
@@ -1171,7 +1326,7 @@
       const r = finde(S.rechnungen, id); if (!r || !R.rechnung(S, ich, r)) return;
       const d = r.dokument && finde(S.dokumente, r.dokument), m = r.meldung && finde(S.meldungen, r.meldung);
       const datei = d && R.dokument(S, ich, d) ? knopf('dokument', 'Datei ansehen', { id: d.id }) : r.inhalt ? (/^data:image/.test(r.inhalt) ? '<div class="gross">' + bild(r.inhalt) + '</div>' : knopf('oeffnen', 'PDF öffnen', { id: r.id })) : '<p class="leise">' + (r.datei ? esc(r.datei) + ' ist größer als 1 MB. Die Vorführung merkt sich nur den Namen.' : 'Zu dieser Rechnung ist keine Datei abgelegt.') + '</p>';
-      oeffne('Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], ['Datum', datum(r.datum)], ['Betrag', euro(r.betrag)], ['Status', r.bezahlt ? 'Bezahlt' + (r.bezahltAm ? ' am ' + datum(r.bezahltAm) : '') : 'Offen']]) + datei + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
+      oeffne('Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], ['Datum', datum(r.datum)], ['Betrag', euro(r.betrag)], ['Zahlt', zahltName(r.zahlt || (r.wohnung ? 'vermieter' : 'gemeinschaft'))], ['Status', r.bezahlt ? 'Bezahlt' + (r.bezahltAm ? ' am ' + datum(r.bezahltAm) : '') : 'Offen']]) + datei + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
     },
     'eintrag-zeigen'(id) {
       const p = finde(S.protokoll, id); if (!p || !R.protokoll(S, ich, p)) return;

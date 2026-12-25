@@ -197,4 +197,9 @@ assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6'
 /* Arbeiten außerhalb der Wohnungen sind für Mieter und Vermieter kein Termin. */
 ['hartmann', 'seidl'].forEach((w) => assert(!R.termin(S, p(w), { haus: 'l', fuer: 'info' })));
 ['brandt', 'huber'].forEach((w) => assert(R.termin(S, p(w), { haus: 'l', fuer: 'info' })));
+/* Freigabe nur, wenn der Vermieter zahlt. Was Mieter oder Versicherung zahlen, steht nicht bei seinen Rechnungen. */
+{ const x = { art: 'schaden', wohnung: 'l3' };
+  assert.strictEqual(R.naechsterStatus(S, x, 900), 'freigabe'); assert.strictEqual(R.naechsterStatus(S, x, 900, true), 'beauftragt');
+  ['mieter', 'versicherung', 'gemeinschaft'].forEach((z) => { assert.strictEqual(R.naechsterStatus(S, x, 900, false, z), 'beauftragt'); assert(!R.rechnung(S, p('seidl'), { wohnung: 'l3', zahlt: z })); });
+  assert(R.rechnung(S, p('seidl'), { wohnung: 'l3', zahlt: 'vermieter' })); }
 console.log('zuhause: alle Prüfungen bestanden');
