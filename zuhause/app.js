@@ -223,9 +223,9 @@
   /* Das Abrechnungsjahr, nicht das Jahr der Zustellung. */
   const jahrVon = (d) => +(d.jahr || (/\b20\d\d\b/.exec(d.titel) || [d.datum.slice(0, 4)])[0]);
   const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const n = ordnerInhalt(o[0], wId).length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
-  function freigabeKarte(m, ohneUnterlagen) {
-    return '<div class="wartet"><h3><a href="#/meldung/' + esc(m.id) + '">' + esc(m.titel) + '</a></h3><p class="leise">' + esc(ortVon(m) + (m.firma ? ' · ' + m.firma : '')) + '</p><p class="preis">' + esc(euro(m.kosten)) + '</p>' + (ohneUnterlagen ? '' : unterlagen(m).map((d) => dokumentZeile(d)).join('')) + '<div class="knoepfe">' + knopf('freigeben', 'Freigeben', { id: m.id }) + knopf('ablehnen', 'Ablehnen', { id: m.id, k: 'knopf zwei' }) + '</div></div>';
-  }
+  /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
+  const freigabeZeile = (m) => '<a class="wartet" href="#/meldung/' + esc(m.id) + '"><b>Freigabe nötig</b><span>' + esc(m.titel) + '</span><b class="preis">' + esc(euro(m.kosten)) + '</b>' + I.weiter + '</a>';
+  const freigabeFrage = (m) => '<p>Die Hausverwaltung bittet um Freigabe von <b>' + esc(euro(m.kosten)) + '</b>' + (m.firma ? ' für ' + esc(m.firma) : '') + '.</p><div class="knoepfe">' + knopf('freigeben', 'Freigeben', { id: m.id }) + knopf('ablehnen', 'Ablehnen', { id: m.id, k: 'knopf zwei' }) + '</div>';
 
   /* ---------- Seiten ---------- */
   const SEITEN = {
@@ -242,7 +242,7 @@
       if (ich.rolle === 'vermieter') {
         const f = freigaben();
         return seite('Hallo ' + vorname, f.length ? (f.length === 1 ? 'Eine Freigabe wartet.' : f.length + ' Freigaben warten.') : 'Gerade wartet nichts auf eine Entscheidung.', knopf('auftrag', 'Auftrag erteilen', { i: I.plus })) +
-          f.map((m) => freigabeKarte(m)).join('') +
+          f.map(freigabeZeile).join('') +
           '<div class="spalten">' + meldungsListe('In meinen Wohnungen', meldungen().filter((m) => offen(m) && !nurInfo(m) && !f.includes(m)), 'Nichts offen.') +
           '<div>' + terminListe() + abschnitt('Zuletzt erledigt', liste(protokoll().slice(0, 6).map((p) => protokollZeile(p, true)), 'Noch nichts eingetragen.')) + infoListe() + '</div></div>';
       }
@@ -261,7 +261,7 @@
       if (!m || !R.meldung(S, ich, m)) return SEITEN.fehlt();
       const v = R.verwalten(ich), kosten = R.kosten(S, ich, m) && m.kosten;
       let tun = '';
-      if (R.freigeben(S, ich, m)) tun = freigabeKarte(m, true);
+      if (R.freigeben(S, ich, m)) tun = freigabeFrage(m);
       else if (v && m.status === 'beantragt') tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter hat abgelehnt: ' + esc(m.ablehnung) + '</p>' : '') + '<div class="knoepfe">' + knopf('bearbeiten', 'In Bearbeitung nehmen', { id: m.id }) + '</div>';
       else if (v && m.status === 'bearbeitung') tun = '<div class="knoepfe">' + knopf('abschliessen', 'Abschließen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
       else if (v && m.status === 'freigabe') tun = '<p class="leise">Der Vermieter ist um Freigabe gebeten. Kommt sie per E-Mail oder Telefon, hier eintragen.</p><div class="knoepfe">' + knopf('freigabe-eintragen', 'Freigabe eintragen', { id: m.id }) + knopf('bearbeiten', 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
