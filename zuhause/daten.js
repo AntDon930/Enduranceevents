@@ -233,11 +233,13 @@
       ],
       rechnungen: [
         { id: 'r1', haus: 'l', wohnung: 'l6', meldung: 'm4', text: 'Malerbetrieb Horn, Bad streichen', betrag: 640, datum: tag(-4), bezahlt: false },
-        { id: 'r2', haus: 'l', text: 'Reinigungsmittel und Streugut', betrag: 86.4, datum: tag(-9), bezahlt: true },
-        { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true },
+        { id: 'r2', haus: 'l', text: 'Reinigungsmittel und Streugut', betrag: 86.4, datum: tag(-9), bezahlt: true, bezahltAm: tag(-6) },
+        { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true, bezahltAm: tag(-12) },
         { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false },
         { id: 'r5', haus: 'a', wohnung: 'a2', meldung: 'm1', text: 'Heizungsbau Klein, Untersuchung der Therme', betrag: 95, datum: tag(-2), bezahlt: false },
-        { id: 'r6', haus: 'l', wohnung: 'l3', text: 'Sanitär Moser, Wasserhahn erneuert', betrag: 148.5, datum: tag(-120), bezahlt: true }
+        { id: 'r6', haus: 'l', wohnung: 'l3', text: 'Sanitär Moser, Wasserhahn erneuert', betrag: 148.5, datum: tag(-120), bezahlt: true, bezahltAm: tag(-110) },
+        { id: 'r7', haus: 'l', wohnung: 'l6', text: 'Schreinerei Vogt, Fenster eingestellt', betrag: 132, datum: vj + '-05-12', bezahlt: true, bezahltAm: vj + '-05-20' },
+        { id: 'r8', haus: 'a', wohnung: 'a2', text: 'Heizungsbau Klein, Wartung der Therme', betrag: 118, datum: vj + '-11-03', bezahlt: true, bezahltAm: vj + '-11-10' }
       ],
       gesehen: {}, mitgeteilt: {},
       termine: [
