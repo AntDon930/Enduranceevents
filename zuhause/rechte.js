@@ -34,8 +34,14 @@
       if (ich.rolle === 'mieter' && p.wohnung) return false;
       return sieht(S, ich, p);
     },
-    /* Ein Dokument gehört zu Mieter UND Wohnung: Der Nachmieter sieht nichts vom Vorgänger. */
-    dokument: (S, ich, d) => (ich.rolle === 'mieter' ? d.mieter === ich.id : meine(S, ich, d.wohnung)),
+    /* Ein Dokument gehört zu Mieter UND Wohnung: Der Nachmieter sieht nichts vom Vorgänger.
+     * Unterlagen an einer Meldung (Angebot, Rechnung) nennen Kosten; `mieter` tragen
+     * sie nur, wenn der Mieter sie selbst angehängt hat. */
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung)),
+    /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
+    termin: (S, ich, t) => haus(S, ich, t.haus) && (ich.rolle !== 'mieter' || t.fuer === 'alle'),
+    /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
+    anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
     /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
     kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),

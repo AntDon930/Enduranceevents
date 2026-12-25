@@ -27,7 +27,7 @@ S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); ass
 /* Mieter: nur Eigenes und das Haus */
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3']);
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');
-assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'hartmann'), ['d1', 'd2', 'd3', 'd4']);
+assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'hartmann'), ['d1', 'd2', 'd10', 'd11', 'd12', 'd13', 'd3', 'd4']);
 assert(!ids(S.protokoll, R.protokoll, 'berger').includes('p3'));
 assert(!R.haus(S, p('hartmann'), 'a'));
 S.meldungen.forEach((x) => assert(!R.kosten(S, p('hartmann'), x), 'Mieter sehen nie Kosten'));
@@ -49,6 +49,14 @@ assert(R.freigeben(S, p('seidl'), m('m1')) && !R.freigeben(S, p('brandt'), m('m1
 assert(!R.kosten(S, p('seidl'), m('m3')) && R.kosten(S, p('seidl'), m('m1')));
 assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berger')));
 
+/* Angebot an einer Meldung: Vermieter der Wohnung und Verwaltung, nie der Mieter */
+assert(ids(S.dokumente, R.dokument, 'seidl').includes('d9') && !ids(S.dokumente, R.dokument, 'falk').includes('d9'));
+assert(!ids(S.dokumente, R.dokument, 'peters').includes('d9'), 'Angebote nennen Kosten');
+assert(R.anhaengen(S, p('brandt'), m('m3')) && R.anhaengen(S, p('hartmann'), m('m3')) && R.anhaengen(S, p('seidl'), m('m1')));
+assert(!R.anhaengen(S, p('wirth'), m('m3')) && !R.anhaengen(S, p('falk'), m('m1')) && !R.anhaengen(S, p('seidl'), m('m3')));
+const hausUnterlage = { haus: 'l', wohnung: null, meldung: 'm3', von: 'brandt' };
+assert(R.dokument(S, p('brandt'), hausUnterlage) && !R.dokument(S, p('hartmann'), hausUnterlage) && !R.dokument(S, p('seidl'), hausUnterlage));
+
 /* Verwaltung: alles */
 assert.strictEqual(ids(S.meldungen, R.meldung, 'brandt').length, S.meldungen.length);
 assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.length);
@@ -69,6 +77,16 @@ assert.strictEqual(D.naechster(q(3, '2026-11-30'), '2026-11-30'), '2027-02-28');
 assert.strictEqual(D.naechster(q(3, '2026-11-30'), '2027-02-28'), '2027-05-30');
 assert.strictEqual(D.naechster(q(1, '2026-01-31'), '2026-12-25'), '2026-12-31');
 assert.strictEqual(D.naechster(null, '2026-12-25'), null);
+
+/* Termine: Eigentümerversammlung nur für Vermieter im Haus */
+assert.deepStrictEqual(ids(S.termine, R.termin, 'hartmann'), ['e2']);
+assert.deepStrictEqual(ids(S.termine, R.termin, 'seidl'), ['e1', 'e2', 'e3']);
+assert.deepStrictEqual(ids(S.termine, R.termin, 'winter'), []);
+const termin = (start) => ({ id: 'x', titel: 'Versammlung; Haus 4, EG', start: start, minuten: 120, text: 'Zeile 1\nZeile 2 ' + 'lang '.repeat(30) });
+const winter = D.ics(termin('2027-01-18T18:30'), 'Saal'), sommer = D.ics(termin('2027-07-18T23:00'), 'Saal');
+assert(winter.includes('DTSTART:20270118T173000Z\r\nDTEND:20270118T193000Z') && sommer.includes('DTSTART:20270718T210000Z\r\nDTEND:20270718T230000Z'), 'Berliner Zeit');
+assert(winter.includes('SUMMARY:Versammlung\\; Haus 4\\, EG') && winter.includes('Zeile 1\\nZeile 2') && winter.split('\r\n').every((z) => Buffer.byteLength(z) <= 75));
+assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('dates=20270118T173000Z/20270118T193000Z'));
 
 /* Nichts von fremden Servern */
 ['index.html', 'app.css', 'app.js'].forEach((f) => { const t = fs.readFileSync(path.join(ORT, f), 'utf8').replace(/http:\/\/www\.w3\.org/g, ''); assert(!/https?:\/\//.test(t), f + ' verweist nach außen'); });

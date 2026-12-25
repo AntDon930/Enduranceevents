@@ -95,7 +95,8 @@
         { id: 't2', haus: 'l', text: 'Eingang dampfstrahlen', rhythmus: { art: 'monat', alle: 3, seit: tag(6) }, faellig: tag(6), foto: true },
         { id: 't3', haus: 'a', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [(heuteTag % 7) + 1] }, faellig: tag(1), foto: false },
         { id: 't4', haus: 'k', text: 'Mülltonnen zur Straße stellen', rhythmus: { art: 'woche', tage: [heuteTag] }, faellig: tag(0), foto: false },
-        { id: 't5', haus: 'a', text: 'Kellerlicht mit Bewegungsmelder nachrüsten', rhythmus: null, faellig: tag(4), foto: true }
+        { id: 't5', haus: 'a', text: 'Kellerlicht mit Bewegungsmelder nachrüsten', rhythmus: null, faellig: tag(4), foto: true },
+        { id: 't6', haus: 'a', text: 'Dachrinne reinigen lassen', rhythmus: { art: 'monat', alle: 12, seit: tag(-2) }, faellig: tag(-2), foto: false }
       ],
       protokoll: [
         { id: 'p1', haus: 'l', zeit: zeit(-1, '07:10'), text: 'Gehweg gestreut', wer: 'brandt', fotos: [] },
@@ -109,22 +110,57 @@
       ],
       dokumente: [
         { id: 'd1', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2023-04-12', von: 'brandt' },
-        { id: 'd2', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
+        { id: 'd2', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', jahr: vj, datum: tag(-15), von: 'seidl' },
+        { id: 'd10', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Heizkosten ' + vj, art: 'Jahresabrechnung', jahr: vj, datum: tag(-15), von: 'brandt' },
+        { id: 'd11', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + (vj - 1), art: 'Jahresabrechnung', jahr: vj - 1, datum: vj + '-11-28', von: 'seidl' },
+        { id: 'd12', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Kautionsbestätigung', art: 'Kaution', datum: '2023-05-04', von: 'brandt' },
+        { id: 'd13', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Nachtrag: Anpassung der Nebenkosten', art: 'Nachtrag zum Mietvertrag', datum: vj + '-01-15', von: 'brandt' },
         { id: 'd3', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Übergabeprotokoll Einzug', art: 'Übergabeprotokoll', datum: '2023-05-01', von: 'brandt' },
         { id: 'd4', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Nachweis Haftpflichtversicherung', art: 'Sonstiges', datum: tag(-40), von: 'hartmann' },
         { id: 'd5', haus: 'l', wohnung: 'l6', mieter: 'berger', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2021-01-20', von: 'brandt' },
         { id: 'd6', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2020-06-10', von: 'brandt' },
         { id: 'd7', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
-        { id: 'd8', haus: 'k', wohnung: 'k2', mieter: 'winter', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2017-04-11', von: 'brandt' }
+        { id: 'd8', haus: 'k', wohnung: 'k2', mieter: 'winter', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2017-04-11', von: 'brandt' },
+        { id: 'd9', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Angebot Heizungsbau Klein, neue Therme', art: 'Angebot', datum: tag(-1), von: 'brandt' }
       ],
       rechnungen: [
         { id: 'r1', haus: 'l', text: 'Malerbetrieb Horn, Bad 2. OG rechts', betrag: 640, datum: tag(-4), bezahlt: false },
         { id: 'r2', haus: 'l', text: 'Reinigungsmittel und Streugut', betrag: 86.4, datum: tag(-9), bezahlt: true },
         { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true },
         { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false }
+      ],
+      termine: [
+        { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
+        { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: zeit(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
+        { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' }
       ]
     };
   }
-  const D = { beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso };
+  /* ---------- Kalender: Termine gelten in Berliner Zeit ---------- */
+  function alsUtc(s) {
+    const roh = Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16));
+    const dort = Date.parse(new Date(roh).toLocaleString('sv-SE', { timeZone: 'Europe/Berlin' }).replace(' ', 'T') + 'Z');
+    return new Date(2 * roh - dort);
+  }
+  function terminEnde(t) {
+    const d = new Date(Date.UTC(+t.start.slice(0, 4), +t.start.slice(5, 7) - 1, +t.start.slice(8, 10), +t.start.slice(11, 13), +t.start.slice(14, 16) + t.minuten));
+    return d.toISOString().slice(0, 16);
+  }
+  const kurz = (d) => d.toISOString().replace(/[-:]|\.\d+/g, '');
+  /* Kalenderdatei nach RFC 5545: Sonderzeichen maskiert, Zeilen gefaltet. */
+  function ics(t, ort) {
+    const m = (x) => String(x || '').replace(/[\\;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
+    const falte = (z) => { const teile = []; let r = ''; for (const c of z) { if (r.length >= 60) { teile.push(r); r = ' '; } r += c; } return teile.concat(r).join('\r\n'); };
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Zuhause//Termine//DE', 'BEGIN:VEVENT', 'UID:' + t.id + '-' + kurz(alsUtc(t.start)) + '@zuhause', 'DTSTAMP:' + kurz(new Date()),
+      'DTSTART:' + kurz(alsUtc(t.start)), 'DTEND:' + kurz(alsUtc(terminEnde(t))), 'SUMMARY:' + m(t.titel), 'LOCATION:' + m(ort), 'DESCRIPTION:' + m(t.text), 'END:VEVENT', 'END:VCALENDAR', ''].map(falte).join('\r\n');
+  }
+  function kalenderLinks(t, ort) {
+    const e = encodeURIComponent, start = alsUtc(t.start), ende = alsUtc(terminEnde(t));
+    return {
+      google: 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + e(t.titel) + '&dates=' + kurz(start) + '/' + kurz(ende) + '&location=' + e(ort) + '&details=' + e(t.text || ''),
+      outlook: 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=' + e(t.titel) + '&startdt=' + e(start.toISOString()) + '&enddt=' + e(ende.toISOString()) + '&location=' + e(ort) + '&body=' + e(t.text || '')
+    };
+  }
+  const D = { beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

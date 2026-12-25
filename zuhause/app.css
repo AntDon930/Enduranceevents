@@ -94,12 +94,13 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .status.rot { background: var(--rot-hell); color: var(--rot-text); }
 .status.fertig { background: none; color: var(--grau); padding-right: 0; }
 .rot-text { color: var(--rot-text) !important; font-weight: 600; }
-.spalten { display: grid; gap: 0 44px; }
-.melden { display: flex; align-items: center; gap: 16px; width: 100%; padding: 20px; margin-bottom: 30px; border: 0; border-radius: 14px; background: var(--blau); color: #fff; text-align: left; }
-.melden:hover { background: #0B3157; }
-.melden svg { width: 34px; height: 34px; flex: none; color: #9CC4DF; }
-.melden b { display: block; font-size: 1.25rem; font-weight: 650; }
-.melden span span { color: #C9DCE9; }
+.spalten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 44px; }
+.melden { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-bottom: 32px; color: var(--grau); }
+.gross-knopf { min-height: 58px; padding: 14px 28px; font-size: 1.1875rem; font-weight: 650; box-shadow: 0 3px 0 #96171A; }
+.gross-knopf:active { transform: translateY(3px); box-shadow: none; }
+.knopf.gross-knopf svg { width: 24px; height: 24px; }
+.spalte { font-size: .875rem; font-weight: 600; color: var(--grau); }
+.wartet .zeile { border-top: 1px solid var(--stein-linie); margin-bottom: 12px; }
 .wartet { padding: 18px; margin-bottom: 14px; border: 1.5px solid var(--rot); border-radius: 14px; }
 .wartet h3 { font-size: 1.125rem; font-weight: 650; line-height: 1.3; }
 .wartet p { margin: 4px 0 14px; }
@@ -111,13 +112,26 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .fassade a:hover .fenster, .fassade a:focus-visible .fenster { fill: #fff; }
 .fassade a:focus-visible { outline: none; }
 .fassade a:focus-visible .rand { stroke: var(--blau); stroke-width: 2; }
-.haeuser { display: grid; gap: 28px; }
+.tabelle li { border-bottom: 1px solid var(--stein-linie); }
+.reihe { display: grid; grid-template-columns: 22px minmax(0, 1fr) 70px 60px 16px; align-items: center; gap: 8px; min-height: 68px; padding: 10px 0; text-decoration: none; font-variant-numeric: tabular-nums; }
+.reihe > span:nth-child(4) { text-wrap: balance; }
+.reihe b { display: block; font-weight: 600; overflow-wrap: anywhere; }
+.reihe small { display: block; font-size: .875rem; color: var(--grau); }
+.reihe > span:nth-child(3), .reihe > span:nth-child(4) { text-align: right; }
+.reihe svg { width: 20px; color: var(--stein); }
+a.reihe:hover { background: var(--stein-hell); }
+.kopfreihe { min-height: 0; align-items: end; border-bottom: 1.5px solid var(--blau); font-size: .8125rem; line-height: 1.25; font-weight: 600; color: var(--grau); }
 .haus-karte .fassade { max-width: 420px; margin-bottom: 6px; }
-.haus-karte header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-.haus-karte header a { text-decoration: none; }
-.haus-karte header a:hover { text-decoration: underline; }
-.legende { display: flex; gap: 8px; align-items: center; font-size: .875rem; color: var(--grau); margin-top: 6px; }
-.legende i { width: 10px; height: 10px; border-radius: 50%; background: var(--rot); }
+
+/* Dokumente: Ordner als Quadrate, Name darunter */
+.kacheln { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; max-width: 620px; margin-bottom: 32px; }
+section > .kacheln { padding-top: 18px; margin-bottom: 0; }
+.kacheln a { display: block; text-decoration: none; }
+.kachel { display: grid; place-items: center; aspect-ratio: 1; margin-bottom: 10px; border: 1.5px solid var(--stein); border-radius: 16px; background: var(--stein-hell); }
+.kachel svg { width: 42%; stroke-width: 1.3; }
+.kacheln a:hover .kachel { background: var(--stein); border-color: var(--blau); }
+.kacheln b { display: block; font-weight: 650; line-height: 1.3; }
+.kacheln small { font-size: .875rem; color: var(--grau); }
 
 /* Angaben, Verlauf, Fotos */
 .angaben > div { display: grid; grid-template-columns: minmax(96px, 33%) 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--stein-linie); }
@@ -135,6 +149,12 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .foto em, .gross em { position: absolute; left: 6px; top: 6px; padding: 1px 6px; border-radius: 4px; background: #fff; font-size: .75rem; font-style: normal; font-weight: 600; }
 .gross { position: relative; }
 .gross img, .gross svg { width: 100%; height: auto; max-height: 70vh; object-fit: contain; border-radius: 8px; }
+
+.mit-foto { flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: .875rem; font-weight: 600; white-space: nowrap; }
+.mit-foto svg { width: 20px; color: var(--stein); }
+.tag-blatt { flex: none; width: 46px; overflow: hidden; border: 1.5px solid var(--blau); border-radius: 8px; text-align: center; font-size: 1.1875rem; line-height: 1.45; font-weight: 700; font-variant-numeric: tabular-nums; }
+.zeile .tag-blatt small { padding: 1px 0; background: var(--blau); color: #fff; font-size: .75rem; line-height: 1.35; font-weight: 600; }
+.kalender-titel { font-size: 1rem; font-weight: 650; }
 
 /* To-dos */
 .abhaken { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; margin-left: -8px; }
@@ -176,7 +196,11 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 #hinweis:empty { display: none; }
 #hinweis button { min-height: 32px; border: 0; background: none; color: #fff; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 
+@media (max-width: 480px) {
+  .gross-knopf { width: 100%; }
+}
 @media (min-width: 640px) {
+  .kacheln { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   dialog { margin: auto; border-radius: 18px; }
   .summen { grid-template-columns: repeat(4, 1fr); }
 }
@@ -196,9 +220,9 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   .nav .punkt { position: static; margin-left: auto; }
   main { grid-column: 2; grid-row: 1 / 3; padding: 38px 44px 60px; width: 100%; }
   h1 { font-size: 2.125rem; }
-  .spalten { grid-template-columns: 1fr 1fr; }
-  .haeuser { grid-template-columns: 1fr 1fr; gap: 44px; }
-  .melden { max-width: 520px; }
+  .spalten { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .reihe { grid-template-columns: 44px minmax(0, 1fr) 150px 150px 28px; gap: 20px; padding: 10px 12px; }
+  .kopfreihe { font-size: .875rem; }
   #hinweis { bottom: 28px; }
 }
 @media (prefers-reduced-motion: no-preference) {
