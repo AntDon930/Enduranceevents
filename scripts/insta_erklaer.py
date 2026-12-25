@@ -1557,6 +1557,7 @@ def _cover_figur(c: dict, hoehe: int) -> Image.Image:
 
 
 def titelbild(spec: dict) -> Image.Image:
+    lade_extra()
     c = spec.get("cover") or {}
     farbe = c.get("farbe") or list(COVER_FARBEN)[sum(map(ord, spec.get("thema", ""))) % 3]
     grund, schrift_farbe, akzent, kreis = COVER_FARBEN[farbe]
@@ -1666,6 +1667,10 @@ def titelbild(spec: dict) -> Image.Image:
         for i, (dx_, dy_, gz) in enumerate(((-230, 160, 70), (-180, 70, 95), (-110, -40, 125))):
             d.text((mx + dx_, my + dy_), "Z", font=schrift(gz), fill=akzent, anchor="mm",
                    stroke_width=6, stroke_fill=grund)
+    if c.get("deko") in DEKOS:                   # Dekos aus erklaer_sz_*.py
+        DEKOS[c["deko"]](img, c, {"unten": unten, "oben_fig": oben_fig, "titel_unten": titel_unten, "farbe": farbe,
+                                  "grund": grund, "akzent": akzent, "schrift_farbe": schrift_farbe, "kreis": kreis})
+        d = ImageDraw.Draw(img)
     for i, txt in enumerate(c.get("blasen", [])):  # Sprechblasen rechts neben der Figur
         blase(d, B / 2 + 230 + 20 * (i % 2), oben_fig + 110 + i * 150, txt, min(70, 700 / max(6, len(txt))), 1.0,
               spitze_x=B / 2 + 40 if i == 0 else None)
@@ -3552,6 +3557,32 @@ SZENEN = {"laufbalken": sz_laufbalken, "pruefstand": sz_pruefstand, "schuhkm": s
           "dawghook": sz_dawghook, "fahrplan": sz_fahrplan, "berg": sz_berg, "kurve": sz_kurve, "wind": sz_wind, "temp": sz_temp, "verlauf": sz_verlauf, "hilft": sz_hilft, "kalender": sz_kalender, "ziel": sz_ziel, "treppe": sz_treppe, "wahrheit": sz_wahrheit, "urteil": sz_urteil}
 
 
+# Weitere Szenen und Titelbild-Dekos liegen in eigenen Dateien
+# scripts/erklaer_sz_*.py (25.12.2026: 20 Reels auf einmal – eine Datei je
+# Themengruppe statt einer immer längeren hier). Jede Datei nennt
+# `SZENEN = {"name": sz_name, …}` und optional `DEKOS = {"name": fn}` mit
+# fn(img, c, lage) für das Titelbild (lage: unten, oben_fig, titel_unten,
+# farbe, grund, akzent, schrift_farbe). Geladen wird beim ersten Gebrauch,
+# nicht beim Import: Die Dateien importieren dieses Modul selbst.
+DEKOS: dict = {}
+_EXTRA_GELADEN = False
+
+
+def lade_extra() -> None:
+    global _EXTRA_GELADEN
+    if _EXTRA_GELADEN:
+        return
+    _EXTRA_GELADEN = True
+    import importlib
+    ordner = Path(__file__).resolve().parent
+    if str(ordner) not in sys.path:
+        sys.path.insert(0, str(ordner))
+    for datei in sorted(ordner.glob("erklaer_sz_*.py")):
+        m = importlib.import_module(datei.stem)
+        SZENEN.update(getattr(m, "SZENEN", {}))
+        DEKOS.update(getattr(m, "DEKOS", {}))
+
+
 # --- Untertitel: Wort für Wort ----------------------------------------------
 
 def _sprechgewicht(w: str) -> float:
@@ -3636,6 +3667,7 @@ def plane(spec: dict) -> list[dict]:
 
 
 def bild_bei(szenen: list[dict], woerter, t: float) -> Image.Image:
+    lade_extra()
     s = next((x for x in szenen if x["von"] <= t < x["bis"]), szenen[-1])
     img = SZENEN[s["bild"]](t - s["von"], s["bis"] - s["von"], s)
     untertitel(img, woerter, t + UNTERTITEL_VORLAUF)

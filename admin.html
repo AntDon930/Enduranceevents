@@ -1039,7 +1039,7 @@
   // Vorschauen des Morgenlaufs (scripts/insta_posten.py, vorschau_name):
   // vorschau/<Datum>-<Kennung>.mp4 und vorschau/<Datum>-aktuell.mp4.
   const VORSCHAU_BASIS = 'https://storage.googleapis.com/endurance-5177a-instagram/vorschau/';
-  const VORSCHAU_TAGE = 7;     // so viele Tage ab heute legt der Morgenlauf ab (insta_lauf.py --vorschau-tage)
+  const VORSCHAU_TAGE = 35;     // so viele Tage ab heute legt der Morgenlauf ab (insta_lauf.py --vorschau-tage)
   let freigabeOffen = false;     // Karte ausgeklappt? (bleibt über das Neuzeichnen)
   try { freigabeOffen = localStorage.getItem('endurance-freigabe-offen') === '1'; } catch (e) { /* ignorieren */ }
   let freigabePlan = null;        // { erzeugt, beitraege: [...] } oder null

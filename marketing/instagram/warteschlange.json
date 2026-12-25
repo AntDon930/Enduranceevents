@@ -1,5 +1,5 @@
 {
- "hinweis": "Fertige Beiträge der Reihe nach (insta_inhalte.warteschlange_plan): der vorderste offene bekommt den nächsten freien Post-Tag (Mo, Mi, Fr, Sa, So). `ab` = frühester Tag, `gepostet` = von Hand eingetragenes Datum, wenn der Beitrag draußen ist (sonst erkennt es der Lauf an der Caption). Sonntags kommt der Content der nächsten Woche dazu.",
+ "hinweis": "Fertige Beiträge der Reihe nach (insta_inhalte.warteschlange_plan): der vorderste offene bekommt den nächsten freien Post-Tag (seit 25.12.2026: So–Do, Freitag und Samstag Pause). `ab` = frühester Tag, `gepostet` = von Hand eingetragenes Datum, wenn der Beitrag draußen ist (sonst erkennt es der Lauf an der Caption). Sonntags kommt der Content der nächsten Woche dazu.",
  "beitraege": [
   {
    "id": "schwelle",
@@ -64,19 +64,6 @@
    "gepostet": "2026-12-02"
   },
   {
-   "id": "hoehe",
-   "format": "erklaer",
-   "thema": "hoehe",
-   "ab": "2026-12-13",
-   "_note": "Fertig seit 08.12.2026, Titelbild Navy (nach schmutzige Luft in Hellblau); am 13.12.2026 von der Sonntags-Aufgabe vorn eingereiht"
-  },
-  {
-   "id": "schlaf",
-   "format": "erklaer",
-   "thema": "schlaf",
-   "ab": "2026-12-02"
-  },
-  {
    "id": "dawg",
    "format": "erklaer",
    "thema": "dawg",
@@ -105,35 +92,188 @@
    "_note": "Vom Nutzer am 15.12.2026 von Hand gepostet (Titelbild Coral)."
   },
   {
-   "id": "eisbad",
-   "format": "erklaer",
-   "thema": "eisbad",
-   "ab": "2026-11-30"
-  },
-  {
-   "id": "langerlauf",
-   "format": "erklaer",
-   "thema": "langerlauf",
-   "ab": "2026-11-30"
-  },
-  {
-   "id": "gels",
-   "format": "erklaer",
-   "thema": "gels",
-   "ab": "2026-11-30"
-  },
-  {
    "id": "silvester",
    "format": "erklaer",
    "thema": "silvester",
-   "ab": "2026-11-30"
+   "ab": "2026-12-27"
+  },
+  {
+   "id": "pause",
+   "format": "erklaer",
+   "thema": "pause",
+   "ab": "2026-12-28",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "bergab",
+   "format": "erklaer",
+   "thema": "bergab",
+   "ab": "2026-12-29",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "kalteluft",
+   "format": "erklaer",
+   "thema": "kalteluft",
+   "ab": "2026-12-30",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "runnershigh",
+   "format": "erklaer",
+   "thema": "runnershigh",
+   "ab": "2026-12-31",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "ideallinie",
+   "format": "erklaer",
+   "thema": "ideallinie",
+   "ab": "2027-01-03",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "ersteminuten",
+   "format": "erklaer",
+   "thema": "ersteminuten",
+   "ab": "2027-01-04",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "schuhgewicht",
+   "format": "erklaer",
+   "thema": "schuhgewicht",
+   "ab": "2027-01-05",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "seitenstechen",
+   "format": "erklaer",
+   "thema": "seitenstechen",
+   "ab": "2027-01-06",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "quittersday",
+   "format": "erklaer",
+   "thema": "quittersday",
+   "ab": "2027-01-07",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "schnellstart",
+   "format": "erklaer",
+   "thema": "schnellstart",
+   "ab": "2027-01-10",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "laufband",
+   "format": "erklaer",
+   "thema": "laufband",
+   "ab": "2027-01-11",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "peloton",
+   "format": "erklaer",
+   "thema": "peloton",
+   "ab": "2027-01-12",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "erkaeltung",
+   "format": "erklaer",
+   "thema": "erkaeltung",
+   "ab": "2027-01-13",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "carbon",
+   "format": "erklaer",
+   "thema": "carbon",
+   "ab": "2027-01-14",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "gehen",
+   "format": "erklaer",
+   "thema": "gehen",
+   "ab": "2027-01-17",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "hunger",
+   "format": "erklaer",
+   "thema": "hunger",
+   "ab": "2027-01-18",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "alter",
+   "format": "erklaer",
+   "thema": "alter",
+   "ab": "2027-01-19",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "leichter",
+   "format": "erklaer",
+   "thema": "leichter",
+   "ab": "2027-01-20",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "toilette",
+   "format": "erklaer",
+   "thema": "toilette",
+   "ab": "2027-01-21",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
+  },
+  {
+   "id": "herzdrift",
+   "format": "erklaer",
+   "thema": "herzdrift",
+   "ab": "2027-01-24",
+   "_note": "Contentplan vom 25.12.2026 – Entwurf ohne Sprecher"
   },
   {
    "id": "laufschuhe",
    "format": "erklaer",
    "thema": "laufschuhe",
-   "ab": "2026-12-21",
+   "ab": "2027-01-25",
    "_note": "Gebaut am 14.12.2026, eingesprochen (Aaron) und eingereiht am 20.12.2026 von der Sonntags-Aufgabe; Titelbild Coral."
+  },
+  {
+   "id": "hoehe",
+   "format": "erklaer",
+   "thema": "hoehe",
+   "ab": "2027-01-25",
+   "_note": "Fertig seit 08.12.2026, Titelbild Navy (nach schmutzige Luft in Hellblau); am 13.12.2026 von der Sonntags-Aufgabe vorn eingereiht"
+  },
+  {
+   "id": "schlaf",
+   "format": "erklaer",
+   "thema": "schlaf",
+   "ab": "2027-01-25"
+  },
+  {
+   "id": "eisbad",
+   "format": "erklaer",
+   "thema": "eisbad",
+   "ab": "2027-01-25"
+  },
+  {
+   "id": "langerlauf",
+   "format": "erklaer",
+   "thema": "langerlauf",
+   "ab": "2027-01-25"
+  },
+  {
+   "id": "gels",
+   "format": "erklaer",
+   "thema": "gels",
+   "ab": "2027-01-25"
   }
  ]
 }

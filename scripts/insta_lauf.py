@@ -129,6 +129,13 @@ def rendere_beitrag(beitrag: dict, ziel: Path, seed: int) -> dict:
     return video.rendere(beitrag, ziel, seed=seed)
 
 
+# So viele Tage ab heute legt der Morgenlauf als Vorschau ab (25.12.2026, vom
+# Nutzer: „hier sollten die nächsten 30 Tage zu sehen sein“ – 35, damit auch
+# der 20. Beitrag am fünften Sonntag dabei ist; vorher 7). admin.html
+# (VORSCHAU_TAGE) und pages.yml (--plan) tragen dieselbe Zahl.
+VORSCHAU_TAGE = 35
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[1])
     ap.add_argument("--datum", help="YYYY-MM-DD, Vorgabe: heute (Europe/Berlin)")
@@ -140,7 +147,7 @@ def main() -> int:
                     help="die Veranstalterseiten nicht nach Instagram-Namen fragen")
     ap.add_argument("--vorschau-tage", type=int, default=None,
                     help="so viele Tage ab heute als Vorschau für das Dashboard in den Speicher legen "
-                         "(Vorgabe: 7 ohne --posten, also im Morgenlauf; 0 mit --posten)")
+                         "(Vorgabe: 35 ohne --posten, also im Morgenlauf; 0 mit --posten)")
     ap.add_argument("--freigabe", action="store_true",
                     help="mit --posten: nur veröffentlichen, wenn der Tag im Dashboard freigegeben "
                          "ist oder INSTAGRAM_AUTOPOST=ja gilt (insta_freigabe.py)")
@@ -160,7 +167,7 @@ def main() -> int:
             import insta_posten as posten
             z = posten.zugang()
             if z:
-                vorschauen(datum, a.vorschau_tage if a.vorschau_tage is not None else 7, ziel, None, z)
+                vorschauen(datum, a.vorschau_tage if a.vorschau_tage is not None else VORSCHAU_TAGE, ziel, None, z)
         return 0
     beitrag = inhalte.plane(datum, format_=a.format)
     # Kennung des Inhalts VOR dem Rendern (die Namensnennung des
@@ -227,7 +234,7 @@ def main() -> int:
             print(f"  Instagram-Schlüssel: {pflege_fehler}", file=sys.stderr)
             zusammenfassung(f"**Instagram-Schlüssel:** {pflege_fehler}\n")
 
-    vorschau_tage = a.vorschau_tage if a.vorschau_tage is not None else (0 if a.posten else 7)
+    vorschau_tage = a.vorschau_tage if a.vorschau_tage is not None else (0 if a.posten else VORSCHAU_TAGE)
     if z and vorschau_tage > 0:
         vorschauen(datum, vorschau_tage, ziel, beitrag["hash"], z)
 
@@ -244,6 +251,11 @@ def main() -> int:
         print(f"  Freigabe: {'posten' if darf else 'NICHT posten'} - {grund}")
         zusammenfassung(f"Freigabe: **{'posten' if darf else 'nicht posten'}** - {grund}\n")
         beitrag["freigabe"] = {"posten": darf, "grund": grund}
+    if a.posten and darf and beitrag.get("ohne_sprecher"):
+        darf, grund = False, "Entwurf ohne Sprecher – erst einsprechen"
+        print(f"  NICHT posten - {grund}")
+        zusammenfassung(f"**Nicht gepostet** - {grund}\n")
+        beitrag["freigabe"] = {"posten": False, "grund": grund}
     if a.posten and not darf:
         beitrag["veroeffentlicht"] = None
     elif a.posten:

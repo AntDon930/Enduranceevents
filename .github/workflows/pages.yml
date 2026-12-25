@@ -89,7 +89,7 @@ jobs:
         continue-on-error: true
         run: |
           pip install --quiet "pillow>=10"
-          python3 scripts/insta_inhalte.py --plan 14 --json marketing/instagram/plan.json \
+          python3 scripts/insta_inhalte.py --plan 35 --json marketing/instagram/plan.json \
             || { echo "::warning::Instagram-Plan nicht erzeugt – die Website geht trotzdem raus"; exit 1; }
 
       # Was ansteht (12.11.2026): der Kalender im Dashboard (admin.html,

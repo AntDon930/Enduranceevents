@@ -5864,7 +5864,7 @@ def test_insta_freigabe() -> None:
     import insta_lauf as _il
     check("insta_lauf: Sperre gegen doppeltes Posten", hasattr(_il, "schon_gepostet"), True)
     pages = (wurzel / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
-    check("pages.yml erzeugt den Plan", "insta_inhalte.py --plan 14 --json marketing/instagram/plan.json" in pages, True)
+    check("pages.yml erzeugt den Plan", "insta_inhalte.py --plan 35 --json marketing/instagram/plan.json" in pages, True)
     # Lauf 419 (27.10.2026): Der Plan liest die Logos mit Pillow, der
     # Deploy-Job hatte es nicht – und ein roter Plan hielt die Website auf.
     plan_schritt = pages.split("- name: Instagram-Plan erzeugen", 1)[1].split("- name:", 1)[0]
@@ -7671,10 +7671,14 @@ def test_insta_logos() -> None:
                teile_ok, not spec_.get("zeiten") or len(spec_["zeiten"]) == len(spec_["szenen"])), (True, True, True, True, True))
     erkl_ = (wurzel / "scripts" / "insta_erklaer.py").read_text(encoding="utf-8")
     szenen_ = set(__import__("re").findall(r'"(\w+)": sz_', erkl_[erkl_.index("\nSZENEN = {"):]))
+    for extra_ in sorted((wurzel / "scripts").glob("erklaer_sz_*.py")):   # Szenen in eigenen Dateien (25.12.2026)
+        t_ = extra_.read_text(encoding="utf-8")
+        szenen_ |= set(__import__("re").findall(r'"(\w+)": sz_', t_[t_.index("\nSZENEN = {"):]))
     for p in sorted((wurzel / "marketing" / "instagram" / "erklaer").glob("*.json")):
         bilder_ = {sz["bild"] for sz in __import__("json").loads(p.read_text(encoding="utf-8"))["szenen"]}
         check(f"Erklär-Vorlage {p.stem}: jede Szene hat eine Zeichenroutine, die Aufnahme liegt daneben",
-              (sorted(bilder_ - szenen_), p.with_suffix(".mp3").exists()), ([], True))
+              (sorted(bilder_ - szenen_), p.with_suffix(".mp3").exists()
+               or bool(__import__("json").loads(p.read_text(encoding="utf-8")).get("ohne_sprecher"))), ([], True))
     # Titelbild je Thema (23.11.2026): eigenes Cover, nicht das erste Bild des Reels
     for p in sorted((wurzel / "marketing" / "instagram" / "erklaer").glob("*.json")):
         c_ = __import__("json").loads(p.read_text(encoding="utf-8")).get("cover") or {}

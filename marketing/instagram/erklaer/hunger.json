@@ -1,0 +1,122 @@
+{
+ "thema": "Warum du nach dem harten Lauf keinen Hunger hast (Lac-Phe)",
+ "seed": 82,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://www.nature.com/articles/s41586-022-04828-5",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9767481",
+  "https://www.eurekalert.org/news-releases/955800",
+  "https://academic.oup.com/jes/article/8/11/bvae165/7828055"
+ ],
+ "_quellen": {
+  "lacphe": "Li VL et al. (2022), Nature 606:785–790, „An exercise-inducible metabolite that suppresses feeding and obesity“: Lac-Phe (N-Lactoyl-Phenylalanin) entsteht aus Laktat und der Aminosäure Phenylalanin (Enzym CNDP2, v. a. in Immun- und Epithelzellen), steigt nach Belastung bei Mäusen, Rennpferden und Menschen stark an. Bei übergewichtigen Mäusen senkte eine hohe Dosis die Futteraufnahme über 12 Stunden um rund 50 % (Mitteilung des Baylor College of Medicine; Stanford nennt für einen anderen Versuch rund 30 %). Am 25.12.2026 per Websuche geprüft (Abstract und Pressemitteilungen, nicht der Volltext).",
+  "mensch": "Dieselbe Arbeit, Humandaten: Lac-Phe stieg am stärksten nach Sprints, dann nach Krafttraining, am wenigsten nach Ausdauerbelastung. Die Balken zeigen nur diese Reihenfolge, keine Messwerte. Dass Lac-Phe beim MENSCHEN den Appetit dämpft, ist nicht direkt gezeigt (Appetit-Daten stammen aus Mäusen).",
+  "gehirn": "Wirkort im Gehirn: Folgearbeit an Mäusen (Nature Metabolism) – Lac-Phe hemmt AgRP-Neurone im Hypothalamus. Im Reel vereinfacht „bremst im Gehirn den Hunger“.",
+  "intensitaet": "Anderson KC et al. (2024), J Endocr Soc 8:bvae165: 14 Untrainierte, nach intensiver Belastung weniger Hunger als nach moderater; Ghrelin sank nur bei den Frauen deutlich. Stützt den Merksatz „je härter, desto später der Hunger“; „Iss trotzdem“ ist ein Praxis-Rat (Regeneration), kein Studienergebnis."
+ },
+ "cover": {
+  "titel": [
+   "KEIN HUNGER",
+   "NACH DEM",
+   "HARTEN LAUF?"
+  ],
+  "hervor": 0,
+  "farbe": "navy",
+  "figur": "stopp",
+  "deko": "teller",
+  "dx": -170,
+  "teller_dx": 250
+ },
+ "caption": [
+  "Warum hast du nach dem harten Lauf keinen Hunger? 🍝",
+  "Hast du nach dem Lauf Hunger – ja oder nein? 👇",
+  "#laufen #lauftraining #laufwissen #ernährung #intervalltraining"
+ ],
+ "szenen": [
+  {
+   "bild": "teller",
+   "text": "Harter Lauf, und danach null Hunger? Das ist Chemie.",
+   "titel": "NACH DEM HARTEN LAUF",
+   "blase": "KEIN HUNGER",
+   "blase_bei": 1.1
+  },
+  {
+   "bild": "lacphe",
+   "stufe": 1,
+   "text": "Bei harter Belastung bildet dein Muskel Laktat. Dein Körper verbindet es mit der Aminosäure Phenylalanin. Zu Lac-Phe.",
+   "oben": "WAS IM KÖRPER PASSIERT",
+   "laktat_bei": 1.4,
+   "phe_bei": 3.6,
+   "fusion_bei": 6.2
+  },
+  {
+   "bild": "lacphe",
+   "stufe": 2,
+   "text": "Und das bremst im Gehirn den Hunger.",
+   "oben": "LAC-PHE WANDERT INS GEHIRN",
+   "reise_bei": 0.2,
+   "reise_dauer": 1.2,
+   "meldung": "KEIN HUNGER"
+  },
+  {
+   "bild": "maeuse",
+   "text": "Übergewichtige Mäuse fraßen damit zwölf Stunden lang nur halb so viel.",
+   "oben": "IM VERSUCH: MÄUSE",
+   "links": "OHNE",
+   "rechts": "MIT LAC-PHE",
+   "anteil": 0.5,
+   "zeile": "NUR HALB SO VIEL",
+   "klein": "FUTTER IN 12 STUNDEN"
+  },
+  {
+   "bild": "balken",
+   "text": "Beim Menschen steigt es am stärksten nach Sprints. Nach ruhigem Ausdauertraining am wenigsten.",
+   "oben": "LAC-PHE BEIM MENSCHEN",
+   "oben_g": 84,
+   "balken": [
+    [
+     "SPRINTS",
+     3,
+     "",
+     "coral"
+    ],
+    [
+     "KRAFT",
+     2,
+     "",
+     "gelb"
+    ],
+    [
+     "AUSDAUER",
+     1,
+     "",
+     "blau"
+    ]
+   ],
+   "zeile": "NACH SPRINTS AM MEISTEN"
+  },
+  {
+   "bild": "hilft",
+   "text": "Merk dir: Je härter die Einheit, desto später der Hunger. Iss trotzdem.",
+   "titel": "MERK DIR",
+   "eintraege": [
+    [
+     "HUNGER KOMMT SPÄTER",
+     "ja"
+    ],
+    [
+     "TROTZDEM ESSEN",
+     "ja"
+    ]
+   ],
+   "g": 84
+  },
+  {
+   "bild": "schluss",
+   "text": "Hast du nach dem Lauf Hunger?",
+   "frage": "HUNGER NACH DEM LAUF?",
+   "g": 112,
+   "blase": "Ja oder nein?"
+  }
+ ]
+}

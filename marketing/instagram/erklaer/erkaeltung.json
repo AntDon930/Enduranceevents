@@ -1,0 +1,140 @@
+{
+ "thema": "Was kostet dich eine Erkältung?",
+ "seed": 54,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/9140895/",
+  "https://pubmed.ncbi.nlm.nih.gov/9813869/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1320346/"
+ ],
+ "_quellen": {
+  "leistung": "Weidner TG et al. (1997), Med Sci Sports Exerc 29(5):604-9: 24 Männer und 21 Frauen (= 45, 18–29 J.) wurden mit Rhinovirus 16 angesteckt; am Höhepunkt der Erkältung waren Lungenfunktion, submaximale Werte und die maximale Leistung im Stufentest unverändert gegenüber vorher (Kontrollgruppe 10). Gilt für einen kurzen Stufentest und einen reinen Schnupfen (Rhinovirus), nicht für lange Läufe oder Grippe.",
+  "dauer": "Weidner TG et al. (1998), Med Sci Sports Exerc 30(11):1578-83: 34 Angesteckte trainierten zehn Tage lang jeden zweiten Tag 40 min bei 70 % der Herzfrequenzreserve, 16 trainierten nicht – kein Unterschied bei Schwere und Dauer der Symptome.",
+  "nackencheck": "Der „Neck Check“ (Eichner 1993, in Weidner & Sevier 1996 und späteren Empfehlungen): Beschwerden nur oberhalb des Halses (laufende Nase, Niesen, Halskratzen) → lockeres Training vertretbar; unterhalb (Husten, Fieber, Gliederschmerzen) → Pause. Eine Faustregel der Sportmedizin, keine gemessene Grenze; Fieber gilt allgemein als Sportverbot (Herzmuskel).",
+  "gang": "Weidner TG et al. (1997), J Athl Train 32(4):309-14: Mit Erkältung veränderten sich Schrittlänge und -frequenz, stärker bei gefühltem Fieber – nicht im Reel."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "DICH EINE",
+   "ERKÄLTUNG?"
+  ],
+  "hervor": 2,
+  "farbe": "navy",
+  "figur": "denken",
+  "deko": "thermo",
+  "thermo_text": "38°",
+  "thermo_farbe": [
+   253,
+   110,
+   110
+  ],
+  "thermo_stand": 0.75,
+  "dx": -130,
+  "thermo_dx": 310
+ },
+ "caption": [
+  "Was kostet dich eine Erkältung? 🤧",
+  "Läufst du mit Schnupfen? 👇",
+  "#laufen #erkältung #lauftraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "winter",
+   "symbol": "?",
+   "zeile": "WAS KOSTET EINE ERKÄLTUNG?",
+   "g": 80,
+   "text": "Was kostet dich eine Erkältung?"
+  },
+  {
+   "bild": "zahl",
+   "zahl": 45,
+   "oben": "MIT SCHNUPFEN ANGESTECKT",
+   "einheit": "MENSCHEN",
+   "zeile": "LEISTUNG IM TEST: UNVERÄNDERT",
+   "g": 76,
+   "text": "Ein reiner Schnupfen: fast nichts. Im Versuch wurden fünfundvierzig Menschen mit Schnupfenviren angesteckt. Ihre Leistung im Test: unverändert."
+  },
+  {
+   "bild": "balken",
+   "oben": "DAUER DER ERKÄLTUNG",
+   "oben_g": 84,
+   "balken": [
+    [
+     "PAUSE",
+     10,
+     "",
+     "blau"
+    ],
+    [
+     "LOCKER TRAINIERT",
+     10,
+     "",
+     "gruen"
+    ]
+   ],
+   "ab": [
+    0.4,
+    1.4
+   ],
+   "zeile": "GLEICH LANG KRANK",
+   "zeile_bei": 2.6,
+   "text": "Und wer mit Schnupfen locker trainierte, war nicht länger krank."
+  },
+  {
+   "bild": "nackencheck",
+   "stufe": 1,
+   "titel": "DER NACKEN-CHECK",
+   "oben": [
+    "SCHNUPFEN",
+    "NIESEN",
+    "HALSKRATZEN"
+   ],
+   "oben_listbei": [
+    2.4,
+    3.2,
+    4.0
+   ],
+   "oben_urteil": "LOCKER LAUFEN: OK",
+   "urteil_bei": 5.2,
+   "text": "Entscheidend ist der Nacken-Check. Beschwerden nur über dem Hals, also Schnupfen oder Halskratzen: Locker laufen ist okay."
+  },
+  {
+   "bild": "nackencheck",
+   "stufe": 2,
+   "titel": "DER NACKEN-CHECK",
+   "oben": [
+    "SCHNUPFEN",
+    "NIESEN",
+    "HALSKRATZEN"
+   ],
+   "oben_listbei": [
+    -1,
+    -1,
+    -1
+   ],
+   "unten": [
+    "HUSTEN",
+    "FIEBER",
+    "GLIEDERSCHMERZEN"
+   ],
+   "unten_listbei": [
+    1.0,
+    1.7,
+    2.4
+   ],
+   "unten_urteil": "PAUSE!",
+   "urteil_bei": 3.6,
+   "text": "Unter dem Hals, also Husten, Fieber oder Gliederschmerzen: Pause. Mit Fieber nie laufen."
+  },
+  {
+   "bild": "schluss",
+   "frage": "LÄUFST DU MIT SCHNUPFEN?",
+   "g": 92,
+   "blase": "JA, LOCKER – ODER PAUSE?",
+   "blase_g": 66,
+   "text": "Läufst du mit Schnupfen?"
+  }
+ ]
+}

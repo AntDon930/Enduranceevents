@@ -1,0 +1,119 @@
+{
+ "thema": "Was kosten 100 Gramm am Schuh?",
+ "ohne_sprecher": true,
+ "seed": 19,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/27327023/",
+  "https://www.colorado.edu/today/2016/10/28/small-increases-running-shoe-weight-tied-slower-race-times"
+ ],
+ "_quellen": {
+  "hoogkamer": "Hoogkamer W, Kipp S, Spiering BA, Kram R (2016), Med Sci Sports Exerc 48(11):2175–2180: 18 Läufer (5 km unter 20 min), Schuhe unbemerkt mit Blei beschwert. Je 100 g pro Schuh +1,11 % Energieumsatz (95 %-KI 0,88–1,35) und 3000-m-Zeit +0,78 % (KI 0,52–1,04).",
+  "marathon": "Hochrechnung, nicht gemessen: 0,78 % von 4:00 h = 1:52 min. Die Studie maß nur 3000 m bei schnellen Läufern; die Autoren halten die Übertragung auf längere Strecken für plausibel.",
+  "fuss": "Dass Masse am Fuß mehr kostet als am Rumpf (sie wird bei jedem Schritt beschleunigt und gebremst), ist Lehrbuchwissen (Frederick 1984; Martin 1985) – hier ohne eigene Zahl.",
+  "einschraenkung": "Gilt für identische Schuhe. Ein schwererer Schuh mit besserem Schaum kann trotzdem sparsamer sein – im Reel nicht behauptet."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTEN",
+   "100 GRAMM",
+   "AM SCHUH?"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "denken",
+  "deko": "schuh",
+  "dx": -150,
+  "schuh_dx": 230,
+  "schuh_b": 460
+ },
+ "caption": [
+  "Was kosten 100 Gramm mehr am Laufschuh? 👟",
+  "Wie schwer ist dein Wettkampfschuh? 👇",
+  "#laufschuhe #laufen #lauftraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "schuhwaage",
+   "titel": "100 GRAMM MEHR AM SCHUH",
+   "titel_g": 88,
+   "gramm_a": 250,
+   "gramm_b": 350,
+   "plus_bei": 1.0,
+   "zeile": "WAS KOSTET DAS?",
+   "zeile_bei": 2.0,
+   "g": 96,
+   "text": "Was kosten dich hundert Gramm mehr am Schuh?"
+  },
+  {
+   "bild": "zahl",
+   "zahl": 1.1,
+   "format": "{:.1f}",
+   "vor": "+",
+   "nach": " %",
+   "oben": "JE 100 g PRO SCHUH",
+   "einheit": "MEHR ENERGIE",
+   "zeile": "IM VERSUCH MIT 18 LÄUFERN",
+   "g": 64,
+   "text": "Im Versuch: rund ein Prozent mehr Energie. Pro hundert Gramm je Schuh."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 0.78,
+   "format": "{:.2f}",
+   "vor": "+",
+   "nach": " %",
+   "oben": "ZEIT AUF 3.000 METER",
+   "einheit": "LANGSAMER",
+   "zeile": "OBWOHL KEINER DAS GEWICHT KANNTE",
+   "g": 56,
+   "text": "Und die Zeit? Auf dreitausend Metern waren sie knapp null Komma acht Prozent langsamer."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 112,
+   "format": "min",
+   "vor": "+",
+   "oben": "MARATHON IN 4 STUNDEN",
+   "einheit": "MINUTEN",
+   "zeile": "HOCHGERECHNET",
+   "g": 60,
+   "text": "Auf einen Vier-Stunden-Marathon gerechnet: fast zwei Minuten."
+  },
+  {
+   "bild": "figur",
+   "pose": "zeigen",
+   "titel": "WARUM?",
+   "titel_g": 140,
+   "blasen": [
+    "Jeder Schritt:",
+    "Fuß beschleunigen"
+   ],
+   "zeile": "GEWICHT AM FUSS KOSTET AM MEISTEN",
+   "g": 64,
+   "text": "Der Grund: Deinen Fuß musst du bei jedem Schritt neu beschleunigen."
+  },
+  {
+   "bild": "schuhwaage",
+   "titel": "MERK DIR",
+   "titel_g": 120,
+   "gramm_a": 250,
+   "gramm_b": 350,
+   "plus_bei": 0.5,
+   "oben": "100 g = 1 %",
+   "oben_g": 150,
+   "oben_bei": 1.4,
+   "zeile": "JE SCHUH",
+   "zeile_bei": 2.2,
+   "g": 80,
+   "text": "Merk dir: Hundert Gramm am Schuh kosten rund ein Prozent."
+  },
+  {
+   "bild": "schluss",
+   "frage": "WIE SCHWER IST DEIN SCHUH?",
+   "g": 84,
+   "blase": "WETTKAMPFSCHUH: ? GRAMM",
+   "blase_g": 64,
+   "text": "Wie schwer ist dein Wettkampfschuh?"
+  }
+ ]
+}

@@ -1718,9 +1718,15 @@ def format_erklaer(datum: dt.date, thema: str | None) -> dict | None:
     spec = _vorlage(ERKLAER_ORDNER, thema)
     if not spec or not spec.get("caption") or not spec.get("szenen"):
         return None
-    folien = [{"typ": "erklaer", "ueber": "Erklär-Reel", "titel": spec.get("thema") or thema,
+    # Entwurf ohne Sprecher: steht so im Dashboard und wird nie gepostet
+    # (insta_lauf). Mit der Aufnahme ändert sich die Kennung – die Freigabe
+    # gilt also immer der eingesprochenen Fassung.
+    stumm = not (ERKLAER_ORDNER / f"{thema}.mp3").exists()
+    folien = [{"typ": "erklaer", "ueber": "Erklär-Reel" + (" · ENTWURF, noch ohne Sprecher" if stumm else ""),
+               "titel": spec.get("thema") or thema,
                "zeilen": [sz["text"] for sz in spec["szenen"]]}]
-    return _beitrag("erklaer", datum, folien, _caption_text(spec["caption"]), "Laufen", erklaer=thema)
+    return _beitrag("erklaer", datum, folien, _caption_text(spec["caption"]), "Laufen", erklaer=thema,
+                    **({"ohne_sprecher": True} if stumm else {}))
 
 
 def format_karussell(datum: dt.date, slug: str | None) -> dict | None:
@@ -1860,9 +1866,19 @@ PAUSE_WOCHENTAGE = {1, 3}
 TAEGLICH = (dt.date(2026, 11, 24), dt.date(2026, 12, 7))
 
 
+# Seit dem 25.12.2026 sind Freitag und Samstag Pause (vom Nutzer: „Freitag und
+# Samstag lade ich kein Video hoch“) – Sonntag bis Donnerstag je ein Reel. Die
+# Ausnahmen Anlass und Monatserster gelten seitdem nicht mehr: gepostet werden
+# nur noch Reels aus der Warteschlange.
+PAUSE_NEU_AB = dt.date(2026, 12, 25)
+PAUSE_WOCHENTAGE_NEU = {4, 5}
+
+
 def pausentag(datum: dt.date) -> bool:
     if TAEGLICH and TAEGLICH[0] <= datum <= TAEGLICH[1]:
         return False
+    if datum >= PAUSE_NEU_AB:
+        return datum.weekday() in PAUSE_WOCHENTAGE_NEU
     return datum.weekday() in PAUSE_WOCHENTAGE
 
 
@@ -1874,7 +1890,7 @@ def postet_am(datum: dt.date, sonderplan: dict[str, dict] | None = None,
     sonder = (sonderplan if sonderplan is not None else lade_sonderplan()).get(datum.isoformat())
     if sonder:
         return not sonder.get("pause")
-    if anlass_am(datum, anlaesse) or datum.day == 1:
+    if datum < PAUSE_NEU_AB and (anlass_am(datum, anlaesse) or datum.day == 1):
         return True
     return not pausentag(datum)
 
