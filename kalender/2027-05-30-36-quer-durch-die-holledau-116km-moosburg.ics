@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-36-quer-durch-die-holledau-116km-moosburg@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:36. Quer durch die Holledau – RTF 116 km
+LOCATION:Moosburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 116 km\nhttps://www.rsv-moo
+ sburg.de/rtf-quer-durch-die-holledau-1/
+TRANSP:TRANSPARENT
+URL:https://www.rsv-moosburg.de/rtf-quer-durch-die-holledau-1/
+END:VEVENT
+END:VCALENDAR

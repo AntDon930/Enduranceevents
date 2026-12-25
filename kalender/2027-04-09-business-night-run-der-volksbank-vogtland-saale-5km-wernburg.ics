@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-09-business-night-run-der-volksbank-vogtland-saale-5km-wernbur
+ g@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Business Night RUN der Volksbank Vogtland-Saale-Orla eG
+LOCATION:Wernburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.davengo.co
+ m/event/overview/business-night-run-der-volksbank-vogtland-saale-orla-eg-
+ 2027
+TRANSP:TRANSPARENT
+URL:https://www.davengo.com/event/overview/business-night-run-der-volksban
+ k-vogtland-saale-orla-eg-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-11-schonbuch-kreissparkassen-trail-run-t42-marat-42-2km-her
+ renberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:11. Schönbuch Kreissparkassen Trail-Run T42-Marathon
+LOCATION:Herrenberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 42.2 km\nhttps://www.eventser
+ vice-stahl.de/veranstaltungen/sch%C3%B6nbuch-trophy/kreissparkassen-trail
+ -run
+TRANSP:TRANSPARENT
+URL:https://www.eventservice-stahl.de/veranstaltungen/sch%C3%B6nbuch-troph
+ y/kreissparkassen-trail-run
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-24-zwentendorfer-donaulauf-osterr-volkslaufcup-x-zwentendor
+ f-an-der-donau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:24. Zwentendorfer Donaulauf (Österr. Volkslaufcup)
+LOCATION:Zwentendorf an der Donau\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://www.zwentendorf.at
+ /donaulauf
+TRANSP:TRANSPARENT
+URL:http://www.zwentendorf.at/donaulauf
+END:VEVENT
+END:VCALENDAR

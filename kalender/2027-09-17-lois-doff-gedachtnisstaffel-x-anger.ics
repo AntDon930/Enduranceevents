@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-17-lois-doff-gedachtnisstaffel-x-anger@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Lois-Doff-Gedächtnisstaffel
+LOCATION:Anger\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.sc-anger.de/s
+ toisser-alm-berglauf/lois-doff-gedaechtnisstaffel/
+TRANSP:TRANSPARENT
+URL:https://www.sc-anger.de/stoisser-alm-berglauf/lois-doff-gedaechtnissta
+ ffel/
+END:VEVENT
+END:VCALENDAR

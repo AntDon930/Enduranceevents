@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-pipeline-trail-hoher-frassen-14km-bludenz@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Pipeline Trail Hoher Fraßen
+LOCATION:Bludenz\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 14 km\nhttps://atleta.cc/e/dH
+ vrdfCq39ZU
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvrdfCq39ZU
+END:VEVENT
+END:VCALENDAR

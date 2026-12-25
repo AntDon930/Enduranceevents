@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-rtf-im-wittelsbacher-land-154km-aichach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:RTF im Wittelsbacher Land – RTF 154 km
+LOCATION:Aichach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 154 km\nhttps://rsc-aichach
+ .de/
+TRANSP:TRANSPARENT
+URL:https://rsc-aichach.de/
+END:VEVENT
+END:VCALENDAR

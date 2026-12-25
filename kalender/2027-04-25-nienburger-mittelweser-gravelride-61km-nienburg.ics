@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-nienburger-mittelweser-gravelride-61km-nienburg@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Nienburger Mittelweser Gravelride – Gravel Ride 61 km
+LOCATION:Nienburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 61 km\nhttps://www.rsc-nien
+ burg.de/?page_id=333
+TRANSP:TRANSPARENT
+URL:https://www.rsc-nienburg.de/?page_id=333
+END:VEVENT
+END:VCALENDAR

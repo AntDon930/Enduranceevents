@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-18-starlim-city-triathlon-festiwels-x-wels@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:Starlim City Triathlon FestiWels
+LOCATION:Wels\, Österreich
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.wels-triat
+ hlon.at/
+TRANSP:TRANSPARENT
+URL:https://www.wels-triathlon.at/
+END:VEVENT
+END:VCALENDAR

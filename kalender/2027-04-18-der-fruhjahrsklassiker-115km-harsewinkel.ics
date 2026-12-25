@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-der-fruhjahrsklassiker-115km-harsewinkel@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Der Frühjahrsklassiker – RTF 115 km
+LOCATION:Harsewinkel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 115 km\nhttp://www.rsg-hars
+ ewinkel.de
+TRANSP:TRANSPARENT
+URL:http://www.rsg-harsewinkel.de
+END:VEVENT
+END:VCALENDAR

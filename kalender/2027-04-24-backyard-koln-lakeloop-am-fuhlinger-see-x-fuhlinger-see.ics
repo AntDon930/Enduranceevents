@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-backyard-koln-lakeloop-am-fuhlinger-see-x-fuhlinger-see@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Backyard Köln - LakeLoop am Fühlinger See
+LOCATION:Fühlinger See\, Deutschland
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://ww
+ w.backyard-koeln.de/
+TRANSP:TRANSPARENT
+URL:https://www.backyard-koeln.de/
+END:VEVENT
+END:VCALENDAR

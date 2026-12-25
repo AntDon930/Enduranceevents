@@ -1,0 +1,251 @@
+{
+ "thema": "Die 10-Prozent-Regel beim langen Lauf",
+ "seed": 24,
+ "quellen": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110/"
+ ],
+ "cover": {
+  "titel": [
+   "LANGER LAUF",
+   "RICHTIG",
+   "STEIGERN"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "laecheln"
+ },
+ "caption": [
+  "Wie steigerst du deinen langen Lauf richtig? 📏",
+  "Wie lang ist dein langer Lauf gerade? 👇",
+  "#langerlauf #marathontraining #halbmarathon #laufen #lauftraining"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "lauf",
+   "symbol": "+KM",
+   "zeile": "LANGER LAUF: RICHTIG STEIGERN",
+   "g": 72,
+   "text": "Wie steigerst du deinen langen Lauf richtig?",
+   "teile": [
+    [
+     0,
+     2.38,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "hilft",
+   "titel": "WAS ZÄHLT?",
+   "eintraege": [
+    [
+     "WOCHENSUMME",
+     "nein"
+    ],
+    [
+     "DER EINZELNE LAUF",
+     "ja"
+    ]
+   ],
+   "bei": [
+    2.8,
+    4.8
+   ],
+   "klein": "Frandsen et al. 2025 · 5.205 Läufer",
+   "klein_bei": 0.3,
+   "text": "Eine Studie mit über fünftausend Läufern zeigt: Entscheidend ist nicht die Wochensumme, sondern der einzelne Lauf.",
+   "teile": [
+    [
+     2.53,
+     5.0,
+     7
+    ],
+    [
+     5.22,
+     7.11,
+     5
+    ],
+    [
+     7.26,
+     8.88,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "VERLETZUNGSRISIKO",
+   "balken": [
+    [
+     "BIS +10 %",
+     100,
+     "normal",
+     "blau"
+    ],
+    [
+     "+10–30 %",
+     164,
+     "+64 %",
+     "coral"
+    ],
+    [
+     "ÜBER +100 %",
+     228,
+     "+128 %",
+     "coral"
+    ]
+   ],
+   "zeile": "GEMESSEN AM LÄNGSTEN LAUF DER LETZTEN 30 TAGE",
+   "g": 40,
+   "text": "Der Maßstab: dein längster Lauf der letzten dreißig Tage. Mehr als zehn Prozent drauf, und das Verletzungsrisiko steigt um 64 Prozent.",
+   "teile": [
+    [
+     9.07,
+     9.69,
+     2
+    ],
+    [
+     9.84,
+     12.12,
+     7
+    ],
+    [
+     12.34,
+     13.94,
+     5
+    ],
+    [
+     14.13,
+     16.62,
+     7
+    ]
+   ]
+  },
+  {
+   "bild": "treppe",
+   "titel": "SO GEHT ES RICHTIG",
+   "stufen": [
+    [
+     "15",
+     15,
+     ""
+    ],
+    [
+     "16,5",
+     16.5,
+     "+10 %"
+    ],
+    [
+     "18",
+     18,
+     "+9 %"
+    ],
+    [
+     "19,5",
+     19.5,
+     "+8 %"
+    ],
+    [
+     "21,1",
+     21.1,
+     "+8 %"
+    ]
+   ],
+   "takt": 0.85,
+   "zeile": "IN 4 SCHRITTEN ZUM HALBMARATHON",
+   "g": 64,
+   "klein": "jeder Schritt höchstens +10 %",
+   "text": "So geht es richtig: von fünfzehn Kilometern in vier Schritten zum Halbmarathon.",
+   "teile": [
+    [
+     16.74,
+     18.28,
+     4
+    ],
+    [
+     18.38,
+     21.44,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "frage",
+   "aktion": "kalender",
+   "tage": 30,
+   "symbol": "30",
+   "zeile": "NUR DIE LETZTEN 30 TAGE ZÄHLEN",
+   "g": 64,
+   "text": "Und nach einer Pause? Dann zählen nur die letzten dreißig Tage. Nicht deine Bestleistung von früher.",
+   "teile": [
+    [
+     21.61,
+     22.52,
+     4
+    ],
+    [
+     22.74,
+     24.89,
+     7
+    ],
+    [
+     25.1,
+     26.8,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN LANGER LAUF GERADE?",
+   "g": 92,
+   "blase": "WIE VIELE KM?",
+   "blase_g": 80,
+   "text": "Wie lang ist dein langer Lauf gerade? Ab in die Kommentare!",
+   "teile": [
+    [
+     26.97,
+     28.56,
+     7
+    ],
+    [
+     28.77,
+     29.79,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   2.45
+  ],
+  [
+   2.45,
+   8.97
+  ],
+  [
+   8.97,
+   16.68
+  ],
+  [
+   16.68,
+   21.52
+  ],
+  [
+   21.52,
+   26.88
+  ],
+  [
+   26.88,
+   30.01
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – langerlauf.mp3 neben dieser Datei",
+ "_quellen": {
+  "frandsen": "Frandsen JSB et al. (2025), Br J Sports Med, PMC12421110: 5.205 Läufer, 588.071 Läufe; ein einzelner Lauf, der den längsten der letzten 30 Tage um >10–30 % übertrifft: HRR 1,64; >30–100 %: 1,52; >100 %: 2,28. Für das Verhältnis Woche zu Vorwoche fand die Studie keinen Zusammenhang. Die Treppe 15 → 16,5 → 18 → 19,5 → 21,1 km ist ein eigenes Rechenbeispiel (jeder Schritt ≤ 10 %), kein Trainingsplan aus der Studie."
+ }
+}

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-offene-kreismeisterschaften-crosslauf-5km-braunschweig@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Offene Kreismeisterschaften Crosslauf
+LOCATION:Braunschweig\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://ladv.de/ausschr
+ eibung/detail/50218/Offene-Kreismeisterschaften-Crosslauf-Braunschweig.ht
+ m
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50218/Offene-Kreismeisterschaften
+ -Crosslauf-Braunschweig.htm
+END:VEVENT
+END:VCALENDAR

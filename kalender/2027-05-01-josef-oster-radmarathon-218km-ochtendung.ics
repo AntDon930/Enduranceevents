@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-josef-oster-radmarathon-218km-ochtendung@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Josef-Oster-Radmarathon – Radmarathon 218 km
+LOCATION:Ochtendung\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 218 km\nhttps://djk-ochtend
+ ung.kurabu.com/de/categories/radsport
+TRANSP:TRANSPARENT
+URL:https://djk-ochtendung.kurabu.com/de/categories/radsport
+END:VEVENT
+END:VCALENDAR

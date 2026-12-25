@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tdm-reservation" content="1">
+<!-- Erzeugt von scripts/build_blog.py aus blog.json und scripts/blog_texte/koppeltraining.html – nicht von Hand ändern. -->
+<title>Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen – Endurance Events</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://endurance-events.de/blog/koppeltraining.html">
+<link rel="alternate" hreflang="de" href="https://endurance-events.de/blog/koppeltraining.html">
+<link rel="alternate" hreflang="en" href="https://endurance-events.de/blog/en/koppeltraining.html">
+<link rel="alternate" hreflang="x-default" href="https://endurance-events.de/blog/koppeltraining.html">
+<meta name="theme-color" content="#0b1220">
+<!-- Gewählte Sprache EN: gleich zur anderen Fassung (build_blog.py). -->
+<script>try { if (localStorage.getItem('endurance-lang') === 'en') { window.EE_UMLEITUNG = true; location.replace('en/koppeltraining.html' + location.hash); } } catch (e) { /* ignorieren */ }</script>
+<!-- Wartungsmodus: wortgleich wie in Startseite, Liste und Karte (test_wartung). -->
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('https://firestore.googleapis.com/v1/projects/endurance-5177a/databases/(default)/documents/config/wartung', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var f = d && d.fields && d.fields.aktiv;
+      if (f && f.booleanValue === true) location.replace('../wartung.html');
+    })
+    .catch(function () { /* ohne Antwort läuft die Seite normal */ });
+})();
+</script>
+<!-- Farbschema hell/dunkel: wortgleich wie in den anderen Seiten (test_farbschema_skript). -->
+<script>
+(function () {
+  var wahl = null;
+  try { wahl = localStorage.getItem('endurance-theme'); } catch (e) { /* privater Modus */ }
+  var hell = wahl ? wahl === 'light'
+    : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  var setze = function (h) {
+    document.documentElement.setAttribute('data-theme', h ? 'light' : 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', h ? '#ffffff' : '#0b1220');
+  };
+  setze(hell);
+  document.addEventListener('DOMContentLoaded', function () {
+    var knopf = document.querySelector('.theme-btn');
+    if (!knopf) return;
+    knopf.addEventListener('click', function () {
+      hell = document.documentElement.getAttribute('data-theme') !== 'light';
+      setze(hell);
+      try { localStorage.setItem('endurance-theme', hell ? 'light' : 'dark'); } catch (e) { /* ignorieren */ }
+    });
+  });
+})();
+</script>
+<meta name="description" content="Vom Rad aufs Laufen – und die Beine machen nicht mit. Was beim Wechsel im Körper passiert, was Koppeleinheiten wirklich bringen und wie du sie in deine Woche einbaust.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Endurance Events">
+<meta property="og:title" content="Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen">
+<meta property="og:description" content="Vom Rad aufs Laufen – und die Beine machen nicht mit. Was beim Wechsel im Körper passiert, was Koppeleinheiten wirklich bringen und wie du sie in deine Woche einbaust.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://endurance-events.de/blog/koppeltraining.html">
+<meta property="og:image" content="https://endurance-events.de/bilder/blog/koppeltraining.webp">
+<meta property="article:published_time" content="2026-12-21">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen", "description": "Vom Rad aufs Laufen – und die Beine machen nicht mit. Was beim Wechsel im Körper passiert, was Koppeleinheiten wirklich bringen und wie du sie in deine Woche einbaust.", "datePublished": "2026-12-21", "inLanguage": "de", "image": "https://endurance-events.de/bilder/blog/koppeltraining.webp", "mainEntityOfPage": "https://endurance-events.de/blog/koppeltraining.html", "publisher": {"@type": "Organization", "name": "Endurance Events", "url": "https://endurance-events.de"}}</script>
+<link rel="stylesheet" href="../vendor/fonts/barlow.css">
+<link rel="stylesheet" href="../site.css?v=8c4c26ed">
+<link rel="stylesheet" href="../blog.css?v=e51de366">
+</head>
+<body>
+
+<!-- Dieselbe Kopfzeile wie Liste und Karte (site.css). -->
+<header class="site-header top-bar">
+  <a class="brand" href="../index.html">
+    <span class="brand-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 46 L26 20 L38 34 L51 17"/><circle cx="51" cy="17" r="5" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <h1 class="brand-name" id="page-title">Endurance Events</h1>
+  </a>
+  <nav class="site-nav" aria-label="Seiten">
+    <a class="nav-link" href="../events.html" id="nav-events">Events</a>
+    <a class="nav-link nav-neu" href="../clubs.html" id="nav-clubs">Clubs<span class="nav-neu-text">new</span></a>
+    <a class="nav-link" href="../karte.html" id="nav-map">Karte</a>
+    <a class="nav-link active" href="../blog.html" id="nav-blog" aria-current="page">Blog</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn theme-btn" id="theme-btn" aria-label="Hell / Dunkel – Light / Dark" title="Hell / Dunkel – Light / Dark">
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div id="auth-mount"></div>
+  </div>
+</header>
+
+
+<div class="lese-fortschritt" aria-hidden="true"><span id="lese-balken"></span></div>
+<main class="blog-main">
+<article class="beitrag">
+  <a class="beitrag-zurueck" href="../blog.html" id="blog-zurueck">← Alle Beiträge</a>
+  <header class="beitrag-hero">
+    <img class="beitrag-hero-bild" src="../bilder/blog/koppeltraining.webp" srcset="../bilder/blog/koppeltraining-480.webp 480w, ../bilder/blog/koppeltraining.webp 960w" sizes="(max-width: 1120px) 100vw, 1120px" alt="Triathleten in Neoprenanzügen gehen vom Strand ins Wasser, von hinten fotografiert" width="960" height="640" fetchpriority="high">
+    <div class="beitrag-hero-text">
+      <div class="blog-meta">
+        <span class="blog-tag sport-triathlon">Triathlon</span><span>21. Dezember 2026</span><span aria-hidden="true">·</span><span>6 Min. Lesezeit</span>
+      </div>
+      <h1>Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen</h1>
+    </div>
+  </header>
+  <p class="beitrag-nachweis">Schwimmstart beim Ironman Coeur d’Alene 2012. Foto: Raniel Diaz, <a href="https://commons.wikimedia.org/wiki/File:Swim_start_at_Ironman_Coeur_d%27Alene_2012.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a></p>
+  <div class="beitrag-spalte">
+  <nav class="beitrag-inhalt" aria-labelledby="inhalt-titel">
+    <h2 id="inhalt-titel">Inhalt</h2>
+    <ol><li><a href="#was-beim-wechsel-im-koerper-passiert">Was beim Wechsel im Körper passiert</a></li><li><a href="#dein-koerper-sitzt-noch-auf-dem-rad">Dein Körper sitzt noch auf dem Rad</a></li><li><a href="#warum-es-bei-profis-so-leicht-aussieht">Warum es bei Profis so leicht aussieht</a></li><li><a href="#was-koppeltraining-bringt-und-was-nicht">Was Koppeltraining bringt – und was nicht</a></li><li><a href="#so-baust-du-koppeleinheiten-ein">So baust du Koppeleinheiten ein</a></li><li><a href="#hohe-trittfrequenz-vor-dem-wechsel">Hohe Trittfrequenz vor dem Wechsel?</a></li><li><a href="#im-rennen-die-ersten-minuten">Im Rennen: die ersten Minuten</a></li></ol>
+  </nav>
+<p class="beitrag-lead">Du steigst vom Rad, läufst los – und die Beine gehören plötzlich jemand anderem. Schwer, steif, irgendwie unrund: Dieses Gefühl kennt jeder, der schon einmal einen Triathlon oder Duathlon gemacht hat. Es ist keine Einbildung und kein Zeichen schlechter Form. Dahinter stecken Kreislauf, Körperhaltung und Muskelsteuerung, die sich erst umstellen müssen. Und genau das lässt sich üben. Die Einheit dafür heißt Koppeltraining.</p>
+
+<div class="beitrag-text">
+
+<h2 id="was-beim-wechsel-im-koerper-passiert">Was beim Wechsel im Körper passiert</h2>
+<p>Koppeln heißt: zwei Disziplinen ohne Pause hintereinander trainieren, meistens Rad und Laufen. Im Englischen heißt die Einheit „brick“, also Ziegelstein. Der Name passt gut zum Gefühl in den Oberschenkeln.</p>
+<p>Am besten untersucht ist, was mit Atmung und Kreislauf passiert. Französische Forscher ließen sieben Triathleten zweimal zehn Kilometer im selben Tempo laufen: einmal frisch, einmal direkt nach 40 Kilometern auf dem Rad. Nach dem Radfahren lag der Puls im Schnitt bei 175 statt 168 Schlägen. Die Sportler verbrauchten rund sieben Prozent mehr Sauerstoff und atmeten deutlich mehr Luft, etwa 100 statt 84 Liter pro Minute<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Dasselbe Tempo kostet nach dem Rad also mehr.</p>
+<p>Wie viel mehr, hängt vom Können ab. Eine Übersichtsarbeit im British Journal of Sports Medicine nennt für die Energiekosten des Laufens nach dem Rad ein Plus zwischen 1,6 und 11,6 Prozent. Je besser die Triathleten waren, desto kleiner fiel der Aufschlag aus<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>.</p>
+
+<h2 id="dein-koerper-sitzt-noch-auf-dem-rad">Dein Körper sitzt noch auf dem Rad</h2>
+<p>Der zweite Grund ist die Haltung. Auf dem Rad sitzt du vorgebeugt, die Hüfte bleibt die ganze Zeit gebeugt. Beim Laufen soll sie sich bei jedem Schritt nach hinten strecken. Diese Umstellung dauert länger, als man denkt.</p>
+<p>In einer amerikanischen Studie fuhren 28 Triathleten eine halbe Stunde in Aeroposition und liefen danach auf dem Laufband. Kameras zeichneten ihre Bewegung auf. Nach dem Rad war das Becken stärker nach vorn gekippt, die Hüfte stärker gebeugt und sie streckte sich weniger weit. Das hielt mindestens 14 Minuten an. Länger wurde nicht gemessen<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>. Andere Arbeiten beschreiben einen stärker vorgeneigten Oberkörper und anfangs kürzere Schritte<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup><sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>.</p>
+<p>Dazu kommt die Steuerung der Muskeln. Australische Forscher maßen bei 14 Triathleten der Weltklasse die Aktivität des vorderen Schienbeinmuskels. Bei fünf von ihnen arbeitete der Muskel beim Laufen nach dem Rad in einem anderen Muster als sonst, nämlich ähnlich wie beim Radfahren. Mit Ermüdung hatte das nichts zu tun<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>. Das Nervensystem spielte gewissermaßen noch das alte Programm ab.</p>
+<p>Das „komische Gefühl“ hat demnach drei Zutaten: Der Kreislauf arbeitet härter, die Hüfte ist noch in Radhaltung, und die Muskeln brauchen einen Moment für das neue Bewegungsmuster.</p>
+
+<h2 id="warum-es-bei-profis-so-leicht-aussieht">Warum es bei Profis so leicht aussieht</h2>
+<p>Bei den Besten ist von alldem wenig zu messen. Sieben Triathleten der internationalen Elite liefen im Labor einmal frisch und einmal nach dem Rad, sowohl nach 20 lockeren als auch nach 50 harten Minuten. Ihr Sauerstoffverbrauch beim Laufen war in beiden Fällen praktisch gleich, ebenso Gelenkwinkel und Muskelaktivität<sup class="q"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>.</p>
+<p>Ob das am Talent liegt oder an vielen Jahren mit Hunderten Wechseln, kann eine solche Studie nicht trennen. Zusammen mit dem Befund, dass der Aufschlag mit dem Leistungsniveau sinkt<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>, spricht aber viel dafür, dass der Wechsel eine Fähigkeit ist, die sich entwickelt. Ganz verschwindet das Problem selbst an der Spitze nicht, wie die fünf von 14 zeigen<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>.</p>
+
+<h2 id="was-koppeltraining-bringt-und-was-nicht">Was Koppeltraining bringt – und was nicht</h2>
+<p>Die genaueste Antwort gibt eine kleine Trainingsstudie. Zwölf Wettkampf-Triathleten wurden per Los in zwei Gruppen geteilt. Sechs Wochen lang trainierten beide gleich viel. Nur die harten Einheiten unterschieden sich: Die eine Gruppe absolvierte sie als mehrfache kurze Wechsel zwischen Rad und Laufen, die andere getrennt<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>.</p>
+<p>Am Ende waren beide Gruppen im Rad-Lauf-Test ähnlich viel schneller geworden. Koppeln macht also nicht fitter als normales Training. Den Unterschied gab es genau dort, wo man ihn erwartet: Beim Wechsel selbst und auf den ersten 333 Metern gewann die Koppelgruppe gut 11 Sekunden, die andere nur etwa eine<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>.</p>
+<p>Koppeltraining ist damit kein Ersatz für Rad- und Laufkilometer. Es ist Technik- und Gewöhnungstraining für die ersten Minuten. Eine neuere Übersicht empfiehlt dafür ausdrücklich Wechsel im Wettkampftempo<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>.</p>
+
+<h2 id="so-baust-du-koppeleinheiten-ein">So baust du Koppeleinheiten ein</h2>
+<p>Für den genauen Aufbau gibt es kaum Studien. Was folgt, ist deshalb Erfahrungswissen von Trainern. Es passt aber zu dem, was die Forschung über die ersten Minuten zeigt.</p>
+
+<div class="beitrag-tabelle-huelle">
+<table class="zweispaltig">
+  <thead><tr><th>Einheit</th><th>Wofür sie gut ist</th></tr></thead>
+  <tbody>
+    <tr><td>Lockere Radrunde, danach 10 bis 15 Minuten locker laufen</td><td>Einstieg: das Gefühl kennenlernen, ohne viel Ermüdung</td></tr>
+    <tr><td>3 bis 4 Mal: 10 Minuten Rad zügig, 5 Minuten Laufen im Wettkampftempo</td><td>Viele Wechsel in einer Einheit, nach dem Muster der Trainingsstudie<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup></td></tr>
+    <tr><td>Längere Radeinheit im geplanten Renntempo, danach 15 bis 20 Minuten im Renntempo laufen</td><td>Generalprobe in den letzten Wochen vor dem Wettkampf</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Einsteigern reicht in der Regel die erste Variante, etwa einmal pro Woche in den zwei bis drei Monaten vor dem Rennen. Der Lauf danach muss nicht lang sein. Die größten Veränderungen passieren in den ersten Minuten<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Wer nach jeder Radeinheit zehn Kilometer anhängt, sammelt vor allem Ermüdung.</p>
+<p>Übe dabei gleich den Wechsel mit: Schuhe bereitstellen, Helm ab, loslaufen. Im Winter geht das gut von der Rolle aus. Die Laufschuhe stehen daneben, und du bist in einer Minute vor der Tür. Wie du die Rolle sinnvoll nutzt, steht in unserem Beitrag zum <a href="rollentraining-winter.html">Rollentraining im Winter</a>.</p>
+
+<h2 id="hohe-trittfrequenz-vor-dem-wechsel">Hohe Trittfrequenz vor dem Wechsel?</h2>
+<p>Ein verbreiteter Rat lautet: auf dem letzten Kilometer leichter schalten und schneller treten. Die Studienlage dazu ist gemischt. In einem amerikanischen Versuch liefen 13 Triathleten 3.200 Meter fast eine Minute schneller, wenn sie vorher mit hoher statt mit niedriger Trittfrequenz gefahren waren. Sie übernahmen den schnelleren Rhythmus in ihre Schrittfrequenz<sup class="q"><a href="#q9" aria-label="Quelle 9">[9]</a></sup>.</p>
+<p>Eine französische Gruppe fand dagegen über 3.000 Meter keinen Unterschied in der Endzeit, egal ob die neun Sportler vorher 60, 80 oder 100 Umdrehungen pro Minute getreten hatten. Nur auf den ersten 500 Metern waren sie nach 80 und 100 Umdrehungen schneller unterwegs<sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup>. Schaden wird ein leichterer Gang am Ende der Radstrecke also kaum. Wunder solltest du davon nicht erwarten.</p>
+
+<h2 id="im-rennen-die-ersten-minuten">Im Rennen: die ersten Minuten</h2>
+<p>Das Wichtigste aus der Forschung für den Wettkampftag: Das seltsame Gefühl ist am Anfang am stärksten. Puls und Sauerstoffaufnahme pendeln sich nach ein bis zwei Minuten ein. Die Atmung braucht etwa sieben Minuten<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Die Hüfte ist auch nach einer Viertelstunde noch nicht ganz in Laufhaltung<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>.</p>
+<p>Lauf also bewusst kontrolliert los und beurteile deine Form nicht nach den ersten 500 Metern. Die Schritte sind am Anfang ohnehin kürzer<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>, also setz lieber auf kurze, schnelle Schritte als auf lange. Richte dich nach einigen hundert Metern einmal bewusst auf. Dein Puls wird bei gleichem Tempo höher liegen als im Lauftraining<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Plane das Renntempo deshalb aus deinen Koppelläufen und nicht aus deiner Bestzeit über die reine Laufstrecke.</p>
+<p>Wenn du dein erstes Rennen noch vor dir hast, hilft dir unser Beitrag <a href="erster-triathlon.html">„Dein erster Triathlon“</a> bei der Wahl der passenden Distanz. Wie du Schwimmen, Rolle und Laufband über die kalten Monate kombinierst, steht im Beitrag zum <a href="wintertraining-triathlon.html">Wintertraining im Triathlon</a>.</p>
+
+<section class="beitrag-cta">
+  <h2>Such dir ein Rennen zum Koppeln</h2>
+  <p>Am besten übt es sich mit einem Termin im Kalender. Sprint- und Volkstriathlons sind ein guter Einstieg – und viele Vereine und Gruppen koppeln gemeinsam.</p>
+  <div class="cta-knoepfe">
+    <a class="cta-knopf" href="../events.html?sportart=Triathlon">Triathlons entdecken</a>
+    <a class="cta-knopf leise" href="../clubs.html">Gruppe in deiner Nähe finden</a>
+  </div>
+</section>
+
+<section class="beitrag-quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Quellen</h2>
+  <ol>
+    <li id="q1">Millet G. P., Vleck V. E.: Physiological and biomechanical adaptations to the cycle to run transition in Olympic triathlon: review and practical recommendations for training. Br J Sports Med 2000;34:384–390. <a href="https://doi.org/10.1136/bjsm.34.5.384" rel="noopener">doi:10.1136/bjsm.34.5.384</a></li>
+    <li id="q2">Hue O. et al.: The influence of prior cycling on biomechanical and cardiorespiratory response profiles during running in triathletes. Eur J Appl Physiol 1998;77:98–105. <a href="https://doi.org/10.1007/s004210050306" rel="noopener">doi:10.1007/s004210050306</a></li>
+    <li id="q3">Hausswirth C., Bigard A. X., Guezennec C. Y.: Relationships between running mechanics and energy cost of running at the end of a triathlon and a marathon. Int J Sports Med 1997;18:330–339. <a href="https://doi.org/10.1055/s-2007-972642" rel="noopener">doi:10.1055/s-2007-972642</a></li>
+    <li id="q4">Rendos N. K. et al.: Sagittal plane kinematics during the transition run in triathletes. J Sci Med Sport 2013;16:259–265. <a href="https://doi.org/10.1016/j.jsams.2012.06.007" rel="noopener">doi:10.1016/j.jsams.2012.06.007</a></li>
+    <li id="q5">Chapman A. R. et al.: Does cycling effect motor coordination of the leg during running in elite triathletes? J Sci Med Sport 2008;11:371–380. <a href="https://doi.org/10.1016/j.jsams.2007.02.008" rel="noopener">doi:10.1016/j.jsams.2007.02.008</a></li>
+    <li id="q6">Bonacci J. et al.: Neuromuscular control and running economy is preserved in elite international triathletes after cycling. Sports Biomech 2011;10:59–71. <a href="https://doi.org/10.1080/14763141.2010.547593" rel="noopener">doi:10.1080/14763141.2010.547593</a></li>
+    <li id="q7">Hue O. et al.: Effects of multicycle-run training on triathlete performance. Res Q Exerc Sport 2002;73:289–295. <a href="https://doi.org/10.1080/02701367.2002.10609022" rel="noopener">doi:10.1080/02701367.2002.10609022</a></li>
+    <li id="q8">Walsh J. A.: The Rise of Elite Short-Course Triathlon Re-Emphasises the Necessity to Transition Efficiently from Cycling to Running. Sports (Basel) 2019;7:99. <a href="https://doi.org/10.3390/sports7050099" rel="noopener">doi:10.3390/sports7050099</a></li>
+    <li id="q9">Gottschall J. S., Palmer B. M.: The acute effects of prior cycling cadence on running performance and kinematics. Med Sci Sports Exerc 2002;34:1518–1522. <a href="https://doi.org/10.1097/00005768-200209000-00019" rel="noopener">doi:10.1097/00005768-200209000-00019</a></li>
+    <li id="q10">Bernard T. et al.: Effect of cycling cadence on subsequent 3 km running performance in well trained triathletes. Br J Sports Med 2003;37:154–158. <a href="https://doi.org/10.1136/bjsm.37.2.154" rel="noopener">doi:10.1136/bjsm.37.2.154</a></li>
+  </ol>
+  <p>Alle Quellen abgerufen am 21. Dezember 2026.</p>
+</section>
+
+</div>
+  <div class="beitrag-teilen">
+    <span id="teilen-text">Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.</span>
+    <button type="button" class="cta-knopf leise" id="teilen-knopf">Beitrag teilen</button>
+  </div>
+  </div>
+  <section class="beitrag-weitere" aria-labelledby="weitere-titel">
+    <h2 id="weitere-titel">Weitere Beiträge</h2>
+    <ul class="blog-liste">
+    <li class="blog-karte"><a href="wintertraining-triathlon.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/wintertraining-triathlon-480.webp" alt="Schwimmstart eines Triathlons auf einem See im Morgennebel, Hunderte Athletinnen und Athleten im Wasser, Zuschauer am Ufer von hinten" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-triathlon">Triathlon</span></span></div>
+      <div class="blog-karte-text"><h3>Wintertraining im Triathlon: Schwimmen, Rolle und Laufband sinnvoll kombinieren</h3><div class="blog-meta"><span>12. November 2026</span><span aria-hidden="true">·</span><span>5 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="erster-triathlon.html">
+      <div class="blog-karte-bild"><img src="../bilder/triathlon-480.webp" alt="Schwimmstart eines Triathlons: viele Athleten mit Badekappen im Wasser" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-triathlon">Triathlon</span></span></div>
+      <div class="blog-karte-text"><h3>Dein erster Triathlon: So findest du das passende Rennen</h3><div class="blog-meta"><span>4. November 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="erster-trailrun.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/erster-trailrun-480.webp" alt="Läuferinnen und Läufer auf einer matschigen Crossstrecke über eine Wiese im Winter, im Hintergrund kahle Bäume" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-laufen">Laufen</span></span></div>
+      <div class="blog-karte-text"><h3>Dein erster Trailrun: Was anders ist als auf der Straße</h3><div class="blog-meta"><span>24. Dezember 2026</span><span aria-hidden="true">·</span><span>6 Min.</span></div></div>
+    </a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="seiten-footer">
+    <a id="footer-impressum" href="../impressum.html">Impressum</a>
+    <a id="footer-datenschutz" href="../datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script defer src="../vendor/firebase-10.14.1/firebase-app-compat.js"></script>
+<script defer src="../vendor/firebase-10.14.1/firebase-auth-compat.js"></script>
+<script defer src="../firebase-config.js"></script>
+<script defer src="../auth.js"></script>
+<script defer src="../stats.js?v=8b948eef"></script>
+<script>
+(function () {
+  // Diese Seite ist deutsch. Gibt es die andere Fassung, wechselt DE/EN
+  // dorthin; sonst schaltet DE/EN nur die Bedienung um.
+  if (window.EE_UMLEITUNG) return;
+  var SEITE = 'de', ANDERE = 'en/koppeltraining.html';
+  var T = {
+    de: { events: 'Events', clubs: 'Clubs', map: 'Karte', blog: 'Blog', back: '← Alle Beiträge', share: 'Beitrag teilen', share_text: 'Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.', copied: 'Link kopiert', imprint: 'Impressum', privacy: 'Datenschutz' },
+    en: { events: 'Events', clubs: 'Clubs', map: 'Map', blog: 'Blog', back: '← All articles', share: 'Share article', share_text: 'Found this helpful? Share it with your training partners.', copied: 'Link copied', imprint: 'Legal notice', privacy: 'Privacy' }
+  };
+  function setze(lang) {
+    try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+    var t = T[lang];
+    document.getElementById('nav-events').textContent = t.events;
+    // Nur den Text setzen – das Schildchen „new“ bleibt stehen.
+    document.getElementById('nav-clubs').firstChild.nodeValue = t.clubs;
+    document.getElementById('nav-map').textContent = t.map;
+    document.getElementById('nav-blog').textContent = t.blog;
+    document.getElementById('blog-zurueck').textContent = t.back;
+    document.getElementById('teilen-knopf').textContent = t.share;
+    document.getElementById('teilen-text').textContent = t.share_text;
+    document.getElementById('footer-impressum').textContent = t.imprint;
+    document.getElementById('footer-datenschutz').textContent = t.privacy;
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  var lang = SEITE;
+  if (!ANDERE) {
+    try { var s = localStorage.getItem('endurance-lang'); if (s === 'de' || s === 'en') lang = s; } catch (e) { /* ignorieren */ }
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () {
+    lang = b.dataset.lang;
+    if (ANDERE && lang !== SEITE) {
+      try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+      location.href = ANDERE;
+      return;
+    }
+    setze(lang);
+  }); });
+  setze(lang);
+  // Teilen: Teilen-Dialog des Geräts, sonst den Link kopieren.
+  var knopf = document.getElementById('teilen-knopf');
+  knopf.addEventListener('click', function () {
+    var daten = { title: document.title, url: location.href.split('#')[0] };
+    if (navigator.share) { navigator.share(daten).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(daten.url).then(function () {
+      knopf.textContent = T[lang].copied;
+      setTimeout(function () { knopf.textContent = T[lang].share; }, 2000);
+    }).catch(function () {});
+  });
+  // Lesefortschritt oben am Rand – nur Anzeige, nichts wird gespeichert.
+  var balken = document.getElementById('lese-balken');
+  var artikel = document.querySelector('.beitrag-spalte');
+  var geplant = false;
+  function fortschritt() {
+    geplant = false;
+    var r = artikel.getBoundingClientRect();
+    var weg = Math.min(Math.max(-r.top / Math.max(r.height - innerHeight, 1), 0), 1);
+    balken.style.transform = 'scaleX(' + weg.toFixed(3) + ')';
+  }
+  addEventListener('scroll', function () { if (!geplant) { geplant = true; requestAnimationFrame(fortschritt); } }, { passive: true });
+  fortschritt();
+})();
+</script>
+
+</body>
+</html>

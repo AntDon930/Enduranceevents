@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-28-adventlauf-tulln-6h-tulln-an-der-donau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Adventlauf Tulln – 6 Stunden Wettbewerb
+LOCATION:Tulln an der Donau\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 h\nhttps://my.raceresult.c
+ om/431988/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/431988/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-schwaben-gravel-trophy-lauf-buchloe-60km-buchloe@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Schwaben Gravel Trophy - Lauf Buchloe – Gravel Ride 60 km
+LOCATION:Buchloe\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 60 km\nhttps://www.radfahrv
+ erein-buchloe.de/
+TRANSP:TRANSPARENT
+URL:https://www.radfahrverein-buchloe.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-navigate-trail-run-for-a-chance-8km-eichenberg@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Navigate Trail - Run for a Chance
+LOCATION:Eichenberg\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://www.junge-kirch
+ e-vorarlberg.at/sp/jungekirche/aktuelles/article/12699.html
+TRANSP:TRANSPARENT
+URL:https://www.junge-kirche-vorarlberg.at/sp/jungekirche/aktuelles/articl
+ e/12699.html
+END:VEVENT
+END:VCALENDAR

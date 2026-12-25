@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-clarholzer-volkslauf-5km-herzebrock-clarholz@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Clarholzer Volkslauf
+LOCATION:Herzebrock-Clarholz\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://volldampf-clar
+ holz.de/aktuell/
+TRANSP:TRANSPARENT
+URL:https://volldampf-clarholz.de/aktuell/
+END:VEVENT
+END:VCALENDAR

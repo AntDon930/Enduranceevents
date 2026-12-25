@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-rund-um-ober-morlen-39km-ober-morlen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Rund um Ober-Mörlen – RTF 39 km
+LOCATION:Ober-Mörlen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 39 km\nhttp://www.rv-ober-m
+ oerlen.de
+TRANSP:TRANSPARENT
+URL:http://www.rv-ober-moerlen.de
+END:VEVENT
+END:VCALENDAR

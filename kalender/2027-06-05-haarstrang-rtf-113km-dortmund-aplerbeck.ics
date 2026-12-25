@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-haarstrang-rtf-113km-dortmund-aplerbeck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Haarstrang-RTF – RTF 113 km
+LOCATION:Dortmund-Aplerbeck\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 113 km\nhttp://www.sturm-ho
+ mbruch.de
+TRANSP:TRANSPARENT
+URL:http://www.sturm-hombruch.de
+END:VEVENT
+END:VCALENDAR

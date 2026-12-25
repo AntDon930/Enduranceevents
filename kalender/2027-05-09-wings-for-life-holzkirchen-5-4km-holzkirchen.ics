@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-wings-for-life-holzkirchen-5-4km-holzkirchen@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Wings for Life - Holzkirchen
+LOCATION:Holzkirchen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.4 km\nhttps://www.wingsfor
+ lifeworldrun.com/en/locations/holzkirchen
+TRANSP:TRANSPARENT
+URL:https://www.wingsforlifeworldrun.com/en/locations/holzkirchen
+END:VEVENT
+END:VCALENDAR

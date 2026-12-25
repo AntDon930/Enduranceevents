@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-19-windhagen-run-and-bike-10km-windhagen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Windhagen Run and Bike
+LOCATION:Windhagen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 10 km\nhttps://www.wind
+ hagen-marathon.de
+TRANSP:TRANSPARENT
+URL:https://www.windhagen-marathon.de
+END:VEVENT
+END:VCALENDAR

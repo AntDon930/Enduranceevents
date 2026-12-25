@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-14-winterkartoffeltour-ctf-46km-hannover@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Winterkartoffeltour CTF – CTF 46 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 46 km\nhttps://rv-con
+ cordia-hannover.de/termin/winterkartoffeltour-ctf-2026/
+TRANSP:TRANSPARENT
+URL:https://rv-concordia-hannover.de/termin/winterkartoffeltour-ctf-2026/
+END:VEVENT
+END:VCALENDAR

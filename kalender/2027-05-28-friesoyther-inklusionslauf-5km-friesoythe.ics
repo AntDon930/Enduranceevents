@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-28-friesoyther-inklusionslauf-5km-friesoythe@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Friesoyther Inklusionslauf – 5 km Lauf
+LOCATION:Friesoythe\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.laufmanage
+ r.net/Anmeldung/Onlineportal20.php?Type=Ausschreibung&Stat=Ja&ID=Veransta
+ ltung/Jahr2027/Friesoythe/
+TRANSP:TRANSPARENT
+URL:https://www.laufmanager.net/Anmeldung/Onlineportal20.php?Type=Ausschre
+ ibung&Stat=Ja&ID=Veranstaltung/Jahr2027/Friesoythe/
+END:VEVENT
+END:VCALENDAR

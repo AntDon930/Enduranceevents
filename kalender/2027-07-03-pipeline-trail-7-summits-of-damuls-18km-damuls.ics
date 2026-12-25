@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-pipeline-trail-7-summits-of-damuls-18km-damuls@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Pipeline Trail 7 Summits of Damüls
+LOCATION:Damüls\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 18 km\nhttps://atleta.cc/e/dH
+ vrv07D3z4x
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvrv07D3z4x
+END:VEVENT
+END:VCALENDAR

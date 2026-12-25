@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-deutsche-ultramarathon-meisterschaften-100km-100km-berlin@a
+ ntdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Deutsche Ultramarathon Meisterschaften 100km – Offene 100 km ohne 
+ Startberechtigung für die Meisterschaft
+LOCATION:Berlin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 100 km\nhttps://www.lgnord.d
+ e/100km/informationen-zur-dm
+TRANSP:TRANSPARENT
+URL:https://www.lgnord.de/100km/informationen-zur-dm
+END:VEVENT
+END:VCALENDAR

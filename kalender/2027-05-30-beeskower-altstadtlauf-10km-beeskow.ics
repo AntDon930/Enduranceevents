@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-beeskower-altstadtlauf-10km-beeskow@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Beeskower Altstadtlauf – 10 km auf dem Rundkurs durch Altstadt und
+  entlang der Spree
+LOCATION:Beeskow\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://beeskower-alt
+ stadtlauf.de
+TRANSP:TRANSPARENT
+URL:https://beeskower-altstadtlauf.de
+END:VEVENT
+END:VCALENDAR

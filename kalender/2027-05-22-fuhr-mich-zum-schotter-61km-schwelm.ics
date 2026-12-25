@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-fuhr-mich-zum-schotter-61km-schwelm@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Führ mich zum Schotter! – CTF 61 km
+LOCATION:Schwelm\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 61 km\nhttps://schwel
+ merrsc.de/2026/04/13/919-thculw/
+TRANSP:TRANSPARENT
+URL:https://schwelmerrsc.de/2026/04/13/919-thculw/
+END:VEVENT
+END:VCALENDAR

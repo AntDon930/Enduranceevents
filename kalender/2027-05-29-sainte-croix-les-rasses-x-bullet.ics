@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-sainte-croix-les-rasses-x-bullet@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:Sainte-Croix les Rasses – Cross-Country
+LOCATION:Bullet\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.swissb
+ ikecup.ch/etappe/sainte-croix-les-rasses
+TRANSP:TRANSPARENT
+URL:https://www.swissbikecup.ch/etappe/sainte-croix-les-rasses
+END:VEVENT
+END:VCALENDAR

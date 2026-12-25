@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-waldlauf-klovensteen-10-5km-hamburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Waldlauf Klövensteen – Langstrecke
+LOCATION:Hamburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.5 km\nhttps://athleticon.
+ bsvhh.de/public/ausschreibung/Leichtathletik/20270213-0%20Kloevensteen%20
+ -%20Nordmark%202027.pdf
+TRANSP:TRANSPARENT
+URL:https://athleticon.bsvhh.de/public/ausschreibung/Leichtathletik/202702
+ 13-0%20Kloevensteen%20-%20Nordmark%202027.pdf
+END:VEVENT
+END:VCALENDAR

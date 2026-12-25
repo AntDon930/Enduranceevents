@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-46-ruhrtal-rtf10-71km-mulheim-a-d-ruhr@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:46. Ruhrtal-RTF10 – RTF 71 km
+LOCATION:Mülheim a.d. Ruhr\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 71 km\nhttp://www.rtc-muelh
+ eim.de
+TRANSP:TRANSPARENT
+URL:http://www.rtc-muelheim.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-29-hit-felder-volkslauf-5km-seevetal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:29. HIT-felder Volkslauf
+LOCATION:Seevetal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.volkslauf-
+ hittfeld.de
+TRANSP:TRANSPARENT
+URL:https://www.volkslauf-hittfeld.de
+END:VEVENT
+END:VCALENDAR

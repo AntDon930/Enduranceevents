@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-grefrather-gravel-rtf-81km-grefrath@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Grefrather Gravel RTF – Gravel Ride 81 km
+LOCATION:Grefrath\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 81 km\nhttp://www.rsv-grefr
+ ath.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsv-grefrath.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-husumer-tinefahrt-nordseeradmarathon-201km-husum@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Husumer Tinefahrt & Nordseeradmarathon – Gravel Ride 201 km
+LOCATION:Husum\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 201 km\nhttps://www.rsv-hus
+ um.de/events/tt-info
+TRANSP:TRANSPARENT
+URL:https://www.rsv-husum.de/events/tt-info
+END:VEVENT
+END:VCALENDAR

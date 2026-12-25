@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-10-rc-edelweiss-radtourenfahrt-wetterau-vogelsbe-156km-ndr-
+ wollstadt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:10. RC EDELWEISS Radtourenfahrt Wetterau Vogelsberg – RTF 156 km
+LOCATION:Ndr.Wöllstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 156 km\nhttp://www.rc-edelw
+ eiss.de
+TRANSP:TRANSPARENT
+URL:http://www.rc-edelweiss.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-3-graflicher-parkmarathon-42-2km-bad-driburg@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:3. Gräflicher Parkmarathon
+LOCATION:Bad Driburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.maratho
+ nsammlerberndneumann.com/marathonveranstaltungen/gr%C3%A4fl-parkmarathon
+TRANSP:TRANSPARENT
+URL:https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/gr
+ %C3%A4fl-parkmarathon
+END:VEVENT
+END:VCALENDAR

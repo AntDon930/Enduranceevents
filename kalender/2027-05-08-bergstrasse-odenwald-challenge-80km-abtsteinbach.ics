@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-bergstrasse-odenwald-challenge-80km-abtsteinbach@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Bergstraße-Odenwald Challenge – Jedermannrennen 80 km
+LOCATION:Abtsteinbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 80 km\nhttps://bergstrasse-
+ odenwald-challenge.de/infos
+TRANSP:TRANSPARENT
+URL:https://bergstrasse-odenwald-challenge.de/infos
+END:VEVENT
+END:VCALENDAR

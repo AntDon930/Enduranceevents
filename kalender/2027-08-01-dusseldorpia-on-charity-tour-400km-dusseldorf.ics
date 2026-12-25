@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-dusseldorpia-on-charity-tour-400km-dusseldorf@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270815
+SUMMARY:Düsseldorpia on Charity Tour – Brevet 400 km
+LOCATION:Düsseldorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße · Charity\nLänge: 400 km\nhttp://rc
+ -duesseldorpia.de/
+TRANSP:TRANSPARENT
+URL:http://rc-duesseldorpia.de/
+END:VEVENT
+END:VCALENDAR

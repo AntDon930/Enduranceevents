@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-regensburg-pilsen-re-tour-205km-regensburg@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:Regensburg Pilsen & Re Tour
+LOCATION:Regensburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 205 km\nhttp://www.Radsport
+ -Victoria.de
+TRANSP:TRANSPARENT
+URL:http://www.Radsport-Victoria.de
+END:VEVENT
+END:VCALENDAR

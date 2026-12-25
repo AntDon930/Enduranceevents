@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-sparkassenlauf-aurich-15km-aurich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Sparkassenlauf Aurich – Doppelwertung für 5 km und 10 km (Gesamt 1
+ 5 km)
+LOCATION:Aurich\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 15 km\nhttps://www.citylauf-
+ aurich.de
+TRANSP:TRANSPARENT
+URL:https://www.citylauf-aurich.de
+END:VEVENT
+END:VCALENDAR

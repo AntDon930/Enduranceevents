@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-enduro-one-rossbach-17km-biebergemund-rossbach@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Enduro One Roßbach – Enduro 17 km
+LOCATION:Biebergemünd-Roßbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 17 km\nhttps://www.en
+ duro-one.com/tourstopp-3-rossbach/
+TRANSP:TRANSPARENT
+URL:https://www.enduro-one.com/tourstopp-3-rossbach/
+END:VEVENT
+END:VCALENDAR

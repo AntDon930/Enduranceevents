@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-runle-x-langenzersdorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:RunLE
+LOCATION:Langenzersdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.time-now-spor
+ ts.at/runle-2027/
+TRANSP:TRANSPARENT
+URL:https://www.time-now-sports.at/runle-2027/
+END:VEVENT
+END:VCALENDAR

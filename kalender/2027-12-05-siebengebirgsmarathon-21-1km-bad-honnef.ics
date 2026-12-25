@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-05-siebengebirgsmarathon-21-1km-bad-honnef@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Siebengebirgsmarathon – Halbmarathon
+LOCATION:Bad Honnef\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 21.1 km\nhttps://siebengebirg
+ smarathon.net/
+TRANSP:TRANSPARENT
+URL:https://siebengebirgsmarathon.net/
+END:VEVENT
+END:VCALENDAR

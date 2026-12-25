@@ -1,0 +1,77 @@
+/* Zuhause - wer sieht und darf was. Eine einzige Stelle für alle drei
+ * Zugänge, ohne Oberfläche, damit scripts/zuhause_pruefen.js sie testen kann.
+ *
+ * ACHTUNG: Im Prototyp laufen diese Regeln nur im Browser. Das ist KEIN
+ * Schutz. Vor echten Daten müssen dieselben Regeln auf dem Server gelten. */
+(function (G) {
+  'use strict';
+  const finde = (liste, id) => liste.find((x) => x.id === id);
+
+  /* Gehört diese Wohnung zu mir - als Mieter oder als Vermieter? */
+  function meine(S, ich, wId) {
+    const w = wId && finde(S.wohnungen, wId);
+    if (!w) return false;
+    /* Garagen und Stellplätze sind Einheiten wie Wohnungen (art: 'garage'), ihr Mietvertrag steht an der Einheit. */
+    if (ich.rolle === 'mieter') return ich.wohnung === wId || (!!w.vertrag && w.vertrag.mieter === ich.id);
+    if (ich.rolle === 'vermieter') return w.vermieter === ich.id;
+    return ich.rolle === 'verwaltung';
+  }
+  /* Wer nur eine Garage gemietet hat, wohnt nicht im Haus und sieht dort nichts weiter. */
+  const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' ? (finde(S.haeuser, hId) || {}).hausmeister === ich.id : S.wohnungen.some((w) => w.haus === hId && !(ich.rolle === 'mieter' && w.art === 'garage') && meine(S, ich, w.id)));
+  /* Wohnungsbezogenes sieht nur, wem die Wohnung gehört oder wer dort wohnt;
+   * was das ganze Haus betrifft, sehen alle im Haus. */
+  const sieht = (S, ich, x) => (x.wohnung ? meine(S, ich, x.wohnung) : haus(S, ich, x.haus));
+
+  const R = {
+    meine: meine,
+    haus: haus,
+    /* Alle, die am Haus arbeiten, haben denselben Zugang; der Beruf steht an der Person. Nur der Hausmeister
+     * ist für ganze Häuser zuständig, alle anderen sehen nur ihre Aufträge und Termine. */
+    arbeitet: (ich) => ['hausmeister', 'handwerker'].includes(ich.rolle),
+    /* Der Hausmeister sieht das Haus, aber keine Kosten, Verläufe oder Personen (nur Nachnamen wie am Klingelschild):
+     * nur die Meldungen, die ihm gegeben wurden, seine To-dos und was er selbst eingetragen hat. */
+    todo: (S, ich, t) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' && t.fuer === 'hausmeister' && haus(S, ich, t.haus)),
+    meldung(S, ich, m) {
+      if (R.arbeitet(ich)) return m.auftragnehmer === ich.id && ['beauftragt', 'abgeschlossen'].includes(m.status);
+      /* Aufträge des Vermieters gehen den Mieter nichts an. */
+      if (ich.rolle === 'mieter' && m.art === 'auftrag') return false;
+      /* Zur Wohnung nur die eigenen: Der Nachmieter sieht nichts vom Vorgänger. */
+      if (ich.rolle === 'mieter' && m.wohnung) return (m.mieter || m.von) === ich.id;
+      return sieht(S, ich, m);
+    },
+    /* Zum Abstimmen braucht er die Nummer: nur bei einem Auftrag in dieser Wohnung und nur, bis er geschlossen ist. */
+    telefon: (S, ich, m) => R.arbeitet(ich) && !!m.wohnung && m.status !== 'abgeschlossen' && R.meldung(S, ich, m),
+    protokoll(S, ich, p) {
+      if (ich.rolle === 'hausmeister' && p.wer === ich.id) return haus(S, ich, p.haus);
+      if (ich.rolle === 'mieter' && (p.wohnung || p.wohnungen)) return false;
+      /* Ein Besuch in mehreren Wohnungen: Jeder Vermieter sieht ihn bei seinen eigenen. */
+      if (p.wohnungen && ich.rolle === 'vermieter') return p.wohnungen.some((w) => meine(S, ich, w));
+      return sieht(S, ich, p);
+    },
+    /* Ein Dokument gehört zu Mieter UND Wohnung: Der Nachmieter sieht nichts vom Vorgänger.
+     * Unterlagen an einer Meldung (Angebot, Rechnung) nennen Kosten; `mieter` tragen
+     * sie nur, wenn der Mieter sie selbst angehängt hat. */
+    /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
+    hausDokument: (d) => !d.wohnung && !d.meldung,
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
+    /* fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
+     * 'alle' oder 'info': Arbeiten außerhalb der Wohnungen. Niemand im Haus muss dafür etwas tun, also ist es für Mieter und
+     * Vermieter kein Termin; sie lesen es im Hausprotokoll. Vermieter lesen den Besuch eines Schornsteinfegers erst danach im Wohnungsprotokoll. */
+    termin: (S, ich, t) => t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (ich.rolle === 'verwaltung' || t.fuer === 'alle' || (t.fuer === 'info' ? ich.rolle === 'hausmeister' : t.fuer === (ich.rolle === 'vermieter' ? 'vermieter' : 'mieter')))),
+    /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
+    anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
+    person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
+    /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
+    kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
+    /* Rechnungen: Verwaltung alle, Vermieter nur die für eigene Wohnungen, die sie selbst zahlen, alle anderen keine. */
+    rechnung: (S, ich, r) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)),
+    /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
+    melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
+    verwalten: (ich) => ich.rolle === 'verwaltung',
+    freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
+    /* Über der Grenze fragt die App zuerst den Vermieter. Notfälle, eigene
+     * Aufträge des Vermieters, Arbeiten am Haus und was jemand anderes zahlt, werden direkt beauftragt. */
+    naechsterStatus: (S, m, kosten, notfall, zahlt) => ((zahlt || 'vermieter') === 'vermieter' && m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'beauftragt')
+  };
+  if (typeof module !== 'undefined') module.exports = R; else G.ZuhauseRechte = R;
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-03-benrather-volkslauf-21-1km-dusseldorf-benrath@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Benrather Volkslauf
+LOCATION:Düsseldorf-Benrath\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttp://www.lt-duess
+ eldorf-sued.de
+TRANSP:TRANSPARENT
+URL:http://www.lt-duesseldorf-sued.de
+END:VEVENT
+END:VCALENDAR

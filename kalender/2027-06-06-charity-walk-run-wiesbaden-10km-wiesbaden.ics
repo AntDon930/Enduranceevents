@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-charity-walk-run-wiesbaden-10km-wiesbaden@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Charity Walk & Run - Wiesbaden
+LOCATION:Wiesbaden\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: 10 km\nhttps://cha
+ rity-walk.de/veranstaltungsorte/wiesbaden/
+TRANSP:TRANSPARENT
+URL:https://charity-walk.de/veranstaltungsorte/wiesbaden/
+END:VEVENT
+END:VCALENDAR

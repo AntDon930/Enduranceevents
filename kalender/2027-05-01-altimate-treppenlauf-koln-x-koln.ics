@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-altimate-treppenlauf-koln-x-koln@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:ALTIMATE Treppenlauf Köln
+LOCATION:Köln\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://atleta.cc/e/mup5hH
+ ejWvOg
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/mup5hHejWvOg
+END:VEVENT
+END:VCALENDAR

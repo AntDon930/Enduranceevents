@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-wenigumstadter-mini-brevet-124km-wenigumstadt@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Wenigumstädter Mini-Brevet – Brevet 124 km
+LOCATION:Wenigumstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 124 km\nhttps://www.rsv-wen
+ igumstadt.de
+TRANSP:TRANSPARENT
+URL:https://www.rsv-wenigumstadt.de
+END:VEVENT
+END:VCALENDAR

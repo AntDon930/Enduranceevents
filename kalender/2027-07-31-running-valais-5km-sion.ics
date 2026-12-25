@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-running-valais-5km-sion@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Running Valais
+LOCATION:Sion\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://in.njuko.com/v
+ alais-cyclosportive-running-2027?currentPage=select-competition
+TRANSP:TRANSPARENT
+URL:https://in.njuko.com/valais-cyclosportive-running-2027?currentPage=sel
+ ect-competition
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-47-christophorus-rundfahrt-volksbank-rtf-150km-werne@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:47. Christophorus Rundfahrt-Volksbank-RTF – RTF 150 km
+LOCATION:Werne\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 150 km\nhttp://www.rsc-wern
+ e.de
+TRANSP:TRANSPARENT
+URL:http://www.rsc-werne.de
+END:VEVENT
+END:VCALENDAR

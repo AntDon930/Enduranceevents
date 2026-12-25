@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-weissensee-ungetum-14h-weissensee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Weissensee Ungetüm
+LOCATION:Weißensee\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 14 h\nhttps://time2win.at/ev
+ ent/1165
+TRANSP:TRANSPARENT
+URL:https://time2win.at/event/1165
+END:VEVENT
+END:VCALENDAR

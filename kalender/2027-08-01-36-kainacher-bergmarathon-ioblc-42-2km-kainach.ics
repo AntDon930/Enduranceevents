@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-36-kainacher-bergmarathon-ioblc-42-2km-kainach@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:36. Kainacher Bergmarathon (IÖBLC)
+LOCATION:Kainach\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 42.2 km\nhttp://www.tus-kaina
+ ch.at
+TRANSP:TRANSPARENT
+URL:http://www.tus-kainach.at
+END:VEVENT
+END:VCALENDAR

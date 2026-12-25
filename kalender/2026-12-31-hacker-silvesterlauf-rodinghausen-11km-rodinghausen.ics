@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-hacker-silvesterlauf-rodinghausen-11km-rodinghausen@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Häcker Silvesterlauf Rödinghausen
+LOCATION:Rödinghausen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 11 km\nhttps://www.cvjm-roed
+ inghausen-silvesterlauf.de/
+TRANSP:TRANSPARENT
+URL:https://www.cvjm-roedinghausen-silvesterlauf.de/
+END:VEVENT
+END:VCALENDAR

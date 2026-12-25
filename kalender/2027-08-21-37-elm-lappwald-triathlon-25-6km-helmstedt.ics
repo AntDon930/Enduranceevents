@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-21-37-elm-lappwald-triathlon-25-6km-helmstedt@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:37. Elm-Lappwald Triathlon – Sprintdistanz 25.6 km
+LOCATION:Helmstedt\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.6 km\nhttp://www.triat
+ hlon-helmstedt.de/
+TRANSP:TRANSPARENT
+URL:http://www.triathlon-helmstedt.de/
+END:VEVENT
+END:VCALENDAR

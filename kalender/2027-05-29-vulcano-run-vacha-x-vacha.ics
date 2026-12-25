@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-vulcano-run-vacha-x-vacha@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Vulcano RUN Vacha
+LOCATION:Vacha\, Deutschland
+DESCRIPTION:Sportart: Laufen / Hindernis\nLänge: -\nhttps://zpn-timing.de/
+ a/927
+TRANSP:TRANSPARENT
+URL:https://zpn-timing.de/a/927
+END:VEVENT
+END:VCALENDAR

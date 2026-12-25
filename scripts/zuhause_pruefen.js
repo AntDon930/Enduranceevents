@@ -1,0 +1,214 @@
+#!/usr/bin/env node
+/* Prüft den Prototyp zuhause/ ohne Browser: Rechte je Zugang, Rhythmen und
+ * die ?v=-Stempel in index.html.
+ *
+ *   node scripts/zuhause_pruefen.js            prüfen
+ *   node scripts/zuhause_pruefen.js --stempeln  vorher die Stempel neu setzen */
+'use strict';
+const fs = require('fs'), path = require('path'), assert = require('assert'), crypto = require('crypto');
+const ORT = path.join(__dirname, '..', 'zuhause');
+const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js'));
+
+const seite = path.join(ORT, 'index.html');
+const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
+  '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
+if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
+const html = fs.readFileSync(seite, 'utf8');
+assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
+assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 4);
+
+const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m = (id) => S.meldungen.find((x) => x.id === id);
+const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);
+
+/* Verweise der Beispieldaten */
+S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); assert.strictEqual(p(w.vermieter).rolle, 'vermieter'); });
+[...S.meldungen, ...S.protokoll, ...S.dokumente].forEach((x) => { if (x.wohnung) assert.strictEqual(S.wohnungen.find((w) => w.id === x.wohnung).haus, x.haus, x.id); });
+
+/* Mieter: nur Eigenes und das Haus */
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3', 'm6']);
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3', 'm6'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');
+assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'hartmann'), ['d1', 'd2', 'd10', 'd11', 'd12', 'd13', 'd3', 'd4', 'd14', 'd15', 'd25']);
+assert(!ids(S.protokoll, R.protokoll, 'berger').includes('p3'));
+assert(!R.haus(S, p('hartmann'), 'a'));
+S.meldungen.forEach((x) => assert(!R.kosten(S, p('hartmann'), x), 'Mieter sehen nie Kosten'));
+assert(!R.melder(S, p('wirth'), m('m3')) && R.melder(S, p('hartmann'), m('m3')));
+assert.deepStrictEqual(S.personen.filter((x) => R.person(S, p('hartmann'), x)).map((x) => x.id), ['hartmann']);
+
+/* Nachmieter: nichts vom Vorgänger */
+p('hartmann').wohnung = null;
+S.personen.push({ id: 'neu', name: 'Neu', rolle: 'mieter', wohnung: 'l3' });
+assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'neu'), ['d14', 'd15', 'd25']);
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'neu'), ['m3', 'm6']);
+S.personen.pop(); p('hartmann').wohnung = 'l3';
+
+/* Vermieter: eigene Wohnungen und das Haus, nicht die des anderen */
+assert.deepStrictEqual(ids(S.wohnungen, (s, i, w) => R.meine(s, i, w.id), 'seidl'), ['l3', 'l6', 'a2', 'lg1', 'lg3']);
+/* Wer nur eine Garage gemietet hat, sieht sie, aber nichts vom Haus. */
+assert(R.meine(S, p('reuter'), 'lg2') && !R.haus(S, p('reuter'), 'l') && !R.meine(S, p('reuter'), 'lg1') && R.meine(S, p('hartmann'), 'lg1') && R.haus(S, p('hartmann'), 'l'));
+assert(!S.protokoll.some((x) => R.protokoll(S, p('reuter'), x)) && !S.meldungen.some((x) => R.meldung(S, p('reuter'), x)) && !S.termine.some((x) => R.termin(S, p('reuter'), x)));
+assert(!ids(S.meldungen, R.meldung, 'seidl').includes('m5') && !ids(S.dokumente, R.dokument, 'seidl').includes('d8'));
+assert(!ids(S.meldungen, R.meldung, 'falk').includes('m1') && !R.freigeben(S, p('falk'), m('m1')));
+assert(R.freigeben(S, p('seidl'), m('m1')) && !R.freigeben(S, p('brandt'), m('m1')));
+assert(!R.kosten(S, p('seidl'), m('m3')) && R.kosten(S, p('seidl'), m('m1')));
+assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berger')));
+
+/* Angebot an einer Meldung: Vermieter der Wohnung und Verwaltung, nie der Mieter */
+assert(ids(S.dokumente, R.dokument, 'seidl').includes('d9') && !ids(S.dokumente, R.dokument, 'falk').includes('d9'));
+assert(!ids(S.dokumente, R.dokument, 'peters').includes('d9'), 'Angebote nennen Kosten');
+assert(ids(S.dokumente, R.dokument, 'seidl').includes('d21') && !ids(S.dokumente, R.dokument, 'peters').includes('d21'), 'Protokoll der Firma');
+assert(R.anhaengen(S, p('brandt'), m('m3')) && R.anhaengen(S, p('hartmann'), m('m3')) && R.anhaengen(S, p('seidl'), m('m1')));
+assert(!R.anhaengen(S, p('wirth'), m('m3')) && !R.anhaengen(S, p('falk'), m('m1')) && !R.anhaengen(S, p('seidl'), m('m3')));
+const hausUnterlage = { haus: 'l', wohnung: null, meldung: 'm3', von: 'brandt' };
+assert(R.dokument(S, p('brandt'), hausUnterlage) && !R.dokument(S, p('hartmann'), hausUnterlage) && !R.dokument(S, p('seidl'), hausUnterlage));
+
+/* Dokumente fürs ganze Haus: alle im Haus, außer sie sind nur für Vermieter. */
+assert(ids(S.dokumente, R.dokument, 'seidl').includes('d17') && !ids(S.dokumente, R.dokument, 'peters').includes('d17') && ids(S.dokumente, R.dokument, 'peters').includes('d16'));
+assert(!ids(S.dokumente, R.dokument, 'hartmann').includes('d19'), 'Angebote fürs Haus');
+assert(!ids(S.dokumente, R.dokument, 'winter').includes('d14'), 'fremdes Haus');
+
+/* Hausmeister: seine Häuser, seine Aufträge, seine To-dos - keine Personen, Kosten, Verträge. */
+{
+  const h = p('huber');
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'huber'), ['m6']);
+  assert.deepStrictEqual(S.todos.filter((t) => R.todo(S, h, t)).map((t) => t.id), ['t1', 't2', 't3', 't5']);
+  assert(R.haus(S, h, 'l') && !R.haus(S, h, 'k'));
+  assert.deepStrictEqual(ids(S.personen, R.person, 'huber'), ['huber']);
+  assert(S.dokumente.filter((d) => R.dokument(S, h, d)).every((d) => R.hausDokument(d) && d.fuer === 'alle'));
+  assert(S.meldungen.every((x) => !R.kosten(S, h, x) && !R.anhaengen(S, h, x) && !R.freigeben(S, h, x)));
+  assert(S.protokoll.filter((x) => R.protokoll(S, h, x)).every((x) => !x.wohnung) && R.protokoll(S, h, { haus: 'l', wohnung: 'l3', wer: 'huber' }));
+  assert(S.termine.filter((t) => R.termin(S, h, t)).every((t) => t.fuer !== 'vermieter' && t.haus !== 'k'));
+  const auftrag = { haus: 'l', wohnung: 'l3', auftragnehmer: 'huber', status: 'beauftragt' };
+  assert(R.telefon(S, h, auftrag) && !R.telefon(S, h, Object.assign({}, auftrag, { status: 'abgeschlossen' })));
+  assert(!R.telefon(S, h, Object.assign({}, auftrag, { auftragnehmer: null })) && !R.telefon(S, h, m('m6')));
+  assert(!R.todo(S, p('seidl'), S.todos[0]) && !R.todo(S, p('hartmann'), S.todos[0]));
+}
+
+/* Den Verwaltervertrag jedes Hauses sehen nur die Vermieter dort und die Verwaltung, selbst wenn er falsch markiert ist. */
+S.haeuser.forEach((h) => {
+  const d = S.dokumente.find((x) => x.haus === h.id && x.art === 'Verwaltervertrag'), offen = Object.assign({}, d, { fuer: 'alle' });
+  assert(d && R.dokument(S, p('brandt'), d));
+  S.personen.forEach((x) => { if (['mieter', 'hausmeister', 'handwerker'].includes(x.rolle)) assert(!R.dokument(S, x, d) && !R.dokument(S, x, offen), x.id); if (x.rolle === 'vermieter') assert.strictEqual(R.dokument(S, x, d), R.haus(S, x, h.id)); });
+});
+
+/* Lückenloser Verlauf: jeder Schritt bis zum heutigen Status steht drin, in der richtigen Reihenfolge. */
+D.beispieldaten().meldungen.forEach((x) => {
+  const t = x.verlauf.map((v) => v.text), hat = (a) => t.some((y) => y.startsWith(a));
+  assert(hat(x.art === 'auftrag' ? 'Auftrag erteilt' : 'Gemeldet'), x.id);
+  if (x.status !== 'beantragt') assert(hat('Gesehen und in Bearbeitung'), x.id);
+  if (x.status === 'freigabe') assert(hat('Freigabe beim Vermieter angefragt'), x.id);
+  if (['beauftragt', 'abgeschlossen'].includes(x.status)) assert(hat('Beauftragt: '), x.id);
+  if (x.status === 'abgeschlossen') assert(hat('Geschlossen'), x.id);
+  x.verlauf.forEach((v, i) => assert(v.wer && v.zeit && (!i || x.verlauf[i - 1].zeit <= v.zeit), x.id));
+});
+
+/* Der Schornsteinfeger sieht genau seinen Termin, sonst nichts vom Haus. */
+const kommende = S.termine.filter((t) => t.start.slice(0, 10) >= D.tag(0));
+assert.deepStrictEqual(ids(kommende, R.termin, 'weiss'), ['e4']);
+assert(!ids(S.meldungen, R.meldung, 'weiss').length && !S.haeuser.some((h) => R.haus(S, p('weiss'), h.id)));
+
+/* Handwerker: nur eigene Aufträge, und erst wenn sie beauftragt sind (m1 wartet noch auf Freigabe). */
+{
+  const a = p('adler'), k = p('klein'), frei = Object.assign({}, m('m1'), { status: 'beauftragt' });
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'adler'), ['m3', 'm7']);
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'klein'), []);
+  assert(R.meldung(S, k, frei) && R.telefon(S, k, frei) && !R.kosten(S, k, frei) && !R.telefon(S, a, m('m3')));
+  assert(!S.haeuser.some((h) => R.haus(S, a, h.id)) && !S.todos.some((t) => R.todo(S, a, t)) && !S.termine.some((t) => R.termin(S, a, t)));
+  assert(!S.dokumente.some((d) => R.dokument(S, a, d)) && !S.protokoll.some((x) => R.protokoll(S, a, x)));
+}
+
+/* Verwaltung: alles */
+assert.strictEqual(ids(S.meldungen, R.meldung, 'brandt').length, S.meldungen.length);
+assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.length);
+
+/* Freigabegrenze */
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 251, false), 'freigabe');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 900, true), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m4'), 900, false), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m3'), 900, false), 'beauftragt');
+
+/* Rhythmen: 2026-12-25 ist ein Freitag */
+const w = (t) => ({ art: 'woche', tage: t }), q = (a, s) => ({ art: 'monat', alle: a, seit: s });
+assert.strictEqual(D.naechster(w([1, 5]), '2026-12-25'), '2026-12-28');
+assert.strictEqual(D.naechster(w([5]), '2026-12-25'), '2027-01-01');
+assert.strictEqual(D.naechster(w([7]), '2026-12-25'), '2026-12-27');
+assert.strictEqual(D.naechster(q(3, '2026-11-30'), '2026-11-30'), '2027-02-28');
+assert.strictEqual(D.naechster(q(3, '2026-11-30'), '2027-02-28'), '2027-05-30');
+assert.strictEqual(D.naechster(q(1, '2026-01-31'), '2026-12-25'), '2026-12-31');
+assert.strictEqual(D.naechster(null, '2026-12-25'), null);
+
+/* Termine: Eigentümerversammlung nur für Vermieter im Haus */
+/* Der Termin mit einer Firma in der Wohnung geht nur deren Mieter und Vermieter etwas an. */
+{ const t = { haus: 'l', wohnung: 'l3', fuer: 'alle' }; assert(R.termin(S, p('seidl'), t) && R.termin(S, p('brandt'), t) && !R.termin(S, p('wirth'), t) && !R.termin(S, p('falk'), t)); }
+assert.deepStrictEqual(ids(kommende, R.termin, 'hartmann'), ['e2', 'e4']);
+assert.deepStrictEqual(ids(kommende, R.termin, 'seidl'), ['e1', 'e3']);
+/* Ein bestätigter Besuch steht beim Vermieter der Wohnung im Protokoll, nicht bei anderen und nicht beim Mieter. */
+assert(ids(S.protokoll, R.protokoll, 'seidl').includes('p7') && !ids(S.protokoll, R.protokoll, 'peters').includes('p7'));
+{ const x = { haus: 'l', wohnungen: ['l1'], wer: 'brandt' }; assert(!R.protokoll(S, p('seidl'), x) && R.protokoll(S, p('brandt'), x)); }
+assert.deepStrictEqual(ids(kommende, R.termin, 'winter'), []);
+
+/* ---------- Leistungen: Festlegen -> To-do -> Termin -> nächstes Jahr ---------- */
+{
+  const L = { treppe: 'w2', dampf: '3', muell: 'd3', streu: 'ja', schorn: '12', ablesung: '0', rauch: '0' };
+  const X = { haeuser: [{ id: 'n' }], termine: [], todos: [{ id: 'alt', haus: 'n', text: 'Treppenhaus reinigen' }, { id: 'eigen', haus: 'n', text: 'Keller' }] };
+  let nr = 0; const nid = (p) => p + nr++, todo = (k) => X.todos.find((t) => t.leistung === k);
+  D.leistungenFestlegen(X, 'n', L, '2026-12-25', nid);
+  assert.strictEqual(X.todos.length, 6);
+  assert.strictEqual(todo('treppe').id, 'alt');
+  assert.strictEqual(todo('treppe').faellig, '2026-12-28');
+  assert.strictEqual(todo('muell').faellig, '2026-12-30');
+  assert.strictEqual(todo('streu').faellig, '2026-12-28');
+  assert.strictEqual(D.naechster(todo('streu').rhythmus, '2026-12-28'), '2027-10-01');
+  assert.strictEqual(todo('schorn').text, 'Schornsteinfeger organisieren');
+  D.terminVereinbart(X, { id: 'e', haus: 'n', titel: 'Schornsteinfeger', start: '2027-02-15T08:00' });
+  assert.strictEqual(todo('schorn').faellig, '2028-01-04');
+  D.leistungenFestlegen(X, 'n', Object.assign({}, L, { dampf: '0' }), '2027-01-02', nid);
+  assert.strictEqual(todo('schorn').faellig, '2028-01-04');
+  assert.strictEqual(todo('dampf'), undefined);
+  D.leistungenFestlegen(X, 'n', Object.assign({}, L, { schorn: '6' }), '2027-01-02', nid);
+  assert.strictEqual(todo('schorn').faellig, '2027-07-04');
+  D.terminAbsagen(X, 'e', '2027-01-10');
+  assert.strictEqual(todo('schorn').faellig, '2027-01-10');
+  assert.strictEqual(X.termine.length, 0);
+  /* Jede Leistung eines Beispielhauses hat genau ein To-do. */
+  S.haeuser.forEach((h) => D.LEISTUNGEN.forEach((l) => assert.strictEqual(S.todos.filter((t) => t.haus === h.id && t.leistung === l.k).length, (h.leistungen[l.k] || '0') === '0' ? 0 : 1, h.id + ' ' + l.k)));
+}
+const termin = (start) => ({ id: 'x', titel: 'Versammlung; Haus 4, EG', start: start, minuten: 120, text: 'Zeile 1\nZeile 2 ' + 'lang '.repeat(30) });
+const winter = D.ics(termin('2027-01-18T18:30'), 'Saal'), sommer = D.ics(termin('2027-07-18T23:00'), 'Saal');
+assert(winter.includes('DTSTART:20270118T173000Z\r\nDTEND:20270118T193000Z') && sommer.includes('DTSTART:20270718T210000Z\r\nDTEND:20270718T230000Z'), 'Berliner Zeit');
+assert(winter.includes('SUMMARY:Versammlung\\; Haus 4\\, EG') && winter.includes('Zeile 1\\nZeile 2') && winter.split('\r\n').every((z) => Buffer.byteLength(z) <= 75));
+assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('dates=20270118T173000Z/20270118T193000Z'));
+
+/* Nichts von fremden Servern */
+['index.html', 'app.css', 'app.js'].forEach((f) => { const t = fs.readFileSync(path.join(ORT, f), 'utf8').replace(/http:\/\/www\.w3\.org/g, ''); assert(!/https?:\/\//.test(t), f + ' verweist nach außen'); });
+
+/* To-do organisieren: frühere Besuche liegen vor, ein neuer Termin schiebt die Frist und löscht den gewünschten Zeitraum. */
+{
+  const X = D.beispieldaten(), t = X.todos.find((x) => x.id === 't7');
+  assert(X.termine.filter((x) => x.haus === 'k' && x.titel === 'Schornsteinfeger' && x.handwerker).length >= 2);
+  t.zeitraum = { von: D.tag(3), bis: D.tag(9) };
+  D.terminVereinbart(X, { id: 'neu', haus: 'k', titel: 'Schornsteinfeger', start: D.tag(5) + 'T08:00', minuten: 60 });
+  assert(t.faellig > D.tag(200) && !t.zeitraum);
+}
+/* Rechnungen: Vermieter nur für eigene Wohnungen, nie die des Hauses; Mieter und Handwerker keine. */
+assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6', 'r7', 'r8']);
+['hartmann', 'huber', 'klein', 'falk'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).some((x) => ['r1', 'r2', 'r5', 'r6'].includes(x))));
+/* PDF: Die Verweistabelle muss auf den Anfang jedes Objekts zeigen, Umlaute und Klammern müssen stimmen. */
+{ const roh = Buffer.from(D.pdf('Prüfung', [{ t: 'Straße (Grün) č €', x: 50, y: 700, g: 11 }, { linie: [50, 600, 200] }])).toString('latin1');
+  [...roh.matchAll(/^(\d{10}) 00000 n /gm)].forEach((m, i) => assert(roh.slice(+m[1]).startsWith((i + 1) + ' 0 obj')));
+  assert(roh.includes('Stra\u00dfe \\(Gr\u00fcn\\) c \u0080') && roh.startsWith('%PDF-')); }
+/* Arbeiten außerhalb der Wohnungen sind für Mieter und Vermieter kein Termin. */
+['hartmann', 'seidl'].forEach((w) => assert(!R.termin(S, p(w), { haus: 'l', fuer: 'info' })));
+['brandt', 'huber'].forEach((w) => assert(R.termin(S, p(w), { haus: 'l', fuer: 'info' })));
+/* Freigabe nur, wenn der Vermieter zahlt. Was Mieter oder Versicherung zahlen, steht nicht bei seinen Rechnungen. */
+{ const x = { art: 'schaden', wohnung: 'l3' };
+  assert.strictEqual(R.naechsterStatus(S, x, 900), 'freigabe'); assert.strictEqual(R.naechsterStatus(S, x, 900, true), 'beauftragt');
+  ['mieter', 'versicherung', 'gemeinschaft'].forEach((z) => { assert.strictEqual(R.naechsterStatus(S, x, 900, false, z), 'beauftragt'); assert(!R.rechnung(S, p('seidl'), { wohnung: 'l3', zahlt: z })); });
+  assert(R.rechnung(S, p('seidl'), { wohnung: 'l3', zahlt: 'vermieter' })); }
+/* Wartungen: Der letzte Termin bestimmt den nächsten, ohne Angabe bleiben zwei Wochen, die übrigen Leistungen bleiben unberührt. */
+{ const X = { haeuser: [{ id: 'n', leistungen: { treppe: 'w1' } }], termine: [], todos: [{ id: 'q', haus: 'n', leistung: 'treppe', text: 'Treppenhaus reinigen', faellig: '2026-12-28' }] }; let n = 0; const nid = (x) => x + (n += 1);
+  D.leistungenFestlegen(X, 'n', { duplex: '12', loescher: '24' }, '2026-12-25', nid, { duplex: '2026-06-01' });
+  const f = (k) => (X.todos.find((t) => t.leistung === k) || {}).faellig;
+  assert.strictEqual(f('duplex'), '2027-04-20'); assert.strictEqual(f('loescher'), '2027-01-08'); assert.strictEqual(f('treppe'), '2026-12-28'); assert.strictEqual(X.todos.length, 3);
+  D.leistungenFestlegen(X, 'n', { duplex: '0' }, '2026-12-25', nid); assert(!f('duplex') && f('loescher') && f('treppe')); }
+console.log('zuhause: alle Prüfungen bestanden');

@@ -1,0 +1,112 @@
+{
+ "thema": "Quitter's Day: Am zweiten Freitag im Januar geben die meisten auf",
+ "seed": 81,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says",
+  "https://gearjunkie.com/health-fitness/strava-quitters-day-fitness-resolution",
+  "https://www.bikeradar.com/advice/fitness-and-training/if-youve-kept-your-new-years-resolutions-by-the-end-of-today-youre-officially-winning"
+ ],
+ "_quellen": {
+  "quittersday": "Strava nennt den Tag, an dem die Aktivität nach Neujahr am stärksten einbricht, „Quitter's Day“. Erste Auswertung 2018 (rund 31,5 Mio. Januar-Aktivitäten): der zweite Freitag im Januar (12.01.2018), 17,3 % weniger Uploads als für den Wochentag erwartet; seither als „zweiter Freitag im Januar“ verbreitet – 2027 ist das der 8. Januar. ACHTUNG: Stravas eigene Angaben schwanken (2019/2020: 17. bzw. 19. Januar; eine neuere Strava-×-Runna-Auswertung nennt den zweiten DIENSTAG, 12.01.2027). Am 25.12.2026 per Websuche geprüft, nur Presseberichte, kein Strava-Original gelesen. Das Reel sagt deshalb „Millionen Trainings“ ohne genaue Zahl.",
+  "ziel": "Strava (Pressemitteilungen 2018/2019, über GearJunkie/BikeRadar): 94 % der Sportler, die sich auf der Plattform ein Ziel gesetzt haben, waren neun Monate später noch aktiv. Plattform-Statistik, keine Studie (Selbstauswahl).",
+  "club": "Strava/BikeRadar: Mitglieder eines Clubs luden im Schnitt 88,7 Aktivitäten hoch, Nichtmitglieder 25,2 – gut 3,5-mal so viele. Zeitraum im Bericht nicht genannt; Plattform-Statistik (Selbstauswahl). Die Balken zeigen dieses Verhältnis.",
+  "bild": "Die Tagesbalken im Januar sind schematisch (kein Originalverlauf).",
+  "termin": "Text sagt „Morgen ist Quitter's Day“ – das Reel ist für Donnerstag, 07.01.2027 gebaut. An einem anderen Tag die erste Szene anpassen."
+ },
+ "cover": {
+  "titel": [
+   "AN DIESEM TAG",
+   "GEBEN DIE",
+   "MEISTEN AUF"
+  ],
+  "hervor": 2,
+  "farbe": "blau",
+  "figur": "kalender",
+  "text": "8",
+  "etikett": "QUITTER'S DAY"
+ },
+ "caption": [
+  "An diesem Tag geben die meisten ihren Vorsatz auf 📅",
+  "Was ist dein Ziel für 2027? 👇",
+  "#laufen #neujahrsvorsatz #quittersday #laufmotivation #lauftraining"
+ ],
+ "szenen": [
+  {
+   "bild": "kalenderblatt",
+   "text": "Morgen ist Quitter's Day. Der Tag, an dem die meisten ihren Neujahrsvorsatz aufgeben.",
+   "oben": "MORGEN:",
+   "monat": "JANUAR",
+   "zahl": "8",
+   "tag": "FREITAG",
+   "stempel": "QUITTER'S DAY",
+   "stempel_bei": 1.0
+  },
+  {
+   "bild": "einbruch",
+   "text": "Strava hat Millionen Trainings ausgewertet. Am zweiten Freitag im Januar bricht die Motivation ein.",
+   "oben": "MILLIONEN TRAININGS",
+   "unter": "JANUAR, TAG FÜR TAG",
+   "marke": 7,
+   "marke_text": "2. FREITAG",
+   "marke_bei": 2.9,
+   "zeile": "DIE MOTIVATION BRICHT EIN",
+   "zeile_bei": 4.6
+  },
+  {
+   "bild": "zahl",
+   "text": "Aber: Wer sich ein Ziel setzt, bleibt dran. Vierundneunzig Prozent sind nach neun Monaten noch aktiv.",
+   "oben": "MIT EINEM ZIEL",
+   "zahl": 94,
+   "nach": " %",
+   "einheit": "NOCH AKTIV",
+   "zeile": "NACH 9 MONATEN"
+  },
+  {
+   "bild": "balken",
+   "text": "Und wer in einem Club trainiert, ist mehr als dreimal so oft unterwegs.",
+   "oben": "SO OFT WIRD TRAINIERT",
+   "balken": [
+    [
+     "ALLEIN",
+     25.2,
+     "×1",
+     "blau"
+    ],
+    [
+     "IM CLUB",
+     88.7,
+     "×3,5",
+     "coral"
+    ]
+   ],
+   "zeile": "MEHR ALS 3× SO OFT"
+  },
+  {
+   "bild": "hilft",
+   "text": "Also: Such dir ein Rennen. Such dir einen Club. Und trag beides fest in den Kalender ein.",
+   "titel": "SO BLEIBST DU DRAN",
+   "eintraege": [
+    [
+     "EIN RENNEN ALS ZIEL",
+     "ja"
+    ],
+    [
+     "EIN CLUB ZUM MITLAUFEN",
+     "ja"
+    ],
+    [
+     "FEST IM KALENDER",
+     "ja"
+    ]
+   ],
+   "g": 80
+  },
+  {
+   "bild": "schluss",
+   "text": "Was ist dein Ziel für dieses Jahr?",
+   "frage": "DEIN ZIEL 2027?",
+   "blase": "Schreib es in die Kommentare"
+  }
+ ]
+}

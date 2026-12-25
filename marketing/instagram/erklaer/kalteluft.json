@@ -1,0 +1,118 @@
+{
+ "thema": "Friert deine Lunge bei Minusgraden ein?",
+ "seed": 52,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/3980358/",
+  "https://pubmed.ncbi.nlm.nih.gov/32915429/",
+  "https://pubmed.ncbi.nlm.nih.gov/35391634/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739679/"
+ ],
+ "_quellen": {
+  "heizung": "McFadden ER et al. (1985), J Appl Physiol 58(2):564-70, „Thermal mapping of the airways in humans“: sechs Gesunde, Temperatursonde in den Atemwegen. Bei eisiger Luft und maximaler Ventilation (über 100 l/min) 20,5 ± 0,6 °C in der oberen Luftröhre und 31,6 ± 1,2 °C in den Subsegmentbronchien. Die Temperatur der eisigen Atemluft nennt das Abstract nicht – im Bild deshalb nur „EISIGE LUFT“.",
+  "trockenheit": "Übersichten zum Belastungsasthma: Der Auslöser ist die Abkühlung und vor allem die Austrocknung der Atemwegsschleimhaut durch große Mengen kalter, trockener Luft. „Husten nach dem Lauf“ ist die bekannte Folge, keine Zahl.",
+  "skilanglauf": "Mäki-Heikkilä R et al. (2020), Sports Med 50:1963-81, Metaanalyse: ärztlich diagnostiziertes Asthma bei 21 % (95 %-KI 14–28 %) der Wettkampf-Skilangläufer – „jeder Fünfte“.",
+  "minus15": "Unter −15 °C lösen intensive Belastungen Atemwegsverengung und Symptome aus (Übersicht PMC7739679). Stenfors N et al. (2022), Eur J Appl Physiol 122:1473-84: 23 Trainierte, Lauf bei −15 °C; mit Wärme- und Feuchtigkeitstauscher vor dem Mund fiel die Lungenfunktion (FEV1) nur um 0,5 % statt 2,7 %, weniger Symptome. Untersucht wurde eine Atemmaske – „Tuch vor den Mund“ ist die Alltagsfassung derselben Idee, selbst nicht in dieser Studie getestet. „Nur locker“ ist die Faustregel daraus (weniger Atemvolumen = weniger Austrocknung)."
+ },
+ "cover": {
+  "titel": [
+   "FRIERT DEINE",
+   "LUNGE EIN",
+   "BEI MINUSGRADEN?"
+  ],
+  "hervor": 1,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "o",
+  "deko": "thermo",
+  "thermo_text": "−15°",
+  "dx": -120,
+  "thermo_dx": 300,
+  "etikett": "MYTHBUSTER"
+ },
+ "caption": [
+  "Friert deine Lunge bei Minusgraden ein? 🥶",
+  "Bis wie viel Grad läufst du draußen? 👇",
+  "#laufen #winterlauf #lauftraining #laufwissen #mythbuster"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "winter",
+   "symbol": "?",
+   "zeile": "FRIERT DEINE LUNGE EIN?",
+   "g": 88,
+   "text": "Friert deine Lunge bei Minusgraden ein?"
+  },
+  {
+   "bild": "atemweg",
+   "schilder": [
+    [
+     "DRAUSSEN",
+     "EISIG",
+     "eis",
+     110
+    ],
+    [
+     "LUFTRÖHRE",
+     "20 °C",
+     "gelb",
+     130
+    ],
+    [
+     "BRONCHIEN",
+     "ÜBER 30 °C",
+     "coral",
+     84
+    ]
+   ],
+   "bei": [
+    0.8,
+    4.2,
+    7.6
+   ],
+   "zeile": "DEINE ATEMWEGE HEIZEN DIE LUFT",
+   "text": "Nein. Deine Atemwege sind eine Heizung. Selbst eisige Luft ist in der Luftröhre schon zwanzig Grad warm. In den Bronchien über dreißig.",
+   "zeile_bei": 1.0,
+   "g": 62
+  },
+  {
+   "bild": "bronchie",
+   "titel": "DAS PROBLEM: TROCKENHEIT",
+   "zeile": "DIE LUFT ENTZIEHT WASSER",
+   "zeile_bei": 3.6,
+   "zeile2": "HUSTEN NACH DEM LAUF",
+   "zeile2_bei": 6.6,
+   "trocken_bei": 3.6,
+   "text": "Das Problem ist nicht die Kälte, sondern die Trockenheit. Die Luft entzieht deinen Bronchien Wasser. Daher der Husten nach dem Lauf."
+  },
+  {
+   "bild": "anteil",
+   "titel": "SKILANGLÄUFER",
+   "n": 5,
+   "k": 1,
+   "wert": "JEDER 5.",
+   "unter": "HAT ASTHMA",
+   "bei": 1.2,
+   "text": "Bei Skilangläufern hat jeder Fünfte Asthma."
+  },
+  {
+   "bild": "minus15",
+   "oben": "AB",
+   "wert": "−15 °C",
+   "zeile": "NUR LOCKER LAUFEN",
+   "zeile_bei": 2.2,
+   "zeile2": "TUCH VOR DEN MUND",
+   "zeile2_bei": 4.4,
+   "text": "Faustregel: Ab minus fünfzehn Grad nur locker laufen. Und ein Tuch vor den Mund, das wärmt und befeuchtet die Luft."
+  },
+  {
+   "bild": "schluss",
+   "frage": "BIS WIE VIEL GRAD?",
+   "g": 110,
+   "blase": "−5? −10? EGAL?",
+   "blase_g": 76,
+   "text": "Bis wie viel Grad läufst du draußen?"
+  }
+ ]
+}

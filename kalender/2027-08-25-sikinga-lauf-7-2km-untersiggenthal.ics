@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-25-sikinga-lauf-7-2km-untersiggenthal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Sikinga-Lauf – 7200 m
+LOCATION:Untersiggenthal\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.2 km\nhttp://www.sikinga-l
+ auf.ch/
+TRANSP:TRANSPARENT
+URL:http://www.sikinga-lauf.ch/
+END:VEVENT
+END:VCALENDAR

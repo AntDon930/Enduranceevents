@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-roggenberglauf-oensingen-10-2km-oensingen@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Roggenberglauf Oensingen – 10.2 km / 495 hm
+LOCATION:Oensingen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10.2 km\nhttps://www.roggenbe
+ rglauf.ch
+TRANSP:TRANSPARENT
+URL:https://www.roggenberglauf.ch
+END:VEVENT
+END:VCALENDAR

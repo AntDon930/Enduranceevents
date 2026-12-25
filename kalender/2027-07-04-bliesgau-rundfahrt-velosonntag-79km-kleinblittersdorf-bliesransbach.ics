@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-bliesgau-rundfahrt-velosonntag-79km-kleinblittersdorf-blies
+ ransbach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Bliesgau-Rundfahrt-Velosonntag – RTF 79 km
+LOCATION:Kleinblittersdorf-Bliesransbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 79 km\nhttp://www.rv-edelwe
+ iss-bliesransbach.de
+TRANSP:TRANSPARENT
+URL:http://www.rv-edelweiss-bliesransbach.de
+END:VEVENT
+END:VCALENDAR

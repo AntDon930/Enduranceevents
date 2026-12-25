@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-lippesee-marathon-42-2km-paderborn-sande@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Lippesee Marathon
+LOCATION:Paderborn-Sande\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.maratho
+ nsammlerberndneumann.com/marathonveranstaltungen/lippesee
+TRANSP:TRANSPARENT
+URL:https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/li
+ ppesee
+END:VEVENT
+END:VCALENDAR

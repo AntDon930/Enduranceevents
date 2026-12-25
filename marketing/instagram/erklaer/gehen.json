@@ -1,0 +1,143 @@
+{
+ "thema": "Ab wann lohnt sich Gehen statt Laufen?",
+ "ohne_sprecher": true,
+ "seed": 74,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/26607247/",
+  "https://pubmed.ncbi.nlm.nih.gov/28695271/"
+ ],
+ "_quellen": {
+  "giovanelli": "Giovanelli N, Ortiz AL, Henninger K, Kram R (2016), J Appl Physiol 120:370–375, „Energetics of vertical kilometer foot races; is steeper cheaper?“: 15 Läufer gingen und liefen je 5 min auf dem Laufband bei 9,4°, 15,8°, 20,4°, 24,8°, 30,0°, 35,0° und 39,2°, immer mit derselben Steiggeschwindigkeit (0,35 m/s = 1.260 Höhenmeter je Stunde). Bei allen Winkeln außer 9,4° war Gehen sparsamer als Laufen (im Schnitt −8,45 %); Schluss der Autoren: steiler als 15,8° spart Gehen Energie. Am 25.12.2026 am Abstract (PubMed) geprüft.",
+  "prozent": "Umrechnung: 9,4° = 16,6 % Steigung (im Reel „siebzehn Prozent“), 15,8° = 28,3 % („achtundzwanzig Prozent“). Zwischen 17 und 28 % wurde nicht gemessen – die Grenze liegt irgendwo dazwischen, „ab 28 %“ ist der erste gemessene Winkel mit Vorteil. Die Studie misst Energie, nicht Tempo: „lohnt sich“, nicht „ist schneller“.",
+  "ortiz": "Ortiz ALR, Giovanelli N, Kram R (2017), Eur J Appl Physiol: auf 30° ist Gehen unter 0,7 m/s sparsamer als Laufen – Hintergrund.",
+  "piste": "Vergleich „rote Skipiste“: In Deutschland, Österreich und der Schweiz gilt eine Piste bis 25 % Gefälle als blau, bis 40 % als rot (DIN 32912 / ÖNORM S 4611) – 28 % liegt im roten Bereich. Anschauung, kein Studieninhalt.",
+  "faustregel": "„Ab rund 30 % gehen“ ist die gerundete Faustregel aus dem Ergebnis; die Akkus im Bild (100 % / −8 %) zeigen den Durchschnittswert der Studie."
+ },
+ "cover": {
+  "titel": [
+   "AB WANN",
+   "LOHNT SICH",
+   "GEHEN?"
+  ],
+  "hervor": 2,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "angestrengt",
+  "dx": -190,
+  "deko": "hang",
+  "hang_dx": 60,
+  "schild": "28 %"
+ },
+ "caption": [
+  "Ab welcher Steigung lohnt sich Gehen statt Laufen? ⛰️",
+  "Gehst du am Berg oder läufst du durch? 👇",
+  "#trailrunning #berglauf #höhenmeter #laufen #traillauf"
+ ],
+ "szenen": [
+  {
+   "bild": "hang",
+   "prozent": 28,
+   "titel": "GEHEN ODER LAUFEN?",
+   "schild": "? %",
+   "dreieck": false,
+   "text": "Ab welcher Steigung lohnt sich Gehen statt Laufen?"
+  },
+  {
+   "bild": "hang",
+   "prozent": 17,
+   "titel": "DER TEST: 15 LÄUFER",
+   "titel_g": 92,
+   "pille": "GLEICH SCHNELL NACH OBEN",
+   "pille_g": 44,
+   "pille_bei": 3.4,
+   "pille_x": 360,
+   "pille_y": 1470,
+   "dreieck": false,
+   "text": "Im Labor gingen und liefen fünfzehn Läufer denselben Hang hoch. Gleich schnell nach oben."
+  },
+  {
+   "bild": "hang",
+   "prozent": 17,
+   "titel": "17 % STEIGUNG",
+   "akkus": [
+    [
+     "LAUFEN",
+     1.0,
+     "100 %",
+     "gelb"
+    ],
+    [
+     "GEHEN",
+     1.0,
+     "100 %",
+     "gelb"
+    ]
+   ],
+   "akkus_bei": 1.6,
+   "pille": "GLEICH TEUER",
+   "pille_bei": 2.6,
+   "pille_x": 290,
+   "pille_y": 1450,
+   "text": "Bei siebzehn Prozent Steigung kostete beides gleich viel Energie."
+  },
+  {
+   "bild": "hang",
+   "prozent": 28,
+   "titel": "28 % STEIGUNG",
+   "akkus": [
+    [
+     "LAUFEN",
+     1.0,
+     "100 %",
+     "coral"
+    ],
+    [
+     "GEHEN",
+     0.92,
+     "−8 %",
+     "gruen"
+    ]
+   ],
+   "akkus_bei": 1.4,
+   "pille": "GEHEN SPART 8 %",
+   "pille_farbe": "gruen",
+   "pille_bei": 3.4,
+   "pille_x": 290,
+   "pille_y": 1470,
+   "text": "Ab achtundzwanzig Prozent sparte Gehen Energie. Im Schnitt gut acht Prozent."
+  },
+  {
+   "bild": "hang",
+   "prozent": 28,
+   "piste": true,
+   "titel": "28 % = ROTE PISTE",
+   "titel_g": 96,
+   "pille": "SO STEIL!",
+   "pille_bei": 2.0,
+   "pille_x": 290,
+   "pille_y": 1460,
+   "text": "Achtundzwanzig Prozent: So steil ist eine rote Skipiste."
+  },
+  {
+   "bild": "hang",
+   "prozent": 28,
+   "nur": "geher",
+   "titel": "FAUSTREGEL",
+   "pille": "AB CA. 30 %: GEHEN",
+   "pille_farbe": "gruen",
+   "pille_bei": 1.3,
+   "pille_x": 300,
+   "pille_y": 1470,
+   "schild": "30 %",
+   "text": "Faustregel: Ab rund dreißig Prozent Steigung gehst du. Das spart Kraft für den Rest."
+  },
+  {
+   "bild": "schluss",
+   "frage": "GEHEN ODER LAUFEN?",
+   "g": 116,
+   "blase": "Was machst du am Berg?",
+   "blase_g": 64,
+   "text": "Gehst du am Berg oder läufst du durch?"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-sebnitzer-mtb-cup-50km-sebnitz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Sebnitzer MTB-Cup – MTB-Marathon 50 km
+LOCATION:Sebnitz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 50 km\nhttp://www.seb
+ nitzer-mtb-cup.de/
+TRANSP:TRANSPARENT
+URL:http://www.sebnitzer-mtb-cup.de/
+END:VEVENT
+END:VCALENDAR

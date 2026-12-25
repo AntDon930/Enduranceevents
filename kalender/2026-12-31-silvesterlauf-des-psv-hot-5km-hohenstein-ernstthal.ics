@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-silvesterlauf-des-psv-hot-5km-hohenstein-ernstthal@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvesterlauf des PSV-Hot
+LOCATION:Hohenstein-Ernstthal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.psvhot-lau
+ f.de/silvesterlauf-neu/
+TRANSP:TRANSPARENT
+URL:https://www.psvhot-lauf.de/silvesterlauf-neu/
+END:VEVENT
+END:VCALENDAR

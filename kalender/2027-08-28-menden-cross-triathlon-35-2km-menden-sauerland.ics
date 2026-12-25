@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-menden-cross-triathlon-35-2km-menden-sauerland@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Menden Cross-Triathlon – Kurzdistanz
+LOCATION:Menden (Sauerland)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Cross\nLänge: 35.2 km\nhttps://www.mende
+ n-crosstriathlon.de/
+TRANSP:TRANSPARENT
+URL:https://www.menden-crosstriathlon.de/
+END:VEVENT
+END:VCALENDAR

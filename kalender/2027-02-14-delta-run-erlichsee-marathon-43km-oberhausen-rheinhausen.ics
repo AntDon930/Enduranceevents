@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-delta-run-erlichsee-marathon-43km-oberhausen-rheinhausen@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Delta Run - Erlichsee-Marathon
+LOCATION:Oberhausen-Rheinhausen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 43 km\nhttps://my.raceresult
+ .com/439388/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/439388/
+END:VEVENT
+END:VCALENDAR

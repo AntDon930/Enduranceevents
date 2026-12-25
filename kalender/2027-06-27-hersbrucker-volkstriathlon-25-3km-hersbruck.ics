@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-hersbrucker-volkstriathlon-25-3km-hersbruck@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Hersbrucker Volkstriathlon
+LOCATION:Hersbruck\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.3 km\nhttps://www.volk
+ striathlon-hersbruck.de/
+TRANSP:TRANSPARENT
+URL:https://www.volkstriathlon-hersbruck.de/
+END:VEVENT
+END:VCALENDAR

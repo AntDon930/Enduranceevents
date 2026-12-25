@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-08-lauf-um-den-wolfsberg-x-muhlbach-dietfurt-an-der-altmuhl@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Lauf um den Wolfsberg
+LOCATION:Mühlbach (Dietfurt an der Altmühl)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.zeitgemaess.i
+ nfo/event.php?ACCESSCODE=202707081
+TRANSP:TRANSPARENT
+URL:https://www.zeitgemaess.info/event.php?ACCESSCODE=202707081
+END:VEVENT
+END:VCALENDAR

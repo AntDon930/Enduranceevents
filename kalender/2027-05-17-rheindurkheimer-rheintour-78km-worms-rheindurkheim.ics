@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-rheindurkheimer-rheintour-78km-worms-rheindurkheim@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Rheindürkheimer Rheintour – RTF 78 km
+LOCATION:Worms-Rheindürkheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 78 km\nhttp://www.rsv-rhein
+ duerkheim.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-rheinduerkheim.de
+END:VEVENT
+END:VCALENDAR

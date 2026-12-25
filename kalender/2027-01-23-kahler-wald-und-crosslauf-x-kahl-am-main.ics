@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-kahler-wald-und-crosslauf-x-kahl-am-main@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Kahler Wald- und Crosslauf
+LOCATION:Kahl am Main\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://ladv.de/ausschreib
+ ung/detail/50188/Kahler-Wald-und-Crosslauf-Kahl.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50188/Kahler-Wald-und-Crosslauf-K
+ ahl.htm
+END:VEVENT
+END:VCALENDAR

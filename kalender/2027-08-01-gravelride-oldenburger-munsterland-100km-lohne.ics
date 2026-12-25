@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-gravelride-oldenburger-munsterland-100km-lohne@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Gravelride Oldenburger Münsterland – Gravel Ride 100 km
+LOCATION:Lohne\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 100 km\nhttp://www.rsg-lohn
+ e-vechta.de
+TRANSP:TRANSPARENT
+URL:http://www.rsg-lohne-vechta.de
+END:VEVENT
+END:VCALENDAR

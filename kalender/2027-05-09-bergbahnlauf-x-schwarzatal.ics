@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-bergbahnlauf-x-schwarzatal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Bergbahnlauf
+LOCATION:Schwarzatal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Bahn\nLänge: -\nhttps://www.lav-saale-renns
+ teig.de/bergbahnlauf.html
+TRANSP:TRANSPARENT
+URL:https://www.lav-saale-rennsteig.de/bergbahnlauf.html
+END:VEVENT
+END:VCALENDAR

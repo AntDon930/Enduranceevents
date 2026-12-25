@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-solothurner-crosscup-welschenrohr-8km-welschenrohr@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Solothurner Crosscup Welschenrohr
+LOCATION:Welschenrohr\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://www.tvwelschen
+ rohr.ch
+TRANSP:TRANSPARENT
+URL:https://www.tvwelschenrohr.ch
+END:VEVENT
+END:VCALENDAR

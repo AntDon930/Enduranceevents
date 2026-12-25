@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-50-jubilaum-rtf-steinhuder-meer-55km-hannover@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:50. Jubiläum RTF 'Steinhuder Meer' – RTF 55 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 55 km\nhttps://www.hrc1912.
+ de/
+TRANSP:TRANSPARENT
+URL:https://www.hrc1912.de/
+END:VEVENT
+END:VCALENDAR

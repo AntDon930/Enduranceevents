@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-oberhausner-rote-nasen-lauf-x-gross-enzersdorf@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Oberhausner Rote Nasen Lauf
+LOCATION:Groß-Enzersdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://grossenzersdorf.s
+ portunion.at/wp-content/uploads/Terminuebersicht-Laufserie-2027.docx
+TRANSP:TRANSPARENT
+URL:https://grossenzersdorf.sportunion.at/wp-content/uploads/Terminuebersi
+ cht-Laufserie-2027.docx
+END:VEVENT
+END:VCALENDAR

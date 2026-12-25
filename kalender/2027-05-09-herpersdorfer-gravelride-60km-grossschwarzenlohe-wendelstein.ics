@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-herpersdorfer-gravelride-60km-grossschwarzenlohe-wendelstei
+ n@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Herpersdorfer Gravelride – Gravel Ride 60 km
+LOCATION:Großschwarzenlohe-Wendelstein\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 60 km\nhttps://rcherpersdor
+ f.de
+TRANSP:TRANSPARENT
+URL:https://rcherpersdorf.de
+END:VEVENT
+END:VCALENDAR

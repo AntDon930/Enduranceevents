@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-05-itdesign-nikolauslauf-tubingen-10km-tubingen@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:itdesign-Nikolauslauf Tübingen
+LOCATION:Tübingen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://nikolauslauf-
+ tuebingen.de/
+TRANSP:TRANSPARENT
+URL:https://nikolauslauf-tuebingen.de/
+END:VEVENT
+END:VCALENDAR

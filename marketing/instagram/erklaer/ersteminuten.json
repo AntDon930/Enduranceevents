@@ -1,0 +1,113 @@
+{
+ "thema": "Warum sind die ersten Minuten am schlimmsten? Das Sauerstoffdefizit",
+ "ohne_sprecher": true,
+ "seed": 62,
+ "quellen": [
+  "https://link.springer.com/article/10.1007/s40279-023-01832-1",
+  "https://pubmed.ncbi.nlm.nih.gov/14606924/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8936074/"
+ ],
+ "_quellen": {
+  "defizit": "Lehrbuchwissen der Leistungsphysiologie (VO2-Kinetik): Zu Belastungsbeginn steigt die Sauerstoffaufnahme exponentiell und erreicht bei moderater Belastung nach rund 2–3 Minuten ein Gleichgewicht (Steady State); die Differenz zum Bedarf ist das Sauerstoffdefizit, gedeckt aus Kreatinphosphat, Sauerstoffspeichern und Glykolyse („ohne Sauerstoff“). Zusammenfassung u. a. Goulding, Burnley & Wüst (2023), Sports Med, „How Priming Exercise Affects Oxygen Uptake Kinetics“.",
+  "grenze": "Die 2–3 Minuten gelten unterhalb der Laktatschwelle; bei hartem Tempo dauert es länger (langsame Komponente). Dass sich die ERSTEN MINUTEN schwer anfühlen, hat mehrere Gründe (auch Durchblutung, Temperatur, Kopf) – das Defizit ist der messbare Teil. Im Reel deshalb „die ersten Minuten“, nicht „zehn Minuten“.",
+  "faustregel": "„Langsam starten = kleinere Lücke“ folgt aus der Rechnung (das Defizit wächst mit der Höhe des Sprungs), ist aber keine einzelne Studie. Dass Aufwärmen die Sauerstoffaufnahme beschleunigt (Priming), ist für hartes Vorbelasten belegt (Burnley & Jones; Gerbino 1996) – im Reel nicht behauptet.",
+  "kurve": "Die Kurve ist schematisch (Zeitkonstante rund 45 s)."
+ },
+ "cover": {
+  "titel": [
+   "WARUM SIND DIE",
+   "ERSTEN MINUTEN",
+   "SO HART?"
+  ],
+  "hervor": 1,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "angestrengt",
+  "dx": -150,
+  "deko": "stoppuhr"
+ },
+ "caption": [
+  "Warum sind die ersten Minuten beim Laufen am schlimmsten? 🥵",
+  "Ab welcher Minute läuft es bei dir? 👇",
+  "#laufen #lauftraining #laufanfänger #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "lauf",
+   "zeile": "DIE ERSTEN MINUTEN",
+   "g": 100,
+   "text": "Warum fühlen sich die ersten Minuten beim Laufen am schlimmsten an?"
+  },
+  {
+   "bild": "defizit",
+   "titel": "SAUERSTOFF: BEDARF",
+   "titel_g": 84,
+   "bedarf_bei": 0.6,
+   "laeufer_von": 0.0,
+   "laeufer_bis": 1.2,
+   "text": "Beim ersten Schritt springt dein Sauerstoffbedarf sofort nach oben."
+  },
+  {
+   "bild": "defizit",
+   "titel": "DIE VERSORGUNG",
+   "bedarf_bei": -5,
+   "versorgung": true,
+   "versorgung_bei": 0.5,
+   "marke": "2–3 MIN",
+   "marke_bei": 3.0,
+   "laeufer_von": 0.6,
+   "laeufer_bis": 3.0,
+   "text": "Aber Herz und Lunge brauchen zwei bis drei Minuten, bis sie genug liefern."
+  },
+  {
+   "bild": "defizit",
+   "titel": "DIE LÜCKE",
+   "bedarf_bei": -5,
+   "versorgung": true,
+   "versorgung_bei": -5,
+   "luecke": true,
+   "luecke_bei": 0.4,
+   "laeufer_von": 0.7,
+   "laeufer_bis": 2.4,
+   "text": "Die Lücke heißt Sauerstoffdefizit. Die füllt dein Körper ohne Sauerstoff. Das fühlt sich hart an."
+  },
+  {
+   "bild": "defizit",
+   "titel": "DANACH LÄUFT'S",
+   "bedarf_bei": -5,
+   "versorgung": true,
+   "versorgung_bei": -5,
+   "luecke": true,
+   "luecke_bei": -5,
+   "gleich": true,
+   "gleich_bei": 0.5,
+   "laeufer_von": 3.0,
+   "laeufer_bis": 4.7,
+   "locker": true,
+   "text": "Danach bist du im Gleichgewicht. Und plötzlich läuft es leichter."
+  },
+  {
+   "bild": "defizit",
+   "titel": "DER TRICK",
+   "bedarf_bei": -5,
+   "versorgung": true,
+   "versorgung_bei": -5,
+   "luecke": true,
+   "luecke_bei": -5,
+   "sanft_bei": 0.9,
+   "laeufer_von": 0.6,
+   "laeufer_bis": 3.4,
+   "locker": true,
+   "text": "Merk dir: Starte langsam. Kleiner Sprung, kleine Lücke. Die ersten Minuten sagen nichts über deinen Lauf."
+  },
+  {
+   "bild": "schluss",
+   "frage": "AB WELCHER MINUTE?",
+   "g": 112,
+   "blase": "WANN LÄUFT'S BEI DIR?",
+   "blase_g": 76,
+   "text": "Ab welcher Minute läuft es bei dir?"
+  }
+ ]
+}

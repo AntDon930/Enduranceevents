@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-kremmen-lauft-x-kremmen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Kremmen läuft
+LOCATION:Kremmen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.kremmen.de/ne
+ ws/2/1230865/sport/kremmen-l%C3%A4uft-2026.html
+TRANSP:TRANSPARENT
+URL:https://www.kremmen.de/news/2/1230865/sport/kremmen-l%C3%A4uft-2026.ht
+ ml
+END:VEVENT
+END:VCALENDAR

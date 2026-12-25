@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-silvesterlauf-forste-5km-forste@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvesterlauf - Förste
+LOCATION:Förste\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.mtv-foerst
+ e.de/veranstaltungen/2803521/2026/12/31/silvesterlauf-2026-runter-von-der
+ -couch-laufschuhe-anziehen-und-los-am-31.12.2026
+TRANSP:TRANSPARENT
+URL:https://www.mtv-foerste.de/veranstaltungen/2803521/2026/12/31/silveste
+ rlauf-2026-runter-von-der-couch-laufschuhe-anziehen-und-los-am-31.12.2026
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-41-rvb-harlingerland-cross-waldlauf-5km-esens@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:41. RVB Harlingerland Cross-Waldlauf
+LOCATION:Esens\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.lt-schafhau
+ serwald.de/rvb-harlingerland-waldcrosslauf/
+TRANSP:TRANSPARENT
+URL:https://www.lt-schafhauserwald.de/rvb-harlingerland-waldcrosslauf/
+END:VEVENT
+END:VCALENDAR

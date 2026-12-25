@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-11-wetterauer-schottertour-82km-niddatal-ilbenstadt@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:11. Wetterauer Schottertour – Gravel Ride 82 km
+LOCATION:Niddatal-Ilbenstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 82 km\nhttp://www.rc03-ilbe
+ nstadt.de/
+TRANSP:TRANSPARENT
+URL:http://www.rc03-ilbenstadt.de/
+END:VEVENT
+END:VCALENDAR

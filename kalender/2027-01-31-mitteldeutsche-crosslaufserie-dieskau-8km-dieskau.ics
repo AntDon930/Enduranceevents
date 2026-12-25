@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-mitteldeutsche-crosslaufserie-dieskau-8km-dieskau@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Mitteldeutsche Crosslaufserie - Dieskau
+LOCATION:Dieskau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://radsport-werdau
+ .de/event_3.html
+TRANSP:TRANSPARENT
+URL:https://radsport-werdau.de/event_3.html
+END:VEVENT
+END:VCALENDAR

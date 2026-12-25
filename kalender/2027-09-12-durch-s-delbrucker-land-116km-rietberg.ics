@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-durch-s-delbrucker-land-116km-rietberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Durch's Delbrücker Land – RTF 116 km
+LOCATION:Rietberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 116 km\nhttp://www.rsc-mast
+ holte.de
+TRANSP:TRANSPARENT
+URL:http://www.rsc-mastholte.de
+END:VEVENT
+END:VCALENDAR

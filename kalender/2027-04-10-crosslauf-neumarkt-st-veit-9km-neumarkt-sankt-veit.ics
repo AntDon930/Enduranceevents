@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-crosslauf-neumarkt-st-veit-9km-neumarkt-sankt-veit@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Crosslauf - Neumarkt-St. Veit
+LOCATION:Neumarkt-Sankt Veit\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9 km\nhttps://www.crosslauf-i
+ s.de/pages/archiv/ausschreibungen/2027/CRL03.php
+TRANSP:TRANSPARENT
+URL:https://www.crosslauf-is.de/pages/archiv/ausschreibungen/2027/CRL03.ph
+ p
+END:VEVENT
+END:VCALENDAR

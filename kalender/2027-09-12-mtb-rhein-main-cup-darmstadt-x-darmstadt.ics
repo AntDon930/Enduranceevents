@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-mtb-rhein-main-cup-darmstadt-x-darmstadt@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:MTB Rhein-Main-Cup - Darmstadt – Cross-Country
+LOCATION:Darmstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.mtb-rh
+ ein-main-cup.de/pages/rennen/12.09.2027-darmstadt.php
+TRANSP:TRANSPARENT
+URL:https://www.mtb-rhein-main-cup.de/pages/rennen/12.09.2027-darmstadt.ph
+ p
+END:VEVENT
+END:VCALENDAR

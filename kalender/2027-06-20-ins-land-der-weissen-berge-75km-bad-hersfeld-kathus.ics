@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-ins-land-der-weissen-berge-75km-bad-hersfeld-kathus@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Ins Land der weißen Berge – RTF 75 km
+LOCATION:Bad Hersfeld-Kathus\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 75 km\nhttps://www.rsv-bad-
+ hersfeld.de
+TRANSP:TRANSPARENT
+URL:https://www.rsv-bad-hersfeld.de
+END:VEVENT
+END:VCALENDAR

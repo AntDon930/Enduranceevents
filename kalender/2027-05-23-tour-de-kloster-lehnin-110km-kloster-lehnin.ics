@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-tour-de-kloster-lehnin-110km-kloster-lehnin@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Tour de Kloster-Lehnin – RTF 110 km
+LOCATION:Kloster-Lehnin\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://www.svklost
+ erlehnin.de
+TRANSP:TRANSPARENT
+URL:https://www.svklosterlehnin.de
+END:VEVENT
+END:VCALENDAR

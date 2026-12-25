@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-diemel-gravel-tour-45km-hofgeismar-humme@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Diemel Gravel Tour – Gravel Ride 45 km
+LOCATION:Hofgeismar/Hümme\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 45 km\nhttps://www.huemme.o
+ rg/vereine-initiativen-verb%C3%A4nde/radfahrervere
+TRANSP:TRANSPARENT
+URL:https://www.huemme.org/vereine-initiativen-verb%C3%A4nde/radfahrervere
+END:VEVENT
+END:VCALENDAR

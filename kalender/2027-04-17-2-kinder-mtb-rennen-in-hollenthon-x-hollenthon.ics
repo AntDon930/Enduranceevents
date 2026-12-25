@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-2-kinder-mtb-rennen-in-hollenthon-x-hollenthon@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:2. Kinder MTB Rennen in Hollenthon – Cross-Country
+LOCATION:Hollenthon\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://cyclingaus
+ tria.at/index.php?option=com_events&view=event&id=95EEE84224F64EB2ABF1D64
+ D712F0B35&filter=sparten=mtb
+TRANSP:TRANSPARENT
+URL:https://cyclingaustria.at/index.php?option=com_events&view=event&id=95
+ EEE84224F64EB2ABF1D64D712F0B35&filter=sparten=mtb
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-13-sparkassen-cross-pforzheim-6-6km-pforzheim@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Sparkassen Cross Pforzheim – 6.600 m
+LOCATION:Pforzheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6.6 km\nhttps://sparkassencro
+ ss.de/ausschreibung/
+TRANSP:TRANSPARENT
+URL:https://sparkassencross.de/ausschreibung/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-herzorun-5km-herzogenaurach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:HerzoRun – 5 km Straßenlauf
+LOCATION:Herzogenaurach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.tsherzogen
+ aurach.de/own_pages/view/12
+TRANSP:TRANSPARENT
+URL:https://www.tsherzogenaurach.de/own_pages/view/12
+END:VEVENT
+END:VCALENDAR

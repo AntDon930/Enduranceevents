@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-ems-crosscup-stockstadt-10km-stockstadt-am-main@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:EMS Crosscup Stockstadt
+LOCATION:Stockstadt am Main\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ladv.de/aussc
+ hreibung/detail/50125/EMS-Cross-Cup-2027-Stockstadt.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50125/EMS-Cross-Cup-2027-Stocksta
+ dt.htm
+END:VEVENT
+END:VCALENDAR

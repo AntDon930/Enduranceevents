@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-21-serienwertung-syke-weyhe-crosslaufe-x-syke@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Serienwertung Syke-Weyhe Crossläufe
+LOCATION:Syke\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
+ /438177/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/438177/
+END:VEVENT
+END:VCALENDAR

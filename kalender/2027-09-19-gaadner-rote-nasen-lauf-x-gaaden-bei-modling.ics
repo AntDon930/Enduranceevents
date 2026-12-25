@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-gaadner-rote-nasen-lauf-x-gaaden-bei-modling@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Gaadner Rote Nasen Lauf
+LOCATION:Gaaden bei Mödling\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.rotenasenlauf
+ .at/lauf/gaadener-rote-nasen-lauf-gaaden-2027
+TRANSP:TRANSPARENT
+URL:https://www.rotenasenlauf.at/lauf/gaadener-rote-nasen-lauf-gaaden-2027
+END:VEVENT
+END:VCALENDAR

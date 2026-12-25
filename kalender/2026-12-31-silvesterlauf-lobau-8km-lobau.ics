@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-silvesterlauf-lobau-8km-lobau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvesterlauf - Löbau
+LOCATION:Löbau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://www.osc-loebau
+ -dieeisernen.de/news/1/1323077/nachrichten/silvesterlauf-2026.html
+TRANSP:TRANSPARENT
+URL:https://www.osc-loebau-dieeisernen.de/news/1/1323077/nachrichten/silve
+ sterlauf-2026.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-schlossparklauf-bad-muskau-10km-bad-muskau@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Schlossparklauf Bad Muskau
+LOCATION:Bad Muskau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://baer-service.
+ de/veranstaltung/SBM/
+TRANSP:TRANSPARENT
+URL:https://baer-service.de/veranstaltung/SBM/
+END:VEVENT
+END:VCALENDAR

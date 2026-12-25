@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-dreilander-lauf-basel-st-louis-f-weil-am-rhein-d-10km-rhein
+ -d@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Dreiländer-Lauf Basel - St. Louis/F - Weil am Rhein/D
+LOCATION:Rhein/D\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.3laenderl
+ auf.org
+TRANSP:TRANSPARENT
+URL:https://www.3laenderlauf.org
+END:VEVENT
+END:VCALENDAR

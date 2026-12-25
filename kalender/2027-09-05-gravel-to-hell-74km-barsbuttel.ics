@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-gravel-to-hell-74km-barsbuttel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Gravel to Hell – Gravel Ride 74 km
+LOCATION:Barsbüttel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 74 km\nhttp://www.fcstpauli
+ -radsport.de
+TRANSP:TRANSPARENT
+URL:http://www.fcstpauli-radsport.de
+END:VEVENT
+END:VCALENDAR

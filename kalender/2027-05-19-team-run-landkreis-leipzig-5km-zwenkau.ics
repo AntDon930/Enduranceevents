@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-19-team-run-landkreis-leipzig-5km-zwenkau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Team Run Landkreis Leipzig
+LOCATION:Zwenkau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://baer-service.d
+ e/veranstaltung/FKL/
+TRANSP:TRANSPARENT
+URL:https://baer-service.de/veranstaltung/FKL/
+END:VEVENT
+END:VCALENDAR

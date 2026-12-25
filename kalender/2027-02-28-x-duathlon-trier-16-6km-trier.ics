@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-x-duathlon-trier-16-6km-trier@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:X-Duathlon Trier
+LOCATION:Trier\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 16.6 km\nhttps://events
+ .endure-cycling.com/events/x-duathlon-trier-2027/
+TRANSP:TRANSPARENT
+URL:https://events.endure-cycling.com/events/x-duathlon-trier-2027/
+END:VEVENT
+END:VCALENDAR

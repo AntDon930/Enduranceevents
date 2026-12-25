@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-trail-du-velan-45km-bourg-saint-pierre@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Trail du Vélan
+LOCATION:Bourg-Saint-Pierre\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 45 km\nhttps://www.trail-vela
+ n.ch/
+TRANSP:TRANSPARENT
+URL:https://www.trail-velan.ch/
+END:VEVENT
+END:VCALENDAR

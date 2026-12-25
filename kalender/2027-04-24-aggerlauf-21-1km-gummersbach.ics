@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-aggerlauf-21-1km-gummersbach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Aggerlauf – 21\,1 km Halbmarathon\, zwei Runden um die Talsperre
+LOCATION:Gummersbach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://aggerlauf.d
+ e/
+TRANSP:TRANSPARENT
+URL:https://aggerlauf.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-22-roder-elbe-rtf-122km-groditz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:22. Röder-Elbe-RTF – RTF 122 km
+LOCATION:Gröditz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 122 km\nhttps://www.rsv-gro
+ editz.de
+TRANSP:TRANSPARENT
+URL:https://www.rsv-groeditz.de
+END:VEVENT
+END:VCALENDAR

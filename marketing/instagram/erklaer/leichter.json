@@ -1,0 +1,115 @@
+{
+ "thema": "Ab wann wird Laufen leichter?",
+ "seed": 55,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/10694114/",
+  "https://pubmed.ncbi.nlm.nih.gov/20056848/",
+  "https://pubmed.ncbi.nlm.nih.gov/19346973/"
+ ],
+ "_quellen": {
+  "plasma": "Sawka MN, Convertino VA et al. (2000), Med Sci Sports Exerc 32(2):332-48 (Übersicht): Mit Ausdauertraining wächst das Blutvolumen – das Plasmavolumen „usually occurs immediately“, die roten Blutkörperchen brauchen Wochen. Mehr Plasma = größeres Schlagvolumen. Keine Prozentzahl im Reel.",
+  "drei_wochen": "Murias JM et al. (2010), J Appl Physiol 108(3):621-7: acht junge und acht ältere Männer, dreimal pro Woche 45 min bei rund 70 % VO2max (Fahrradergometer): VO2max schon nach 3 Wochen signifikant höher, nach 12 Wochen +18 % (jung) bzw. +31 % (älter). Radtraining, nicht Laufen.",
+  "neun_wochen": "Scharhag-Rosenberger F et al. (2009), Med Sci Sports Exerc 41(5):1130-7 (Saarbrücken): 18 Untrainierte (42 ± 5 J.), ein Jahr lang 3 × 45 min Joggen/Gehen pro Woche bei 60 % der Herzfrequenzreserve. Herzfrequenz bei gleicher Belastung insgesamt −11 ± 7 Schläge, davon 93 % (rund −10) nach drei Monaten; in den Bahntests änderte sie sich nach der neunten Woche nicht mehr signifikant. VO2max nach zwölf Monaten +16 %, die Hälfte davon nach drei Monaten. „150 → 140“ auf der Uhr ist ein Beispiel für „rund zehn Schläge“.",
+  "faustregel": "„Gib dir neun Wochen“ ist die Verdichtung der Saarbrücker Studie, keine Garantie für jede Person."
+ },
+ "cover": {
+  "titel": [
+   "AB WANN WIRD",
+   "LAUFEN",
+   "LEICHTER?"
+  ],
+  "hervor": 2,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "angestrengt",
+  "deko": "stufen",
+  "dx": -170
+ },
+ "caption": [
+  "Ab wann wird Laufen endlich leichter? 😮‍💨",
+  "Wie lange läufst du schon? 👇",
+  "#laufen #laufanfänger #lauftraining #laufwissen #laufenlernen"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "lauf",
+   "symbol": "?",
+   "zeile": "AB WANN WIRD ES LEICHTER?",
+   "g": 84,
+   "text": "Ab wann wird Laufen endlich leichter?"
+  },
+  {
+   "bild": "meilenstein",
+   "art": "blut",
+   "stufe": 0,
+   "titel": "NACH TAGEN",
+   "wert": "MEHR BLUTPLASMA",
+   "wert_bei": 2.0,
+   "text": "Schon nach den ersten Läufen bildet dein Körper mehr Blutplasma. Dein Herz pumpt pro Schlag mehr Blut."
+  },
+  {
+   "bild": "meilenstein",
+   "art": "o2",
+   "stufe": 1,
+   "titel": "NACH 3 WOCHEN",
+   "wert": "MEHR SAUERSTOFF IM MUSKEL",
+   "wert_g": 64,
+   "wert_bei": 1.6,
+   "text": "Nach drei Wochen ist deine maximale Sauerstoffaufnahme messbar gestiegen."
+  },
+  {
+   "bild": "meilenstein",
+   "art": "puls",
+   "stufe": 2,
+   "titel": "NACH 9 WOCHEN",
+   "wert": "−10",
+   "wert_unter": "SCHLÄGE",
+   "wert_bei": 2.4,
+   "puls_von": 150,
+   "puls_bis": 140,
+   "text": "Und nach neun Wochen schlägt dein Herz im selben Tempo rund zehn Schläge langsamer.",
+   "zeile_uhr": "GLEICHES TEMPO, WENIGER PULS"
+  },
+  {
+   "bild": "woche",
+   "titel": "DAS REICHTE EINSTEIGERN",
+   "tage": [
+    0,
+    2,
+    5
+   ],
+   "dauer_text": "45",
+   "wert": "3× PRO WOCHE",
+   "unter": "JE 45 MIN JOGGEN UND GEHEN",
+   "unter_g": 72,
+   "bei": 1.2,
+   "zeile": "",
+   "text": "Dafür reichten Einsteigern drei lockere Einheiten pro Woche. Je fünfundvierzig Minuten Joggen und Gehen."
+  },
+  {
+   "bild": "figur",
+   "pose": "daumen",
+   "grund": "nacht",
+   "titel": "MERK DIR",
+   "blasen": [
+    "Gib dir 9 Wochen"
+   ],
+   "blasen_bei": [
+    0.9
+   ],
+   "zeile": "DANN WIRD ES LEICHTER",
+   "g": 88,
+   "text": "Merk dir: Gib dir neun Wochen. Dann fühlt sich dasselbe Tempo leichter an."
+  },
+  {
+   "bild": "schluss",
+   "frage": "WIE LANGE LÄUFST DU SCHON?",
+   "g": 88,
+   "blase": "TAGE? WOCHEN? JAHRE?",
+   "blase_g": 72,
+   "text": "Wie lange läufst du schon?"
+  }
+ ]
+}

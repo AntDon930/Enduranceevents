@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-delme-classics-123km-delmenhorst@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Delme-Classics – RTF 123 km
+LOCATION:Delmenhorst\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 123 km\nhttp://www.radsport
+ verein-urania.de
+TRANSP:TRANSPARENT
+URL:http://www.radsportverein-urania.de
+END:VEVENT
+END:VCALENDAR

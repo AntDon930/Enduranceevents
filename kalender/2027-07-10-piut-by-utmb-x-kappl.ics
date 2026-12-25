@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-10-piut-by-utmb-x-kappl@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:PIUT by UTMB
+LOCATION:Kappl\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://piut.utmb.world/d
+ e
+TRANSP:TRANSPARENT
+URL:https://piut.utmb.world/de
+END:VEVENT
+END:VCALENDAR

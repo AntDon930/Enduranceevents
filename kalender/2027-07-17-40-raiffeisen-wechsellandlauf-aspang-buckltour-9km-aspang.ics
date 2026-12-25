@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-40-raiffeisen-wechsellandlauf-aspang-buckltour-9km-aspang@a
+ ntdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:40. Raiffeisen Wechsellandlauf Aspang (Buckltour)
+LOCATION:Aspang\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9 km\nhttps://buckltour.at/e
+ vents/wechsellandlauf
+TRANSP:TRANSPARENT
+URL:https://buckltour.at/events/wechsellandlauf
+END:VEVENT
+END:VCALENDAR

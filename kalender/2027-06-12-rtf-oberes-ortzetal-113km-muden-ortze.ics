@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-rtf-oberes-ortzetal-113km-muden-ortze@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:RTF Oberes Örtzetal – RTF 113 km
+LOCATION:Müden-Örtze\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 113 km\nhttps://www.mtv-mue
+ den.de/unsere-sportangebote/rtf/
+TRANSP:TRANSPARENT
+URL:https://www.mtv-mueden.de/unsere-sportangebote/rtf/
+END:VEVENT
+END:VCALENDAR

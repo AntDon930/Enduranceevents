@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-19-rtf-rund-um-den-petersberg-118km-wolfen@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:19. RTF 'Rund um den Petersberg' – RTF 118 km
+LOCATION:Wolfen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 118 km\nhttp://www.rsv-wolf
+ en1950.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-wolfen1950.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-10-m-net-firmenlauf-augsburg-5km-augsburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:M-net Firmenlauf Augsburg
+LOCATION:Augsburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.m-net-firm
+ enlauf-augsburg.de/
+TRANSP:TRANSPARENT
+URL:https://www.m-net-firmenlauf-augsburg.de/
+END:VEVENT
+END:VCALENDAR

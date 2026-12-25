@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-25-altdorfer-wallenstein-halbmarathon-5km-altdorf-bei-nurnberg
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Altdorfer Wallenstein Halbmarathon
+LOCATION:Altdorf bei Nürnberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
+ com/438616/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/438616/
+END:VEVENT
+END:VCALENDAR

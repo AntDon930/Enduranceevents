@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-fruhjahrslauf-der-lgv-marathon-giessen-10km-giessen@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Frühjahrslauf der LGV Marathon Giessen – 10 km Lauf
+LOCATION:Gießen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://lgv-marathon.
+ de/fruehjahrslauf/
+TRANSP:TRANSPARENT
+URL:https://lgv-marathon.de/fruehjahrslauf/
+END:VEVENT
+END:VCALENDAR

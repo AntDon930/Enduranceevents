@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-angerberger-trailrun-marsch-x-angerberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Angerberger Trailrun-Marsch
+LOCATION:Angerberg\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.eldorado-festi
+ val.at/trailrun_marsch/
+TRANSP:TRANSPARENT
+URL:https://www.eldorado-festival.at/trailrun_marsch/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-rtf-rund-um-luneburg-116km-luneburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:RTF Rund um Lüneburg – RTF 116 km
+LOCATION:Lüneburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 116 km\nhttp://www.rtf-luen
+ eburg.de
+TRANSP:TRANSPARENT
+URL:http://www.rtf-lueneburg.de
+END:VEVENT
+END:VCALENDAR

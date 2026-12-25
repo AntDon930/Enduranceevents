@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-05-chemnitzer-friedenslauf-x-chemnitz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Chemnitzer Friedenslauf
+LOCATION:Chemnitz\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.lauf-kultour.
+ de/chemnitzer-friedenslauf/
+TRANSP:TRANSPARENT
+URL:https://www.lauf-kultour.de/chemnitzer-friedenslauf/
+END:VEVENT
+END:VCALENDAR

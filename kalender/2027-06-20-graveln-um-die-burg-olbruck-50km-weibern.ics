@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-graveln-um-die-burg-olbruck-50km-weibern@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Graveln um die Burg Olbrück – Gravel Tour 50 km
+LOCATION:Weibern\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 50 km\nhttps://www.rsc-weib
+ ern.de/index.php?option=com_content&view=article&id=7&Itemid=143&lang=de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-weibern.de/index.php?option=com_content&view=article&i
+ d=7&Itemid=143&lang=de
+END:VEVENT
+END:VCALENDAR

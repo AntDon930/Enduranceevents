@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-osterreichische-meisterschaft-und-osterreichisch-0-7h-hennd
+ orf-am-wallersee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Österreichische Meisterschaft und Österreichische Staatsmeistersch
+ aft Cyclocross Gut Aiderbichl – Cyclocross 40 min
+LOCATION:Henndorf am Wallersee\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Cyclecross\nLänge: 40 min\nhttps://www.lrv
+ -salzburg.at
+TRANSP:TRANSPARENT
+URL:https://www.lrv-salzburg.at
+END:VEVENT
+END:VCALENDAR

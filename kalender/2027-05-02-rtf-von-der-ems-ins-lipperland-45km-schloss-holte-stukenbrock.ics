@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-rtf-von-der-ems-ins-lipperland-45km-schloss-holte-stukenbro
+ ck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:RTF Von der Ems ins Lipperland – RTF 45 km
+LOCATION:Schloß Holte-Stukenbrock\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 45 km\nhttps://psv-stukenbr
+ ock-senne.de/
+TRANSP:TRANSPARENT
+URL:https://psv-stukenbrock-senne.de/
+END:VEVENT
+END:VCALENDAR

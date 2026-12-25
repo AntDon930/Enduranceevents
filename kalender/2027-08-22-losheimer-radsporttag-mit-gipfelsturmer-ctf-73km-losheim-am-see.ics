@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-losheimer-radsporttag-mit-gipfelsturmer-ctf-73km-losheim-am
+ -see@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Losheimer Radsporttag mit Gipfelstürmer-CTF – CTF 73 km
+LOCATION:Losheim am See\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 73 km\nhttp://www.los
+ heimer-gipfelstuermer-CTF.de
+TRANSP:TRANSPARENT
+URL:http://www.losheimer-gipfelstuermer-CTF.de
+END:VEVENT
+END:VCALENDAR

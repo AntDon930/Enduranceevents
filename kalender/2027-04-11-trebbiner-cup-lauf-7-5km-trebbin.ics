@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-trebbiner-cup-lauf-7-5km-trebbin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Trebbiner CUP Lauf – 7\,5 km Lauf
+LOCATION:Trebbin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.5 km\nhttps://trebbin-lauf
+ .de/lauf/
+TRANSP:TRANSPARENT
+URL:https://trebbin-lauf.de/lauf/
+END:VEVENT
+END:VCALENDAR

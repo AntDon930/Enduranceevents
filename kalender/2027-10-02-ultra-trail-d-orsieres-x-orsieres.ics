@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-02-ultra-trail-d-orsieres-x-orsieres@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Ultra-Trail d'Orsières
+LOCATION:Orsières\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.runthroughtrai
+ ls.com/ultra-trail-dorsieres/
+TRANSP:TRANSPARENT
+URL:https://www.runthroughtrails.com/ultra-trail-dorsieres/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-16-zugspitz-gipfelsturm-121-7km-munchen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270718
+SUMMARY:Zugspitz-Gipfelsturm
+LOCATION:München\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 121.7 km\nhttps://www.laufcoa
+ ches.com/zugspitz-gipfelsturm
+TRANSP:TRANSPARENT
+URL:https://www.laufcoaches.com/zugspitz-gipfelsturm
+END:VEVENT
+END:VCALENDAR

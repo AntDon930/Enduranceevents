@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-erc-rur-und-mehr-162km-erkelenz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:ERC - Rur und mehr – Radmarathon 162 km
+LOCATION:Erkelenz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 162 km\nhttps://www.erc-ev.
+ de
+TRANSP:TRANSPARENT
+URL:https://www.erc-ev.de
+END:VEVENT
+END:VCALENDAR

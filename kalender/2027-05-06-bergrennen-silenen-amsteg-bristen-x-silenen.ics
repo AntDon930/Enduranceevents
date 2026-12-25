@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-bergrennen-silenen-amsteg-bristen-x-silenen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Bergrennen Silenen-Amsteg-Bristen – Hobbyrennen
+LOCATION:Silenen\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttps://www.vmc-silenen.
+ ch/bergrennen_silenen-amsteg-bristen
+TRANSP:TRANSPARENT
+URL:https://www.vmc-silenen.ch/bergrennen_silenen-amsteg-bristen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-02-pipeline-trail-wormser-hohenweg-43km-partenen@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Pipeline Trail Wormser Höhenweg
+LOCATION:Partenen\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 43 km\nhttps://atleta.cc/e/dH
+ vrYyJyuP9i
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvrYyJyuP9i
+END:VEVENT
+END:VCALENDAR

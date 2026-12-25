@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-muttenz-marathon-5km-muttenz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Muttenz Marathon
+LOCATION:Muttenz\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.igom.ch/wA
+ ssets/docs/2025-IGOM-Beschreibung-Grossanlass-Muttenz-Marathon.pdf
+TRANSP:TRANSPARENT
+URL:https://www.igom.ch/wAssets/docs/2025-IGOM-Beschreibung-Grossanlass-Mu
+ ttenz-Marathon.pdf
+END:VEVENT
+END:VCALENDAR

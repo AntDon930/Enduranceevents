@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-brevet-dithmarschen-360-207km-busum@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Brevet Dithmarschen 360° – Brevet 207 km
+LOCATION:Büsum\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 207 km\nhttps://www.nortorf
+ .bike/veranstaltungen/brevet-dithmarschen-360/
+TRANSP:TRANSPARENT
+URL:https://www.nortorf.bike/veranstaltungen/brevet-dithmarschen-360/
+END:VEVENT
+END:VCALENDAR

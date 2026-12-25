@@ -1,0 +1,129 @@
+{
+ "thema": "Musst du das Laufband auf 1 % stellen?",
+ "seed": 53,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/8887211/",
+  "https://pubmed.ncbi.nlm.nih.gov/30847825/"
+ ],
+ "_quellen": {
+  "ein_prozent": "Jones AM, Doust JH (1996), J Sports Sci 14(4):321-7: neun trainierte Läufer, je 6 min bei 2,92 / 3,33 / 3,75 / 4,17 / 4,58 / 5,0 m/s auf dem Laufband (0–3 % Steigung) und draußen auf ebener Straße. Bei den zwei langsamsten Tempi (10,5 und 12 km/h = 5:43 und 5:00 min/km) unterschied sich die Sauerstoffaufnahme draußen nicht von 0 % ODER 1 %. Ab 3,75 m/s (13,5 km/h = 4:27 min/km, im Reel „vier dreißig“) war 0 % signifikant leichter als draußen, 1 % passte. Die Autoren selbst empfehlen pauschal 1 % – die Grenze im Reel folgt aus ihren Einzelergebnissen.",
+  "meta": "Miller JR et al. (2019), Sports Med 49(5):763-82, Metaanalyse von 34 Crossover-Studien: Bei submaximalem Tempo ist die Sauerstoffaufnahme auf dem motorisierten Laufband bei 0 % ähnlich wie draußen (−0,55 ± 0,93 ml/kg/min), bei 1 % ebenfalls (+0,37 ± 1,12).",
+  "faustregel": "„Schneller als 4:30: 1 %, sonst flach“ ist die Verdichtung beider Arbeiten, keine wörtliche Empfehlung der Studien. Zwischen 5:00 und 4:30 min/km gibt es keinen Messpunkt."
+ },
+ "cover": {
+  "titel": [
+   "LAUFBAND",
+   "AUF 1 %",
+   "STELLEN?"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "laeufer",
+  "mund": "laecheln",
+  "deko": "keil",
+  "keil_text": "1 %",
+  "dx": -140,
+  "etikett": "MYTHBUSTER"
+ },
+ "caption": [
+  "Musst du das Laufband auf 1 % stellen? 🏃",
+  "Laufband oder draußen: Was läufst du im Winter? 👇",
+  "#laufband #laufen #lauftraining #laufwissen #mythbuster"
+ ],
+ "szenen": [
+  {
+   "bild": "band",
+   "titel": "1 % STEIGUNG – MUSS DAS SEIN?",
+   "anzeige": "1 %",
+   "grad": 5,
+   "grad_bei": 0.6,
+   "zeile": "",
+   "text": "Musst du das Laufband auf ein Prozent Steigung stellen?",
+   "titel_g": 64
+  },
+  {
+   "bild": "band",
+   "titel": "DIE IDEE",
+   "anzeige": "1 %",
+   "grad": 5,
+   "grad_bei": 2.6,
+   "wind": "fehlt",
+   "wind_bei": 0.9,
+   "zeile": "STEIGUNG STATT FAHRTWIND",
+   "zeile_bei": 3.0,
+   "text": "Die Idee dahinter: Drinnen fehlt der Fahrtwind. Die Steigung soll das ausgleichen."
+  },
+  {
+   "bild": "tempowahl",
+   "titel": "IM TEST GEMESSEN",
+   "karten": [
+    [
+     "AB 4:30 /KM",
+     "1 %",
+     "= WIE DRAUSSEN",
+     "coral",
+     9
+    ]
+   ],
+   "bei": [
+    1.6
+   ],
+   "text": "Im Test stimmte das aber erst ab einem Tempo von vier Minuten dreißig pro Kilometer.",
+   "platzhalter": "UND LANGSAMER?",
+   "platzhalter_bei": 3.4
+  },
+  {
+   "bild": "tempowahl",
+   "titel": "IM TEST GEMESSEN",
+   "karten": [
+    [
+     "AB 4:30 /KM",
+     "1 %",
+     "= WIE DRAUSSEN",
+     "coral",
+     9
+    ],
+    [
+     "5:00 /KM UND LANGSAMER",
+     "0 %",
+     "= WIE DRAUSSEN",
+     "gruen",
+     0
+    ]
+   ],
+   "bei": [
+    -1,
+    0.6
+   ],
+   "aktiv": 1,
+   "text": "Bei fünf Minuten pro Kilometer und langsamer war null Prozent genauso anstrengend wie draußen."
+  },
+  {
+   "bild": "figur",
+   "pose": "daumen",
+   "grund": "nacht",
+   "titel": "FAUSTREGEL",
+   "blasen": [
+    "< 4:30 /km: 1 %",
+    "sonst: 0 %"
+   ],
+   "blasen_bei": [
+    1.2,
+    3.6
+   ],
+   "blasen_g": 72,
+   "zeile": "LANGSAM? LASS ES FLACH",
+   "g": 84,
+   "text": "Faustregel: Schneller als vier dreißig? Ein Prozent. Sonst lass das Band flach."
+  },
+  {
+   "bild": "schluss",
+   "frage": "LAUFBAND ODER DRAUSSEN?",
+   "g": 92,
+   "blase": "UND IM WINTER?",
+   "blase_g": 80,
+   "text": "Laufband oder draußen: Was läufst du im Winter?"
+  }
+ ]
+}

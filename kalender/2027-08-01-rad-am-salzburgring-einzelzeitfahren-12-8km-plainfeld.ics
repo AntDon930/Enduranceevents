@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-rad-am-salzburgring-einzelzeitfahren-12-8km-plainfeld@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Rad am Salzburgring – Einzelzeitfahren – Einzelzeitfahren 12.8 km
+LOCATION:Plainfeld\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Zeitfahren\nLänge: 12.8 km\nhttps://www.ra
+ dteamsalzburg.at/rad-am-salzburg-ring/
+TRANSP:TRANSPARENT
+URL:https://www.radteamsalzburg.at/rad-am-salzburg-ring/
+END:VEVENT
+END:VCALENDAR

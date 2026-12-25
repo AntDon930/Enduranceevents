@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-the-24-hours-of-mannheim-seckenheim-24h-mannheim@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:The 24 Hours of Mannheim-Seckenheim – 24 hr
+LOCATION:Mannheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 24 h\nhttps://my.raceresult.
+ com/433104/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/433104/
+END:VEVENT
+END:VCALENDAR

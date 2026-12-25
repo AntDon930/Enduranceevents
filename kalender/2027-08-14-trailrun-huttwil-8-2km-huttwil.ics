@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-trailrun-huttwil-8-2km-huttwil@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Trailrun Huttwil – 8\,2 km HUTTWIL-Trail\, ca. 320 Hm\, für U20 un
+ d Erwachsene.
+LOCATION:Huttwil\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8.2 km\nhttps://www.trailrun-
+ huttwil.ch/
+TRANSP:TRANSPARENT
+URL:https://www.trailrun-huttwil.ch/
+END:VEVENT
+END:VCALENDAR

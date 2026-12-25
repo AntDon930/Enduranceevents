@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-10-lcc-summer-night-race-team-und-firmenlauf-10km-wien@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:LCC Summer Night Race Team- und Firmenlauf – 10 km Lauf in Dreiert
+ eams
+LOCATION:Wien\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.lcc-wien.
+ at/index.php?option=com_content&view=article&id=312%3A300611-firmenlauf&c
+ atid=42%3Alauf
+TRANSP:TRANSPARENT
+URL:https://www.lcc-wien.at/index.php?option=com_content&view=article&id=3
+ 12%3A300611-firmenlauf&catid=42%3Alauf
+END:VEVENT
+END:VCALENDAR

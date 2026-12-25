@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-31-berner-team-ol-x-ins@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Berner Team OL
+LOCATION:Ins\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://bernerteamol.ch/
+TRANSP:TRANSPARENT
+URL:https://bernerteamol.ch/
+END:VEVENT
+END:VCALENDAR

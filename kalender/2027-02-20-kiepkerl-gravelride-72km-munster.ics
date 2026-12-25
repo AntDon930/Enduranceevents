@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-kiepkerl-gravelride-72km-munster@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Kiepkerl Gravelride – Gravel Ride 72 km
+LOCATION:Münster\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 72 km\nhttps://www.rsv-muen
+ ster.de
+TRANSP:TRANSPARENT
+URL:https://www.rsv-muenster.de
+END:VEVENT
+END:VCALENDAR
