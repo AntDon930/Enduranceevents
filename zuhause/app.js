@@ -159,7 +159,7 @@
   const fotos = (art, id, liste) => (liste && liste.length ? '<div class="fotos">' + liste.map((f, i) => '<button type="button" class="foto" data-a="foto" data-art="' + art + '" data-id="' + esc(id) + '" data-i="' + i + '" aria-label="Foto ' + (i + 1) + ' vergrößern">' + bild(f) + '</button>').join('') + '</div>' : '');
 
   /* ---------- Bausteine ---------- */
-  const abschnitt = (titel, inhalt, rechts) => '<section><div class="abschnitt"><h2>' + esc(titel) + '</h2>' + (rechts || '') + '</div>' + inhalt + '</section>';
+  const abschnitt = (titel, inhalt, rechts, ziel) => '<section><div class="abschnitt"><h2>' + (ziel ? '<a href="' + ziel + '">' + esc(titel) + I.weiter + '</a>' : esc(titel)) + '</h2>' + (rechts || '') + '</div>' + inhalt + '</section>';
   const liste = (zeilen, leer) => (zeilen.length ? '<ul class="liste">' + zeilen.map((z) => '<li>' + z + '</li>').join('') + '</ul>' : '<p class="leer">' + esc(leer) + '</p>');
   const seite = (titel, unter, rechts) => '<div class="titel"><div><h1 tabindex="-1">' + esc(titel) + '</h1>' + (unter ? '<p>' + esc(unter) + '</p>' : '') + '</div>' + (rechts ? '<div class="knoepfe">' + rechts + '</div>' : '') + '</div>';
   const seiteHaus = (h, titel, unter, rechts) => '<div class="titel"><div class="mit-schild"><span class="schild" aria-hidden="true">' + esc(h.nr) + '</span><div><h1 tabindex="-1">' + esc(titel) + '</h1><p>' + esc(unter) + '</p></div></div>' + (rechts ? '<div class="knoepfe">' + rechts + '</div>' : '') + '</div>';
@@ -269,16 +269,18 @@
     /* Drei Ordner als Kacheln, dahinter je eine Liste. Mit der Kennung einer
      * Wohnung oder eines Hauses zeigt derselbe Weg nur, was dazugehört. */
     dokumente(ordner, bereich) {
+      if (ordner === 'alle') ordner = '';
       const mieter = ich.rolle === 'mieter', w = bereich && finde(S.wohnungen, bereich), h = bereich && hausVon(bereich);
       if (bereich && (mieter || !(w ? R.meine(S, ich, w.id) : h && R.haus(S, ich, h.id)))) return SEITEN.fehlt();
       const o = ORDNER.find((x) => x[0] === ordner), ziel = w && mieterVon(w.id) ? w.id : '';
       if (ordner && !o) return SEITEN.fehlt();
-      const neu = (mieter ? ich.wohnung : !bereich || ziel) ? knopf('hochladen', mieter ? 'Dokument hochladen' : 'Dokument bereitstellen', { i: I.plus, id: ziel + '/' + (o ? o[3] : '') }) : '';
-      if (!o) return seite('Dokumente', w ? ortVon({ haus: w.haus, wohnung: w.id }) : mieter ? 'Alles zur Wohnung an einem Ort' : 'Alle Dokumente zu den eigenen Wohnungen', neu) + kacheln(bereich);
+      const neu = (mieter ? ich.wohnung : !bereich || ziel) ? knopf('hochladen', 'Dokument hochladen', { i: I.plus, id: ziel + '/' + (o ? o[3] : '') }) : '';
+      const zumBereich = h ? zurueck('#/haus/' + esc(h.id), hausName(h)) : w ? zurueck('#/wohnung/' + esc(w.id), (mieterVon(w.id) || { name: w.lage }).name) : '';
+      if (!o) return zumBereich + seite('Dokumente', h ? hausName(h) : w ? ortVon({ haus: w.haus, wohnung: w.id }) : mieter ? 'Alles zur Wohnung an einem Ort' : 'Alle Dokumente zu den eigenen Wohnungen', neu) + kacheln(bereich);
       const ds = ordnerInhalt(o[0], bereich), zeile = (d) => dokumentZeile(d, !mieter && !w);
       let inhalt = '<section>' + liste(ds.map(zeile), 'Hier liegt noch nichts.') + '</section>';
       if (o[0] === 'jahresabrechnung' && ds.length) inhalt = [...new Set(ds.map(jahrVon))].sort((a, b) => b - a).map((j) => abschnitt(String(j), liste(ds.filter((d) => jahrVon(d) === j).map(zeile), ''))).join('');
-      return (h ? zurueck('#/haus/' + esc(h.id), hausName(h)) : w ? zurueck('#/wohnung/' + esc(w.id), (mieterVon(w.id) || { name: w.lage }).name) : zurueck('#/dokumente', 'Dokumente')) + seite(o[1], h ? hausName(h) : w ? ortVon({ haus: w.haus, wohnung: w.id }) : '', neu) + inhalt;
+      return zurueck('#/dokumente' + (bereich ? '/alle/' + esc(bereich) : ''), bereich ? 'Dokumente' + (h ? ', ' + hausName(h) : mieterVon(w.id) ? ' von ' + mieterVon(w.id).name : '') : 'Dokumente') + seite(o[1], h ? hausName(h) : w ? ortVon({ haus: w.haus, wohnung: w.id }) : '', neu) + inhalt;
     },
     daten() {
       const w = finde(S.wohnungen, ich.wohnung);
@@ -301,7 +303,7 @@
         '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section></div><div>' +
         meldungsListe(v ? 'Offene Meldungen' : 'In meinen Wohnungen', meldungen().filter((m) => m.haus === id && offen(m) && !nurInfo(m)), 'Nichts offen.') +
         (v ? abschnitt('To-dos', liste(todos((t) => t.haus === id).map((t) => todoZeile(t)), 'Keine To-dos.'), plus('todo', 'To-do', h.id)) : '') + terminListe(id, v ? plus('termin-neu', 'Termin', h.id) : '') +
-        abschnitt('Dokumente', kacheln(id)) +
+        abschnitt('Dokumente', kacheln(id), '', '#/dokumente/alle/' + esc(id)) +
         (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') +
         abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + infoListe(id) + '</div></div>';
     },
@@ -312,7 +314,7 @@
       const kopf = v ? (p ? knopf('auszug', 'Auszug eintragen', { id: id, k: 'knopf zwei' }) : knopf('mieter-neu', 'Mieter eintragen', { i: I.plus, id: id })) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id + '/' + id });
       return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, p ? p.name : 'Zurzeit frei', w.lage + ', ' + w.qm + ' m²' + (v && e ? ', Vermieter: ' + e.name : ''), kopf) +
         '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p)) : '') + '</div><div>' +
-        abschnitt('Dokumente', kacheln(id), p ? plus('hochladen', 'Bereitstellen', id) : '') +
+        abschnitt('Dokumente', kacheln(id), p ? plus('hochladen', 'Hochladen', id) : '', '#/dokumente/alle/' + esc(id)) +
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') +
         abschnitt('Erledigt in der Wohnung', liste(protokoll((x) => x.wohnung === id).map((x) => protokollZeile(x)), 'Noch nichts eingetragen.')) + '</div></div>';
     },
@@ -604,13 +606,13 @@
       const m = ich.rolle === 'mieter', eigene = m && finde(S.wohnungen, ich.wohnung), opt = m ? [] : ortswahl(true);
       if (m ? !eigene : !opt.length) { hinweis('Es gibt noch keinen Mieter, für den ein Dokument abgelegt werden kann.'); return; }
       const w0 = wId && finde(S.wohnungen, wId);
-      formular(m ? 'Dokument hochladen' : 'Dokument bereitstellen', (m ? [] : [{ n: 'ort', typ: 'wahl', label: 'Für wen?', opt: opt, wert: w0 ? w0.haus + '/' + w0.id : '', pflicht: true }]).concat([
-        { n: 'art', typ: 'wahl', label: 'Art', opt: VERTRAG.concat(['Jahresabrechnung', 'Sonstiges']).map((a) => [a, a]), wert: art0 || (m ? 'Sonstiges' : '') }, { n: 'jahr', typ: 'number', label: 'Für welches Jahr?', wert: +heute().slice(0, 4) - 1, pflicht: true, versteckt: true }, { n: 'titel', label: 'Bezeichnung', hilfe: 'Leer lassen, dann gilt die Art' }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE }]), m ? 'Hochladen' : 'Bereitstellen', async (f) => {
+      formular('Dokument hochladen', (m ? [] : [{ n: 'ort', typ: 'wahl', label: 'Für wen?', opt: opt, wert: w0 ? w0.haus + '/' + w0.id : '', pflicht: true }]).concat([
+        { n: 'art', typ: 'wahl', label: 'Art', opt: VERTRAG.concat(['Jahresabrechnung', 'Sonstiges']).map((a) => [a, a]), wert: art0 || (m ? 'Sonstiges' : '') }, { n: 'jahr', typ: 'number', label: 'Für welches Jahr?', wert: +heute().slice(0, 4) - 1, pflicht: true, versteckt: true }, { n: 'titel', label: 'Bezeichnung', hilfe: 'Leer lassen, dann gilt die Art' }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE }]), 'Hochladen', async (f) => {
         const abrechnung = f.art === 'Jahresabrechnung', jahr = +f.jahr;
         if (abrechnung && !(Number.isInteger(jahr) && jahr >= 1990 && jahr <= 2100)) return 'Bitte das Jahr prüfen.';
         const datei = await dateiInhalt(f.datei);
         const w = finde(S.wohnungen, m ? ich.wohnung : f.ort.split('/')[1]);
-        aendern(() => S.dokumente.push({ id: neueId('d'), haus: w.haus, wohnung: w.id, mieter: m ? ich.id : mieterVon(w.id).id, titel: f.titel || f.art + (abrechnung ? ' ' + jahr : ''), art: f.art, jahr: abrechnung ? jahr : undefined, datum: heute(), von: ich.id, datei: datei.name, inhalt: datei.inhalt }), m ? 'Hochgeladen' : 'Bereitgestellt. Der Mieter sieht es unter Dokumente.');
+        aendern(() => S.dokumente.push({ id: neueId('d'), haus: w.haus, wohnung: w.id, mieter: m ? ich.id : mieterVon(w.id).id, titel: f.titel || f.art + (abrechnung ? ' ' + jahr : ''), art: f.art, jahr: abrechnung ? jahr : undefined, datum: heute(), von: ich.id, datei: datei.name, inhalt: datei.inhalt }), m ? 'Hochgeladen' : 'Hochgeladen. Der Mieter sieht es unter Dokumente.');
       }, (form) => { form.querySelector('[data-feld=jahr]').hidden = form.elements.art.value !== 'Jahresabrechnung'; });
     },
     /* Unterlagen zu einer Meldung, zum Beispiel das Angebot der Firma. */
