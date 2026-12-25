@@ -1,0 +1,51 @@
+/* Zuhause - wer sieht und darf was. Eine einzige Stelle für alle drei
+ * Zugänge, ohne Oberfläche, damit scripts/zuhause_pruefen.js sie testen kann.
+ *
+ * ACHTUNG: Im Prototyp laufen diese Regeln nur im Browser. Das ist KEIN
+ * Schutz. Vor echten Daten müssen dieselben Regeln auf dem Server gelten. */
+(function (G) {
+  'use strict';
+  const finde = (liste, id) => liste.find((x) => x.id === id);
+
+  /* Gehört diese Wohnung zu mir - als Mieter oder als Vermieter? */
+  function meine(S, ich, wId) {
+    const w = wId && finde(S.wohnungen, wId);
+    if (!w) return false;
+    if (ich.rolle === 'mieter') return ich.wohnung === wId;
+    if (ich.rolle === 'vermieter') return w.vermieter === ich.id;
+    return ich.rolle === 'verwaltung';
+  }
+  const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || S.wohnungen.some((w) => w.haus === hId && meine(S, ich, w.id));
+  /* Wohnungsbezogenes sieht nur, wem die Wohnung gehört oder wer dort wohnt;
+   * was das ganze Haus betrifft, sehen alle im Haus. */
+  const sieht = (S, ich, x) => (x.wohnung ? meine(S, ich, x.wohnung) : haus(S, ich, x.haus));
+
+  const R = {
+    meine: meine,
+    haus: haus,
+    meldung(S, ich, m) {
+      /* Aufträge des Vermieters gehen den Mieter nichts an. */
+      if (ich.rolle === 'mieter' && m.art === 'auftrag') return false;
+      /* Zur Wohnung nur die eigenen: Der Nachmieter sieht nichts vom Vorgänger. */
+      if (ich.rolle === 'mieter' && m.wohnung) return (m.mieter || m.von) === ich.id;
+      return sieht(S, ich, m);
+    },
+    protokoll(S, ich, p) {
+      if (ich.rolle === 'mieter' && p.wohnung) return false;
+      return sieht(S, ich, p);
+    },
+    /* Ein Dokument gehört zu Mieter UND Wohnung: Der Nachmieter sieht nichts vom Vorgänger. */
+    dokument: (S, ich, d) => (ich.rolle === 'mieter' ? d.mieter === ich.id : meine(S, ich, d.wohnung)),
+    person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
+    /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
+    kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
+    /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
+    melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
+    verwalten: (ich) => ich.rolle === 'verwaltung',
+    freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
+    /* Über der Grenze fragt die App zuerst den Vermieter. Notfälle, eigene
+     * Aufträge des Vermieters und Arbeiten am Haus gehen direkt in Bearbeitung. */
+    naechsterStatus: (S, m, kosten, notfall) => (m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'bearbeitung')
+  };
+  if (typeof module !== 'undefined') module.exports = R; else G.ZuhauseRechte = R;
+})(typeof window !== 'undefined' ? window : globalThis);

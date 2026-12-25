@@ -1,0 +1,130 @@
+/* Zuhause - Beispieldaten des Prototyps.
+ *
+ * ALLES HIER IST ERFUNDEN: Häuser, Personen, Beträge, Telefonnummern.
+ * Dieses Repository ist öffentlich - hier kommen niemals echte Mieter-,
+ * Vermieter- oder Zugangsdaten hinein.
+ *
+ * Die Daten sind relativ zum heutigen Tag, damit die Vorführung immer
+ * aktuell wirkt. */
+(function (G) {
+  'use strict';
+  const zwei = (n) => String(n).padStart(2, '0');
+  const iso = (d) => d.getFullYear() + '-' + zwei(d.getMonth() + 1) + '-' + zwei(d.getDate());
+  const vonIso = (s) => new Date(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), 12);
+  function tag(n) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return iso(d); }
+  const zeit = (n, uhr) => tag(n) + 'T' + uhr;
+
+  /* Nächster Termin einer wiederkehrenden Aufgabe, immer nach `nach`.
+   * rhythmus: { art: 'woche', tage: [1..7] } (1 = Montag) | { art: 'monat', alle: 1|3|6|12, seit: Datum } | null */
+  function naechster(rhythmus, nach) {
+    if (!rhythmus) return null;
+    if (rhythmus.art === 'woche') {
+      const d = vonIso(nach);
+      for (let i = 0; i < 7; i++) { d.setDate(d.getDate() + 1); if (rhythmus.tage.includes(d.getDay() || 7)) return iso(d); }
+      return null;
+    }
+    const s = vonIso(rhythmus.seit);
+    for (let k = 1; k < 2400; k++) {
+      const m = s.getMonth() + k * rhythmus.alle;
+      const letzter = new Date(s.getFullYear(), m + 1, 0).getDate();
+      const d = iso(new Date(s.getFullYear(), m, Math.min(s.getDate(), letzter), 12));
+      if (d > nach) return d;
+    }
+    return null;
+  }
+
+  function beispieldaten() {
+    const jahr = new Date().getFullYear();
+    const vj = jahr - 1;
+    const heuteTag = new Date().getDay() || 7;
+    const andererTag = ((heuteTag + 2) % 7) + 1;
+    const lage = ['EG links', 'EG rechts', '1. OG links', '1. OG rechts', '2. OG links', '2. OG rechts', '3. OG links', '3. OG rechts'];
+    const wohnungen = [];
+    const haus = (id, qm, v) => qm.forEach((q, i) => wohnungen.push({ id: id + (i + 1), haus: id, lage: lage[i], qm: q, vermieter: v[i] }));
+    haus('l', [62, 74, 62, 74, 62, 74, 58, 70], ['falk', 'falk', 'seidl', 'falk', 'falk', 'seidl', 'falk', 'falk']);
+    haus('a', [48, 66, 48, 66, 48, 66], ['falk', 'seidl', 'falk', 'falk', 'falk', 'falk']);
+    haus('k', [55, 68, 55, 68, 55, 68], ['falk', 'falk', 'falk', 'falk', 'falk', 'falk']);
+
+    const personen = [
+      { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
+      { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
+      { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
+    ];
+    const mieter = (id, name, wohnung, geboren, seit, kalt, neben) => {
+      personen.push({ id: id, name: name, rolle: 'mieter', wohnung: wohnung, geboren: geboren, seit: seit, kalt: kalt, neben: neben, kaution: kalt * 3,
+        mail: name.toLowerCase().replace(/\s+/g, '.') + '@example.org', tel: '0171 39200 ' + (20 + personen.length) });
+    };
+    mieter('hartmann', 'Julia Hartmann', 'l3', '1991-03-14', '2023-05-01', 1180, 240);
+    mieter('berger', 'Anna Berger', 'l6', '1978-06-21', '2021-02-15', 1390, 265);
+    mieter('peters', 'Jonas Peters', 'a2', '1988-12-17', '2020-07-01', 1210, 235);
+    mieter('wirth', 'Paul Wirth', 'l1', '1969-02-08', '2015-04-01', 990, 230);
+    mieter('kaltenbach', 'Ines Kaltenbach', 'l2', '1994-10-11', '2022-09-01', 1360, 260);
+    mieter('fendt', 'Omar Fendt', 'l4', '1983-01-25', '2019-03-01', 1290, 255);
+    mieter('lohse', 'Greta Lohse', 'l5', '1957-07-03', '2009-11-01', 870, 230);
+    mieter('novak', 'Petr Novak', 'l8', '1996-01-30', '2024-08-01', 1420, 260);
+    mieter('lang', 'Christine Lang', 'a1', '1959-09-08', '2012-04-01', 760, 185);
+    mieter('yilmaz', 'Deniz Yilmaz', 'a3', '1984-11-02', '2019-10-01', 890, 190);
+    mieter('sommer', 'Ruth Sommer', 'a4', '1972-05-19', '2018-06-01', 1120, 230);
+    mieter('grau', 'Felix Grau', 'k1', '1990-08-27', '2021-12-01', 1010, 210);
+    mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225);
+    mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225);
+
+    return {
+      haeuser: [
+        { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28 },
+        { id: 'a', strasse: 'Ahornzeile', nr: '3', ort: 'München', gebuehr: 30 },
+        { id: 'k', strasse: 'Kastanienhof', nr: '11', ort: 'München', gebuehr: 28 }
+      ],
+      wohnungen: wohnungen,
+      personen: personen,
+      grenze: 250,
+      meldungen: [
+        { id: 'm1', art: 'schaden', haus: 'a', wohnung: 'a2', titel: 'Therme fällt immer wieder aus', text: 'Seit drei Tagen wird das Wasser nach wenigen Minuten kalt. Ein Neustart hilft nur kurz.', von: 'peters', zeit: zeit(-3, '18:42'), status: 'freigabe', kosten: 3400, firma: 'Heizungsbau Klein', fotos: [],
+          verlauf: [{ zeit: zeit(-3, '18:42'), wer: 'peters', text: 'Gemeldet' }, { zeit: zeit(-2, '09:10'), wer: 'brandt', text: 'Heizungsbau Klein war vor Ort. Die Therme ist 22 Jahre alt, eine Reparatur lohnt sich nicht mehr.' }, { zeit: zeit(-1, '11:25'), wer: 'brandt', text: 'Freigabe beim Vermieter angefragt', intern: true }] },
+        { id: 'm2', art: 'schaden', haus: 'l', wohnung: 'l3', titel: 'Fenster im Schlafzimmer schließt nicht', text: 'Der Griff dreht durch, das Fenster bleibt einen Spalt offen.', von: 'hartmann', zeit: zeit(-1, '08:15'), status: 'beantragt', kosten: null, firma: '', fotos: [],
+          verlauf: [{ zeit: zeit(-1, '08:15'), wer: 'hartmann', text: 'Gemeldet' }] },
+        { id: 'm3', art: 'schaden', haus: 'l', wohnung: null, titel: 'Haustür fällt nicht mehr ins Schloss', text: 'Man muss sie von Hand zuziehen, sonst steht sie nachts offen.', von: 'hartmann', zeit: zeit(-2, '19:05'), status: 'bearbeitung', kosten: 120, firma: 'Schlosserei Adler', fotos: [],
+          verlauf: [{ zeit: zeit(-2, '19:05'), wer: 'hartmann', text: 'Gemeldet' }, { zeit: zeit(-1, '09:20'), wer: 'brandt', text: 'In Bearbeitung, beauftragt: Schlosserei Adler' }] },
+        { id: 'm4', art: 'auftrag', haus: 'l', wohnung: 'l6', titel: 'Bad streichen', text: 'Bitte Decke und Wände weiß streichen, der Termin ist mit Anna Berger abgestimmt.', von: 'seidl', zeit: zeit(-12, '10:30'), status: 'abgeschlossen', kosten: 640, firma: 'Malerbetrieb Horn', fotos: ['bsp:bad'],
+          verlauf: [{ zeit: zeit(-12, '10:30'), wer: 'seidl', text: 'Beauftragt' }, { zeit: zeit(-10, '08:45'), wer: 'brandt', text: 'In Bearbeitung, beauftragt: Malerbetrieb Horn' }, { zeit: zeit(-5, '15:30'), wer: 'brandt', text: 'Abgeschlossen. Decke und Wände sind zweimal gestrichen.' }] },
+        { id: 'm5', art: 'schaden', haus: 'k', wohnung: null, titel: 'Müll wurde nicht abgeholt', text: 'Die Papiertonne ist seit letzter Woche voll.', von: 'winter', zeit: zeit(-1, '07:35'), status: 'beantragt', kosten: null, firma: '', fotos: [],
+          verlauf: [{ zeit: zeit(-1, '07:35'), wer: 'winter', text: 'Gemeldet' }] }
+      ],
+      todos: [
+        { id: 't1', haus: 'l', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [heuteTag, andererTag].sort() }, faellig: tag(0), foto: false },
+        { id: 't2', haus: 'l', text: 'Eingang dampfstrahlen', rhythmus: { art: 'monat', alle: 3, seit: tag(6) }, faellig: tag(6), foto: true },
+        { id: 't3', haus: 'a', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [(heuteTag % 7) + 1] }, faellig: tag(1), foto: false },
+        { id: 't4', haus: 'k', text: 'Mülltonnen zur Straße stellen', rhythmus: { art: 'woche', tage: [heuteTag] }, faellig: tag(0), foto: false },
+        { id: 't5', haus: 'a', text: 'Kellerlicht mit Bewegungsmelder nachrüsten', rhythmus: null, faellig: tag(4), foto: true }
+      ],
+      protokoll: [
+        { id: 'p1', haus: 'l', zeit: zeit(-1, '07:10'), text: 'Gehweg gestreut', wer: 'brandt', fotos: [] },
+        { id: 'p2', haus: 'l', zeit: zeit(-3, '09:30'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] },
+        { id: 'p3', haus: 'l', wohnung: 'l6', meldung: 'm4', zeit: zeit(-5, '15:30'), text: 'Bad streichen', wer: 'brandt', fotos: ['bsp:bad'] },
+        { id: 'p4', haus: 'l', zeit: zeit(-8, '14:10'), text: 'Eingangsbereich gestrichen', wer: 'brandt', fotos: ['bsp:eingang'] },
+        { id: 'p5', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] },
+        { id: 'p6', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] },
+        { id: 'p7', haus: 'a', zeit: zeit(-20, '10:45'), text: 'Rauchmelder in allen Wohnungen geprüft', wer: 'brandt', fotos: [] },
+        { id: 'p8', haus: 'k', zeit: zeit(-2, '08:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] }
+      ],
+      dokumente: [
+        { id: 'd1', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2023-04-12', von: 'brandt' },
+        { id: 'd2', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
+        { id: 'd3', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Übergabeprotokoll Einzug', art: 'Übergabeprotokoll', datum: '2023-05-01', von: 'brandt' },
+        { id: 'd4', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Nachweis Haftpflichtversicherung', art: 'Sonstiges', datum: tag(-40), von: 'hartmann' },
+        { id: 'd5', haus: 'l', wohnung: 'l6', mieter: 'berger', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2021-01-20', von: 'brandt' },
+        { id: 'd6', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2020-06-10', von: 'brandt' },
+        { id: 'd7', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
+        { id: 'd8', haus: 'k', wohnung: 'k2', mieter: 'winter', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2017-04-11', von: 'brandt' }
+      ],
+      rechnungen: [
+        { id: 'r1', haus: 'l', text: 'Malerbetrieb Horn, Bad 2. OG rechts', betrag: 640, datum: tag(-4), bezahlt: false },
+        { id: 'r2', haus: 'l', text: 'Reinigungsmittel und Streugut', betrag: 86.4, datum: tag(-9), bezahlt: true },
+        { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true },
+        { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false }
+      ]
+    };
+  }
+  const D = { beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso };
+  if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,75 @@
+#!/usr/bin/env node
+/* Prüft den Prototyp zuhause/ ohne Browser: Rechte je Zugang, Rhythmen und
+ * die ?v=-Stempel in index.html.
+ *
+ *   node scripts/zuhause_pruefen.js            prüfen
+ *   node scripts/zuhause_pruefen.js --stempeln  vorher die Stempel neu setzen */
+'use strict';
+const fs = require('fs'), path = require('path'), assert = require('assert'), crypto = require('crypto');
+const ORT = path.join(__dirname, '..', 'zuhause');
+const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js'));
+
+const seite = path.join(ORT, 'index.html');
+const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
+  '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
+if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
+const html = fs.readFileSync(seite, 'utf8');
+assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
+assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 4);
+
+const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m = (id) => S.meldungen.find((x) => x.id === id);
+const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);
+
+/* Verweise der Beispieldaten */
+S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); assert.strictEqual(p(w.vermieter).rolle, 'vermieter'); });
+[...S.meldungen, ...S.protokoll, ...S.dokumente].forEach((x) => { if (x.wohnung) assert.strictEqual(S.wohnungen.find((w) => w.id === x.wohnung).haus, x.haus, x.id); });
+
+/* Mieter: nur Eigenes und das Haus */
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3']);
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');
+assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'hartmann'), ['d1', 'd2', 'd3', 'd4']);
+assert(!ids(S.protokoll, R.protokoll, 'berger').includes('p3'));
+assert(!R.haus(S, p('hartmann'), 'a'));
+S.meldungen.forEach((x) => assert(!R.kosten(S, p('hartmann'), x), 'Mieter sehen nie Kosten'));
+assert(!R.melder(S, p('wirth'), m('m3')) && R.melder(S, p('hartmann'), m('m3')));
+assert.deepStrictEqual(S.personen.filter((x) => R.person(S, p('hartmann'), x)).map((x) => x.id), ['hartmann']);
+
+/* Nachmieter: nichts vom Vorgänger */
+p('hartmann').wohnung = null;
+S.personen.push({ id: 'neu', name: 'Neu', rolle: 'mieter', wohnung: 'l3' });
+assert.deepStrictEqual(ids(S.dokumente, R.dokument, 'neu'), []);
+assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'neu'), ['m3']);
+S.personen.pop(); p('hartmann').wohnung = 'l3';
+
+/* Vermieter: eigene Wohnungen und das Haus, nicht die des anderen */
+assert.deepStrictEqual(ids(S.wohnungen, (s, i, w) => R.meine(s, i, w.id), 'seidl'), ['l3', 'l6', 'a2']);
+assert(!ids(S.meldungen, R.meldung, 'seidl').includes('m5') && !ids(S.dokumente, R.dokument, 'seidl').includes('d8'));
+assert(!ids(S.meldungen, R.meldung, 'falk').includes('m1') && !R.freigeben(S, p('falk'), m('m1')));
+assert(R.freigeben(S, p('seidl'), m('m1')) && !R.freigeben(S, p('brandt'), m('m1')));
+assert(!R.kosten(S, p('seidl'), m('m3')) && R.kosten(S, p('seidl'), m('m1')));
+assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berger')));
+
+/* Verwaltung: alles */
+assert.strictEqual(ids(S.meldungen, R.meldung, 'brandt').length, S.meldungen.length);
+assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.length);
+
+/* Freigabegrenze */
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 251, false), 'freigabe');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'bearbeitung');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 900, true), 'bearbeitung');
+assert.strictEqual(R.naechsterStatus(S, m('m4'), 900, false), 'bearbeitung');
+assert.strictEqual(R.naechsterStatus(S, m('m3'), 900, false), 'bearbeitung');
+
+/* Rhythmen: 2026-12-25 ist ein Freitag */
+const w = (t) => ({ art: 'woche', tage: t }), q = (a, s) => ({ art: 'monat', alle: a, seit: s });
+assert.strictEqual(D.naechster(w([1, 5]), '2026-12-25'), '2026-12-28');
+assert.strictEqual(D.naechster(w([5]), '2026-12-25'), '2027-01-01');
+assert.strictEqual(D.naechster(w([7]), '2026-12-25'), '2026-12-27');
+assert.strictEqual(D.naechster(q(3, '2026-11-30'), '2026-11-30'), '2027-02-28');
+assert.strictEqual(D.naechster(q(3, '2026-11-30'), '2027-02-28'), '2027-05-30');
+assert.strictEqual(D.naechster(q(1, '2026-01-31'), '2026-12-25'), '2026-12-31');
+assert.strictEqual(D.naechster(null, '2026-12-25'), null);
+
+/* Nichts von fremden Servern */
+['index.html', 'app.css', 'app.js'].forEach((f) => { const t = fs.readFileSync(path.join(ORT, f), 'utf8').replace(/http:\/\/www\.w3\.org/g, ''); assert(!/https?:\/\//.test(t), f + ' verweist nach außen'); });
+console.log('zuhause: alle Prüfungen bestanden');
