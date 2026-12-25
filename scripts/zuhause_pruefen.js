@@ -73,7 +73,7 @@ assert(!ids(S.dokumente, R.dokument, 'winter').includes('d14'), 'fremdes Haus');
   assert(S.dokumente.filter((d) => R.dokument(S, h, d)).every((d) => R.hausDokument(d) && d.fuer === 'alle'));
   assert(S.meldungen.every((x) => !R.kosten(S, h, x) && !R.anhaengen(S, h, x) && !R.freigeben(S, h, x)));
   assert(S.protokoll.filter((x) => R.protokoll(S, h, x)).every((x) => !x.wohnung) && R.protokoll(S, h, { haus: 'l', wohnung: 'l3', wer: 'huber' }));
-  assert(S.termine.filter((t) => R.termin(S, h, t)).every((t) => t.fuer === 'alle' && t.haus !== 'k'));
+  assert(S.termine.filter((t) => R.termin(S, h, t)).every((t) => t.fuer !== 'vermieter' && t.haus !== 'k'));
   const auftrag = { haus: 'l', wohnung: 'l3', auftragnehmer: 'huber', status: 'beauftragt' };
   assert(R.telefon(S, h, auftrag) && !R.telefon(S, h, Object.assign({}, auftrag, { status: 'abgeschlossen' })));
   assert(!R.telefon(S, h, Object.assign({}, auftrag, { auftragnehmer: null })) && !R.telefon(S, h, m('m6')));
@@ -138,7 +138,10 @@ assert.strictEqual(D.naechster(null, '2026-12-25'), null);
 /* Der Termin mit einer Firma in der Wohnung geht nur deren Mieter und Vermieter etwas an. */
 { const t = { haus: 'l', wohnung: 'l3', fuer: 'alle' }; assert(R.termin(S, p('seidl'), t) && R.termin(S, p('brandt'), t) && !R.termin(S, p('wirth'), t) && !R.termin(S, p('falk'), t)); }
 assert.deepStrictEqual(ids(kommende, R.termin, 'hartmann'), ['e2', 'e4']);
-assert.deepStrictEqual(ids(kommende, R.termin, 'seidl'), ['e1', 'e2', 'e4', 'e3']);
+assert.deepStrictEqual(ids(kommende, R.termin, 'seidl'), ['e1', 'e3']);
+/* Ein bestätigter Besuch steht beim Vermieter der Wohnung im Protokoll, nicht bei anderen und nicht beim Mieter. */
+assert(ids(S.protokoll, R.protokoll, 'seidl').includes('p7') && !ids(S.protokoll, R.protokoll, 'peters').includes('p7'));
+{ const x = { haus: 'l', wohnungen: ['l1'], wer: 'brandt' }; assert(!R.protokoll(S, p('seidl'), x) && R.protokoll(S, p('brandt'), x)); }
 assert.deepStrictEqual(ids(kommende, R.termin, 'winter'), []);
 
 /* ---------- Leistungen: Festlegen -> To-do -> Termin -> nächstes Jahr ---------- */

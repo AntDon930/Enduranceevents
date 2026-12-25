@@ -200,7 +200,7 @@
         { id: 'p4', haus: 'l', zeit: zeit(-8, '14:10'), text: 'Eingangsbereich gestrichen', wer: 'huber', fotos: ['bsp:eingang'] },
         { id: 'p5', todo: 't1', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p6', todo: 't3', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
-        { id: 'p7', haus: 'a', zeit: zeit(-20, '10:45'), text: 'Rauchmelder in allen Wohnungen geprüft', wer: 'brandt', fotos: [] },
+        { id: 'p7', haus: 'a', wohnungen: ['a1', 'a2', 'a3', 'a4'], handwerker: 'kern', zeit: zeit(-18, '10:45'), text: 'Prüfung der Rauchmelder erledigt', wer: 'brandt', fotos: [] },
         { id: 'p8', haus: 'k', zeit: zeit(-2, '08:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] }
       ],
       dokumente: [
@@ -240,13 +240,14 @@
       gesehen: {}, mitgeteilt: {},
       termine: [
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
-        { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
-        { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
+        { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'mieter' },
+        { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'mieter' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' },
         /* Frühere Besuche: Daran sieht die Hausverwaltung, wer zuletzt da war. */
         ...[['e10', 'k', 'weiss', 'Schornsteinfeger', -323], ['e11', 'k', 'brandl', 'Schornsteinfeger', -688], ['e12', 'l', 'weiss', 'Schornsteinfeger', -347], ['e13', 'a', 'weiss', 'Schornsteinfeger', -293],
           ['e14', 'l', 'kern', 'Prüfung der Rauchmelder', -311], ['e15', 'a', 'kern', 'Prüfung der Rauchmelder', -18], ['e16', 'l', 'kern', 'Ablesung der Heizkostenverteiler', -356], ['e17', 'a', 'sommer', 'Dachrinne reinigen lassen', -367]]
-          .map((x) => ({ id: x[0], haus: x[1], handwerker: x[2], titel: x[3], start: werktag(x[4], '08:00'), minuten: 120, ort: '', text: '', fuer: 'alle' }))
+          .map((x) => ({ id: x[0], haus: x[1], handwerker: x[2], titel: x[3], start: werktag(x[4], '08:00'), minuten: 120, ort: '', text: '', fuer: 'mieter', erledigt: true })),
+        { id: 'e18', haus: 'k', handwerker: 'kern', titel: 'Ablesung der Wasserzähler', start: zeit(-1, '09:00'), minuten: 120, ort: 'In allen Wohnungen', text: '', fuer: 'mieter' }
       ]
     };
   }

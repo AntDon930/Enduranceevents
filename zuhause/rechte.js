@@ -41,7 +41,9 @@
     telefon: (S, ich, m) => R.arbeitet(ich) && !!m.wohnung && m.status !== 'abgeschlossen' && R.meldung(S, ich, m),
     protokoll(S, ich, p) {
       if (ich.rolle === 'hausmeister' && p.wer === ich.id) return haus(S, ich, p.haus);
-      if (ich.rolle === 'mieter' && p.wohnung) return false;
+      if (ich.rolle === 'mieter' && (p.wohnung || p.wohnungen)) return false;
+      /* Ein Besuch in mehreren Wohnungen: Jeder Vermieter sieht ihn bei seinen eigenen. */
+      if (p.wohnungen && ich.rolle === 'vermieter') return p.wohnungen.some((w) => meine(S, ich, w));
       return sieht(S, ich, p);
     },
     /* Ein Dokument gehört zu Mieter UND Wohnung: Der Nachmieter sieht nichts vom Vorgänger.
@@ -50,8 +52,9 @@
     /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
     hausDokument: (d) => !d.wohnung && !d.meldung,
     dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
-    /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
-    termin: (S, ich, t) => t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
+    /* fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
+     * oder 'alle'. Vermieter lesen den Besuch eines Schornsteinfegers erst danach im Wohnungsprotokoll. */
+    termin: (S, ich, t) => t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (ich.rolle === 'verwaltung' || t.fuer === 'alle' || t.fuer === (ich.rolle === 'vermieter' ? 'vermieter' : 'mieter'))),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
