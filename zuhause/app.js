@@ -1159,7 +1159,7 @@
       if (!wer.length) { hinweis('In diesem Haus ist noch kein Vermieter eingetragen.'); return; }
       formular('Vollmacht zum ' + datum(t.start), (wer.length > 1 ? [{ n: 'wer', typ: 'wahl', label: 'Für welchen Eigentümer?', opt: wer.map((p) => [p.id, p.name]) }] : []).concat([
         { n: 'anschrift', label: 'Anschrift des Eigentümers', wert: wer[0].anschrift || '', pflicht: true }, { n: 'an', typ: 'wahl', label: 'Wer wird bevollmächtigt?', opt: [['person', 'Eine andere Person'], ['verwaltung', 'Die Hausverwaltung']] },
-        { n: 'name', label: 'Name der Person', hilfe: 'Leer lassen, dann von Hand eintragen' }, { n: 'ort', label: 'Anschrift der Person' }]), 'PDF herunterladen', (f) => {
+        { n: 'name', label: 'Name der Person (freiwillig)' }, { n: 'ort', label: 'Anschrift der Person (freiwillig)', hilfe: 'Noch nicht entschieden? Dann bleiben im PDF Linien frei, auf denen Name und Anschrift nach dem Ausdrucken mit dem Stift eingetragen werden.' }]), 'PDF herunterladen', (f) => {
         const p = finde(S.personen, f.wer || wer[0].id); if (!p) return VERALTET;
         const hv = f.an === 'verwaltung', bytes = vollmachtPdf(t, { id: p.id, name: p.name, anschrift: f.anschrift }, hv ? { name: v.firma || v.name, anschrift: v.anschrift, verwaltung: true } : { name: f.name, anschrift: f.ort });
         const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })), l = document.createElement('a');
