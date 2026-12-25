@@ -94,7 +94,9 @@
   const freigaben = () => S.meldungen.filter((m) => R.freigeben(S, ich, m));
   const meineHaeuser = () => S.haeuser.filter((h) => R.haus(S, ich, h.id));
   const wohnungen = (hId) => S.wohnungen.filter((w) => w.haus === hId);
-  const ortVon = (x) => { const w = x.wohnung && finde(S.wohnungen, x.wohnung); return hausName(hausVon(x.haus)) + (w ? ', ' + w.lage : ''); };
+  /* Der Hausmeister sieht vom Mieter nur den Nachnamen, wie am Klingelschild. */
+  const klingel = (w) => { const p = mieterVon(w.id); return w.lage + (p ? ', ' + p.name.split(' ').pop() : ''); };
+  const ortVon = (x) => { const w = x.wohnung && finde(S.wohnungen, x.wohnung); return hausName(hausVon(x.haus)) + (w ? ', ' + (ich && ich.rolle === 'hausmeister' ? klingel(w) : w.lage) : ''); };
 
   /* Wer etwas getan hat: Nachbarn bleiben für Nachbarn ohne Namen. */
   function akteur(m, wer) {
@@ -557,7 +559,7 @@
   const WAEHLEN = ['', 'Bitte wählen'];
   function einheiten(hId, nurWohnung) {
     const o = nurWohnung ? [] : [[hId, 'Ganzes Haus oder draußen']];
-    if (ich.rolle === 'hausmeister') return o.concat(wohnungen(hId).map((w) => [hId + '/' + w.id, w.lage])); /* ohne Namen */
+    if (ich.rolle === 'hausmeister') return o.concat(wohnungen(hId).map((w) => [hId + '/' + w.id, klingel(w)]));
     wohnungen(hId).filter((w) => R.meine(S, ich, w.id)).forEach((w) => { const p = mieterVon(w.id); if (p || !nurWohnung) o.push([hId + '/' + w.id, w.lage + ', ' + (p ? p.name : 'zurzeit frei')]); });
     return o;
   }

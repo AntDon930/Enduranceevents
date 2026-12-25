@@ -23,7 +23,7 @@
   const R = {
     meine: meine,
     haus: haus,
-    /* Der Hausmeister sieht das Haus, aber keine Mieter, Vermieter, Kosten oder Verläufe:
+    /* Der Hausmeister sieht das Haus, aber keine Kosten, Verläufe oder Personen (nur Nachnamen wie am Klingelschild):
      * nur die Meldungen, die ihm gegeben wurden, seine To-dos und was er selbst eingetragen hat. */
     todo: (S, ich, t) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' && t.fuer === 'hausmeister' && haus(S, ich, t.haus)),
     meldung(S, ich, m) {
