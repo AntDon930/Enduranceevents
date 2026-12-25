@@ -359,7 +359,7 @@
       else if (v && m.status === 'bearbeitung') {
         const hmDa = hausVon(m.haus).hausmeister && !m.ungeloest && !m.ablehnung, firma = (k) => knopf('bearbeiten', m.ablehnung ? 'Neuen Vorschlag machen' : 'Firma beauftragen', { id: m.id, k: k });
         tun = (m.ablehnung ? '<p class="rot-text">Der Vermieter ist nicht einverstanden: ' + esc(m.ablehnung) + '</p>' : '') + (m.ungeloest ? '<p class="rot-text">' + esc(m.ungeloest) + '</p>' : '') +
-          '<div class="knoepfe">' + (hmDa ? knopf('an-hausmeister', 'Hausmeister beauftragen', { id: m.id }) + firma('knopf zwei') : firma('')) + knopf('abschliessen', 'Schließen', { id: m.id, k: 'knopf zwei' }) + '</div>';
+          '<div class="knoepfe">' + (hmDa ? knopf('an-hausmeister', 'Hausmeister beauftragen', { id: m.id }) : '') + firma('') + knopf('abschliessen', 'Schließen', { id: m.id, k: 'knopf zwei' }) + '</div>';
       }
       else if (v && m.fertig) tun = '<p>' + esc(m.firma) + ' meldet: <b>' + esc(m.fertig) + '</b></p><div class="knoepfe">' + knopf('abschliessen', 'Schließen', { id: m.id }) + knopf('nacharbeit', 'Noch nicht fertig', { id: m.id, k: 'knopf zwei' }) + '</div>';
       else if (v && m.status === 'beauftragt') tun = '<div class="knoepfe">' + knopf('abschliessen', 'Schließen', { id: m.id }) + knopf('firmen-termin', 'Termin eintragen', { id: m.id, k: 'knopf zwei' }) + knopf('nicht-geloest', 'Nicht gelöst', { id: m.id, k: 'knopf zwei' }) + knopf('bearbeiten', m.firma === 'Hausmeister' ? 'Firma beauftragen' : 'Firma oder Kosten ändern', { id: m.id, k: 'knopf zwei' }) + '</div>';
