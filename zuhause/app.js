@@ -743,11 +743,12 @@
       let m = finde(S.meldungen, id); if (!m || !darfVerwalten() || !['bearbeitung', 'beauftragt'].includes(m.status)) return;
       formular('Meldung schließen', [
         { n: 'text', typ: 'lang', label: 'Was wurde gemacht?', pflicht: true, wert: m.fertig || '' }, m.fertig ? Object.assign({}, FOTOFELD, { hilfe: 'Freiwillig, die Arbeit ist schon gemeldet' }) : Object.assign({}, FOTOFELD, { hilfe: m.wohnung ? 'Ein Foto als Nachweis ist nötig' : 'Freiwillig' }), BEISPIEL,
-        { n: 'betrag', typ: 'geld', label: 'Rechnungsbetrag in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: 'Landet als offene Rechnung unter Geld' }], 'Schließen', async (f) => {
-        const bilder = await beleg(f, !!m.wohnung && !m.fertig, m.wohnung ? 'bsp:bad' : 'bsp:eingang');
+        { n: 'betrag', typ: 'geld', label: 'Rechnungsbetrag in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: 'Landet als offene Rechnung unter Geld' }, { n: 'datei', typ: 'datei', label: 'Protokoll oder Rechnung der Firma', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Mieter sehen es nicht.' }], 'Schließen', async (f) => {
+        const bilder = await beleg(f, !!m.wohnung && !m.fertig, m.wohnung ? 'bsp:bad' : 'bsp:eingang'), datei = f.datei && await dateiInhalt(f.datei);
         m = finde(S.meldungen, id);
         if (!m || !['bearbeitung', 'beauftragt'].includes(m.status)) return VERALTET;
         aendern(() => {
+          if (datei) anheften(m, 'Protokoll', '', datei);
           m.status = 'abgeschlossen'; delete m.ablehnung; m.fotos = m.fotos.concat(bilder); eintrag(m, 'Geschlossen. ' + f.text);
           const p = { id: neueId('p'), haus: m.haus, meldung: m.id, zeit: jetzt(), text: m.titel + ': erledigt', wer: ich.id, fotos: bilder };
           if (m.wohnung) p.wohnung = m.wohnung;
