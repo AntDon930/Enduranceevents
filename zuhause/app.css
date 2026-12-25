@@ -215,7 +215,7 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   .summen { grid-template-columns: repeat(4, 1fr); }
 }
 @media (min-width: 900px) {
-  .tuer { grid-template-rows: none; grid-template-columns: 1.1fr 1fr; }
+  .tuer { grid-template-rows: minmax(100vh, auto); grid-template-rows: minmax(100dvh, auto); grid-template-columns: 1.1fr 1fr; }
   .tuer-bild { justify-content: flex-end; padding: 48px 48px 0; }
   .tuer-bild .fassade { width: min(100%, 520px); }
   .tuer-bild .fassade svg { max-height: 78vh; }

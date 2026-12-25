@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-4', WER = 'zuhause-wer-1';
+  const SPEICHER = 'zuhause-demo-5', WER = 'zuhause-wer-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -76,6 +76,8 @@
   const hausVon = (id) => finde(S.haeuser, id);
   const mieterVon = (w) => S.personen.find((p) => p.rolle === 'mieter' && p.wohnung === w);
   const neuesteZuerst = (feld) => (a, b) => (a[feld] < b[feld] ? 1 : a[feld] > b[feld] ? -1 : 0);
+  const BERUFE = ['Hausmeister', 'Schornsteinfeger', 'Heizungsbauer', 'Sanitär', 'Elektriker', 'Schlosser', 'Maler', 'Dachdecker', 'Schreiner', 'Gärtner', 'Reinigung', 'Andere Handwerker'];
+  const rolleVon = (p) => p.beruf || ROLLEN[p.rolle];
   const ROLLEN = { mieter: 'Mieter', vermieter: 'Vermieter', verwaltung: 'Hausverwaltung', hausmeister: 'Hausmeister', handwerker: 'Handwerker' };
   const TAGE = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
   const MONATE = { 1: 'jeden Monat', 3: 'jedes Quartal', 6: 'jedes halbe Jahr', 12: 'jedes Jahr' };
@@ -369,7 +371,10 @@
       const was = v ? 'offene To-dos' : 'offene Meldungen', einheiten = hs.reduce((n, h) => n + eigene(h), 0);
       return seite(v ? 'Häuser' : 'Häuser und Mieter', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten'), R.verwalten(ich) ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
         '<section class="tabelle"><div class="reihe kopfreihe" aria-hidden="true"><span>Nr.</span><span>Adresse</span><span>Wohn&shy;einheiten</span><span>' + (v ? 'Offene To&#8209;dos' : 'Offene Meldungen') + '</span><span></span></div><ul>' +
-        hs.map((h, i) => '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" target="_blank" aria-label="' + esc((i + 1) + ': ' + hausName(h) + ', ' + h.ort + ', ' + eigene(h) + ' Wohneinheiten, ' + offene(h) + ' ' + was + ', öffnet einen neuen Tab') + '"><span>' + (i + 1) + '</span><span><b>' + esc(hausName(h)) + '</b><small>' + esc(h.ort) + '</small></span><span>' + eigene(h) + '</span><span>' + offene(h) + '</span>' + I.weiter + '</a></li>').join('') + '</ul></section>';
+        hs.map((h, i) => '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" target="_blank" aria-label="' + esc((i + 1) + ': ' + hausName(h) + ', ' + h.ort + ', ' + eigene(h) + ' Wohneinheiten, ' + offene(h) + ' ' + was + ', öffnet einen neuen Tab') + '"><span>' + (i + 1) + '</span><span><b>' + esc(hausName(h)) + '</b><small>' + esc(h.ort) + '</small></span><span>' + eigene(h) + '</span><span>' + offene(h) + '</span>' + I.weiter + '</a></li>').join('') + '</ul></section>' + (R.verwalten(ich) ? abschnitt('Handwerker', liste(S.personen.filter(R.arbeitet).map((p) => {
+          const n = S.meldungen.filter((m) => m.auftragnehmer === p.id && m.status === 'beauftragt').length, hs2 = S.haeuser.filter((h) => h.hausmeister === p.id).map(hausName).join(', ');
+          return '<button type="button" class="zeile" data-a="handwerker" data-id="' + esc(p.id) + '"><div><b>' + esc(p.name) + '</b><small>' + esc([rolleVon(p), hs2, p.tel].filter(Boolean).join(' · ')) + '</small></div>' + (n ? '<span class="status">' + (n === 1 ? '1 Auftrag' : n + ' Aufträge') + '</span>' : '') + I.weiter + '</button>';
+        }), 'Noch kein Zugang angelegt.'), plus('handwerker', 'Zugang')) : '');
     },
     haus(id) {
       const h = hausVon(id);
@@ -436,10 +441,10 @@
   const GEHOERT = { dokumente: 'haeuser', meldung: 'meldungen', haus: 'haeuser', wohnung: 'haeuser' };
 
   function anmeldung() {
-    const wahl = [['hartmann', 'Mieter', 'Schäden melden, Dokumente und Daten ansehen'], ['seidl', 'Vermieter', 'Häuser und Mieter im Blick, Aufträge erteilen'], ['brandt', 'Hausverwaltung', 'Meldungen, To-dos, Häuser und Geld'], ['huber', 'Hausmeister', 'To-dos abhaken und Tätigkeiten eintragen'], ['adler', 'Handwerker', 'Eigene Aufträge ansehen und erledigt melden']];
+    const wahl = [['hartmann', 'Mieter', 'Schäden melden, Dokumente und Daten ansehen'], ['seidl', 'Vermieter', 'Häuser und Mieter im Blick, Aufträge erteilen'], ['brandt', 'Hausverwaltung', 'Meldungen, To-dos, Häuser und Geld']];
     return '<div class="tuer"><div class="tuer-bild">' + fassade(S.haeuser[0], false, true) + '</div><main class="tuer-wahl"><h1 tabindex="-1">Zuhause</h1><p class="leise">Welcher Zugang soll es sein?</p><div class="rollen">' +
       wahl.filter((w) => finde(S.personen, w[0])).map((w) => '<button type="button" class="rolle" data-a="rein" data-id="' + w[0] + '"><b>' + w[1] + '</b><span>' + w[2] + '</span>' + I.weiter + '</button>').join('') +
-      '</div><details><summary>Als andere Person ansehen</summary><div class="feld"><label for="andere">Person</label><select id="andere"><option value="">Bitte wählen</option>' + S.personen.filter((p) => p.rolle !== 'mieter' || p.wohnung).map((p) => '<option value="' + esc(p.id) + '">' + esc(p.name + ', ' + ROLLEN[p.rolle]) + '</option>').join('') + '</select></div></details>' +
+      '<button type="button" class="rolle" data-a="wer-arbeitet"><b>Handwerker</b><span>Hausmeister, Schornsteinfeger, Schlosser und andere</span>' + I.weiter + '</button></div><details><summary>Als andere Person ansehen</summary><div class="feld"><label for="andere">Person</label><select id="andere"><option value="">Bitte wählen</option>' + S.personen.filter((p) => p.rolle !== 'mieter' || p.wohnung).map((p) => '<option value="' + esc(p.id) + '">' + esc(p.name + ', ' + rolleVon(p)) + '</option>').join('') + '</select></div></details>' +
       '<p class="demo klein leise">Vorführung: Alle Häuser, Personen und Beträge sind erfunden. Eingaben bleiben nur in diesem Browser. Bitte keine echten Daten eintragen.</p></main></div>';
   }
   let letzteSeite = null;
@@ -454,7 +459,7 @@
       const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : ich.rolle === 'mieter' ? post.length : R.arbeitet(ich) ? todos((t) => t.faellig < heute()).length + meldungen().filter((m) => offen(m) && !m.fertig).length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => offen(m) && (m.status === 'beantragt' || m.ablehnung || m.fertig) || ungelesen(m)).length : post.length, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
       const offeneSeite = name === 'meldung' && finde(S.meldungen, teile[1]);
       const aktiv = (ich.rolle === 'mieter' || R.arbeitet(ich)) && name === 'meldung' ? 'start' : offeneSeite && nurInfo(offeneSeite) ? 'haeuser' : name === 'dokumente' && !teile[2] ? name : GEHOERT[name] || name;
-      app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/start">' + MARKE + 'Zuhause</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + ROLLEN[ich.rolle] + '</small></span></button></header><div class="seite"><nav class="nav" aria-label="Hauptmenü">' +
+      app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/start">' + MARKE + 'Zuhause</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + rolleVon(ich) + '</small></span></button></header><div class="seite"><nav class="nav" aria-label="Hauptmenü">' +
         punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : '') + '</a>').join('') +
         '</nav></div><main>' + (erlaubt ? SEITEN[name](teile[1], teile[2]) : SEITEN.fehlt()) + '</main></div>';
       if (offeneSeite && ungelesen(offeneSeite)) { offeneSeite.neuFuer = offeneSeite.neuFuer.filter((p) => p !== ich.id); schreib(SPEICHER, JSON.stringify(S)); }
@@ -604,9 +609,13 @@
   const darfEntfernen = (d) => R.hausDokument(d) && (darfVerwalten() || d.von === ich.id);
   const A = {
     zu: () => blatt.close(),
-    rein(id) { ich = finde(S.personen, id); schreib(WER, id); if (location.hash && location.hash !== '#/start') location.hash = '#/start'; else zeichne(); },
+    /* Ein gemeinsamer Zugang für alle, die am Haus arbeiten; später entscheidet die Anmeldung, wer es ist. */
+    'wer-arbeitet'() {
+      oeffne('Handwerker', liste(S.personen.filter(R.arbeitet).map((p) => '<button type="button" class="zeile" data-a="rein" data-id="' + esc(p.id) + '"><div><b>' + esc(p.name) + '</b><small>' + esc(rolleVon(p)) + '</small></div>' + I.weiter + '</button>'), 'Noch kein Zugang angelegt.'));
+    },
+    rein(id) { if (blatt.open) blatt.close(); ich = finde(S.personen, id); schreib(WER, id); if (location.hash && location.hash !== '#/start') location.hash = '#/start'; else zeichne(); },
     konto() {
-      oeffne(ich.name, '<p class="leise">' + ROLLEN[ich.rolle] + '</p>' + knopf('raus', 'Zugang wechseln', { i: I.wechsel }) + knopf('neustart', 'Vorführung zurücksetzen', { k: 'knopf zwei' }) + '<p class="klein leise">Vorführung mit erfundenen Daten. Zurücksetzen löscht alle Eingaben in diesem Browser.</p>');
+      oeffne(ich.name, '<p class="leise">' + rolleVon(ich) + '</p>' + knopf('raus', 'Zugang wechseln', { i: I.wechsel }) + knopf('neustart', 'Vorführung zurücksetzen', { k: 'knopf zwei' }) + '<p class="klein leise">Vorführung mit erfundenen Daten. Zurücksetzen löscht alle Eingaben in diesem Browser.</p>');
     },
     raus() { blatt.close(); ich = null; schreib(WER, null); hinweisEl.textContent = ''; zeichne(); },
     neustart() { blatt.close(); schreib(SPEICHER, null); S = D.beispieldaten(); ich = finde(S.personen, ich.id) || null; if (!ich) schreib(WER, null); letzteSeite = null; if (location.hash !== '#/start') location.hash = '#/start'; zeichne(); hinweis('Alles steht wieder auf Anfang'); },
@@ -688,7 +697,7 @@
       const frei = m.art === 'schaden' && m.wohnung && !m.freigegeben, firmen = S.personen.filter((p) => p.rolle === 'handwerker'), firmaMit = (name) => firmen.find((p) => p.name.toLowerCase() === name.trim().toLowerCase());
       formular(war === 'bearbeitung' ? 'Firma beauftragen' : 'Firma oder Kosten ändern', [
         { n: 'firma', label: 'Welche Firma?', wert: m.firma, pflicht: true, vorschlaege: firmen.map((p) => p.name) },
-        { n: 'zugang', typ: 'haken', label: 'Die Firma bekommt einen Zugang zur App' },
+        { n: 'zugang', typ: 'haken', label: 'Die Firma bekommt einen Zugang zur App' }, { n: 'beruf', typ: 'wahl', label: 'Beruf', opt: BERUFE.slice(1).map((b) => [b, b]), wert: 'Andere Handwerker', versteckt: true },
         { n: 'kosten', typ: 'geld', label: 'Voraussichtliche Kosten in Euro', wert: m.kosten == null ? '' : m.kosten, hilfe: frei ? 'Über ' + euro(S.grenze) + ' fragt die App zuerst den Vermieter.' : '' },
         { n: 'datei', typ: 'datei', label: 'Angebot der Firma', hilfe: 'Freiwillig. PDF, JPG oder PNG. Bitte nichts Echtes. Der Mieter sieht es nicht.' }
       ].concat(frei ? [{ n: 'notfall', typ: 'haken', label: 'Notfall, sofort beauftragen' }] : []), 'Speichern', async (f) => {
@@ -698,7 +707,7 @@
         const ziel = R.naechsterStatus(S, m, f.kosten || 0, f.notfall);
         aendern(() => {
           let p = firmaMit(f.firma);
-          if (!p && f.zugang) { p = { id: neueId('f'), name: f.firma, rolle: 'handwerker', mail: '', tel: '' }; S.personen.push(p); }
+          if (!p && f.zugang) { p = { id: neueId('f'), name: f.firma, rolle: 'handwerker', beruf: f.beruf, mail: '', tel: '' }; S.personen.push(p); }
           if (f.firma !== m.firma) { delete m.auftragnehmer; delete m.fertig; delete m.nacharbeit; }
           if (p) m.auftragnehmer = p.id;
           m.firma = p ? p.name : f.firma; m.kosten = f.kosten; m.status = ziel; delete m.ablehnung;
@@ -706,7 +715,7 @@
           if (ziel === 'freigabe') eintrag(m, war === 'freigabe' ? 'Firma oder Kosten geändert, Freigabe neu angefragt' : 'Freigabe beim Vermieter angefragt', true);
           else eintrag(m, (f.notfall ? 'Notfall, beauftragt: ' : 'Beauftragt: ') + f.firma);
         }, ziel === 'freigabe' ? 'Der Vermieter wird um Freigabe gebeten' : 'Beauftragt');
-      }, (form) => { const name = form.elements.firma.value; form.querySelector('[data-feld=zugang]').hidden = !!firmaMit(name) || name === 'Hausmeister'; });
+      }, (form) => { const name = form.elements.firma.value; form.querySelector('[data-feld=zugang]').hidden = !!firmaMit(name) || name === 'Hausmeister'; form.querySelector('[data-feld=beruf]').hidden = form.querySelector('[data-feld=zugang]').hidden || !form.elements.zugang.checked; });
     },
     freigeben(id) {
       const m = finde(S.meldungen, id); if (!m || !R.freigeben(S, ich, m)) return;
@@ -919,6 +928,22 @@
     },
     'termin-weg'(id) { if (!darfVerwalten()) return; blatt.close(); aendern(() => D.terminAbsagen(S, id, heute()), 'Termin gelöscht'); },
     /* Die Art füllt Uhrzeit, Dauer, Hinweis und wer den Termin sieht; alles bleibt änderbar. */
+    /* Zugang anlegen oder ändern. Nur der Hausmeister bekommt Häuser zugeteilt. */
+    handwerker(id) {
+      if (!darfVerwalten()) return;
+      const alt = id && finde(S.personen, id);
+      formular(alt ? 'Zugang ändern' : 'Zugang anlegen', [
+        { n: 'beruf', typ: 'wahl', label: 'Beruf', opt: (alt ? [] : [WAEHLEN]).concat(BERUFE.map((b) => [b, b])), wert: alt ? rolleVon(alt) : '', pflicht: true }, { n: 'name', label: 'Name oder Firma', wert: alt ? alt.name : '', pflicht: true },
+        { n: 'tel', typ: 'tel', label: 'Telefon', wert: alt ? alt.tel : '' }, { n: 'mail', typ: 'email', label: 'E-Mail', wert: alt ? alt.mail : '' }].concat(S.haeuser.map((h) => ({ n: 'haus-' + h.id, typ: 'haken', label: 'Zuständig für ' + hausName(h), wert: !!alt && h.hausmeister === alt.id, versteckt: true }))), alt ? 'Speichern' : 'Anlegen', (f) => {
+        const hm = f.beruf === 'Hausmeister', da = alt && finde(S.personen, id);
+        if (alt && !da) return VERALTET;
+        aendern(() => {
+          const p = da || { id: neueId('f') }; if (!da) S.personen.push(p);
+          Object.assign(p, { name: f.name, beruf: f.beruf, rolle: hm ? 'hausmeister' : 'handwerker', tel: f.tel, mail: f.mail });
+          S.haeuser.forEach((h) => { if (hm && f['haus-' + h.id]) h.hausmeister = p.id; else if (h.hausmeister === p.id) delete h.hausmeister; });
+        }, alt ? 'Gespeichert' : 'Zugang angelegt');
+      }, (form) => { S.haeuser.forEach((h) => { form.querySelector('[data-feld="haus-' + h.id + '"]').hidden = form.elements.beruf.value !== 'Hausmeister'; }); });
+    },
     /* Was in einem Haus wie oft gemacht wird. Daraus entstehen die To-dos. */
     leistungen(hId) {
       const h = hausVon(hId); if (!h || !darfVerwalten()) return;
@@ -926,7 +951,7 @@
       formular('Leistungen für ' + hausName(h), [
         { n: 'hm', typ: 'wahl', label: 'Hausmeister', opt: [['', 'Keiner']].concat(S.personen.filter((p) => p.rolle === 'hausmeister').map((p) => [p.id, p.name]), [['neu', 'Neuer Hausmeister']]), wert: h.hausmeister || '' }, { n: 'hmname', label: 'Name des Hausmeisters', pflicht: true, versteckt: true }].concat(D.LEISTUNGEN.map((l) => { const wert = alt[l.k] || l.std; return { n: l.k, typ: 'wahl', label: l.name, opt: (l.opt.includes(wert) ? l.opt : [wert].concat(l.opt)).map((o) => [o, wieOft(o)]), wert: wert }; })), 'Speichern', (f) => {
         aendern(() => {
-          let hm = f.hm; if (hm === 'neu') { hm = neueId('h'); S.personen.push({ id: hm, name: f.hmname, rolle: 'hausmeister', mail: '', tel: '' }); }
+          let hm = f.hm; if (hm === 'neu') { hm = neueId('h'); S.personen.push({ id: hm, name: f.hmname, rolle: 'hausmeister', beruf: 'Hausmeister', mail: '', tel: '' }); }
           hausVon(hId).hausmeister = hm || undefined;
           D.leistungenFestlegen(S, hId, Object.fromEntries(D.LEISTUNGEN.map((l) => [l.k, f[l.k]])), heute(), neueId);
         }, 'Gespeichert. Die To-dos sind angelegt.');
@@ -941,13 +966,14 @@
       formular('Termin anlegen', [
         { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'art', typ: 'wahl', label: 'Was steht an?', opt: TERMINARTEN.map((a) => [a[0], a[0]]), wert: art || '' }, { n: 'titel', label: 'Bezeichnung', pflicht: true, versteckt: true },
         { n: 'tag', typ: 'date', label: 'Tag', pflicht: true }, { n: 'uhr', typ: 'time', label: 'Beginn', wert: '18:30', pflicht: true }, DAUER,
-        { n: 'ort', label: 'Ort', hilfe: 'Leer lassen, wenn es im Haus stattfindet' }, { n: 'text', typ: 'lang', label: 'Hinweise' }, { n: 'fuer', typ: 'wahl', label: 'Wer sieht den Termin?', opt: [['vermieter', 'Nur die Vermieter im Haus'], ['alle', 'Alle im Haus, auch die Mieter']] }], 'Anlegen', (f) => {
+        { n: 'wer', typ: 'wahl', label: 'Wer kommt?', opt: [['', 'Niemand mit Zugang zur App']].concat(S.personen.filter((p) => p.rolle === 'handwerker').map((p) => [p.id, p.name])) }, { n: 'ort', label: 'Ort', hilfe: 'Leer lassen, wenn es im Haus stattfindet' }, { n: 'text', typ: 'lang', label: 'Hinweise' }, { n: 'fuer', typ: 'wahl', label: 'Wer sieht den Termin?', opt: [['vermieter', 'Nur die Vermieter im Haus'], ['alle', 'Alle im Haus, auch die Mieter']] }], 'Anlegen', (f) => {
         if (f.tag + 'T' + f.uhr < jetzt()) return 'Dieser Termin liegt in der Vergangenheit.';
-        aendern(() => D.terminVereinbart(S, { id: neueId('e'), angelegt: jetzt(), haus: f.haus, titel: f.art === ANDERER ? f.titel : f.art, start: f.tag + 'T' + f.uhr, minuten: +f.minuten, ort: f.ort, text: f.text, fuer: f.fuer }), 'Termin angelegt. Im Haus ist er jetzt zu sehen.');
+        aendern(() => D.terminVereinbart(S, { id: neueId('e'), handwerker: f.wer || undefined, angelegt: jetzt(), haus: f.haus, titel: f.art === ANDERER ? f.titel : f.art, start: f.tag + 'T' + f.uhr, minuten: +f.minuten, ort: f.ort, text: f.text, fuer: f.fuer }), 'Termin angelegt. Im Haus ist er jetzt zu sehen.');
       }, (form) => {
         const x = form.elements, a = TERMINARTEN.find((t) => t[0] === x.art.value);
         form.querySelector('[data-feld=titel]').hidden = a[0] !== ANDERER;
         if (form.dataset.art === a[0]) return;
+        x.wer.value = (S.personen.find((p) => p.rolle === 'handwerker' && p.beruf === a[0]) || { id: '' }).id;
         form.dataset.art = a[0]; x.uhr.value = a[1]; x.minuten.value = a[2]; x.fuer.value = a[3]; x.text.value = a[4];
       });
     },

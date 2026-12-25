@@ -120,9 +120,10 @@
     haus('k', [55, 68, 55, 68, 55, 68], ['falk', 'falk', 'falk', 'falk', 'falk', 'falk']);
 
     const personen = [
-      { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', mail: 'huber@example.org', tel: '089 99998 140' },
-      { id: 'adler', name: 'Schlosserei Adler', rolle: 'handwerker', mail: 'adler@example.org', tel: '089 99998 150' },
-      { id: 'klein', name: 'Heizungsbau Klein', rolle: 'handwerker', mail: 'klein@example.org', tel: '089 99998 160' },
+      { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', beruf: 'Hausmeister', mail: 'huber@example.org', tel: '089 99998 140' },
+      { id: 'adler', name: 'Schlosserei Adler', rolle: 'handwerker', beruf: 'Schlosser', mail: 'adler@example.org', tel: '089 99998 150' },
+      { id: 'weiss', name: 'Schornsteinfeger Weiß', rolle: 'handwerker', beruf: 'Schornsteinfeger', mail: 'weiss@example.org', tel: '089 99998 170' },
+      { id: 'klein', name: 'Heizungsbau Klein', rolle: 'handwerker', beruf: 'Heizungsbauer', mail: 'klein@example.org', tel: '089 99998 160' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
@@ -230,7 +231,7 @@
       termine: [
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
         { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
-        { id: 'e4', haus: 'l', titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
+        { id: 'e4', haus: 'l', handwerker: 'weiss', titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'alle' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' }
       ]
     };

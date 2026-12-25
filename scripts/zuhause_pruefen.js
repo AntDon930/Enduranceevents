@@ -87,6 +87,10 @@ S.haeuser.forEach((h) => {
   S.personen.forEach((x) => { if (['mieter', 'hausmeister', 'handwerker'].includes(x.rolle)) assert(!R.dokument(S, x, d) && !R.dokument(S, x, offen), x.id); if (x.rolle === 'vermieter') assert.strictEqual(R.dokument(S, x, d), R.haus(S, x, h.id)); });
 });
 
+/* Der Schornsteinfeger sieht genau seinen Termin, sonst nichts vom Haus. */
+assert.deepStrictEqual(ids(S.termine, R.termin, 'weiss'), ['e4']);
+assert(!ids(S.meldungen, R.meldung, 'weiss').length && !S.haeuser.some((h) => R.haus(S, p('weiss'), h.id)));
+
 /* Handwerker: nur eigene Aufträge, und erst wenn sie beauftragt sind (m1 wartet noch auf Freigabe). */
 {
   const a = p('adler'), k = p('klein'), frei = Object.assign({}, m('m1'), { status: 'beauftragt' });

@@ -23,7 +23,8 @@
   const R = {
     meine: meine,
     haus: haus,
-    /* Handwerker und Firmen sehen nur ihre Aufträge, nicht das Haus. */
+    /* Alle, die am Haus arbeiten, haben denselben Zugang; der Beruf steht an der Person. Nur der Hausmeister
+     * ist für ganze Häuser zuständig, alle anderen sehen nur ihre Aufträge und Termine. */
     arbeitet: (ich) => ['hausmeister', 'handwerker'].includes(ich.rolle),
     /* Der Hausmeister sieht das Haus, aber keine Kosten, Verläufe oder Personen (nur Nachnamen wie am Klingelschild):
      * nur die Meldungen, die ihm gegeben wurden, seine To-dos und was er selbst eingetragen hat. */
@@ -50,7 +51,7 @@
     hausDokument: (d) => !d.wohnung && !d.meldung,
     dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
-    termin: (S, ich, t) => (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
+    termin: (S, ich, t) => t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (!['mieter', 'hausmeister'].includes(ich.rolle) || t.fuer === 'alle')),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
