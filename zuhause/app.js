@@ -85,6 +85,7 @@
   }
   const offen = (m) => m.status !== 'abgeschlossen';
   const meldungen = () => S.meldungen.filter((m) => R.meldung(S, ich, m)).sort(neuesteZuerst('zeit'));
+  const offeneIn = (wId) => S.meldungen.filter((m) => m.wohnung === wId && offen(m) && R.meldung(S, ich, m)).length;
   const freigaben = () => S.meldungen.filter((m) => R.freigeben(S, ich, m));
   const meineHaeuser = () => S.haeuser.filter((h) => R.haus(S, ich, h.id));
   const wohnungen = (hId) => S.wohnungen.filter((w) => w.haus === hId);
@@ -137,13 +138,13 @@
         const w = ws[e * 2 + s]; if (!w) continue;
         const x = s ? 196 : 22, darf = zeige && R.meine(S, ich, w.id);
         const bew = mieterVon(w.id);
-        const rot = darf && S.meldungen.some((m) => m.wohnung === w.id && offen(m) && R.meldung(S, ich, m));
+        const rot = darf ? offeneIn(w.id) : 0;
         const farbe = anonym || darf ? (bew || anonym ? '#FFF6DF' : '#C9DCE9') : '#A9C8DE';
         let f = '';
         [0, 52].forEach((dx) => { f += '<rect class="fenster" x="' + (x + dx) + '" y="' + (y + 11) + '" width="38" height="33" fill="' + farbe + '"/><path d="M' + (x + dx + 19) + ' ' + (y + 11) + 'v33M' + (x + dx) + ' ' + (y + 22) + 'h38" stroke="#4C81A8" stroke-width="1.500"/><path d="M' + (x + dx - 3) + ' ' + (y + 46) + 'h44" stroke="#E7F0F6" stroke-width="4"/>'; });
         f = '<rect class="rand" x="' + (x - 8) + '" y="' + (y + 4) + '" width="106" height="50" rx="4" fill="transparent"/>' + f;
-        if (rot) f += '<circle cx="' + (x + 90) + '" cy="' + (y + 11) + '" r="7" fill="#EB2F33" stroke="#fff" stroke-width="2"/>';
-        g += darf ? '<a href="#/wohnung/' + esc(w.id) + '" aria-label="' + esc(w.lage + (bew ? ', ' + bew.name : ', frei') + (rot ? ', offene Meldung' : '')) + '"><title>' + esc(w.lage + (bew ? ', ' + bew.name : ', frei')) + '</title>' + f + '</a>' : f;
+        if (rot) f += '<circle cx="' + (x + 90) + '" cy="' + (y + 11) + '" r="9" fill="#D3262A" stroke="#fff" stroke-width="2"/><text x="' + (x + 90) + '" y="' + (y + 14.8) + '" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">' + rot + '</text>';
+        g += darf ? '<a href="#/wohnung/' + esc(w.id) + '" aria-label="' + esc(w.lage + (bew ? ', ' + bew.name : ', frei') + (rot ? ', ' + rot + ' offen' : '')) + '"><title>' + esc(w.lage + (bew ? ', ' + bew.name : ', frei')) + '</title>' + f + '</a>' : f;
       }
     }
     return '<div class="fassade"><svg viewBox="0 0 320 ' + hoehe + '" ' + (zeige ? 'role="group" aria-label="Wohnungen in ' + esc(hausName(h)) + '"' : 'aria-hidden="true"') + '>' + g + '<path d="M0 ' + (hoehe - 3) + 'h320" stroke="' + (anonym ? '#9CC4DF' : '#03203D') + '" stroke-width="4"/></svg></div>';
@@ -204,7 +205,7 @@
   const VERTRAG = ['Mietvertrag', 'Nachtrag zum Mietvertrag', 'Kaution', 'Übergabeprotokoll'];
   const ORDNER = [['mietvertrag', 'Mietvertrag', I.vertrag, 'Mietvertrag'], ['jahresabrechnung', 'Jahresabrechnung', I.abrechnung, 'Jahresabrechnung'], ['sonstige', 'Sonstige Dokumente', I.ordner, 'Sonstiges']];
   const ordnerVon = (d) => (VERTRAG.includes(d.art) ? 'mietvertrag' : d.art === 'Jahresabrechnung' ? 'jahresabrechnung' : 'sonstige');
-  const ordnerInhalt = (o, wId) => dokumente((d) => ordnerVon(d) === o && (!wId || d.wohnung === wId));
+  const ordnerInhalt = (o, bereich) => dokumente((d) => ordnerVon(d) === o && (!bereich || d.wohnung === bereich || d.haus === bereich));
   /* Das Abrechnungsjahr, nicht das Jahr der Zustellung. */
   const jahrVon = (d) => +(d.jahr || (/\b20\d\d\b/.exec(d.titel) || [d.datum.slice(0, 4)])[0]);
   const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const n = ordnerInhalt(o[0], wId).length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
@@ -258,19 +259,19 @@
         abschnitt('Dokumente', liste(unterlagen(m).map((d) => dokumentZeile(d)), v ? 'Noch keine. Zum Beispiel das Angebot der Firma anhängen.' : 'Noch keine Dokumente.'), R.anhaengen(S, ich, m) ? plus('anhaengen', 'Dokument', m.id) : '') + '</div>' +
         abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small></li>').join('') + '</ul>') + '</div>';
     },
-    /* Drei Ordner als Kacheln, dahinter je eine Liste. Mit Wohnung (aus dem
-     * Bereich Häuser) zeigt derselbe Weg nur die Dokumente dieser Wohnung. */
-    dokumente(ordner, wId) {
-      const mieter = ich.rolle === 'mieter', w = wId && finde(S.wohnungen, wId);
-      if (wId && (!w || mieter || !R.meine(S, ich, wId))) return SEITEN.fehlt();
+    /* Drei Ordner als Kacheln, dahinter je eine Liste. Mit der Kennung einer
+     * Wohnung oder eines Hauses zeigt derselbe Weg nur, was dazugehört. */
+    dokumente(ordner, bereich) {
+      const mieter = ich.rolle === 'mieter', w = bereich && finde(S.wohnungen, bereich), h = bereich && hausVon(bereich);
+      if (bereich && (mieter || !(w ? R.meine(S, ich, w.id) : h && R.haus(S, ich, h.id)))) return SEITEN.fehlt();
       const o = ORDNER.find((x) => x[0] === ordner), ziel = w && mieterVon(w.id) ? w.id : '';
       if (ordner && !o) return SEITEN.fehlt();
-      const neu = (mieter ? ich.wohnung : !w || ziel) ? knopf('hochladen', mieter ? 'Dokument hochladen' : 'Dokument bereitstellen', { i: I.plus, id: ziel + '/' + (o ? o[3] : '') }) : '';
-      if (!o) return seite('Dokumente', w ? ortVon({ haus: w.haus, wohnung: w.id }) : mieter ? 'Alles zur Wohnung an einem Ort' : 'Alle Dokumente zu den eigenen Wohnungen', neu) + kacheln(w && w.id);
-      const ds = ordnerInhalt(o[0], w && w.id), zeile = (d) => dokumentZeile(d, !mieter && !w);
+      const neu = (mieter ? ich.wohnung : !bereich || ziel) ? knopf('hochladen', mieter ? 'Dokument hochladen' : 'Dokument bereitstellen', { i: I.plus, id: ziel + '/' + (o ? o[3] : '') }) : '';
+      if (!o) return seite('Dokumente', w ? ortVon({ haus: w.haus, wohnung: w.id }) : mieter ? 'Alles zur Wohnung an einem Ort' : 'Alle Dokumente zu den eigenen Wohnungen', neu) + kacheln(bereich);
+      const ds = ordnerInhalt(o[0], bereich), zeile = (d) => dokumentZeile(d, !mieter && !w);
       let inhalt = '<section>' + liste(ds.map(zeile), 'Hier liegt noch nichts.') + '</section>';
       if (o[0] === 'jahresabrechnung' && ds.length) inhalt = [...new Set(ds.map(jahrVon))].sort((a, b) => b - a).map((j) => abschnitt(String(j), liste(ds.filter((d) => jahrVon(d) === j).map(zeile), ''))).join('');
-      return (w ? zurueck('#/wohnung/' + esc(w.id), (mieterVon(w.id) || { name: w.lage }).name) : zurueck('#/dokumente', 'Dokumente')) + seite(o[1], w ? ortVon({ haus: w.haus, wohnung: w.id }) : '', neu) + inhalt;
+      return (h ? zurueck('#/haus/' + esc(h.id), hausName(h)) : w ? zurueck('#/wohnung/' + esc(w.id), (mieterVon(w.id) || { name: w.lage }).name) : zurueck('#/dokumente', 'Dokumente')) + seite(o[1], h ? hausName(h) : w ? ortVon({ haus: w.haus, wohnung: w.id }) : '', neu) + inhalt;
     },
     daten() {
       const w = finde(S.wohnungen, ich.wohnung);
@@ -293,7 +294,7 @@
         '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section></div><div>' +
         meldungsListe('Offene Meldungen', meldungen().filter((m) => m.haus === id && offen(m)), 'Nichts offen.') +
         (v ? abschnitt('To-dos', liste(todos((t) => t.haus === id).map((t) => todoZeile(t)), 'Keine To-dos.'), plus('todo', 'To-do', h.id)) : '') + terminListe(id, v ? plus('termin-neu', 'Termin', h.id) : '') +
-        abschnitt('Dokumente', liste(dokumente((d) => d.haus === id).map((d) => dokumentZeile(d, true)), 'Noch keine Dokumente.')) +
+        abschnitt('Dokumente', kacheln(id)) +
         (v ? abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') +
         abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) + '</div></div>';
     },
@@ -334,7 +335,7 @@
     return liste(rs.map((r) => '<div class="zeile"><div><b>' + esc(r.text) + '</b><small>' + esc(datum(r.datum)) + '</small></div><span class="zahl">' + esc(euro(r.betrag)) + '</span>' + (r.bezahlt ? '<span class="status fertig">Bezahlt</span>' : knopf('bezahlt', 'Als bezahlt', { id: r.id, k: 'textknopf' })) + '</div>'), 'Keine Rechnungen.');
   }
   function wohnungsListe(h) {
-    return liste(wohnungen(h.id).filter((w) => R.meine(S, ich, w.id)).map((w) => { const p = mieterVon(w.id); return '<a class="zeile" href="#/wohnung/' + esc(w.id) + '"><div><b>' + esc(p ? p.name : 'Zurzeit frei') + '</b><small>' + esc(w.lage + ', ' + w.qm + ' m²') + '</small></div>' + I.weiter + '</a>'; }), 'Noch keine Wohnungen.');
+    return liste(wohnungen(h.id).filter((w) => R.meine(S, ich, w.id)).map((w) => { const p = mieterVon(w.id), n = offeneIn(w.id); return '<a class="zeile" href="#/wohnung/' + esc(w.id) + '"><div><b>' + esc(p ? p.name : 'Zurzeit frei') + '</b><small>' + esc(w.lage + ', ' + w.qm + ' m²') + '</small></div>' + (n ? '<span class="punkt" role="img" aria-label="' + n + ' offen">' + n + '</span>' : '') + I.weiter + '</a>'; }), 'Noch keine Wohnungen.');
   }
 
   const NAV = {
