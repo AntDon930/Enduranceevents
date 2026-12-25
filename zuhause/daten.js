@@ -51,6 +51,16 @@
     { k: 'ablesung', name: 'Ablesung der Heizkostenverteiler', opt: ['12', '0'], std: '12', termin: true },
     { k: 'rauch', name: 'Prüfung der Rauchmelder', opt: ['12', '0'], std: '12', termin: true }
   ];
+  /* Wartungen: Was davon anfällt, hängt von der Ausstattung ab, deshalb hakt die Hausverwaltung an, was es im Haus gibt.
+   * Die Abstände sind Richtwerte und änderbar; verbindlich sind Hersteller, Wartungsvertrag und Bescheide.
+   * `innen`: Dafür muss jemand in die Wohnungen, dann ist es für die Mieter ein Termin. */
+  [
+    ['Garage', [['duplex', 'Wartung der Duplex-Parker', '12', 'Garagentechnik'], ['tor', 'Prüfung des Garagentors', '12', 'Garagentechnik'], ['tgluft', 'Wartung der Tiefgaragenlüftung und CO-Warnanlage', '12', 'Garagentechnik'], ['tgpruef', 'Prüfung der Tiefgarage durch Sachverständige', '36', 'Prüfstelle']]],
+    ['Haustechnik', [['heizung', 'Wartung der Heizung', '12', 'Heizungsbauer'], ['aufzug', 'Prüfung des Aufzugs', '12', 'Prüfstelle'], ['aufzugw', 'Wartung des Aufzugs', '3', 'Aufzugsfirma'], ['hebe', 'Wartung von Hebeanlage und Rückstauklappe', '6', 'Sanitär'], ['filter', 'Wartung des Wasserfilters', '6', 'Sanitär'],
+      ['legio', 'Legionellenprüfung', '36', 'Messdienst', true], ['zaehler', 'Tausch der Wasser- und Wärmezähler', '72', 'Messdienst', true], ['elektro', 'Prüfung der Elektrik in den Gemeinschaftsflächen', '48', 'Elektriker'], ['blitz', 'Prüfung des Blitzschutzes', '48', 'Elektriker']]],
+    ['Brandschutz', [['schau', 'Feuerstättenschau', '42', 'Schornsteinfeger', true], ['loescher', 'Prüfung der Feuerlöscher', '24', 'Brandschutz'], ['rwa', 'Wartung von Rauchabzug und Brandschutztüren', '12', 'Brandschutz']]],
+    ['Gebäude und außen', [['dach', 'Kontrolle von Dach und Dachrinnen', '12', 'Dachdecker'], ['spiel', 'Kontrolle des Spielplatzes', '12', 'Prüfstelle'], ['baum', 'Kontrolle der Bäume', '12', 'Gärtner']]]
+  ].forEach((g) => g[1].forEach((x) => LEISTUNGEN.push({ k: x[0], name: x[1], wartung: g[0], opt: ['3', '6', '12', '24', '36', '42', '48', '72'], std: x[2], beruf: x[3], innen: !!x[4], termin: true })));
   const VORLAUF = 42; /* Tage, die zum Organisieren bleiben */
   const plusTage = (d, n) => { const x = vonIso(d); x.setDate(x.getDate() + n); return iso(x); };
   const plusMonate = (d, n) => naechster({ art: 'monat', alle: n, seit: d }, d);
@@ -74,20 +84,23 @@
   }
   /* Unveränderte Leistungen behalten ihr To-do samt Fälligkeit. Gleichnamige
    * To-dos von Hand werden übernommen statt verdoppelt. */
-  function leistungenFestlegen(S, hausId, neu, heute, neueId) {
-    const h = S.haeuser.find((x) => x.id === hausId), alt = h.leistungen || {};
+  /* `neu` nennt nur, was sich ändern soll. `zuletzt`: wann eine Wartung das letzte Mal war, falls bekannt. */
+  function leistungenFestlegen(S, hausId, neu, heute, neueId, zuletzt) {
+    const h = S.haeuser.find((x) => x.id === hausId), alt = h.leistungen || {}, war = Object.assign({}, h.zuletzt, zuletzt);
+    neu = Object.assign({}, Object.fromEntries(LEISTUNGEN.map((l) => [l.k, '0'])), alt, neu);
     LEISTUNGEN.forEach((l) => {
       const wert = neu[l.k], t = wert === '0' ? null : leistungsTodo(l, wert, hausId, heute);
       const da = S.todos.find((x) => x.haus === hausId && (x.leistung === l.k || (!x.leistung && x.text === (l.todo || (l.termin ? l.name + ' organisieren' : l.name)))));
-      if (da && t && alt[l.k] === wert) return;
+      if (da && t && alt[l.k] === wert && !(zuletzt || {})[l.k]) return;
+      if (t && l.wartung) t.faellig = plusTage(heute, 14);
       if (t && l.termin) {
-        const letzter = S.termine.filter((x) => x.haus === hausId && x.titel === l.name).map((x) => x.start).sort().pop();
-        if (letzter) t.faellig = naechstesOrganisieren(letzter, t.rhythmus.alle);
+        const letzter = S.termine.filter((x) => x.haus === hausId && x.titel === l.name).map((x) => x.start).concat(war[l.k] || []).sort().pop();
+        if (letzter) { t.faellig = naechstesOrganisieren(letzter, t.rhythmus.alle); if (t.faellig < heute) t.faellig = heute; }
       }
       S.todos = S.todos.filter((x) => x !== da);
       if (t) S.todos.push(Object.assign({ id: da ? da.id : neueId('t') }, t));
     });
-    h.leistungen = neu;
+    h.leistungen = neu; h.zuletzt = war;
   }
   /* Ein vereinbarter Termin erledigt das Organisieren bis zum nächsten Mal. */
   function terminVereinbart(S, termin) {
@@ -108,6 +121,12 @@
     ['Freigabe', 'Bis 250 € beauftragt die Verwaltung selbst, darüber gibt der Vermieter frei'], ['Freigabeweg', 'Über die App oder in Textform, zum Beispiel per E-Mail'], ['Notfälle', 'Die Verwaltung darf sofort beauftragen und informiert danach']];
 
   function beispieldaten() {
+    const S = rohdaten(), nr = ((n) => (x) => x + 'w' + (n += 1))(0);
+    leistungenFestlegen(S, 'a', { duplex: '12', tor: '12', dach: '12' }, tag(0), nr, { tor: tag(-240), dach: tag(-100) });
+    leistungenFestlegen(S, 'l', { heizung: '12', loescher: '24', rwa: '12' }, tag(0), nr, { loescher: tag(-300), rwa: tag(-150) });
+    return S;
+  }
+  function rohdaten() {
     const jahr = new Date().getFullYear();
     const vj = jahr - 1;
     const heuteTag = new Date().getDay() || 7;
@@ -129,6 +148,7 @@
       { id: 'lang', name: 'Eva Lang', firma: 'Elektro Lang', rolle: 'handwerker', beruf: 'Elektriker', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'lang@example.org', tel: '089 99998 190' },
       { id: 'brandl', name: 'Max Brandl', firma: 'Kaminkehrerei Brandl', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: [], mail: 'brandl@example.org', tel: '089 99998 172' },
       { id: 'kern', name: 'Nina Kern', firma: 'Messdienst Kern', rolle: 'handwerker', beruf: 'Messdienst', art: 'sub', haeuser: ['l', 'a'], mail: 'kern@example.org', tel: '089 99998 194' },
+      { id: 'berg', name: 'Anke Berg', firma: 'Parktechnik Berg', rolle: 'handwerker', beruf: 'Garagentechnik', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'berg@example.org', tel: '089 99998 198' },
       { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'sommer@example.org', tel: '089 99998 196' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112', anschrift: 'Musterallee 7, 20000 Hamburg' },
@@ -167,7 +187,7 @@
     garage('lg1', 'l', 'Garage 1', 'Garage', 'seidl', { mieter: 'hartmann', miete: 75, seit: '2023-05-01', druecker: 2 });
     garage('lg2', 'l', 'Garage 2', 'Garage', 'falk', { mieter: 'reuter', miete: 85, seit: '2024-03-01', druecker: 1 });
     garage('lg3', 'l', 'Stellplatz 1', 'Stellplatz im Freien', 'seidl');
-    garage('ag1', 'a', 'Stellplatz 1', 'Stellplatz in der Tiefgarage', 'falk', { selbst: true });
+    garage('ag1', 'a', 'Duplex 1', 'Duplex-Parker', 'falk', { selbst: true });
 
     return {
       haeuser: [
@@ -266,7 +286,7 @@
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' },
         /* Frühere Besuche: Daran sieht die Hausverwaltung, wer zuletzt da war. */
         ...[['e10', 'k', 'weiss', 'Schornsteinfeger', -323], ['e11', 'k', 'brandl', 'Schornsteinfeger', -688], ['e12', 'l', 'weiss', 'Schornsteinfeger', -347], ['e13', 'a', 'weiss', 'Schornsteinfeger', -293],
-          ['e14', 'l', 'kern', 'Prüfung der Rauchmelder', -311], ['e15', 'a', 'kern', 'Prüfung der Rauchmelder', -18], ['e16', 'l', 'kern', 'Ablesung der Heizkostenverteiler', -356], ['e17', 'a', 'sommer', 'Dachrinne reinigen lassen', -367]]
+          ['e14', 'l', 'kern', 'Prüfung der Rauchmelder', -311], ['e15', 'a', 'kern', 'Prüfung der Rauchmelder', -18], ['e16', 'l', 'kern', 'Ablesung der Heizkostenverteiler', -356], ['e17', 'a', 'sommer', 'Dachrinne reinigen lassen', -367], ['e19', 'a', 'berg', 'Wartung der Duplex-Parker', -290], ['e20', 'l', 'klein', 'Wartung der Heizung', -200]]
           .map((x) => ({ id: x[0], haus: x[1], handwerker: x[2], titel: x[3], start: werktag(x[4], '08:00'), minuten: 120, ort: '', text: '', fuer: 'mieter', erledigt: true })),
         { id: 'e18', haus: 'k', handwerker: 'kern', titel: 'Ablesung der Wasserzähler', start: zeit(-1, '09:00'), minuten: 120, ort: 'In allen Wohnungen', text: '', fuer: 'mieter' }
       ]

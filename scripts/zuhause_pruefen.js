@@ -171,7 +171,7 @@ assert.deepStrictEqual(ids(kommende, R.termin, 'winter'), []);
   assert.strictEqual(todo('schorn').faellig, '2027-01-10');
   assert.strictEqual(X.termine.length, 0);
   /* Jede Leistung eines Beispielhauses hat genau ein To-do. */
-  S.haeuser.forEach((h) => D.LEISTUNGEN.forEach((l) => assert.strictEqual(S.todos.filter((t) => t.haus === h.id && t.leistung === l.k).length, h.leistungen[l.k] === '0' ? 0 : 1, h.id + ' ' + l.k)));
+  S.haeuser.forEach((h) => D.LEISTUNGEN.forEach((l) => assert.strictEqual(S.todos.filter((t) => t.haus === h.id && t.leistung === l.k).length, (h.leistungen[l.k] || '0') === '0' ? 0 : 1, h.id + ' ' + l.k)));
 }
 const termin = (start) => ({ id: 'x', titel: 'Versammlung; Haus 4, EG', start: start, minuten: 120, text: 'Zeile 1\nZeile 2 ' + 'lang '.repeat(30) });
 const winter = D.ics(termin('2027-01-18T18:30'), 'Saal'), sommer = D.ics(termin('2027-07-18T23:00'), 'Saal');
@@ -205,4 +205,10 @@ assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6'
   assert.strictEqual(R.naechsterStatus(S, x, 900), 'freigabe'); assert.strictEqual(R.naechsterStatus(S, x, 900, true), 'beauftragt');
   ['mieter', 'versicherung', 'gemeinschaft'].forEach((z) => { assert.strictEqual(R.naechsterStatus(S, x, 900, false, z), 'beauftragt'); assert(!R.rechnung(S, p('seidl'), { wohnung: 'l3', zahlt: z })); });
   assert(R.rechnung(S, p('seidl'), { wohnung: 'l3', zahlt: 'vermieter' })); }
+/* Wartungen: Der letzte Termin bestimmt den nächsten, ohne Angabe bleiben zwei Wochen, die übrigen Leistungen bleiben unberührt. */
+{ const X = { haeuser: [{ id: 'n', leistungen: { treppe: 'w1' } }], termine: [], todos: [{ id: 'q', haus: 'n', leistung: 'treppe', text: 'Treppenhaus reinigen', faellig: '2026-12-28' }] }; let n = 0; const nid = (x) => x + (n += 1);
+  D.leistungenFestlegen(X, 'n', { duplex: '12', loescher: '24' }, '2026-12-25', nid, { duplex: '2026-06-01' });
+  const f = (k) => (X.todos.find((t) => t.leistung === k) || {}).faellig;
+  assert.strictEqual(f('duplex'), '2027-04-20'); assert.strictEqual(f('loescher'), '2027-01-08'); assert.strictEqual(f('treppe'), '2026-12-28'); assert.strictEqual(X.todos.length, 3);
+  D.leistungenFestlegen(X, 'n', { duplex: '0' }, '2026-12-25', nid); assert(!f('duplex') && f('loescher') && f('treppe')); }
 console.log('zuhause: alle Prüfungen bestanden');

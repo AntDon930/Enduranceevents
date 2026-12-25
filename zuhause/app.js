@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-21', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-22', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -77,17 +77,17 @@
   const istGarage = (w) => !!w && w.art === 'garage';
   const mieterVon = (wId) => { const w = finde(S.wohnungen, wId); return istGarage(w) ? (w.vertrag && finde(S.personen, w.vertrag.mieter)) || undefined : S.personen.find((p) => p.rolle === 'mieter' && p.wohnung === wId); };
   const neuesteZuerst = (feld) => (a, b) => (a[feld] < b[feld] ? 1 : a[feld] > b[feld] ? -1 : 0);
-  const BERUFE = ['Hausmeister', 'Schornsteinfeger', 'Heizungsbauer', 'Sanitär', 'Elektriker', 'Schlosser', 'Maler', 'Dachdecker', 'Schreiner', 'Gärtner', 'Reinigung', 'Winterdienst', 'Messdienst', 'Andere Handwerker'];
+  const BERUFE = ['Hausmeister', 'Schornsteinfeger', 'Heizungsbauer', 'Sanitär', 'Elektriker', 'Schlosser', 'Maler', 'Dachdecker', 'Schreiner', 'Gärtner', 'Reinigung', 'Winterdienst', 'Messdienst', 'Garagentechnik', 'Aufzugsfirma', 'Brandschutz', 'Prüfstelle', 'Andere Handwerker'];
   /* Welcher Beruf zu einer Meldung passt. Bestimmt nur, welche Kontakte zuerst stehen; alle anderen bleiben erreichbar. */
-  const PASST = [['Schlosser', /schloss|schlüssel|(?<!na)tür|\btor\b|garagentor|ausgesperrt/i], ['Messdienst', /ablesung|heizkosten|rauchmelder/i], ['Heizungsbauer', /heiz(?!kosten)|therme|warmwasser|wasser wird .*kalt/i], ['Sanitär', /wasser|tropf|abfluss|rohr|toilette|dusche|\bwc\b|hahn|spül|verstopf|waschbecken/i],
+  const PASST = [['Garagentechnik', /duplex|garagentor|hebebühne|schranke/i], ['Aufzugsfirma', /aufzug|fahrstuhl/i], ['Brandschutz', /feuerlöscher|rauchabzug|brandschutz/i], ['Schlosser', /schloss|schlüssel|(?<!na)tür|\btor\b|garagentor|ausgesperrt/i], ['Messdienst', /ablesung|heizkosten|rauchmelder/i], ['Heizungsbauer', /heiz(?!kosten)|therme|warmwasser|wasser wird .*kalt/i], ['Sanitär', /wasser|tropf|abfluss|rohr|toilette|dusche|\bwc\b|hahn|spül|verstopf|waschbecken/i],
     ['Elektriker', /licht|lampe|strom|steckdose|sicherung|elektr|klingel/i], ['Schreiner', /fenster|schrank|parkett|holz/i], ['Maler', /streich|farbe|schimmel|tapete/i], ['Dachdecker', /dach|regenrinne/i], ['Gärtner', /garten|hecke|baum|rasen/i], ['Schornsteinfeger', /kamin|schornstein/i], ['Winterdienst', /streudienst|winterdienst|schnee/i], ['Reinigung', /schmutz|reinig/i]];
-  const berufeFuer = (m) => PASST.filter((x) => x[1].test(m.titel)).concat(PASST.filter((x) => !x[1].test(m.titel) && x[1].test(m.text || ''))).map((x) => x[0]);
+  const berufeFuer = (m) => (m.beruf ? [m.beruf] :  PASST.filter((x) => x[1].test(m.titel)).concat(PASST.filter((x) => !x[1].test(m.titel) && x[1].test(m.text || ''))).map((x) => x[0]));
   /* Nach außen steht die Firma, bei Angestellten der Name. */
   const firmaVon = (p) => p.firma || p.name;
   const rolleVon = (p) => p.beruf || ROLLEN[p.rolle];
   const ROLLEN = { mieter: 'Mieter', vermieter: 'Vermieter', verwaltung: 'Hausverwaltung', hausmeister: 'Hausmeister', handwerker: 'Handwerker' };
   const TAGE = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
-  const MONATE = { 1: 'jeden Monat', 3: 'jedes Quartal', 6: 'jedes halbe Jahr', 12: 'jedes Jahr' };
+  const MONATE = { 1: 'jeden Monat', 3: 'jedes Quartal', 6: 'jedes halbe Jahr', 12: 'jedes Jahr', 24: 'alle 2 Jahre', 36: 'alle 3 Jahre', 42: 'zweimal in 7 Jahren', 48: 'alle 4 Jahre', 72: 'alle 6 Jahre' };
   function rhythmusText(r) {
     if (!r) return 'einmalig';
     if (r.art === 'monat') return MONATE[r.alle];
@@ -95,7 +95,8 @@
   }
   const TAGNAMEN = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'];
   const OFT = { w1: 'Einmal pro Woche', w2: 'Zweimal pro Woche', w3: 'Dreimal pro Woche', 1: 'Jeden Monat', 3: 'Jedes Quartal', 6: 'Zweimal im Jahr', 12: 'Einmal im Jahr', ja: 'Ja, jeden Winter', 0: 'Nicht nötig' };
-  const wieOft = (wert) => OFT[wert] || 'Jeden ' + TAGNAMEN[wert[1] - 1];
+  const wieOft = (wert) => OFT[wert] || (MONATE[wert] ? MONATE[wert][0].toUpperCase() + MONATE[wert].slice(1) : '') || 'Jeden ' + TAGNAMEN[wert[1] - 1];
+  const ALLTAG = D.LEISTUNGEN.filter((l) => !l.wartung), WARTUNGEN = D.LEISTUNGEN.filter((l) => l.wartung);
   const leistungVon = (t) => D.LEISTUNGEN.find((l) => l.k === t.leistung);
   const offen = (m) => m.status !== 'abgeschlossen';
   const meldungen = () => S.meldungen.filter((m) => R.meldung(S, ich, m)).sort(neuesteZuerst('zeit'));
@@ -168,7 +169,7 @@
   const BERUFBILD = {
     Hausmeister: I.meldung, Schornsteinfeger: strich('<path d="M7.5 21V11h9v10M6 11V8h12v3zM7.5 14.5h9M7.5 18h9M12 11v3.5M10 14.5V18M14 14.5V18"/><path d="M12 5.5c-1.5-1 1.5-1.7 0-3"/>'), Heizungsbauer: zeichen('heizung'), 'Sanitär': strich('<path d="M4 7v6M4 10h9a4 4 0 0 1 4 4v1M10 10V6M7 6h6M15 15h4M17 18.500c.9 1.200.9 2.500 0 2.500s-.9-1.300 0-2.500z"/>'),
     Elektriker: strich('<path d="M13 3 5.500 13.500H11L10 21l8-11h-5.500z"/>'), Schlosser: zeichen('schloss'), Maler: zeichen('maler'), Dachdecker: zeichen('dach'), Schreiner: strich('<path d="M5 8V5h9l4 3h-4v0H5z"/><path d="M9 8h3.500v12a1.700 1.700 0 0 1-3.500 0z"/>'), 'Gärtner': zeichen('garten'),
-    Reinigung: zeichen('reinig'), Winterdienst: zeichen('schnee'), Messdienst: strich('<path d="M4 17a8 8 0 1 1 16 0z"/><path d="M12 17l3.500-5M7 14.500h.01M9 11.500h.01M12 10.500h.01"/>'), 'Andere Handwerker': strich('<path d="M3.500 9h17v10h-17zM9 9V6h6v3M3.500 13.500h17M12 12v3"/>')
+    Reinigung: zeichen('reinig'), Winterdienst: zeichen('schnee'), Garagentechnik: I.garage, Aufzugsfirma: strich('<rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M12 3.5v17M7.5 11l1-1.5 1 1.5M14.5 12l1 1.5 1-1.5"/>'), Brandschutz: strich('<path d="M8 9.5a4 4 0 0 1 8 0V20H8zM12 5.5V4M12 4h4l2 2M8 13h8"/>'), 'Prüfstelle': strich('<path d="M12 3l7.500 3v5.500c0 4.500-3 7.500-7.500 9.500-4.500-2-7.500-5-7.500-9.500V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/>'.replace(/(\.\d)00/g, '$1')), Messdienst: strich('<path d="M4 17a8 8 0 1 1 16 0z"/><path d="M12 17l3.500-5M7 14.500h.01M9 11.500h.01M12 10.500h.01"/>'), 'Andere Handwerker': strich('<path d="M3.500 9h17v10h-17zM9 9V6h6v3M3.500 13.500h17M12 12v3"/>')
   };
   /* Klingt wie eine Meldung, die schon offen ist: gleiches Thema (Tür, Licht, Heizung …) oder ein gemeinsames längeres Wort. */
   const thema = (text) => TAETIGKEITEN.findIndex((t) => t[0].test(text));
@@ -528,7 +529,7 @@
       const frueher = S.termine.filter((x) => x.haus === t.haus && x.titel === titel && D.terminEnde(x) < jetzt()).sort(neuesteZuerst('start'));
       const eintraege = protokoll((p) => p.haus === t.haus && (p.todo ? p.todo === t.id : p.text.startsWith(t.text)));
       const firma = (x) => { const p = finde(S.personen, x.handwerker); return p ? firmaVon(p) : 'Firma nicht eingetragen'; };
-      const zuletzt = frueher.map((x) => [x.start, firma(x)]).concat(eintraege.map((p) => [p.zeit, (finde(S.personen, p.wer) || { name: '' }).name])).sort((a, b) => (a[0] < b[0] ? 1 : -1)).slice(0, 5);
+      const letzte = l && (h.zuletzt || {})[l.k], zuletzt = frueher.map((x) => [x.start, firma(x)]).concat(letzte && !frueher.some((x) => x.start.startsWith(letzte)) ? [[letzte, 'Firma nicht eingetragen']] : []).concat(eintraege.map((p) => [p.zeit, (finde(S.personen, p.wer) || { name: '' }).name])).sort((a, b) => (a[0] < b[0] ? 1 : -1)).slice(0, 5);
       const termin = (p, k) => knopf('termin-eintragen', p ? 'Termin' : 'Termin vereinbaren', { id: t.id + (p ? '/' + p.id : ''), k: k });
       return zurueck('#/todos', 'To-dos') + seite(t.text, hausName(h) + ', ' + h.ort) + '<section>' +
         (besuch ? S.termine.filter((x) => x.haus === t.haus && x.titel === titel && !x.erledigt && D.terminEnde(x) < jetzt()).map((x) => '<p>Der Besuch am ' + esc(datum(x.start)) + ' ist vorbei.</p><div class="knoepfe">' + knopf('besuch-erledigt', 'Bestätigen', { id: x.id }) + '</div>').join('') : '') +
@@ -536,7 +537,7 @@
         '<div class="knoepfe">' + (besuch ? (geplanter ? '' : termin()) : knopf('todo-fertig', 'Erledigt', { id: t.id }) + (hm || geplanter ? '' : termin(null, 'knopf zwei'))) + (l ? '' : knopf('todo-weg', 'Löschen', { id: t.id, k: 'knopf zwei' })) + '</div></section><div class="spalten"><div>' +
         abschnitt('Überblick', angaben([besuch && !geplanter ? ['Zeitraum', z ? datum(z.von) + ' bis ' + datum(z.bis) : 'So bald wie möglich'] : null, [besuch ? (geplanter ? 'Wieder organisieren' : 'Organisieren bis') : 'Fällig', wann(t.faellig)], ['Wie oft', rhythmusText(t.rhythmus)], ['Wohneinheiten', String(wohnungen(h.id).length)], hm ? ['Macht', hm.name + ', Hausmeister'] : null, t.foto ? ['Nachweis', 'Mit Foto'] : null]) + (hm ? '<div class="wege">' + anrufen(hm) + mailen(hm) + '</div>' : ''), besuch && !geplanter ? knopf('zeitraum', 'Zeitraum ändern', { id: t.id, k: 'textknopf' }) : '') +
         abschnitt(hm ? 'Zuletzt erledigt' : 'Zuletzt da', liste(zuletzt.map((x) => '<div class="zeile"><div><b>' + esc(x[1]) + '</b><small>' + esc(datum(x[0])) + '</small></div></div>'), 'Noch nichts eingetragen.')) + '</div>' +
-        (hm ? '' : '<div>' + kontakteFuer({ titel: t.text, haus: t.haus }, (p) => (geplanter ? '' : termin(p, 'kontaktweg')), frueher) + '</div>') + '</div>';
+        (hm ? '' : '<div>' + kontakteFuer({ titel: t.text, haus: t.haus, beruf: l && l.beruf }, (p) => (geplanter ? '' : termin(p, 'kontaktweg')), frueher) + '</div>') + '</div>';
     },
     /* Für die Steuer: alle Rechnungen an einem Ort, nach Haus, Jahr und Datum. */
     rechnungen(hId) {
@@ -622,7 +623,7 @@
           abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) +
           abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id && !inWohnung(p)).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : imHaus(id, 20)) +
         abschnitt('Dokumente fürs Haus', hausAblage(id), plus('haus-dokument', 'Dokument', id)) +
-        (v ? abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben([['Hausmeister', (finde(S.personen, h.hausmeister) || { name: 'Keiner' }).name]].concat(D.LEISTUNGEN.filter((l) => h.leistungen[l.k] !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])]))) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) + abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') + '</div></div>';
+        (v ? abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben([['Hausmeister', (finde(S.personen, h.hausmeister) || { name: 'Keiner' }).name]].concat(ALLTAG.filter((l) => (h.leistungen[l.k] || '0') !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])]))) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) + wartungen(h) + abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') + '</div></div>';
     },
     wohnung(id) {
       const w = finde(S.wohnungen, id);
@@ -690,6 +691,11 @@
   function inventarAbschnitt(w) {
     const da = w.inventar || [];
     return abschnitt('Möbel des Vermieters', da.length ? '<ul class="liste kurz">' + da.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' + (w.inventarText ? '<p class="leise" style="margin-top:10px">' + esc(w.inventarText) + '</p>' : '') : '<p class="leer">' + (R.verwalten(ich) ? 'Noch nicht eingetragen.' : 'Keine eingetragen.') + '</p>', R.verwalten(ich) ? knopf('inventar', da.length ? 'Ändern' : 'Eintragen', { id: w.id, k: 'textknopf' }) : '');
+  }
+  /* Die angehakten Wartungen, jede führt zu ihrem To-do mit Zeitraum, Firmen und letztem Besuch. */
+  function wartungen(h) {
+    const ts = S.todos.filter((t) => t.haus === h.id && (leistungVon(t) || {}).wartung).sort((a, b) => (a.faellig < b.faellig ? -1 : 1));
+    return abschnitt('Wartungen', liste(ts.map((t) => { const l = leistungVon(t), da = termine(h.id).find((x) => x.titel === l.name); return '<a class="zeile" href="#/todo/' + esc(t.id) + '"><div><b>' + esc(l.name) + '</b><small>' + esc(wieOft(h.leistungen[l.k]) + ' · ' + (da ? 'Termin ' + wann(da.start) : 'organisieren bis ' + datum(t.faellig))) + '</small></div>' + I.weiter + '</a>'; }), 'Noch keine ausgewählt.'), knopf('wartungen', ts.length ? 'Ändern' : 'Auswählen', { id: h.id, k: 'textknopf' }));
   }
   /* Garagen und Stellplätze je Haus: wer sie hat und was sie kostet. */
   const garageStand = (g) => { const p = mieterVon(g.id); return p ? p.name + (wohntIn(p) ? ', ' + wohntIn(p) : ', nicht im Haus') + ' · ' + euro(g.vertrag.miete) : g.vertrag && g.vertrag.selbst ? 'Eigentümer nutzt ihn selbst'.replace('ihn', /^Garage/.test(g.typ) ? 'sie' : 'ihn') : 'Zurzeit frei'; };
@@ -1430,13 +1436,29 @@
       const h = hausVon(hId); if (!h || !darfVerwalten()) return;
       const alt = h.leistungen || {};
       formular('Leistungen für ' + hausName(h), [
-        { n: 'hm', typ: 'wahl', label: 'Hausmeister', opt: [['', 'Keiner']].concat(S.personen.filter((p) => p.rolle === 'hausmeister').map((p) => [p.id, p.name]), [['neu', 'Neuer Hausmeister']]), wert: h.hausmeister || '' }, { n: 'hmname', label: 'Name des Hausmeisters', pflicht: true, versteckt: true }].concat(D.LEISTUNGEN.map((l) => { const wert = alt[l.k] || l.std; return { n: l.k, typ: 'wahl', label: l.name, opt: (l.opt.includes(wert) ? l.opt : [wert].concat(l.opt)).map((o) => [o, wieOft(o)]), wert: wert }; })), 'Speichern', (f) => {
+        { n: 'hm', typ: 'wahl', label: 'Hausmeister', opt: [['', 'Keiner']].concat(S.personen.filter((p) => p.rolle === 'hausmeister').map((p) => [p.id, p.name]), [['neu', 'Neuer Hausmeister']]), wert: h.hausmeister || '' }, { n: 'hmname', label: 'Name des Hausmeisters', pflicht: true, versteckt: true }].concat(ALLTAG.map((l) => { const wert = alt[l.k] || l.std; return { n: l.k, typ: 'wahl', label: l.name, opt: (l.opt.includes(wert) ? l.opt : [wert].concat(l.opt)).map((o) => [o, wieOft(o)]), wert: wert }; })), 'Speichern', (f) => {
         aendern(() => {
           let hm = f.hm; if (hm === 'neu') { hm = neueId('h'); S.personen.push({ id: hm, name: f.hmname, rolle: 'hausmeister', beruf: 'Hausmeister', art: 'angestellt', mail: '', tel: '' }); }
           hausVon(hId).hausmeister = hm || undefined;
-          D.leistungenFestlegen(S, hId, Object.fromEntries(D.LEISTUNGEN.map((l) => [l.k, f[l.k]])), heute(), neueId);
+          D.leistungenFestlegen(S, hId, Object.fromEntries(ALLTAG.map((l) => [l.k, f[l.k]])), heute(), neueId);
         }, 'Gespeichert. Die To-dos sind angelegt.');
+        if (!Object.keys(alt).length) setTimeout(() => A.wartungen(hId), 0); /* beim neuen Haus gleich weiter */
       }, (form) => { form.querySelector('[data-feld=hmname]').hidden = form.elements.hm.value !== 'neu'; });
+    },
+    /* Anhaken, was es im Haus gibt. Mit dem letzten Termin rechnet die App den nächsten aus. */
+    wartungen(hId) {
+      const h = hausVon(hId); if (!h || !darfVerwalten()) return;
+      const alt = h.leistungen || {}, felder = [{ n: 'hilfe', typ: 'html', html: '<p class="leise">Anhaken, was es in diesem Haus gibt. Die Abstände sind Richtwerte, es gelten Hersteller, Wartungsvertrag und Bescheide.</p>' }];
+      WARTUNGEN.forEach((l, i) => {
+        const wert = alt[l.k] && alt[l.k] !== '0' ? alt[l.k] : '';
+        if (!i || WARTUNGEN[i - 1].wartung !== l.wartung) felder.push({ n: 'g' + i, typ: 'html', html: '<h3 class="kalender-titel">' + esc(l.wartung) + '</h3>' });
+        felder.push({ n: 'x-' + l.k, typ: 'haken', label: l.name, wert: !!wert }, { n: 'r-' + l.k, typ: 'wahl', label: 'Wie oft?', opt: l.opt.map((o) => [o, wieOft(o)]), wert: wert || l.std, versteckt: true }, { n: 'z-' + l.k, typ: 'date', label: 'Zuletzt am', wert: (h.zuletzt || {})[l.k] || '', versteckt: true, hilfe: 'Leer lassen, wenn nicht bekannt' });
+      });
+      formular('Wartungen für ' + hausName(h), felder, 'Speichern', (f) => {
+        if (WARTUNGEN.some((l) => f['x-' + l.k] && f['z-' + l.k] > heute())) return '„Zuletzt am“ kann nicht in der Zukunft liegen.';
+        const zuletzt = {}; WARTUNGEN.forEach((l) => { const z = f['x-' + l.k] && f['z-' + l.k]; if (z && z !== (h.zuletzt || {})[l.k]) zuletzt[l.k] = z; });
+        aendern(() => D.leistungenFestlegen(S, hId, Object.fromEntries(WARTUNGEN.map((l) => [l.k, f['x-' + l.k] ? f['r-' + l.k] : '0'])), heute(), neueId, zuletzt), 'Gespeichert. Die To-dos sind angelegt.');
+      }, (form) => WARTUNGEN.forEach((l) => { const an = form.elements['x-' + l.k].checked; ['r-', 'z-'].forEach((n) => { form.querySelector('[data-feld="' + n + l.k + '"]').hidden = !an; }); }));
     },
     /* „To-do/Person“: Haus, Anlass, Firma und Zeitraum stehen schon im Formular. */
     'termin-eintragen'(kennung) {
@@ -1460,17 +1482,18 @@
     'termin-neu'(hId, el, art, vor) {
       if (!darfVerwalten()) return;
       vor = vor || {};
+      const w = WARTUNGEN.find((l) => l.name === art), arten = w ? [[w.name, '09:00', 120, w.innen ? 'mieter' : 'info', w.innen ? 'Bitte den Zugang zur Wohnung ermöglichen.' : '']].concat(TERMINARTEN) : TERMINARTEN;
       formular('Termin anlegen', [
-        { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'art', typ: 'wahl', label: 'Was steht an?', opt: TERMINARTEN.map((a) => [a[0], a[0]]), wert: art || '' }, { n: 'titel', label: 'Bezeichnung', wert: vor.titel, pflicht: true, versteckt: true },
+        { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'art', typ: 'wahl', label: 'Was steht an?', opt: arten.map((a) => [a[0], a[0]]), wert: art || '' }, { n: 'titel', label: 'Bezeichnung', wert: vor.titel, pflicht: true, versteckt: true },
         { n: 'tag', typ: 'date', label: 'Tag', pflicht: true, hilfe: vor.zeitraum }, { n: 'uhr', typ: 'time', label: 'Beginn', wert: '18:30', pflicht: true }, DAUER,
         { n: 'wer', typ: 'wahl', label: 'Wer kommt?', opt: [['', 'Niemand mit Zugang zur App']].concat(S.personen.filter((p) => p.rolle === 'handwerker').map((p) => [p.id, firmaVon(p)])) }, { n: 'ort', label: 'Ort', hilfe: 'Leer lassen, wenn es im Haus stattfindet' }, { n: 'text', typ: 'lang', label: 'Hinweise' }, { n: 'fuer', typ: 'wahl', label: 'Wer sieht den Termin?', opt: [['mieter', 'Nur die Mieter im Haus'], ['vermieter', 'Nur die Vermieter im Haus'], ['alle', 'Alle im Haus'], ['info', 'Alle im Haus, nur zur Information']] }], 'Anlegen', (f) => {
         if (f.tag + 'T' + f.uhr < jetzt()) return 'Dieser Termin liegt in der Vergangenheit.';
         aendern(() => D.terminVereinbart(S, { id: neueId('e'), handwerker: f.wer || undefined, angelegt: jetzt(), haus: f.haus, titel: f.art === ANDERER ? f.titel : f.art, start: f.tag + 'T' + f.uhr, minuten: +f.minuten, ort: f.ort, text: f.text, fuer: f.fuer }), 'Termin angelegt. Im Haus ist er jetzt zu sehen.');
       }, (form) => {
-        const x = form.elements, a = TERMINARTEN.find((t) => t[0] === x.art.value);
+        const x = form.elements, a = arten.find((t) => t[0] === x.art.value);
         form.querySelector('[data-feld=titel]').hidden = a[0] !== ANDERER;
         if (form.dataset.art === a[0]) return;
-        x.wer.value = (!form.dataset.art && vor.wer) || (S.personen.find((p) => p.rolle === 'handwerker' && p.beruf === berufeFuer({ titel: a[0] })[0]) || { id: '' }).id;
+        x.wer.value = (!form.dataset.art && vor.wer) || (S.personen.find((p) => p.rolle === 'handwerker' && p.beruf === berufeFuer({ titel: a[0], beruf: w && w.name === a[0] ? w.beruf : '' })[0]) || { id: '' }).id;
         form.dataset.art = a[0]; x.uhr.value = a[1]; x.minuten.value = a[2]; x.fuer.value = a[3]; x.text.value = a[4];
       });
     },
@@ -1555,8 +1578,8 @@
     },
     'garage-neu'(hId) {
       if (!darfVerwalten() || !hausVon(hId)) return;
-      formular('Garage oder Stellplatz', [{ n: 'typ', typ: 'wahl', label: 'Was ist es?', opt: ['Garage', 'Stellplatz in der Tiefgarage', 'Stellplatz im Freien'].map((a) => [a, a]) }, { n: 'n', typ: 'number', label: 'Wie viele davon?', wert: 1, pflicht: true, hilfe: 'Sie werden fortlaufend nummeriert.' }, { n: 'v', typ: 'wahl', label: 'Eigentümer', opt: S.personen.filter((p) => p.rolle === 'vermieter').map((p) => [p.id, p.name]), pflicht: true }], 'Hinzufügen', (f) => {
-        const n = +f.n, wort = f.typ.split(' ')[0]; if (!(Number.isInteger(n) && n > 0 && n <= 200)) return 'Bitte eine Anzahl zwischen 1 und 200 angeben.';
+      formular('Garage oder Stellplatz', [{ n: 'typ', typ: 'wahl', label: 'Was ist es?', opt: ['Garage', 'Duplex-Parker', 'Stellplatz in der Tiefgarage', 'Stellplatz im Freien'].map((a) => [a, a]) }, { n: 'n', typ: 'number', label: 'Wie viele davon?', wert: 1, pflicht: true, hilfe: 'Sie werden fortlaufend nummeriert.' }, { n: 'v', typ: 'wahl', label: 'Eigentümer', opt: S.personen.filter((p) => p.rolle === 'vermieter').map((p) => [p.id, p.name]), pflicht: true }], 'Hinzufügen', (f) => {
+        const n = +f.n, wort = f.typ.split(/[ -]/)[0]; if (!(Number.isInteger(n) && n > 0 && n <= 200)) return 'Bitte eine Anzahl zwischen 1 und 200 angeben.';
         aendern(() => { const ab = garagen(hId).filter((g) => g.lage.startsWith(wort)).reduce((k, g) => Math.max(k, +g.lage.split(' ').pop() || 0), 0); for (let i = 1; i <= n; i++) S.wohnungen.push({ id: neueId('g'), haus: hId, art: 'garage', lage: wort + ' ' + (ab + i), typ: f.typ, vermieter: f.v }); }, n === 1 ? 'Hinzugefügt' : n + ' hinzugefügt');
       });
     },
