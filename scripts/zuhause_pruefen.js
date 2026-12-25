@@ -52,6 +52,7 @@ assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berge
 /* Angebot an einer Meldung: Vermieter der Wohnung und Verwaltung, nie der Mieter */
 assert(ids(S.dokumente, R.dokument, 'seidl').includes('d9') && !ids(S.dokumente, R.dokument, 'falk').includes('d9'));
 assert(!ids(S.dokumente, R.dokument, 'peters').includes('d9'), 'Angebote nennen Kosten');
+assert(ids(S.dokumente, R.dokument, 'seidl').includes('d21') && !ids(S.dokumente, R.dokument, 'peters').includes('d21'), 'Protokoll der Firma');
 assert(R.anhaengen(S, p('brandt'), m('m3')) && R.anhaengen(S, p('hartmann'), m('m3')) && R.anhaengen(S, p('seidl'), m('m1')));
 assert(!R.anhaengen(S, p('wirth'), m('m3')) && !R.anhaengen(S, p('falk'), m('m1')) && !R.anhaengen(S, p('seidl'), m('m3')));
 const hausUnterlage = { haus: 'l', wohnung: null, meldung: 'm3', von: 'brandt' };

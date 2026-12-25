@@ -149,7 +149,7 @@
       grenze: 250,
       meldungen: [
         { id: 'm1', art: 'schaden', haus: 'a', wohnung: 'a2', titel: 'Therme fällt immer wieder aus', text: 'Seit drei Tagen wird das Wasser nach wenigen Minuten kalt. Ein Neustart hilft nur kurz.', von: 'peters', zeit: zeit(-3, '18:42'), status: 'freigabe', kosten: 3400, firma: 'Heizungsbau Klein', fotos: [],
-          verlauf: [{ zeit: zeit(-3, '18:42'), wer: 'peters', text: 'Gemeldet' }, { zeit: zeit(-2, '09:10'), wer: 'brandt', text: 'Heizungsbau Klein war vor Ort. Die Therme ist 22 Jahre alt, eine Reparatur lohnt sich nicht mehr.' }, { zeit: zeit(-1, '11:25'), wer: 'brandt', text: 'Freigabe beim Vermieter angefragt', intern: true }] },
+          verlauf: [{ zeit: zeit(-3, '18:42'), wer: 'peters', text: 'Gemeldet' }, { zeit: zeit(-2, '09:10'), wer: 'brandt', id: 'v1', vorort: true, dokument: 'd21', text: 'Heizungsbau Klein war vor Ort. Die Therme ist 22 Jahre alt, eine Reparatur lohnt sich nicht mehr.' }, { zeit: zeit(-1, '11:25'), wer: 'brandt', text: 'Freigabe beim Vermieter angefragt', intern: true }] },
         { id: 'm2', art: 'schaden', haus: 'l', wohnung: 'l3', titel: 'Fenster im Schlafzimmer schließt nicht', text: 'Der Griff dreht durch, das Fenster bleibt einen Spalt offen.', von: 'hartmann', zeit: zeit(-1, '08:15'), status: 'beantragt', kosten: null, firma: '', fotos: [],
           verlauf: [{ zeit: zeit(-1, '08:15'), wer: 'hartmann', text: 'Gemeldet' }] },
         { id: 'm3', art: 'schaden', haus: 'l', wohnung: null, titel: 'Haustür fällt nicht mehr ins Schloss', text: 'Man muss sie von Hand zuziehen, sonst steht sie nachts offen.', von: 'hartmann', zeit: zeit(-2, '19:05'), status: 'bearbeitung', kosten: 120, firma: 'Schlosserei Adler', fotos: [],
@@ -198,6 +198,7 @@
         { id: 'd7', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
         { id: 'd8', haus: 'k', wohnung: 'k2', mieter: 'winter', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2017-04-11', von: 'brandt' },
         { id: 'd9', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Angebot Heizungsbau Klein, neue Therme', art: 'Angebot', datum: tag(-1), von: 'brandt' },
+        { id: 'd21', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Protokoll Heizungsbau Klein', art: 'Protokoll', datum: tag(-2), von: 'brandt' },
         { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt' },
         { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd18', haus: 'l', thema: 'Dach erneuern', titel: 'Vergleich der Angebote mit Empfehlung', art: 'Empfehlung', fuer: 'vermieter', datum: tag(-6), von: 'brandt' },

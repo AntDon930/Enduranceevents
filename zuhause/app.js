@@ -233,6 +233,12 @@
   const dokumente = (filter) => S.dokumente.filter((d) => R.dokument(S, ich, d) && (!filter || filter(d))).sort(neuesteZuerst('datum'));
   const todos = (filter) => S.todos.filter((t) => !filter || filter(t)).sort((a, b) => (a.faellig < b.faellig ? -1 : a.faellig > b.faellig ? 1 : 0));
 
+  /* Das Protokoll der Firma hängt direkt am Besuch. Es ist freiwillig und lässt sich nachreichen. */
+  function vorOrtProtokoll(m, x) {
+    const d = x.dokument && finde(S.dokumente, x.dokument);
+    if (d) return R.dokument(S, ich, d) ? '<button type="button" class="textknopf" data-a="dokument" data-id="' + esc(d.id) + '">' + I.dokument + esc(d.titel) + '</button>' : '';
+    return x.vorort && R.verwalten(ich) ? plus('vor-ort-protokoll', 'Protokoll', m.id + '/' + x.id) : '';
+  }
   const unterlagen = (m) => dokumente((d) => d.meldung === m.id);
   /* Ordner: Kennung, Titel, Symbol, Art beim Hochladen. Zum Mietvertrag gehört alles, was ihn ergänzt. */
   const VERTRAG = ['Mietvertrag', 'Nachtrag zum Mietvertrag', 'Kaution', 'Übergabeprotokoll'];
@@ -299,7 +305,7 @@
         '<section>' + tun + '</section><div class="spalten"><div><section>' + (m.text ? '<p class="beschreibung">' + esc(m.text) + '</p>' : '') + fotos('meldung', m.id, m.fotos) + '</section><section>' +
         angaben([nurInfo(m) ? null : ['Stand', statusVon(m)[0]], nurInfo(m) ? null : [m.art === 'auftrag' ? 'Beauftragt von' : 'Gemeldet von', akteur(m, m.von)], m.firma ? ['Firma', m.firma] : null, kosten ? ['Kosten', euro(kosten)] : null]) + '</section>' +
         abschnitt('Dokumente', liste(unterlagen(m).map((d) => dokumentZeile(d)), v ? 'Noch keine. Zum Beispiel das Angebot der Firma anhängen.' : 'Noch keine Dokumente.'), R.anhaengen(S, ich, m) ? plus('anhaengen', 'Dokument', m.id) : '') + '</div>' +
-        abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small></li>').join('') + '</ul>') + '</div>';
+        abschnitt('Verlauf', '<ul class="verlauf">' + m.verlauf.filter((x) => !x.intern || ich.rolle !== 'mieter').map((x) => '<li>' + esc(x.text) + '<small>' + esc(akteur(m, x.wer) + ' · ' + wann(x.zeit)) + '</small>' + vorOrtProtokoll(m, x) + '</li>').join('') + '</ul>', v ? plus('vor-ort', 'Vor-Ort-Termin', m.id) : '') + '</div>';
     },
     /* Drei Ordner als Kacheln, dahinter je eine Liste. Mit der Kennung einer
      * Wohnung zeigt derselbe Weg nur, was zu diesem Mieter gehört. */
@@ -496,11 +502,12 @@
     if (!['application/pdf', 'image/jpeg', 'image/png'].includes(datei.type)) throw klage('Bitte ein PDF, JPG oder PNG wählen.');
     return { name: datei.name, inhalt: datei.type !== 'application/pdf' ? await verkleinern(datei) : datei.size <= 1e6 ? await alsUrl(datei) : null };
   }
-  function anheften(m, art, titel, datei) {
+  function anheften(m, art, titel, datei, ohneEintrag) {
     const d = { id: neueId('d'), haus: m.haus, wohnung: m.wohnung, meldung: m.id, titel: titel || datei.name.replace(/\.[^.]+$/, ''), art: art, datum: heute(), von: ich.id, datei: datei.name, inhalt: datei.inhalt };
     if (ich.rolle === 'mieter') d.mieter = ich.id;
     S.dokumente.push(d);
-    eintrag(m, art + ' angehängt: ' + d.titel, ich.rolle !== 'mieter');
+    if (!ohneEintrag) eintrag(m, art + ' angehängt: ' + d.titel, ich.rolle !== 'mieter');
+    return d.id;
   }
   const FOTOFELD = { n: 'fotos', typ: 'fotos', label: 'Fotos', hilfe: 'Bis zu vier Bilder' };
   const BEISPIEL = { n: 'beispiel', typ: 'haken', label: 'Beispielbild verwenden (nur Vorführung)' };
@@ -719,6 +726,29 @@
         form.querySelector('[data-feld=thema]').hidden = !massnahme;
         /* Angebote nennen Preise: vorgeschlagen wird, dass nur die Vermieter sie sehen. */
         if (form.dataset.art !== art) { form.dataset.art = art; form.elements.fuer.value = massnahme || art === 'Protokoll' ? 'vermieter' : 'alle'; }
+      });
+    },
+    'vor-ort'(id) {
+      const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten()) return;
+      formular('Vor-Ort-Termin eintragen', [
+        { n: 'wer', label: 'Wer war da?', wert: m0.firma, pflicht: true }, { n: 'tag', typ: 'date', label: 'Wann?', wert: heute(), pflicht: true }, { n: 'text', typ: 'lang', label: 'Was kam heraus?', pflicht: true },
+        { n: 'datei', typ: 'datei', label: 'Protokoll der Firma', hilfe: 'Freiwillig, geht auch später. ' + DATEIHILFE + ' Mieter sehen das Protokoll nicht.' }], 'Eintragen', async (f) => {
+        if (f.tag > heute()) return 'Der Termin liegt in der Zukunft. Bitte erst danach eintragen.';
+        const datei = f.datei && await dateiInhalt(f.datei), m = finde(S.meldungen, id);
+        if (!m) return 'Diese Meldung gibt es nicht mehr.';
+        aendern(() => {
+          const x = { id: neueId('v'), vorort: true, zeit: f.tag === heute() ? jetzt() : f.tag, wer: ich.id, text: f.wer + ' war vor Ort. ' + f.text };
+          if (datei) x.dokument = anheften(m, 'Protokoll', 'Protokoll ' + f.wer, datei, true);
+          m.verlauf.push(x); m.verlauf.sort((a, b) => (a.zeit < b.zeit ? -1 : a.zeit > b.zeit ? 1 : 0));
+        }, 'Eingetragen');
+      });
+    },
+    'vor-ort-protokoll'(kennung) {
+      const [id, vId] = kennung.split('/'); if (!darfVerwalten()) return;
+      formular('Protokoll anhängen', [{ n: 'titel', label: 'Bezeichnung', hilfe: 'Leer lassen, dann gilt der Dateiname' }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE + ' Mieter sehen das Protokoll nicht.' }], 'Anhängen', async (f) => {
+        const datei = await dateiInhalt(f.datei), m = finde(S.meldungen, id), x = m && finde(m.verlauf, vId);
+        if (!x || x.dokument) return VERALTET;
+        aendern(() => { x.dokument = anheften(m, 'Protokoll', f.titel, datei, true); }, 'Protokoll angehängt');
       });
     },
     'dokument-weg'(id) { const d = finde(S.dokumente, id); if (!d || !darfEntfernen(d)) return; blatt.close(); aendern(() => { S.dokumente = S.dokumente.filter((x) => x !== d); }, 'Dokument entfernt'); },
