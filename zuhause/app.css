@@ -111,6 +111,7 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .kontaktweg svg { width: 18px; flex: none; }
 @media (max-width: 480px) { .kontaktweg span { display: none; } }
 .angebot { display: flex; justify-content: space-between; gap: 12px; }
+.kurz li { padding: 10px 0; font-weight: 600; }
 .mehr { margin-top: 12px; }
 .mehr summary { padding: 8px 0; font-weight: 600; cursor: pointer; }
 .mehr .knoepfe { margin-top: 8px; }

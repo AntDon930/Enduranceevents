@@ -153,11 +153,19 @@
     mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225, 'familie');
     mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225, '');
 
+    /* Ausgegebene Schlüssel stehen beim Mieter, Garagendrücker an der Garage. */
+    [['hartmann', 3, 2, 1, 1], ['berger', 4, 2, 2, 1], ['peters', 2, 2, 1, 0], ['wirth', 2, 1, 1, 1]].forEach((k) => {
+      const p = personen.find((x) => x.id === k[0]); p.schluessel = { wohnung: k[1], haus: k[2], briefkasten: k[3], keller: k[4], am: p.seit };
+    });
+    /* Was in der Wohnung dem Vermieter gehört, wie es im Mietvertrag steht. Es bleibt bei der Wohnung, auch nach einem Auszug. */
+    [['l3', ['Einbauküche', 'Herd und Backofen', 'Kühlschrank', 'Badmöbel'], 'Küche von 2019, Arbeitsplatte mit kleinem Kratzer'], ['l6', ['Einbauküche', 'Spülmaschine'], ''], ['a2', ['Einbauküche', 'Einbauschrank'], '']].forEach((x) => {
+      const w = wohnungen.find((y) => y.id === x[0]); w.inventar = x[1]; if (x[2]) w.inventarText = x[2];
+    });
     /* Garagen und Stellplätze: eigener Eigentümer, eigener Mietvertrag, auch an Leute von außerhalb. */
     mieter('reuter', 'Tobias Reuter', 'lg2', '1981-05-09', '2024-03-01', 85, 0, '');
     const garage = (id, haus, lage, typ, vermieter, vertrag) => wohnungen.push(Object.assign({ id: id, haus: haus, art: 'garage', lage: lage, typ: typ, vermieter: vermieter }, vertrag ? { vertrag: vertrag } : {}));
-    garage('lg1', 'l', 'Garage 1', 'Garage', 'seidl', { mieter: 'hartmann', miete: 75, seit: '2023-05-01', schluessel: '2 Handsender' });
-    garage('lg2', 'l', 'Garage 2', 'Garage', 'falk', { mieter: 'reuter', miete: 85, seit: '2024-03-01', schluessel: '1 Handsender' });
+    garage('lg1', 'l', 'Garage 1', 'Garage', 'seidl', { mieter: 'hartmann', miete: 75, seit: '2023-05-01', druecker: 2 });
+    garage('lg2', 'l', 'Garage 2', 'Garage', 'falk', { mieter: 'reuter', miete: 85, seit: '2024-03-01', druecker: 1 });
     garage('lg3', 'l', 'Stellplatz 1', 'Stellplatz im Freien', 'seidl');
     garage('ag1', 'a', 'Stellplatz 1', 'Stellplatz in der Tiefgarage', 'falk', { selbst: true });
 

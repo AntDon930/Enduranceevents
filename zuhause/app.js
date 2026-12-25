@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-19', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-21', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -572,7 +572,7 @@
     },
     daten() {
       const w = finde(S.wohnungen, ich.wohnung);
-      return seite('Meine Daten', w ? ortVon({ haus: w.haus, wohnung: w.id }) + (w.qm ? ', ' + w.qm + ' m²' : '') : '', knopf('kontakt', 'Telefon oder E-Mail ändern', { k: 'knopf zwei' })) + '<section>' + (istGarage(w) ? angaben([['Name', ich.name], ['Telefon', ich.tel || 'nicht angegeben'], ['E-Mail', ich.mail || 'nicht angegeben']]) : personAngaben(ich)) + '</section>' + meineGaragen().map((g) => abschnitt(g.lage, garageAngaben(g))).join('') + '<p class="leise">Stimmt etwas am Vertrag nicht? Dann bitte bei der Hausverwaltung melden.</p>';
+      return seite('Meine Daten', w ? ortVon({ haus: w.haus, wohnung: w.id }) + (w.qm ? ', ' + w.qm + ' m²' : '') : '', knopf('kontakt', 'Telefon oder E-Mail ändern', { k: 'knopf zwei' })) + '<section>' + (istGarage(w) ? angaben([['Name', ich.name], ['Telefon', ich.tel || 'nicht angegeben'], ['E-Mail', ich.mail || 'nicht angegeben']]) : personAngaben(ich)) + '</section>' + (istGarage(w) || !w ? '' : schluesselAbschnitt(ich) + inventarAbschnitt(w)) + meineGaragen().map((g) => abschnitt(g.lage, garageAngaben(g))).join('') + '<p class="leise">Stimmt etwas am Vertrag nicht? Dann bitte bei der Hausverwaltung melden.</p>';
     },
     /* Alle, die am Haus arbeiten, mit Profil und Historie. */
     personal(id, beruf) {
@@ -635,7 +635,7 @@
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') + '</div></div>';
       const kopf = v ? (p ? knopf('auszug', 'Auszug eintragen', { id: id, k: 'knopf zwei' }) : knopf('mieter-neu', 'Mieter eintragen', { i: I.plus, id: id })) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id + '/' + id });
       return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, p ? p.name : 'Zurzeit frei', w.lage + ', ' + w.qm + ' m²' + (v && e ? ', Vermieter: ' + e.name : ''), kopf) +
-        '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p), v ? knopf('haushalt', 'Haushalt ändern', { id: p.id, k: 'textknopf' }) : '') : '') + '</div><div>' +
+        '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p), v ? knopf('haushalt', 'Haushalt ändern', { id: p.id, k: 'textknopf' }) : '') + schluesselAbschnitt(p) : '') + inventarAbschnitt(w) + '</div><div>' +
         abschnitt('Dokumente', kacheln(id), p ? plus('hochladen', 'Hochladen', id) : '', '#/dokumente/alle/' + esc(id)) +
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') +
         abschnitt('Wohnungsprotokoll', liste(protokoll((x) => x.wohnung === id || (x.wohnungen || []).includes(id)).map((x) => protokollZeile(x)), 'Noch nichts eingetragen.')) + '</div></div>';
@@ -674,11 +674,28 @@
     const rs = S.rechnungen.filter((r) => r.haus === h.id).sort((a, b) => a.bezahlt - b.bezahlt || neuesteZuerst('datum')(a, b));
     return liste(rs.map((r) => '<div class="kontakt eine">' + rechnungZeile(r) + (r.bezahlt ? '' : knopf('bezahlt', 'Als bezahlt', { id: r.id, k: 'textknopf' })) + '</div>'), 'Keine Rechnungen.');
   }
+  /* Welche Schlüssel jemand bekommen hat. Garagendrücker gehören zur Garage und zählen hier mit. */
+  const SCHLUESSEL = [['wohnung', 'Wohnungsschlüssel'], ['haus', 'Hausschlüssel'], ['briefkasten', 'Briefkastenschlüssel'], ['keller', 'Kellerschlüssel']];
+  const garagenVon = (p) => S.wohnungen.filter((w) => istGarage(w) && w.vertrag && w.vertrag.mieter === p.id);
+  function schluesselVon(p) {
+    const k = p.schluessel || {}, gs = garagenVon(p);
+    return SCHLUESSEL.map((x) => [x[0], x[1], k[x[0]] || 0]).concat(gs.map((g) => ['g-' + g.id, 'Garagendrücker' + (gs.length > 1 ? ', ' + g.lage : ''), g.vertrag.druecker || 0]), k.andere ? [['andere', k.andere, k.andereAnzahl || 1]] : []).filter((x) => x[2] > 0);
+  }
+  function schluesselAbschnitt(p) {
+    const ks = schluesselVon(p), am = (p.schluessel || {}).am;
+    return abschnitt('Schlüssel', ks.length ? '<div class="leistungen">' + angaben(ks.map((x) => [x[1], String(x[2])]).concat(am ? [['Übergeben am', datum(am)]] : [])) + '</div>' : '<p class="leer">Noch nicht eingetragen.</p>', R.verwalten(ich) ? knopf('schluessel', ks.length ? 'Ändern' : 'Eintragen', { id: p.id, k: 'textknopf' }) : '');
+  }
+  /* Möbel und Geräte, die dem Vermieter gehören. Sie stehen an der Wohnung, der nächste Mieter übernimmt sie. */
+  const INVENTAR = ['Einbauküche', 'Herd und Backofen', 'Kühlschrank', 'Spülmaschine', 'Waschmaschine', 'Badmöbel', 'Einbauschrank', 'Lampen'];
+  function inventarAbschnitt(w) {
+    const da = w.inventar || [];
+    return abschnitt('Möbel des Vermieters', da.length ? '<ul class="liste kurz">' + da.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' + (w.inventarText ? '<p class="leise" style="margin-top:10px">' + esc(w.inventarText) + '</p>' : '') : '<p class="leer">' + (R.verwalten(ich) ? 'Noch nicht eingetragen.' : 'Keine eingetragen.') + '</p>', R.verwalten(ich) ? knopf('inventar', da.length ? 'Ändern' : 'Eintragen', { id: w.id, k: 'textknopf' }) : '');
+  }
   /* Garagen und Stellplätze je Haus: wer sie hat und was sie kostet. */
   const garageStand = (g) => { const p = mieterVon(g.id); return p ? p.name + (wohntIn(p) ? ', ' + wohntIn(p) : ', nicht im Haus') + ' · ' + euro(g.vertrag.miete) : g.vertrag && g.vertrag.selbst ? 'Eigentümer nutzt ihn selbst'.replace('ihn', /^Garage/.test(g.typ) ? 'sie' : 'ihn') : 'Zurzeit frei'; };
   const wohntIn = (p) => { const w = finde(S.wohnungen, p.wohnung); return w && !istGarage(w) ? w.lage : ''; };
-  const meineGaragen = () => S.wohnungen.filter((w) => istGarage(w) && w.vertrag && w.vertrag.mieter === ich.id);
-  const garageAngaben = (g) => { const x = g.vertrag || {}; return angaben([['Art', g.typ], x.seit ? ['Vermietet seit', datum(x.seit)] : null, x.miete ? ['Miete im Monat', euro(x.miete)] : null, x.schluessel ? ['Schlüssel', x.schluessel] : null]); };
+  const meineGaragen = () => garagenVon(ich);
+  const garageAngaben = (g) => { const x = g.vertrag || {}; return angaben([['Art', g.typ], x.seit ? ['Vermietet seit', datum(x.seit)] : null, x.miete ? ['Miete im Monat', euro(x.miete)] : null, x.druecker ? ['Garagendrücker', String(x.druecker)] : null]); };
   function garagenListe(h) {
     const v = R.verwalten(ich), gs = garagen(h.id).filter((g) => R.meine(S, ich, g.id));
     if (!v && !gs.length) return '';
@@ -1503,8 +1520,38 @@
     },
     auszug(wId) {
       const p = mieterVon(wId); if (!p || !darfVerwalten()) return;
-      const g = S.wohnungen.find((w) => istGarage(w) && w.vertrag && w.vertrag.mieter === p.id); /* eine gemietete Garage läuft weiter */
-      aendern(() => { p.wohnung = g ? g.id : null; }, p.name + ' ist ausgezogen, die Wohnung ist frei' + (g ? '. ' + g.lage + ' bleibt gemietet.' : ''));
+      const g = garagenVon(p)[0], ks = schluesselVon(p).filter((x) => !/^g-/.test(x[0])); /* eine gemietete Garage läuft weiter, ihr Drücker auch */
+      const wohnung = finde(S.wohnungen, wId), moebel = wohnung.inventar || [];
+      const raus = (fehlen, moebelFehlen) => aendern(() => {
+        p.wohnung = g ? g.id : null; delete p.schluessel;
+        if (fehlen.length) S.todos.push({ id: neueId('t'), haus: finde(S.wohnungen, wId).haus, text: 'Fehlende Schlüssel von ' + p.name + ': ' + fehlen.join(', '), rhythmus: null, faellig: D.tag(7), foto: false });
+        if (moebelFehlen) S.todos.push({ id: neueId('t'), haus: wohnung.haus, text: 'Möbel des Vermieters klären, ' + wohnung.lage + ': ' + moebelFehlen, rhythmus: null, faellig: D.tag(7), foto: false });
+      }, p.name + ' ist ausgezogen, die Wohnung ist frei' + (g ? '. ' + g.lage + ' bleibt gemietet.' : '') + (fehlen.length || moebelFehlen ? '. Für das Fehlende gibt es ein To-do.' : ''));
+      if (!ks.length && !moebel.length) { raus([]); return; }
+      formular('Auszug von ' + p.name, ks.map((x) => ({ n: 'k-' + x[0], typ: 'number', label: x[1] + ' zurück, von ' + x[2], wert: x[2], pflicht: true })).concat(moebel.length ? [{ n: 'ganz', typ: 'haken', label: 'Möbel des Vermieters sind vollständig und heil: ' + moebel.join(', '), wert: true }, { n: 'mangel', label: 'Was fehlt oder ist kaputt?', pflicht: true, versteckt: true }] : []), 'Auszug eintragen', (f) => {
+        if (mieterVon(wId) !== finde(S.personen, p.id)) return VERALTET;
+        raus(ks.map((x) => [x[2] - +f['k-' + x[0]], x[1]]).filter((x) => x[0] > 0).map((x) => x[0] + ' ' + x[1]), moebel.length && !f.ganz ? f.mangel : '');
+      }, moebel.length ? (form) => { form.querySelector('[data-feld=mangel]').hidden = form.elements.ganz.checked; } : null);
+    },
+    inventar(wId) {
+      const w0 = finde(S.wohnungen, wId); if (!w0 || istGarage(w0) || !darfVerwalten()) return;
+      const da = w0.inventar || [];
+      formular('Möbel des Vermieters', INVENTAR.map((x, i) => ({ n: 'i' + i, typ: 'haken', label: x, wert: da.includes(x) })).concat([{ n: 'mehr', label: 'Weitere, mit Komma getrennt', wert: da.filter((x) => !INVENTAR.includes(x)).join(', '), hilfe: 'So, wie es im Mietvertrag steht' }, { n: 'text', typ: 'lang', label: 'Zustand', wert: w0.inventarText || '' }]), 'Speichern', (f) => {
+        const w = finde(S.wohnungen, wId); if (!w) return VERALTET;
+        aendern(() => { w.inventar = [...new Set(INVENTAR.filter((x, i) => f['i' + i]).concat(f.mehr.split(',').map((x) => x.trim()).filter(Boolean)))]; w.inventarText = f.text || undefined; }, 'Gespeichert');
+      });
+    },
+    schluessel(id) {
+      const p = finde(S.personen, id); if (!p || p.rolle !== 'mieter' || !darfVerwalten()) return;
+      const k = p.schluessel || {}, gs = garagenVon(p), zahl = (n, label, wert) => ({ n: n, typ: 'number', label: label, wert: wert || '' });
+      formular('Schlüssel von ' + p.name, SCHLUESSEL.map((x) => zahl(x[0], x[1], k[x[0]])).concat(gs.map((g) => zahl('g-' + g.id, 'Garagendrücker, ' + g.lage, g.vertrag.druecker)), [{ n: 'andere', label: 'Weitere Schlüssel', wert: k.andere || '', hilfe: 'Zum Beispiel: Fahrradkeller' }, zahl('andereAnzahl', 'Wie viele davon?', k.andereAnzahl), { n: 'am', typ: 'date', label: 'Übergeben am', wert: k.am || p.seit || heute() }]), 'Speichern', (f) => {
+        const p1 = finde(S.personen, id); if (!p1) return VERALTET;
+        if ([...SCHLUESSEL.map((x) => x[0]), ...gs.map((g) => 'g-' + g.id), 'andereAnzahl'].some((n) => f[n] && !(Number.isInteger(+f[n]) && +f[n] >= 0 && +f[n] < 100))) return 'Bitte ganze Zahlen eintragen.';
+        aendern(() => {
+          p1.schluessel = { am: f.am, andere: f.andere || undefined, andereAnzahl: f.andere ? +f.andereAnzahl || 1 : undefined }; SCHLUESSEL.forEach((x) => { p1.schluessel[x[0]] = +f[x[0]] || 0; });
+          gs.forEach((g) => { finde(S.wohnungen, g.id).vertrag.druecker = +f['g-' + g.id] || undefined; });
+        }, 'Gespeichert');
+      });
     },
     'garage-neu'(hId) {
       if (!darfVerwalten() || !hausVon(hId)) return;
@@ -1519,7 +1566,7 @@
       const x0 = g0.vertrag || {}, p0 = x0.mieter && finde(S.personen, x0.mieter), leute = S.personen.filter((p) => p.rolle === 'mieter' && p.wohnung && (p === p0 || wohnungen(g0.haus).some((w) => w.id === p.wohnung)));
       formular(g0.lage + (p0 ? ' ändern' : ' vermieten'), [{ n: 'wer', typ: 'wahl', label: 'An wen?', opt: leute.map((p) => [p.id, p.name + (wohntIn(p) ? ', ' + wohntIn(p) : '')]).concat([['neu', 'Jemand von außerhalb']], p0 ? [] : [['selbst', 'Der Eigentümer nutzt sie selbst']]), wert: x0.mieter || '' },
         { n: 'name', label: 'Name', pflicht: true, versteckt: true }, { n: 'tel', typ: 'tel', label: 'Telefon', versteckt: true }, { n: 'mail', typ: 'email', label: 'E-Mail', versteckt: true },
-        { n: 'miete', typ: 'geld', label: 'Miete im Monat in Euro', wert: x0.miete == null ? '' : x0.miete, pflicht: true }, { n: 'seit', typ: 'date', label: 'Mietbeginn', wert: x0.seit || heute(), pflicht: true }, { n: 'schluessel', label: 'Schlüssel oder Handsender', wert: x0.schluessel || '', hilfe: 'Zum Beispiel: 2 Handsender' }], 'Speichern', (f) => {
+        { n: 'miete', typ: 'geld', label: 'Miete im Monat in Euro', wert: x0.miete == null ? '' : x0.miete, pflicht: true }, { n: 'seit', typ: 'date', label: 'Mietbeginn', wert: x0.seit || heute(), pflicht: true }, { n: 'druecker', typ: 'number', label: 'Wie viele Garagendrücker oder Schlüssel?', wert: x0.druecker || '' }], 'Speichern', (f) => {
         const g = finde(S.wohnungen, gId); if (!g) return VERALTET;
         aendern(() => {
           const alt = g.vertrag && g.vertrag.mieter, von = alt && finde(S.personen, alt);
@@ -1527,9 +1574,9 @@
           let wer = f.wer;
           if (wer === 'neu') { wer = neueId('u'); S.personen.push({ id: wer, name: f.name, rolle: 'mieter', wohnung: g.id, tel: f.tel, mail: f.mail, seit: f.seit, kalt: f.miete, neben: 0, kaution: 0 }); }
           if (von && von.id !== wer && von.wohnung === g.id) von.wohnung = null;
-          g.vertrag = { mieter: wer, miete: f.miete, seit: f.seit, schluessel: f.schluessel || undefined };
+          g.vertrag = { mieter: wer, miete: f.miete, seit: f.seit, druecker: +f.druecker || undefined };
         }, 'Gespeichert');
-      }, (form) => { const w = form.elements.wer.value; ['name', 'tel', 'mail'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = w !== 'neu'; }); ['miete', 'seit', 'schluessel'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = w === 'selbst'; }); });
+      }, (form) => { const w = form.elements.wer.value; ['name', 'tel', 'mail'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = w !== 'neu'; }); ['miete', 'seit', 'druecker'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = w === 'selbst'; }); });
     },
     'garage-frei'(gId) {
       const g = finde(S.wohnungen, gId), p = mieterVon(gId); if (!istGarage(g) || !darfVerwalten() || !g.vertrag) return;
