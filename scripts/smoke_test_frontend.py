@@ -2200,31 +2200,34 @@ def pruefe_statistik_dashboard(ctx, basis):
                      artenImBild: new Set(wp.termine.filter(x => x.datum === heute || x.datum === morgen).map(x => x.art)).size,
                      ueberlauf: document.documentElement.scrollWidth - innerWidth }; }""")
         pruefe(plan["tage"] == [plan["heute"], plan["morgen"]] and plan["erstesHeute"]
-               and plan["termine"] == plan["erwartet"] and plan["termine"] > 0,
+               and plan["termine"] == plan["erwartet"],
                "Was ansteht: heute und morgen, genau deren Termine aus wochenplan.json (%s)" % plan)
         pruefe(plan["unten"] == 0, "Was ansteht: keine Listen „Laufend“/„Danach“ unter dem Kalender")
         pruefe(plan["legende"] == plan["artenImBild"],
                "Was ansteht: die Legende nennt genau die Arten von heute und morgen (%d/%d)" % (plan["legende"], plan["artenImBild"]))
-        seite.click("#plan-card .plan-termin")
-        seite.wait_for_selector("#plan-detail:not([hidden])", timeout=5000)
-        detail = seite.evaluate("""() => { const d = document.getElementById('plan-detail');
-            return { text: d.textContent.length, unterTag: d.previousElementSibling && d.previousElementSibling.classList.contains('plan-tag'),
-                     ueberlauf: document.documentElement.scrollWidth - innerWidth }; }""")
-        pruefe(detail["text"] > 20 and detail["unterTag"] and detail["ueberlauf"] <= 0 and plan["ueberlauf"] <= 0,
-               "Was ansteht: Antippen öffnet die Einzelheiten direkt unter dem Tag, kein Überlauf auf 390 px (%s)" % detail)
-        # Am Rechner/iPad quer: die zwei Tage nebeneinander, die Einzelheiten
-        # unter dem ganzen Kalender.
-        seite.set_viewport_size({"width": 1180, "height": 820})
-        seite.click("#plan-card .plan-termin")   # schließt
-        seite.click("#plan-card .plan-termin")   # öffnet neu, jetzt breit
-        breit = seite.evaluate("""() => { const t = Array.from(document.querySelectorAll('#plan-card .plan-tag'));
-            const d = document.getElementById('plan-detail');
-            return { reihe: new Set(t.map(x => Math.round(x.getBoundingClientRect().top))).size,
-                     hoehe: Math.round(document.querySelector('#plan-card').getBoundingClientRect().height),
-                     unterWoche: !d.hidden && d.previousElementSibling.classList.contains('plan-woche'),
-                     ueberlauf: document.documentElement.scrollWidth - innerWidth }; }""")
-        pruefe(breit["reihe"] == 1 and breit["unterWoche"] and breit["ueberlauf"] <= 0,
-               "Was ansteht auf 1180 px: beide Tage in einer Reihe, Einzelheiten darunter (%s)" % breit)
+        # Heute und morgen können leer sein (seit 25.12.2026 sind Freitag und
+        # Samstag ohne Instagram-Beitrag) – dann gibt es nichts anzutippen.
+        if plan["termine"] > 0:
+            seite.click("#plan-card .plan-termin")
+            seite.wait_for_selector("#plan-detail:not([hidden])", timeout=5000)
+            detail = seite.evaluate("""() => { const d = document.getElementById('plan-detail');
+                return { text: d.textContent.length, unterTag: d.previousElementSibling && d.previousElementSibling.classList.contains('plan-tag'),
+                         ueberlauf: document.documentElement.scrollWidth - innerWidth }; }""")
+            pruefe(detail["text"] > 20 and detail["unterTag"] and detail["ueberlauf"] <= 0 and plan["ueberlauf"] <= 0,
+                   "Was ansteht: Antippen öffnet die Einzelheiten direkt unter dem Tag, kein Überlauf auf 390 px (%s)" % detail)
+            # Am Rechner/iPad quer: die zwei Tage nebeneinander, die Einzelheiten
+            # unter dem ganzen Kalender.
+            seite.set_viewport_size({"width": 1180, "height": 820})
+            seite.click("#plan-card .plan-termin")   # schließt
+            seite.click("#plan-card .plan-termin")   # öffnet neu, jetzt breit
+            breit = seite.evaluate("""() => { const t = Array.from(document.querySelectorAll('#plan-card .plan-tag'));
+                const d = document.getElementById('plan-detail');
+                return { reihe: new Set(t.map(x => Math.round(x.getBoundingClientRect().top))).size,
+                         hoehe: Math.round(document.querySelector('#plan-card').getBoundingClientRect().height),
+                         unterWoche: !d.hidden && d.previousElementSibling.classList.contains('plan-woche'),
+                         ueberlauf: document.documentElement.scrollWidth - innerWidth }; }""")
+            pruefe(breit["reihe"] == 1 and breit["unterWoche"] and breit["ueberlauf"] <= 0,
+                   "Was ansteht auf 1180 px: beide Tage in einer Reihe, Einzelheiten darunter (%s)" % breit)
         seite.set_viewport_size({"width": 390, "height": 844})
 
         # Die Tagestabelle aufgeklappt (10.11.2026, vom Nutzer auf dem iPhone
