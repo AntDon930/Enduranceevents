@@ -140,6 +140,7 @@ section > .kacheln { padding-top: 18px; margin-bottom: 0; }
 
 /* Angaben, Verlauf, Fotos */
 .angaben > div { display: grid; grid-template-columns: minmax(96px, 33%) 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--stein-linie); }
+.leistungen .angaben > div { grid-template-columns: 1fr auto; }
 .angaben dt { color: var(--grau); }
 .angaben dd { font-weight: 550; overflow-wrap: anywhere; }
 .angaben .summe dt, .angaben .summe dd { color: var(--blau); font-weight: 700; }
@@ -166,6 +167,7 @@ section > .kacheln { padding-top: 18px; margin-bottom: 0; }
 .abhaken span { width: 28px; height: 28px; display: grid; place-items: center; border: 2px solid var(--stein); border-radius: 8px; color: transparent; }
 .abhaken:hover span { background: var(--stein-hell); color: var(--blau); border-color: var(--blau); }
 .abhaken svg { width: 18px; }
+span.abhaken svg { width: 26px; color: var(--stein); }
 .weg { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: var(--grau); }
 .weg svg { width: 20px; }
 .weg:hover { color: var(--rot-text); }

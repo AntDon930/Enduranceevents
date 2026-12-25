@@ -82,6 +82,33 @@ assert.strictEqual(D.naechster(null, '2026-12-25'), null);
 assert.deepStrictEqual(ids(S.termine, R.termin, 'hartmann'), ['e2', 'e4']);
 assert.deepStrictEqual(ids(S.termine, R.termin, 'seidl'), ['e1', 'e2', 'e4', 'e3']);
 assert.deepStrictEqual(ids(S.termine, R.termin, 'winter'), []);
+
+/* ---------- Leistungen: Festlegen -> To-do -> Termin -> nächstes Jahr ---------- */
+{
+  const L = { treppe: 'w2', dampf: '3', muell: 'd3', streu: 'ja', schorn: '12', ablesung: '0', rauch: '0' };
+  const X = { haeuser: [{ id: 'n' }], termine: [], todos: [{ id: 'alt', haus: 'n', text: 'Treppenhaus reinigen' }, { id: 'eigen', haus: 'n', text: 'Keller' }] };
+  let nr = 0; const nid = (p) => p + nr++, todo = (k) => X.todos.find((t) => t.leistung === k);
+  D.leistungenFestlegen(X, 'n', L, '2026-12-25', nid);
+  assert.strictEqual(X.todos.length, 6);
+  assert.strictEqual(todo('treppe').id, 'alt');
+  assert.strictEqual(todo('treppe').faellig, '2026-12-28');
+  assert.strictEqual(todo('muell').faellig, '2026-12-30');
+  assert.strictEqual(todo('streu').faellig, '2026-12-28');
+  assert.strictEqual(D.naechster(todo('streu').rhythmus, '2026-12-28'), '2027-10-01');
+  assert.strictEqual(todo('schorn').text, 'Schornsteinfeger organisieren');
+  D.terminVereinbart(X, { id: 'e', haus: 'n', titel: 'Schornsteinfeger', start: '2027-02-15T08:00' });
+  assert.strictEqual(todo('schorn').faellig, '2028-01-04');
+  D.leistungenFestlegen(X, 'n', Object.assign({}, L, { dampf: '0' }), '2027-01-02', nid);
+  assert.strictEqual(todo('schorn').faellig, '2028-01-04');
+  assert.strictEqual(todo('dampf'), undefined);
+  D.leistungenFestlegen(X, 'n', Object.assign({}, L, { schorn: '6' }), '2027-01-02', nid);
+  assert.strictEqual(todo('schorn').faellig, '2027-07-04');
+  D.terminAbsagen(X, 'e', '2027-01-10');
+  assert.strictEqual(todo('schorn').faellig, '2027-01-10');
+  assert.strictEqual(X.termine.length, 0);
+  /* Jede Leistung eines Beispielhauses hat genau ein To-do. */
+  S.haeuser.forEach((h) => D.LEISTUNGEN.forEach((l) => assert.strictEqual(S.todos.filter((t) => t.haus === h.id && t.leistung === l.k).length, h.leistungen[l.k] === '0' ? 0 : 1, h.id + ' ' + l.k)));
+}
 const termin = (start) => ({ id: 'x', titel: 'Versammlung; Haus 4, EG', start: start, minuten: 120, text: 'Zeile 1\nZeile 2 ' + 'lang '.repeat(30) });
 const winter = D.ics(termin('2027-01-18T18:30'), 'Saal'), sommer = D.ics(termin('2027-07-18T23:00'), 'Saal');
 assert(winter.includes('DTSTART:20270118T173000Z\r\nDTEND:20270118T193000Z') && sommer.includes('DTSTART:20270718T210000Z\r\nDTEND:20270718T230000Z'), 'Berliner Zeit');

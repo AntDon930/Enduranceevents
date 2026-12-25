@@ -35,6 +35,73 @@
     return null;
   }
 
+  /* ---------- Leistungen: Was wird in diesem Haus wie oft gemacht? ----------
+   * Je Haus einmal festgelegt (haus.leistungen = { treppe: 'w1', ... }), daraus
+   * entstehen die To-dos. Werte: 'w1'..'w3' = mal pro Woche, 'd1'..'d7' = fester
+   * Wochentag, '1'|'3'|'6'|'12' = alle so viele Monate, 'ja' = jeden Winter, '0' = nicht.
+   * `termin`: Dafür kommt jemand ins Haus. Das To-do heißt „organisieren“ und ist
+   * mit dem vereinbarten Termin erledigt, bis der nächste organisiert werden muss. */
+  const WOCHE = { w1: [1], w2: [1, 4], w3: [1, 3, 5] };
+  const LEISTUNGEN = [
+    { k: 'treppe', name: 'Treppenhaus reinigen', opt: ['w1', 'w2', 'w3', '1', '0'], std: 'w1' },
+    { k: 'dampf', name: 'Eingang dampfstrahlen', opt: ['1', '3', '6', '12', '0'], std: '3', foto: true },
+    { k: 'muell', name: 'Mülltonnen zur Straße stellen', opt: ['d1', 'd2', 'd3', 'd4', 'd5', '0'], std: '0' },
+    { k: 'streu', name: 'Streudienst', todo: 'Streudienst für den Winter beauftragen', opt: ['ja', '0'], std: 'ja' },
+    { k: 'schorn', name: 'Schornsteinfeger', opt: ['12', '6', '0'], std: '12', termin: true },
+    { k: 'ablesung', name: 'Ablesung der Heizkostenverteiler', opt: ['12', '0'], std: '12', termin: true },
+    { k: 'rauch', name: 'Prüfung der Rauchmelder', opt: ['12', '0'], std: '12', termin: true }
+  ];
+  const VORLAUF = 42; /* Tage, die zum Organisieren bleiben */
+  const plusTage = (d, n) => { const x = vonIso(d); x.setDate(x.getDate() + n); return iso(x); };
+  const plusMonate = (d, n) => naechster({ art: 'monat', alle: n, seit: d }, d);
+  /* Wann muss der nächste Besuch organisiert werden, wenn der letzte am Tag `d` war? */
+  const naechstesOrganisieren = (d, monate) => plusTage(plusMonate(d.slice(0, 10), monate), -VORLAUF);
+  function leistungsTodo(l, wert, hausId, heute) {
+    const t = { haus: hausId, leistung: l.k, text: l.todo || (l.termin ? l.name + ' organisieren' : l.name), foto: !!l.foto };
+    if (WOCHE[wert] || wert[0] === 'd') {
+      t.rhythmus = { art: 'woche', tage: WOCHE[wert] || [+wert[1]] };
+      t.faellig = naechster(t.rhythmus, plusTage(heute, -1));
+    } else if (wert === 'ja') {
+      const monat = +heute.slice(5, 7), oktober = (+heute.slice(0, 4) - (monat < 4 ? 1 : 0)) + '-10-01';
+      t.rhythmus = { art: 'monat', alle: 12, seit: oktober };
+      t.faellig = monat < 4 || monat > 9 ? plusTage(heute, 3) : oktober;
+    } else {
+      t.faellig = plusTage(heute, 7);
+      t.rhythmus = { art: 'monat', alle: +wert, seit: t.faellig };
+    }
+    return t;
+  }
+  /* Unveränderte Leistungen behalten ihr To-do samt Fälligkeit. Gleichnamige
+   * To-dos von Hand werden übernommen statt verdoppelt. */
+  function leistungenFestlegen(S, hausId, neu, heute, neueId) {
+    const h = S.haeuser.find((x) => x.id === hausId), alt = h.leistungen || {};
+    LEISTUNGEN.forEach((l) => {
+      const wert = neu[l.k], t = wert === '0' ? null : leistungsTodo(l, wert, hausId, heute);
+      const da = S.todos.find((x) => x.haus === hausId && (x.leistung === l.k || (!x.leistung && x.text === (l.todo || (l.termin ? l.name + ' organisieren' : l.name)))));
+      if (da && t && alt[l.k] === wert) return;
+      if (t && l.termin) {
+        const letzter = S.termine.filter((x) => x.haus === hausId && x.titel === l.name).map((x) => x.start).sort().pop();
+        if (letzter) t.faellig = naechstesOrganisieren(letzter, t.rhythmus.alle);
+      }
+      S.todos = S.todos.filter((x) => x !== da);
+      if (t) S.todos.push(Object.assign({ id: da ? da.id : neueId('t') }, t));
+    });
+    h.leistungen = neu;
+  }
+  /* Ein vereinbarter Termin erledigt das Organisieren bis zum nächsten Mal. */
+  function terminVereinbart(S, termin) {
+    const l = LEISTUNGEN.find((x) => x.termin && x.name === termin.titel), t = l && S.todos.find((x) => x.haus === termin.haus && x.leistung === l.k);
+    if (t) t.faellig = naechstesOrganisieren(termin.start, t.rhythmus.alle);
+    S.termine.push(termin);
+  }
+  /* Fällt der Termin aus, muss wieder organisiert werden. */
+  function terminAbsagen(S, id, heute) {
+    const termin = S.termine.find((x) => x.id === id), l = termin && LEISTUNGEN.find((x) => x.termin && x.name === termin.titel);
+    S.termine = S.termine.filter((x) => x !== termin);
+    const t = l && termin.start.slice(0, 10) >= heute && S.todos.find((x) => x.haus === termin.haus && x.leistung === l.k);
+    if (t) t.faellig = heute;
+  }
+
   function beispieldaten() {
     const jahr = new Date().getFullYear();
     const vj = jahr - 1;
@@ -73,9 +140,9 @@
 
     return {
       haeuser: [
-        { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28 },
-        { id: 'a', strasse: 'Ahornzeile', nr: '3', ort: 'München', gebuehr: 30 },
-        { id: 'k', strasse: 'Kastanienhof', nr: '11', ort: 'München', gebuehr: 28 }
+        { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28, leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
+        { id: 'a', strasse: 'Ahornzeile', nr: '3', ort: 'München', gebuehr: 30, leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
+        { id: 'k', strasse: 'Kastanienhof', nr: '11', ort: 'München', gebuehr: 28, leistungen: { treppe: '0', dampf: '0', muell: 'd' + heuteTag, streu: '0', schorn: '12', ablesung: '0', rauch: '0' } }
       ],
       wohnungen: wohnungen,
       personen: personen,
@@ -93,12 +160,19 @@
           verlauf: [{ zeit: zeit(-1, '07:35'), wer: 'winter', text: 'Gemeldet' }] }
       ],
       todos: [
-        { id: 't1', haus: 'l', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [heuteTag, andererTag].sort() }, faellig: tag(0), foto: false },
-        { id: 't2', haus: 'l', text: 'Eingang dampfstrahlen', rhythmus: { art: 'monat', alle: 3, seit: tag(6) }, faellig: tag(6), foto: true },
-        { id: 't3', haus: 'a', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [(heuteTag % 7) + 1] }, faellig: tag(1), foto: false },
-        { id: 't4', haus: 'k', text: 'Mülltonnen zur Straße stellen', rhythmus: { art: 'woche', tage: [heuteTag] }, faellig: tag(0), foto: false },
+        { id: 't1', haus: 'l', leistung: 'treppe', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [heuteTag, andererTag].sort() }, faellig: tag(0), foto: false },
+        { id: 't2', haus: 'l', leistung: 'dampf', text: 'Eingang dampfstrahlen', rhythmus: { art: 'monat', alle: 3, seit: tag(6) }, faellig: tag(6), foto: true },
+        { id: 't3', haus: 'a', leistung: 'treppe', text: 'Treppenhaus reinigen', rhythmus: { art: 'woche', tage: [(heuteTag % 7) + 1] }, faellig: tag(1), foto: false },
+        { id: 't4', haus: 'k', leistung: 'muell', text: 'Mülltonnen zur Straße stellen', rhythmus: { art: 'woche', tage: [heuteTag] }, faellig: tag(0), foto: false },
         { id: 't5', haus: 'a', text: 'Kellerlicht mit Bewegungsmelder nachrüsten', rhythmus: null, faellig: tag(4), foto: true },
-        { id: 't6', haus: 'a', text: 'Dachrinne reinigen lassen', rhythmus: { art: 'monat', alle: 12, seit: tag(-2) }, faellig: tag(-2), foto: false }
+        { id: 't6', haus: 'a', text: 'Dachrinne reinigen lassen', rhythmus: { art: 'monat', alle: 12, seit: tag(-2) }, faellig: tag(-2), foto: false },
+        { id: 't7', haus: 'k', leistung: 'schorn', text: 'Schornsteinfeger organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(0) }, faellig: tag(0), foto: false },
+        { id: 't8', haus: 'l', leistung: 'schorn', text: 'Schornsteinfeger organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(18) }, faellig: naechstesOrganisieren(werktag(18, '08:00'), 12), foto: false },
+        { id: 't9', haus: 'l', leistung: 'ablesung', text: 'Ablesung der Heizkostenverteiler organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(9) }, faellig: naechstesOrganisieren(werktag(9, '09:00'), 12), foto: false },
+        { id: 't10', haus: 'l', leistung: 'rauch', text: 'Prüfung der Rauchmelder organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(12) }, faellig: tag(12), foto: false },
+        { id: 't11', haus: 'l', leistung: 'streu', text: 'Streudienst für den Winter beauftragen', rhythmus: { art: 'monat', alle: 12, seit: vj + '-10-01' }, faellig: naechster({ art: 'monat', alle: 12, seit: vj + '-10-01' }, tag(0)), foto: false },
+        { id: 't12', haus: 'a', leistung: 'schorn', text: 'Schornsteinfeger organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(30) }, faellig: tag(30), foto: false },
+        { id: 't13', haus: 'a', leistung: 'rauch', text: 'Prüfung der Rauchmelder organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(-18) }, faellig: naechstesOrganisieren(tag(-18), 12), foto: false }
       ],
       protokoll: [
         { id: 'p1', haus: 'l', zeit: zeit(-1, '07:10'), text: 'Gehweg gestreut', wer: 'brandt', fotos: [] },
@@ -131,6 +205,7 @@
         { id: 'r3', haus: 'a', text: 'Elektro Maurer, Rauchmelderprüfung', betrag: 210, datum: tag(-18), bezahlt: true },
         { id: 'r4', haus: 'k', text: 'Gartenpflege Herbst', betrag: 380, datum: tag(-7), bezahlt: false }
       ],
+      gesehen: {},
       termine: [
         { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
         { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'alle' },
@@ -164,6 +239,6 @@
       outlook: 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=' + e(t.titel) + '&startdt=' + e(start.toISOString()) + '&enddt=' + e(ende.toISOString()) + '&location=' + e(ort) + '&body=' + e(t.text || '')
     };
   }
-  const D = { beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
+  const D = { LEISTUNGEN: LEISTUNGEN, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);
