@@ -120,10 +120,10 @@
     haus('k', [55, 68, 55, 68, 55, 68], ['falk', 'falk', 'falk', 'falk', 'falk', 'falk']);
 
     const personen = [
-      { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', beruf: 'Hausmeister', mail: 'huber@example.org', tel: '089 99998 140' },
-      { id: 'adler', name: 'Schlosserei Adler', rolle: 'handwerker', beruf: 'Schlosser', mail: 'adler@example.org', tel: '089 99998 150' },
-      { id: 'weiss', name: 'Schornsteinfeger Weiß', rolle: 'handwerker', beruf: 'Schornsteinfeger', mail: 'weiss@example.org', tel: '089 99998 170' },
-      { id: 'klein', name: 'Heizungsbau Klein', rolle: 'handwerker', beruf: 'Heizungsbauer', mail: 'klein@example.org', tel: '089 99998 160' },
+      { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', beruf: 'Hausmeister', art: 'angestellt', mail: 'huber@example.org', tel: '089 99998 140' },
+      { id: 'adler', name: 'Thomas Adler', firma: 'Schlosserei Adler', rolle: 'handwerker', beruf: 'Schlosser', art: 'sub', haeuser: ['l', 'k'], mail: 'adler@example.org', tel: '089 99998 150' },
+      { id: 'weiss', name: 'Peter Weiß', firma: 'Kaminkehrerei Weiß', rolle: 'handwerker', beruf: 'Schornsteinfeger', art: 'sub', haeuser: ['l', 'a', 'k'], mail: 'weiss@example.org', tel: '089 99998 170' },
+      { id: 'klein', name: 'Sabine Klein', firma: 'Heizungsbau Klein', rolle: 'handwerker', beruf: 'Heizungsbauer', art: 'sub', haeuser: ['a'], mail: 'klein@example.org', tel: '089 99998 160' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119' }
@@ -167,6 +167,8 @@
           verlauf: [{ zeit: zeit(-12, '10:30'), wer: 'seidl', text: 'Beauftragt' }, { zeit: zeit(-10, '08:45'), wer: 'brandt', text: 'Beauftragt: Malerbetrieb Horn' }, { zeit: zeit(-5, '15:30'), wer: 'brandt', text: 'Geschlossen. Decke und Wände sind zweimal gestrichen.' }] },
         { id: 'm6', art: 'schaden', haus: 'l', wohnung: null, titel: 'Licht im Treppenhaus flackert', text: 'Im zweiten Stock geht das Licht immer wieder aus.', von: 'wirth', zeit: zeit(-2, '17:20'), status: 'beauftragt', kosten: null, firma: 'Hausmeister', auftragnehmer: 'huber', fotos: [],
           verlauf: [{ zeit: zeit(-2, '17:20'), wer: 'wirth', text: 'Gemeldet' }, { zeit: zeit(-1, '08:30'), wer: 'brandt', text: 'Beauftragt: Hausmeister' }] },
+        { id: 'm7', art: 'schaden', haus: 'k', wohnung: null, titel: 'Kellertür klemmt', text: 'Das Schloss lässt sich kaum drehen.', von: 'winter', zeit: zeit(-34, '10:05'), status: 'abgeschlossen', kosten: 95, firma: 'Schlosserei Adler', auftragnehmer: 'adler', fotos: [],
+          verlauf: [{ zeit: zeit(-34, '10:05'), wer: 'winter', text: 'Gemeldet' }, { zeit: zeit(-33, '08:20'), wer: 'brandt', text: 'Beauftragt: Schlosserei Adler' }, { zeit: zeit(-30, '14:00'), wer: 'brandt', text: 'Geschlossen. Das Schloss ist getauscht.' }] },
         { id: 'm5', art: 'schaden', haus: 'k', wohnung: null, titel: 'Müll wurde nicht abgeholt', text: 'Die Papiertonne ist seit letzter Woche voll.', von: 'winter', zeit: zeit(-1, '07:35'), status: 'beantragt', kosten: null, firma: '', fotos: [],
           verlauf: [{ zeit: zeit(-1, '07:35'), wer: 'winter', text: 'Gemeldet' }] }
       ],
@@ -186,12 +188,12 @@
         { id: 't13', haus: 'a', leistung: 'rauch', text: 'Prüfung der Rauchmelder organisieren', rhythmus: { art: 'monat', alle: 12, seit: tag(-18) }, faellig: naechstesOrganisieren(tag(-18), 12), foto: false }
       ],
       protokoll: [
-        { id: 'p1', haus: 'l', zeit: zeit(-1, '07:10'), text: 'Gehweg gestreut', wer: 'brandt', fotos: [] },
-        { id: 'p2', haus: 'l', zeit: zeit(-3, '09:30'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] },
+        { id: 'p1', haus: 'l', zeit: zeit(-1, '07:10'), text: 'Gehweg gestreut', wer: 'huber', fotos: [] },
+        { id: 'p2', haus: 'l', zeit: zeit(-3, '09:30'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p3', haus: 'l', wohnung: 'l6', meldung: 'm4', zeit: zeit(-5, '15:30'), text: 'Bad streichen', wer: 'brandt', fotos: ['bsp:bad'] },
-        { id: 'p4', haus: 'l', zeit: zeit(-8, '14:10'), text: 'Eingangsbereich gestrichen', wer: 'brandt', fotos: ['bsp:eingang'] },
-        { id: 'p5', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] },
-        { id: 'p6', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] },
+        { id: 'p4', haus: 'l', zeit: zeit(-8, '14:10'), text: 'Eingangsbereich gestrichen', wer: 'huber', fotos: ['bsp:eingang'] },
+        { id: 'p5', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
+        { id: 'p6', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p7', haus: 'a', zeit: zeit(-20, '10:45'), text: 'Rauchmelder in allen Wohnungen geprüft', wer: 'brandt', fotos: [] },
         { id: 'p8', haus: 'k', zeit: zeit(-2, '08:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] }
       ],

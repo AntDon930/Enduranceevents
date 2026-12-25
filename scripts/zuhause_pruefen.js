@@ -94,7 +94,7 @@ assert(!ids(S.meldungen, R.meldung, 'weiss').length && !S.haeuser.some((h) => R.
 /* Handwerker: nur eigene Aufträge, und erst wenn sie beauftragt sind (m1 wartet noch auf Freigabe). */
 {
   const a = p('adler'), k = p('klein'), frei = Object.assign({}, m('m1'), { status: 'beauftragt' });
-  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'adler'), ['m3']);
+  assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'adler'), ['m3', 'm7']);
   assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'klein'), []);
   assert(R.meldung(S, k, frei) && R.telefon(S, k, frei) && !R.kosten(S, k, frei) && !R.telefon(S, a, m('m3')));
   assert(!S.haeuser.some((h) => R.haus(S, a, h.id)) && !S.todos.some((t) => R.todo(S, a, t)) && !S.termine.some((t) => R.termin(S, a, t)));
