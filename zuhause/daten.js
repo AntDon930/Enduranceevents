@@ -197,7 +197,11 @@
         { id: 'd6', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2020-06-10', von: 'brandt' },
         { id: 'd7', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },
         { id: 'd8', haus: 'k', wohnung: 'k2', mieter: 'winter', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2017-04-11', von: 'brandt' },
-        { id: 'd9', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Angebot Heizungsbau Klein, neue Therme', art: 'Angebot', datum: tag(-1), von: 'brandt' }
+        { id: 'd9', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Angebot Heizungsbau Klein, neue Therme', art: 'Angebot', datum: tag(-1), von: 'brandt' },
+        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt' },
+        { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
+        { id: 'd16', haus: 'a', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
+        { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' }
       ],
       rechnungen: [
         { id: 'r1', haus: 'l', text: 'Malerbetrieb Horn, Bad 2. OG rechts', betrag: 640, datum: tag(-4), bezahlt: false },

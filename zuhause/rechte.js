@@ -37,7 +37,9 @@
     /* Ein Dokument gehört zu Mieter UND Wohnung: Der Nachmieter sieht nichts vom Vorgänger.
      * Unterlagen an einer Meldung (Angebot, Rechnung) nennen Kosten; `mieter` tragen
      * sie nur, wenn der Mieter sie selbst angehängt hat. */
-    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung)),
+    /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
+    hausDokument: (d) => !d.wohnung && !d.meldung,
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle !== 'mieter' || d.fuer === 'alle') : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* Eigentümerversammlungen gehen Mieter nichts an, Ablesungen schon. */
     termin: (S, ich, t) => haus(S, ich, t.haus) && (ich.rolle !== 'mieter' || t.fuer === 'alle'),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
