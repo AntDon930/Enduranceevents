@@ -236,6 +236,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "club:abensberg-social-running-club",
+  "name": "Social Running Club Abensberg",
+  "stadt": "Abensberg",
+  "art": "Laufen",
+  "letzter_beleg": "2026-12-27",
+  "geprueft": "2026-12-28",
+  "grund": "War bis 28.12.2026 Club mit Einzelterminen (Treffpunkt Freibad Abensberg, Freibadweg 2A (Intervalle: Laufbahn in Rohr i. NB, Kleinfeldweg)); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 28.12.2026",
+  "strava": "https://www.strava.com/clubs/2122790"
+ },
+ {
   "schluessel": "ig:edelstencyclingclub",
   "name": "Edelsten Cycling Club",
   "stadt": "Aschaffenburg",
@@ -1775,6 +1786,17 @@
   "geprueft": "2026-12-17",
   "grund": "War Club mit Einzeltermin (Lauf mit Active am 30.11.2026, Niederwall 6); danach kein neuer Termin auf Strava. Wieder anlegen, sobald einer steht. Stand 17.12.2026: Season Opening (Rad) am Ostermontag, 29.03.2027, 15 Uhr in Bielefeld angekündigt (Gruppen mit ca. 60 und 40–50 km), genauer Treffpunkt steht noch nicht – anlegen, sobald er feststeht.",
   "hinweis": "aus clubs.json übernommen am 03.12.2026"
+ },
+ {
+  "schluessel": "club:bietigheim-bissingen-jonny-m-run-club",
+  "name": "JONNY M. RUN CLUB – Community Run Bietigheim-Bissingen",
+  "stadt": "Bietigheim-Bissingen",
+  "art": "Laufen",
+  "letzter_beleg": "2026-12-27",
+  "geprueft": "2026-12-28",
+  "grund": "War bis 28.12.2026 Club mit Einzelterminen (Treffpunkt JONNY M. Club Bietigheim-Bissingen); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
+  "hinweis": "aus clubs.json übernommen am 28.12.2026",
+  "strava": "https://www.strava.com/clubs/1464058"
  },
  {
   "schluessel": "ig:europeancyclingindustries",

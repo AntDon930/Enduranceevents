@@ -746,6 +746,12 @@
      40,
      40
     ]
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-29",
+    "uhrzeit": "18:30",
+    "bezeichnung": "FAR Nord: letzte Tour des Jahres ab Norwegerstraße"
    }
   ],
   "distanz_km": [
@@ -774,14 +780,14 @@
    "https://roter-stern.berlin/radsport/",
    "https://www.strava.com/clubs/1111046/group_events/3545444106864399036",
    "https://www.strava.com/clubs/RSBRSG",
-   "Strava-Club-Termine, abgerufen am 24.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ],
   "land": "Deutschland",
-  "geprueft": "2026-12-24",
-  "zuletzt_aktiv": "2026-12-24",
+  "geprueft": "2026-12-28",
+  "zuletzt_aktiv": "2026-12-28",
   "pause": {
-   "hinweis_de": "Winterpause seit der letzten Feierabendrunde am 22.12.2026",
-   "hinweis_en": "Winter break since the last after-work ride on 22 Dec 2026"
+   "hinweis_de": "Winterpause nach der letzten Tour des Jahres am 29.12.2026",
+   "hinweis_en": "Winter break after the last ride of the year on 29 Dec 2026"
   }
  },
  {
@@ -1674,12 +1680,6 @@
      "von": "5:30",
      "bis": "6:00"
     }
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-27",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Post-Christmas Long Run: 16 km in 5:30–5:45 min/km ab KAFFEEMITTE, Weinmeisterstraße 9a"
    }
   ],
   "distanz_km": [
@@ -3024,12 +3024,6 @@
     "wochentag": 4,
     "uhrzeit": "17:30",
     "bezeichnung": "Track Thursday im Carl-Kaufmann-Stadion: Einlaufen, Mobility, Intervalle im eigenen Tempo"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-26",
-    "uhrzeit": "09:00",
-    "bezeichnung": "Longrun: 15 km in 5:30–5:45 min/km, Treffpunkt Europahalle"
    }
   ],
   "instagram": "https://www.instagram.com/stark_running/",
@@ -3820,12 +3814,12 @@
    "https://socialrunclubs.de/freiburg-im-breisgau/freiburg-community-trailrun/",
    "https://www.strava.com/clubs/CommunityTrailrunFreiburg",
    "https://www.strava.com/clubs/1285788",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
+  "geprueft": "2026-12-28",
   "pruefung_offen": true,
   "pruefung_grund": "Strava-Club (1.116 Mitglieder) bestätigt Treffpunkt Schwabentorsteg, 10–14 km, 5:10–5:30 min/km und wöchentliche Events, nennt aber Tag/Uhrzeit nicht (nur in Events nach Anmeldung) und erwähnt „(SAT)“ – ob Mittwoch 18:00 (socialrunclubs.de) oder auch/stattdessen Samstag, unklar; Runde 4 (20.10.2026): Strava-Beschreibung erneut gelesen, unverändert ohne Tag/Uhrzeit",
-  "zuletzt_aktiv": "2026-11-12"
+  "zuletzt_aktiv": "2026-12-28"
  },
  {
   "id": "freiburg-lavender-run-club",
@@ -9590,6 +9584,12 @@
     "wochentag": 2,
     "uhrzeit": "17:15",
     "bezeichnung": "kurze, knackige Gravelrunde (Pfannenstiel, Uetliberg oder Albis) für Fortgeschrittene, bei jedem Wetter"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-17",
+    "uhrzeit": "13:00",
+    "bezeichnung": "Gedenkausfahrt zu Ehren von Ernesto Colnago ab Velo67, Kronenstrasse 38"
    }
   ],
   "strava": "https://www.strava.com/clubs/184258",
@@ -9600,12 +9600,12 @@
   "quelle": [
    "https://rundedrehen.de/grouprides/zuerich",
    "https://www.strava.com/clubs/184258",
-   "Strava-Club-Termine, abgerufen am 02.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ],
   "rad_typ": "Gravel",
   "land": "Schweiz",
-  "geprueft": "2026-12-02",
-  "zuletzt_aktiv": "2026-12-02"
+  "geprueft": "2026-12-28",
+  "zuletzt_aktiv": "2026-12-28"
  },
  {
   "id": "zuerich-nolimits-social-ride",
@@ -14404,12 +14404,6 @@
     "uhrzeit": "10:15",
     "ab": "2026-10-31",
     "bezeichnung": "Saturday Legends Run, 7 km am Main (~6:00 min/km), ab Kunstverein Familie Montez, danach Kaffee und Kuchen"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-26",
-    "uhrzeit": "10:15",
-    "bezeichnung": "Legends Brunch Run: 10 km in 5:30 oder 7 km in 6:30 min/km, danach gemeinsamer Brunch (Treffpunkt im Strava-Termin, 60314 Frankfurt)"
    }
   ],
   "pace": {
@@ -17392,6 +17386,12 @@
     "wochentag": 7,
     "uhrzeit": "09:00",
     "bezeichnung": "Sonntagslauf im Grünzug Wersten (Ohmweg)"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-10",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Winterlaufserie Wersten, 5 km (Lauf 1 von 5) ab Aufm Rott 49B; kostenlose Anmeldung über rausgegangen.de"
    }
   ],
   "distanz_km": [
@@ -17406,10 +17406,10 @@
    "https://socialrunclubs.de/duesseldorf/lauftreff-wersten/",
    "https://www.strava.com/clubs/LauftreffWersten",
    "https://www.strava.com/clubs/1837359",
-   "Strava-Club-Termine, abgerufen am 12.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-12",
-  "zuletzt_aktiv": "2026-11-12"
+  "geprueft": "2026-12-28",
+  "zuletzt_aktiv": "2026-12-28"
  },
  {
   "id": "duesseldorf-oace",
@@ -20740,6 +20740,12 @@
     "wochentag": 7,
     "uhrzeit": "15:00",
     "bezeichnung": "MRC Sunday Run"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-10",
+    "uhrzeit": "15:00",
+    "bezeichnung": "MRC Sunday Run – im Januar wegen der Feiertage eine Woche später; lockeres Tempo, Taschenabgabe, danach ein alkoholfreies Bier"
    }
   ],
   "kosten": {
@@ -20756,10 +20762,10 @@
    "https://swissrunclubhub.ch/",
    "https://www.strava.com/clubs/mrc-zurich",
    "https://www.strava.com/clubs/1831872",
-   "Strava-Club-Termine, abgerufen am 18.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-18",
-  "zuletzt_aktiv": "2026-11-18"
+  "geprueft": "2026-12-28",
+  "zuletzt_aktiv": "2026-12-28"
  },
  {
   "id": "zuerich-runners-collective",
@@ -21941,12 +21947,6 @@
     "ab": "2026-11-22",
     "uhrzeit": "10:30",
     "bezeichnung": "Sunday Social Run ab 7shotscoffee, 6 km (6:00–6:30 min/km)"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-27",
-    "uhrzeit": "10:30",
-    "bezeichnung": "CRC @ Cinnamood (Details folgen im Strava-Club)"
    }
   ],
   "distanz_km": [
@@ -30801,10 +30801,10 @@
   "beschreibung_en": "Weekly social run by OACE Club (a matcha and café community) every Thursday at 6:30 pm, followed by matcha or coffee together.",
   "quelle": [
    "https://www.strava.com/clubs/1522645",
-   "Strava-Club-Termine, abgerufen am 15.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-15",
-  "zuletzt_aktiv": "2026-11-15"
+  "geprueft": "2026-12-28",
+  "zuletzt_aktiv": "2026-12-28"
  },
  {
   "id": "berlin-enduure-saturday-ride-steglitz",
@@ -31191,12 +31191,6 @@
     "wochentag": 3,
     "uhrzeit": "18:00",
     "bezeichnung": "15 min Einlaufen, Intervalle, 15 min Auslaufen"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-26",
-    "uhrzeit": "09:00",
-    "bezeichnung": "After Christmas Easy Run: 45–60 Minuten gemütlich ab Runners Store Linz, Tempo offen für alle, danach Kaffee und Kekse"
    }
   ],
   "strava": "https://www.strava.com/clubs/runcrewlinz",
@@ -31204,11 +31198,11 @@
   "instagram": "https://www.instagram.com/runcrewlinz/",
   "beschreibung_de": "Wöchentliches Tempotraining am Mittwochabend ab dem Runners Store in Urfahr: Einlaufen, Intervalle, Auslaufen.",
   "beschreibung_en": "Weekly tempo session on Wednesday evenings from the Runners Store in Urfahr: warm-up, intervals, cool-down.",
-  "geprueft": "2026-12-21",
-  "zuletzt_aktiv": "2026-12-21",
+  "geprueft": "2026-12-28",
+  "zuletzt_aktiv": "2026-12-28",
   "quelle": [
    "https://www.strava.com/clubs/runcrewlinz",
-   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
   ]
  },
  {
@@ -31836,12 +31830,6 @@
    },
    {
     "rhythmus": "einmalig",
-    "datum": "2026-12-27",
-    "uhrzeit": "10:30",
-    "bezeichnung": "Wochenendtour nach Weihnachten; Treffpunkt und Strecke folgen im Strava-Club"
-   },
-   {
-    "rhythmus": "einmalig",
     "datum": "2026-12-30",
     "uhrzeit": "10:30",
     "bezeichnung": "Last Ride 2026 gemeinsam mit SLOWcial Gravel Berlin; Treffpunkt und Route folgen im Strava-Club"
@@ -32136,42 +32124,6 @@
   ]
  },
  {
-  "id": "abensberg-social-running-club",
-  "name": "Social Running Club Abensberg",
-  "art": "Laufen",
-  "stadt": "Abensberg",
-  "land": "Deutschland",
-  "treffpunkt": "Freibad Abensberg, Freibadweg 2A (Intervalle: Laufbahn in Rohr i. NB, Kleinfeldweg)",
-  "lat": 48.81119,
-  "lon": 11.8621,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-24",
-    "uhrzeit": "10:00",
-    "bezeichnung": "5K Social ab dem Freibad Abensberg: ca. 5 km in 7:00 min/km, niemand wird zurückgelassen"
-   }
-  ],
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "strava": "https://www.strava.com/clubs/2122790",
-  "beschreibung_de": "Junger Run Club in Abensberg: lockere 5-km-Läufe ab dem Freibad und Intervalleinheiten auf der Laufbahn in Rohr. Laufanfänger sind ausdrücklich willkommen. Die Termine werden einzeln im Strava-Club angekündigt.",
-  "beschreibung_en": "Young run club in Abensberg: easy 5 km runs from the outdoor pool and interval sessions on the track in Rohr. Beginners are explicitly welcome. Dates are announced individually in the Strava club.",
-  "quelle": [
-   "https://www.strava.com/clubs/2122790",
-   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
-  ],
-  "geprueft": "2026-12-21",
-  "zuletzt_aktiv": "2026-12-21",
-  "merkmale": [
-   "anfaengerfreundlich",
-   "no_drop"
-  ]
- },
- {
   "id": "st-gallen-roadrunners-lauftreff",
   "name": "Roadrunners Lauftreff St. Gallen",
   "art": "Laufen",
@@ -32334,38 +32286,6 @@
   "zuletzt_aktiv": "2026-12-21",
   "quelle": [
    "https://www.strava.com/clubs/447862",
-   "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
-  ]
- },
- {
-  "id": "bietigheim-bissingen-jonny-m-run-club",
-  "name": "JONNY M. RUN CLUB – Community Run Bietigheim-Bissingen",
-  "art": "Laufen",
-  "stadt": "Bietigheim-Bissingen",
-  "treffpunkt": "JONNY M. Club Bietigheim-Bissingen",
-  "lat": 48.94303,
-  "lon": 9.13922,
-  "termine": [
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-27",
-    "uhrzeit": "10:00",
-    "bezeichnung": "Community Run ab dem JONNY M. Club, danach Cool-down und Get-together"
-   }
-  ],
-  "strava": "https://www.strava.com/clubs/1464058",
-  "beschreibung_de": "Kostenloser Community-Lauf des Fitnessstudios JONNY M. in Bietigheim-Bissingen: gemeinsam los, danach Cool-down und Zusammensitzen. Die Termine werden einzeln im Strava-Club angekündigt.",
-  "beschreibung_en": "Free community run by the JONNY M. gym in Bietigheim-Bissingen: start together, then cool down and hang out. Dates are announced individually in the Strava club.",
-  "land": "Deutschland",
-  "kosten": {
-   "gratis": true,
-   "betrag_eur": null,
-   "text": null
-  },
-  "geprueft": "2026-12-21",
-  "zuletzt_aktiv": "2026-12-21",
-  "quelle": [
-   "https://www.strava.com/clubs/1464058",
    "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
   ]
  }
