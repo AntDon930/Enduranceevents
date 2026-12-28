@@ -217,8 +217,8 @@
   const MARKE = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 31 32 16l18 15v18H14z" fill="#fff"/><path d="M10 33 32 14l22 19" fill="none" stroke="#639CC5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 49V37h10v12z" fill="#EB2F33"/></svg>';
 
   /* Die Fassade: zwei Wohnungen je Stockwerk, dazwischen das Treppenhaus.
-   * Reihenfolge der Wohnungen = von unten links nach oben rechts. */
-  function fassade(h, zeige, anonym) {
+   * Reihenfolge der Wohnungen = von unten links nach oben rechts. `klein` ist das Bild in der Liste: ohne Links und Zahlen. */
+  function fassade(h, zeige, anonym, klein) {
     const ws = wohnungen(h.id), etagen = Math.max(1, Math.ceil(ws.length / 2)), H = 58, oben = 34, hoehe = oben + etagen * H + 10;
     let g = '<rect x="8" y="' + (oben - 6) + '" width="304" height="' + (etagen * H + 10) + '" fill="#639CC5"/>' +
       '<path d="M2 ' + (oben - 6) + 'h316v-6H2z" fill="#C9DCE9"/><path d="M20 ' + (oben - 12) + 'L40 8h240l20 ' + (oben - 20) + 'z" fill="#4C81A8"/>';
@@ -229,15 +229,15 @@
       g += '<path d="M8 ' + (y + H - 2) + 'h' + (e ? 304 : 129) + (e ? '' : 'm46 0h129') + '" stroke="#4C81A8" stroke-width="2"/>';
       for (let s = 0; s < 2; s++) {
         const w = ws[e * 2 + s]; if (!w) continue;
-        const x = s ? 196 : 22, darf = zeige && R.meine(S, ich, w.id);
+        const x = s ? 196 : 22, darf = (zeige || klein) && (R.meine(S, ich, w.id) || ich.rolle === 'hausmeister');
         const bew = mieterVon(w.id);
-        const rot = darf ? offeneIn(w.id) : 0;
+        const rot = darf && !klein ? offeneIn(w.id) : 0;
         const farbe = anonym || darf ? (bew || anonym ? '#FFF6DF' : '#C9DCE9') : '#A9C8DE';
         let f = '';
         [0, 52].forEach((dx) => { f += '<rect class="fenster" x="' + (x + dx) + '" y="' + (y + 11) + '" width="38" height="33" fill="' + farbe + '"/><path d="M' + (x + dx + 19) + ' ' + (y + 11) + 'v33M' + (x + dx) + ' ' + (y + 22) + 'h38" stroke="#4C81A8" stroke-width="1.500"/><path d="M' + (x + dx - 3) + ' ' + (y + 46) + 'h44" stroke="#E7F0F6" stroke-width="4"/>'; });
         f = '<rect class="rand" x="' + (x - 8) + '" y="' + (y + 4) + '" width="106" height="50" rx="4" fill="transparent"/>' + f;
         if (rot) f += '<circle cx="' + (x + 90) + '" cy="' + (y + 11) + '" r="9" fill="#D3262A" stroke="#fff" stroke-width="2"/><text x="' + (x + 90) + '" y="' + (y + 14.8) + '" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">' + rot + '</text>';
-        g += darf ? '<a href="#/wohnung/' + esc(w.id) + '" aria-label="' + esc(w.lage + (bew ? ', ' + bew.name : ', frei') + (rot ? ', ' + rot + ' offen' : '')) + '"><title>' + esc(w.lage + (bew ? ', ' + bew.name : ', frei')) + '</title>' + f + '</a>' : f;
+        g += darf && !klein ? '<a href="#/wohnung/' + esc(w.id) + '" aria-label="' + esc(w.lage + (bew ? ', ' + bew.name : ', frei') + (rot ? ', ' + rot + ' offen' : '')) + '"><title>' + esc(w.lage + (bew ? ', ' + bew.name : ', frei')) + '</title>' + f + '</a>' : f;
       }
     }
     return '<div class="fassade"><svg viewBox="0 0 320 ' + hoehe + '" ' + (zeige ? 'role="group" aria-label="Wohnungen in ' + esc(hausName(h)) + '"' : 'aria-hidden="true"') + '>' + g + '<path d="M0 ' + (hoehe - 3) + 'h320" stroke="' + (anonym ? '#9CC4DF' : '#03203D') + '" stroke-width="4"/></svg></div>';
@@ -341,7 +341,7 @@
   const GRENZFELD = (wert) => ({ n: 'grenze', typ: 'geld', label: 'Freigabe durch den Vermieter bei mehr als (Euro)', wert: wert, pflicht: true, hilfe: 'Bis zu diesem Betrag beauftragt die Hausverwaltung selbst. Bei 0 fragt die App immer.' });
   const zahltFeld = (m, label) => ({ n: 'zahlt', typ: 'wahl', label: label, opt: ZAHLT.filter((z) => m.wohnung || z[0] !== 'vermieter'), wert: m.zahlt || (m.wohnung ? 'vermieter' : 'gemeinschaft') });
   const ungelesen = (m) => (m.neuFuer || []).includes(ich.id);
-  const marke = (m) => { if (ungelesen(m)) return nurInfo(m) ? NEU : '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); const st = '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; return m.status === 'freigabe' && R.verwalten(ich) ? '<span class="stand">' + st + '<small>' + seitWann(angefragtAm(m)) + '</small></span>' : st; };
+  const marke = (m) => { if (ungelesen(m)) return nurInfo(m) ? '<span class="status">Neu</span>' : '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); const st = '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; return m.status === 'freigabe' && R.verwalten(ich) ? '<span class="stand">' + st + '<small>' + seitWann(angefragtAm(m)) + '</small></span>' : st; };
   /* Steht fest, wann jemand kommt, lesen es alle, die die Meldung sehen. */
   const zeitVon = (m) => { const t = offen(m) && !m.fertig && besuchZu(m); return t ? 'Termin ' + wann(t.start) : wann(m.zeit); };
   /* Firmen ohne Zugang können nichts melden, dann nimmt die Hausverwaltung die Arbeit ab. */
@@ -379,13 +379,14 @@
   const neuFuerMich = (t) => ['mieter', 'vermieter'].includes(ich.rolle) && !!t.angelegt && !(S.gesehen[ich.id] || []).includes(t.id);
   function terminZeile(t, mitHaus) {
     const d = alsDatum(t.start);
-    return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus && t.haus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start) + (t.eigen === ich.id ? ' · von mir' : '')) + '</small></div>' + (wartetAufJa(t) ? '<span class="status' + (ich.rolle === 'mieter' ? ' rot">Bitte bestätigen' : '">Wartet auf Mieter') + '</span>' : neuFuerMich(t) ? NEU : '') + I.weiter + '</button>';
+    return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus && t.haus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start) + (t.eigen === ich.id ? ' · von mir' : '')) + '</small></div>' + (wartetAufJa(t) ? '<span class="status' + (ich.rolle === 'mieter' ? ' rot">Bitte bestätigen' : '">Wartet auf Mieter') + '</span>' : neuZahl(neuFuerMich(t) ? 1 : 0)) + I.weiter + '</button>';
   }
   const terminListe = (hId, rechts) => abschnitt('Termine', liste(termine(hId).slice(0, hId ? 20 : 8).map((t) => terminZeile(t, !hId)), 'Keine Termine geplant.'), rechts);
   /* Der Mieter sieht an einem frisch abgelegten Dokument „Neu“, bis er es geöffnet hat. Aushänge fürs Haus von vor dem Einzug zählen nicht. */
   const neuesDokument = (d) => ich.rolle === 'mieter' && !!d.neu && !d.meldung && d.von !== ich.id && !(R.hausDokument(d) && ich.seit > d.datum) && !(S.gesehen[ich.id] || []).includes(d.id);
-  const NEU = '<span class="status neu">Neu</span>';
-  const dokumentZeile = (d, mitOrt) => '<button type="button" class="zeile" data-a="dokument" data-id="' + esc(d.id) + '">' + I.dokument + '<div><b>' + esc(d.titel) + '</b><small>' + esc((mitOrt ? ortVon(d) + ' · ' : '') + (R.hausDokument(d) && !d.titel.startsWith(d.art) ? d.art + ' · ' : '') + datum(d.datum) + (d.von === ich.id ? ' · von mir' : '')) + '</small></div>' + (neuesDokument(d) ? NEU : '') + '</button>';
+  /* Neues steht im Menü und an der Zeile gleich da: eine Zahl im roten Kreis. */
+  const neuZahl = (n) => (n ? '<span class="punkt" role="img" aria-label="' + n + ' neu">' + n + '</span>' : '');
+  const dokumentZeile = (d, mitOrt) => '<button type="button" class="zeile" data-a="dokument" data-id="' + esc(d.id) + '">' + I.dokument + '<div><b>' + esc(d.titel) + '</b><small>' + esc((mitOrt ? ortVon(d) + ' · ' : '') + (R.hausDokument(d) && !d.titel.startsWith(d.art) ? d.art + ' · ' : '') + datum(d.datum) + (d.von === ich.id ? ' · von mir' : '')) + '</small></div>' + neuZahl(neuesDokument(d) ? 1 : 0) + '</button>';
   function todoZeile(t, mitHaus) {
     const spaet = t.faellig < heute(), l = leistungVon(t);
     return '<div class="zeile">' + (l && l.termin ? '<span class="abhaken">' + I.kalender + '</span>' : '<button type="button" class="abhaken" data-a="todo-fertig" data-id="' + esc(t.id) + '" aria-label="' + esc(t.text) + ' erledigt"><span>' + I.haken + '</span></button>') + (R.verwalten(ich) ? '<a class="ziel" href="#/todo/' + esc(t.id) + '">' : '<button type="button" class="ziel" data-a="arbeit-zeigen" data-id="' + esc(t.id) + '">') + '<b>' + esc(t.text) + '</b><small>' + (mitHaus ? esc(hausName(hausVon(t.haus))) + ' · ' : '') + '<span class="' + (spaet ? 'rot-text' : '') + '">' + esc((spaet ? 'Überfällig seit ' : '') + wann(t.faellig)) + '</span> · ' + esc(rhythmusText(t.rhythmus)) + (t.foto ? ' · mit Foto' : '') + (R.verwalten(ich) && t.fuer === 'hausmeister' && hausVon(t.haus).hausmeister ? ' · Hausmeister' : '') + '</small>' + (R.verwalten(ich) ? '</a>' : '</button>') + I.weiter + '</div>';
@@ -531,8 +532,8 @@
   }
   /* Je Haus links die Mieter, rechts was für das ganze Haus gilt. Angebote und Aushänge stehen darunter. */
   /* Nur Dokumente; die Rechnungen haben ihren eigenen Menüpunkt. */
-  const dokumenteJeMieter = () => seite('Dokumente', 'Links die Mieter, rechts das Haus', dokumente().length ? '<a class="knopf" href="#/ablage">' + I.suche + 'Alle Dokumente suchen</a>' : '') + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
-    teil('Mieter', wohnungen(h.id).concat(garagen(h.id)).filter((w) => R.meine(S, ich, w.id) && (mieterVon(w.id) || ordnerZu(w).length)).map((w) => { const p = mieterVon(w.id), os = ordnerZu(w); return '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '">' + (istGarage(w) ? garageBild : p ? haushaltBild(p) : I.ordner) + '<div><b>' + esc(p ? p.name : 'Zurzeit frei') + '</b><small>' + esc([w.lage].concat(os.map((o) => o.name)).join(' · ')) + '</small></div>' + (os.some(neuerOrdner) ? NEU : '') + I.weiter + '</a>'; }), 'Zurzeit kein Mieter.') + '</div><div>' +
+  const dokumenteJeMieter = () => seite('Dokumente', 'Links die Mieter/innen, rechts das Haus', dokumente().length ? '<a class="knopf" href="#/ablage">' + I.suche + 'Alle Dokumente suchen</a>' : '') + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
+    teil('Mieter/innen', wohnungen(h.id).concat(garagen(h.id)).filter((w) => R.meine(S, ich, w.id) && (mieterVon(w.id) || ordnerZu(w).length)).map((w) => { const p = mieterVon(w.id), os = ordnerZu(w); return '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '">' + (istGarage(w) ? garageBild : p ? haushaltBild(p) : I.ordner) + '<div><b>' + esc(p ? p.name : 'Zurzeit frei') + '</b><small>' + esc([w.lage].concat(os.map((o) => o.name)).join(' · ')) + '</small></div>' + neuZahl(os.filter(neuerOrdner).length) + I.weiter + '</a>'; }), 'Zurzeit kein Mieter.') + '</div><div>' +
     teil('Haus', ordnerListe((o) => o.haus === h.id && !o.wohnung).map(ordnerZeile).concat(termine(h.id).filter(istVersammlung).map(vollmachtZeile).concat(hausDokumente(h.id).filter((d) => !d.thema && d.art !== 'Bekanntmachung').map((d) => dokumentZeile(d))).slice(0, 5)), 'Noch keine Dokumente.') + aushaenge(h.id) + '</div></div><div class="wege">' + ablageLink(dokumente((d) => d.haus === h.id).length, h.id) + '</div>', plus('haus-dokument', 'Dokument', h.id))).join('');
   /* Angebote zu einer Maßnahme stehen zusammen, das Neueste zuerst. */
   const aushaenge = (hId) => { const ds = hausDokumente(hId), themen = [...new Set(ds.filter((d) => d.thema).map((d) => d.thema))], bekannt = ds.filter((d) => d.art === 'Bekanntmachung').slice(0, 3); return themen.map((t) => teil(esc(t), ds.filter((d) => d.thema === t).map((d) => dokumentZeile(d)), '')).join('') + (bekannt.length ? teil('Bekanntmachungen', bekannt.map((d) => dokumentZeile(d)), '') : ''); };
@@ -544,7 +545,7 @@
   const ordnerStand = (o) => { const n = inOrdner(o).length, b = o.bewerber.length; return (b ? b + ' Bewerber · ' : '') + (n === 1 ? '1 Dokument' : n + ' Dokumente'); };
   /* Ein Ordner gehört zu einer Wohnung oder zum ganzen Haus und steht dort bei den Dokumenten. */
   const ordnerZu = (w) => ordnerListe((o) => o.wohnung === w.id);
-  const ordnerZeile = (o) => '<a class="zeile" href="#/ordner/' + esc(o.id) + '">' + I.ordner + '<div><b>' + esc(o.name) + '</b><small>' + esc((R.verwalten(ich) ? 'Für ' + (finde(S.personen, o.vermieter) || { name: '' }).name + ' · ' : '') + ordnerStand(o)) + '</small></div>' + (neuerOrdner(o) ? NEU : '') + I.weiter + '</a>';
+  const ordnerZeile = (o) => '<a class="zeile" href="#/ordner/' + esc(o.id) + '">' + I.ordner + '<div><b>' + esc(o.name) + '</b><small>' + esc((R.verwalten(ich) ? 'Für ' + (finde(S.personen, o.vermieter) || { name: '' }).name + ' · ' : '') + ordnerStand(o)) + '</small></div>' + neuZahl(neuerOrdner(o) ? 1 : 0) + I.weiter + '</a>';
   const istVersammlung = (t) => !t.eigen && t.titel === 'Eigentümerversammlung' && ['vermieter', 'verwaltung'].includes(ich.rolle);
   const vollmachtZeile = (t) => '<button type="button" class="zeile" data-a="vollmacht" data-id="' + esc(t.id) + '">' + I.dokument + '<div><b>Vollmacht für die Eigentümerversammlung</b><small>' + esc('Am ' + datum(t.start) + ' · fertig ausgefüllt zum Unterschreiben') + '</small></div></button>';
   /* Schreibt einen Absatz mit Zeilenumbruch und gibt zurück, wie weit die Seite danach beschrieben ist. */
@@ -636,7 +637,7 @@
     if (sort === 'haus') rs.sort((a, b) => hausName(hausVon(a.haus)).localeCompare(hausName(hausVon(b.haus)), 'de') || (a.datum < b.datum ? 1 : -1));
     return { alle: alle, jahre: jahre, haus: haus, jahr: jahr, art: art, ws: ws, wohnung: wohnung, sort: sort, rs: rs };
   }
-  const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const ds = ordnerInhalt(o[0], wId), n = ds.length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + (ds.some(neuesDokument) ? NEU : '') + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
+  const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const ds = ordnerInhalt(o[0], wId), n = ds.length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + neuZahl(ds.filter(neuesDokument).length) + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
   /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
   const freigabeZeile = (m) => '<a class="wartet" href="#/meldung/' + esc(m.id) + '"><b>Freigabe nötig</b><span>' + esc(m.titel) + '</span><b class="preis">' + esc(euro(m.kosten)) + '</b>' + I.weiter + '</a>';
   const freigabeFrage = (m) => '<p>Die Hausverwaltung bittet um Freigabe von <b>' + esc(euro(m.kosten)) + '</b>' + (m.firma ? ' für ' + esc(m.firma) : '') + '.</p><div class="knoepfe">' + knopf('freigeben', 'Freigeben', { id: m.id }) + knopf('ablehnen', 'Nicht einverstanden', { id: m.id, k: 'knopf zwei' }) + '</div>';
@@ -843,14 +844,16 @@
         meldungsListe('Laufende Aufträge', auftraege(p, laufend), 'Kein laufender Auftrag.') + (besuche.length ? abschnitt('Termine', liste(besuche.map((t) => terminZeile(t, true)), '')) : '') + '</div><div>' +
         abschnitt('Historie', liste(historie.map((x) => x[1]), 'Noch nichts erledigt.')) + '</div></div>';
     },
-    /* Eine Zeile je Haus, das Haus öffnet sich in einem eigenen Tab. */
+    /* Eine Zeile je Haus mit kleiner Zeichnung. Hell sind die Fenster der eigenen, vermieteten Wohnungen. */
     haeuser() {
       const hm = ich.rolle === 'hausmeister', v = R.verwalten(ich) || hm, hs = meineHaeuser(), eigene = (h) => wohnungen(h.id).filter((w) => hm || R.meine(S, ich, w.id)).length;
       const offene = (h) => (v ? todos((t) => t.haus === h.id) : meldungen().filter((m) => m.haus === h.id && offen(m) && !nurInfo(m))).length;
+      const leute = (h) => { const alle = wohnungen(h.id).concat(garagen(h.id)).filter((w) => R.meine(S, ich, w.id)), ws = alle.filter((w) => !istGarage(w)); return (ws.length ? ws : alle).map((w) => [(mieterVon(w.id) || { name: 'Zurzeit frei' }).name, w.lage]); };
       const was = v ? 'offene To-dos' : 'offene Meldungen', einheiten = hs.reduce((n, h) => n + eigene(h), 0);
-      return seite(v ? 'Häuser' : 'Häuser und Mieter', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten') + (n => n ? ', ' + n + (n === 1 ? ' Garage oder Stellplatz' : ' Garagen und Stellplätze') : '')(hs.reduce((k, h) => k + garagen(h.id).filter((g) => R.meine(S, ich, g.id)).length, 0)), R.verwalten(ich) ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
-        '<section class="tabelle"><div class="reihe kopfreihe" aria-hidden="true"><span>Nr.</span><span>Adresse</span><span>Wohn&shy;einheiten</span><span>' + (v ? 'Offene To&#8209;dos' : 'Offene Meldungen') + '</span><span></span></div><ul>' +
-        hs.map((h, i) => '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" aria-label="' + esc((i + 1) + ': ' + hausName(h) + ', ' + h.ort + ', ' + eigene(h) + ' Wohneinheiten, ' + offene(h) + ' ' + was) + '"><span>' + (i + 1) + '</span><span><b>' + esc(hausName(h)) + '</b><small>' + esc((hm ? '' : h.weg ? 'WEG, ' : 'Miethaus, ') + h.ort) + '</small></span><span>' + eigene(h) + '</span><span>' + offene(h) + '</span>' + I.weiter + '</a></li>').join('') + '</ul></section>';
+      return seite(v ? 'Häuser' : 'Häuser und Mieter/innen', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten') + (n => n ? ', ' + n + (n === 1 ? ' Garage oder Stellplatz' : ' Garagen und Stellplätze') : '')(hs.reduce((k, h) => k + garagen(h.id).filter((g) => R.meine(S, ich, g.id)).length, 0)), R.verwalten(ich) ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
+        '<section class="tabelle' + (v ? '' : ' gross') + '"><div class="reihe kopfreihe" aria-hidden="true"><span></span><span>Haus</span><span>' + (v ? 'Wohnungen' : 'Mieter/innen') + '</span><span>' + (v ? 'To&#8209;dos' : 'Meldungen') + '</span><span></span></div><ul>' +
+        hs.map((h) => { const n = offene(h), ws = v ? [] : leute(h), zahl = eigene(h), text = zahl + (zahl === 1 ? ' Wohnung' : ' Wohnungen');
+          return '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" aria-label="' + esc(hausName(h) + ', ' + h.ort + ', ' + (v ? text : ws.map((w) => w[0] + ', ' + w[1]).join(', ')) + ', ' + n + ' ' + was) + '">' + fassade(h, false, false, true) + '<span><b>' + esc(hausName(h)) + '</b><small>' + esc((hm ? '' : h.weg ? 'WEG, ' : 'Miethaus, ') + h.ort) + '</small></span><span>' + (v ? text : ws.slice(0, 4).map((w) => '<span class="mieterzeile">' + esc(w[0]) + ' <small>' + esc(w[1]) + '</small></span>').join('') + (ws.length > 4 ? '<small>und ' + (ws.length - 4) + ' weitere</small>' : '')) + '</span><span>' + (n ? '<span class="status">' + n + ' offen</span>' : '<small>Keine</small>') + '</span>' + I.weiter + '</a></li>'; }).join('') + '</ul></section>';
     },
     haus(id) {
       const h = hausVon(id);
@@ -861,7 +864,7 @@
       return zurueck('#/haeuser', 'Alle Häuser') + seiteHaus(h, hausName(h), (h.weg ? 'WEG, ' : 'Miethaus, ') + (h.plz ? h.plz + ' ' : '') + h.ort, v ? knopf('eintrag', 'Eintrag ins Protokoll', { i: I.plus, id: h.id }) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id })) +
         (v && !h.uebernommen && recht('haeuser') ? '<a class="kasten still" href="#/uebernahme/' + esc(h.id) + '"><b>Haus wird gerade übernommen</b><span>' + (NEUHAUS.offene(h) ? 'Noch offen: ' + NEUHAUS.offene(h) + (NEUHAUS.offene(h) === 1 ? ' Schritt' : ' Schritte') : 'Alles erledigt, jetzt abschließen') + '</span></a>' : '') +
         /* Links alles rund um Wohnungen und Mieter, rechts alles, was das Haus betrifft. */
-        '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + wohnungsListe(h) + (v ? plus('wohnung-neu', 'Wohnung hinzufügen', h.id) : '') + '</section>' + garagenListe(h) +
+        '<div class="spalten"><div><section class="haus-karte">' + fassade(h, true) + '</section>' + (v || wohnungen(h.id).some((w) => R.meine(S, ich, w.id)) ? abschnitt('Mieter/innen', wohnungsListe(h), v ? plus('wohnung-neu', 'Wohnung', h.id) : '') : '') + garagenListe(h) +
         (v && recht('haeuser') ? '<p class="textwege"><a class="textknopf" href="#/uebernahme/' + esc(h.id) + '">Checkliste der Übernahme</a></p>' : '') + (v ? meldungsListe('Meldungen aus den Wohnungen', hier((m) => m.wohnung), 'Nichts offen.') : '') + '</div><div>' +
         (v ? terminListe(id, plus('termin-neu', 'Termin', h.id)) + meldungsListe('Meldungen im Haus', hier((m) => !m.wohnung), 'Nichts offen.') +
           abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) : terminListe(id) + meldungsListe('Offene Meldungen und Aufträge', hier(() => true), 'Nichts offen.')) +
@@ -1134,7 +1137,7 @@
       const wegHaus = ['haus', 'weg', 'protokoll'].includes(name) && ['verwaltung', 'vermieter'].includes(ich.rolle) && hausVon(teile[1]) && R.haus(S, ich, teile[1]) ? teile[1] : '', wegReiter = name === 'haus' ? '' : teile[2];
       const aktiv = (wegHaus ? 'haeuser' : hier.bereich) || ((ich.rolle === 'mieter' || R.arbeitet(ich)) && name === 'meldung' ? 'start' : offeneSeite && nurInfo(offeneSeite) ? 'haeuser' : name === 'kosten' && ich.rolle === 'vermieter' ? 'rechnungen' : ['ordner', 'ablage'].includes(name) && ich.rolle === 'vermieter' ? 'dokumente' : name === 'dokumente' && (!teile[2] || ich.rolle === 'vermieter') ? name : GEHOERT[name] || name);
       app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/' + punkte[0][0] + '">' + MARKE + esc(D.FIRMA.app) + '</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + rolleVon(ich) + '</small></span></button></header><div class="seite"><nav class="nav' + (punkte.length === 6 ? ' sechs' : '') + '" aria-label="Hauptmenü">' +
-        punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : p[0] === 'dokumente' && neue ? '<span class="status neu">' + (neue > 1 ? neue + ' neu' : 'Neu') + '</span>' : '') + '</a>' + (wegHaus && p[0] === 'haeuser' ? WEG.reiter(wegHaus, wegReiter, 'unter') : '')).join('') +
+        punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : p[0] === 'dokumente' ? neuZahl(neue) : p[0] === 'termine' ? neuZahl(termine().filter(neuFuerMich).length) : '') + '</a>' + (wegHaus && p[0] === 'haeuser' ? WEG.reiter(wegHaus, wegReiter, 'unter') : '')).join('') +
         '</nav></div><main>' + (wegHaus ? WEG.reiter(wegHaus, wegReiter, 'reiter') : '') + (erlaubt && R.seite(S, ich, teile) ? SEITEN[name](teile[1], teile[2], teile[3]) : SEITEN.fehlt()) + '</main></div>';
       if (offeneSeite && ungelesen(offeneSeite)) fuerMich({ gelesen: [offeneSeite.id] });
       const nav = app.querySelector('.nav'), an = nav.querySelector('[aria-current]'); if (an && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = an.offsetLeft - nav.clientWidth / 2;
@@ -2378,5 +2381,21 @@
     hinein: () => { letzteSeite = null; const ziel = R.verwalten(ich) ? '#/dashboard' : '#/start'; if (location.hash !== ziel) location.hash = ziel; else zeichne(); },
     beschaeftigt: () => blatt.open || !!app.querySelector('main form') || (app.contains(document.activeElement) && /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName))
   }) : null;
+  /* Ein offener Tab merkt selbst, dass es eine neue Fassung gibt, und lädt sich neu. Eingaben stehen im Speicher des Browsers,
+     nur ein offenes Formular geht vor. Jede Fassung wird höchstens einmal versucht. */
+  if (!MIT_SERVER) {
+    const stempelVon = (d) => [...d.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => e.getAttribute('src') || e.getAttribute('href')).join(), meine = stempelVon(document);
+    let zuletzt = Date.now();
+    const neueFassung = async () => {
+      if (document.hidden || blatt.open || Date.now() - zuletzt < 60000) return; zuletzt = Date.now();
+      try {
+        const r = await fetch(location.pathname, { cache: 'reload' }); if (!r.ok) return;
+        const neu = stempelVon(new DOMParser().parseFromString(await r.text(), 'text/html'));
+        if (!neu.includes('app.js') || neu === meine || blatt.open || sessionStorage.getItem('zuhause-fassung') === neu) return;
+        sessionStorage.setItem('zuhause-fassung', neu); location.reload();
+      } catch (e) { /* ohne Netz bleibt die Seite, wie sie ist */ }
+    };
+    document.addEventListener('visibilitychange', neueFassung); window.addEventListener('hashchange', neueFassung); window.addEventListener('pageshow', neueFassung);
+  }
   if (MIT_SERVER) SERVER.anfang().catch((e) => hinweis(e.message, null, true)).then(zeichne); else zeichne();
 })();
