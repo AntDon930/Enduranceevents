@@ -77,7 +77,7 @@
   const istGarage = (w) => !!w && w.art === 'garage';
   const mieterVon = (wId) => { const w = finde(S.wohnungen, wId); return istGarage(w) ? (w.vertrag && finde(S.personen, w.vertrag.mieter)) || undefined : S.personen.find((p) => p.rolle === 'mieter' && p.wohnung === wId); };
   const neuesteZuerst = (feld) => (a, b) => (a[feld] < b[feld] ? 1 : a[feld] > b[feld] ? -1 : 0);
-  const BERUFE = ['Hausmeister', 'Schornsteinfeger', 'Heizungsbauer', 'Sanitär', 'Elektriker', 'Schlosser', 'Maler', 'Dachdecker', 'Schreiner', 'Gärtner', 'Reinigung', 'Winterdienst', 'Messdienst', 'Garagentechnik', 'Aufzugsfirma', 'Brandschutz', 'Prüfstelle', 'Andere Handwerker'];
+  const BERUFE = ['Hausmeister', 'Schornsteinfeger', 'Heizungsbauer', 'Sanitär', 'Elektriker', 'Schlosser', 'Maler', 'Dachdecker', 'Schreiner', 'Gärtner', 'Reinigung', 'Winterdienst', 'Messdienst', 'Garagentechnik', 'Aufzugsfirma', 'Brandschutz', 'Prüfstelle'].sort((a, b) => a.localeCompare(b, 'de')).concat('Andere Handwerker');
   /* Welcher Beruf zu einer Meldung passt. Bestimmt nur, welche Kontakte zuerst stehen; alle anderen bleiben erreichbar. */
   const PASST = [['Garagentechnik', /duplex|garagentor|hebebühne|schranke/i], ['Aufzugsfirma', /aufzug|fahrstuhl/i], ['Brandschutz', /feuerlöscher|rauchabzug|brandschutz/i], ['Schlosser', /schloss|schlüssel|(?<!na)tür|\btor\b|garagentor|ausgesperrt/i], ['Messdienst', /ablesung|heizkosten|rauchmelder/i], ['Heizungsbauer', /heiz(?!kosten)|therme|warmwasser|wasser wird .*kalt/i], ['Sanitär', /wasser|tropf|abfluss|rohr|toilette|dusche|\bwc\b|hahn|spül|verstopf|waschbecken/i],
     ['Elektriker', /licht|lampe|strom|steckdose|sicherung|elektr|klingel/i], ['Schreiner', /fenster|schrank|parkett|holz/i], ['Maler', /streich|farbe|schimmel|tapete/i], ['Dachdecker', /dach|regenrinne/i], ['Gärtner', /garten|hecke|baum|rasen/i], ['Schornsteinfeger', /kamin|schornstein/i], ['Winterdienst', /streudienst|winterdienst|schnee/i], ['Reinigung', /schmutz|reinig/i]];
@@ -85,6 +85,9 @@
   /* Nach außen steht die Firma, bei Angestellten der Name. */
   const firmaVon = (p) => p.firma || p.name;
   const rolleVon = (p) => p.beruf || ROLLEN[p.rolle];
+  /* Sortiert wird nach Nachname, wie im Telefonbuch; steht nur die Firma da, nach der Firma. */
+  const sortName = (p) => (p.firma === p.name ? p.name : p.name.split(' ').pop() + ' ' + p.name);
+  const nachName = (a, b) => sortName(a).localeCompare(sortName(b), 'de');
   const ROLLEN = { mieter: 'Mieter', vermieter: 'Vermieter', verwaltung: 'Hausverwaltung', hausmeister: 'Hausmeister', handwerker: 'Handwerker' };
   const TAGE = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
   const MONATE = { 1: 'jeden Monat', 3: 'jedes Quartal', 6: 'jedes halbe Jahr', 12: 'jedes Jahr', 24: 'alle 2 Jahre', 36: 'alle 3 Jahre', 42: 'zweimal in 7 Jahren', 48: 'alle 4 Jahre', 72: 'alle 6 Jahre' };
@@ -141,6 +144,7 @@
     geld: strich('<path d="M17 6.500A6.500 6.500 0 1 0 17 17.500M4 10.500h9M4 13.500h8"/>'),
     person: strich('<circle cx="12" cy="8" r="4"/><path d="M4.500 20c1-4 4-5.500 7.500-5.500s6.500 1.500 7.500 5.500"/>'),
     wechsel: strich('<path d="M4 8h14l-3-3M20 16H6l3 3"/>'),
+    suche: strich('<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>'),
     weiter: strich('<path d="M9 5l7 7-7 7"/>'),
     zurueck: strich('<path d="M15 5l-7 7 7 7"/>'),
     plus: strich('<path d="M12 5v14M5 12h14"/>'),
@@ -581,13 +585,11 @@
       const zustaendig = (p) => S.haeuser.filter((h) => (p.rolle === 'hausmeister' ? h.hausmeister === p.id : (p.haeuser || []).includes(h.id)));
       const auftraege = (p, f) => S.meldungen.filter((m) => m.auftragnehmer === p.id && f(m)).sort(neuesteZuerst('zeit')), laufend = (m) => m.status === 'beauftragt';
       if (!id || id === 'handwerk') {
-        const zeile = (p) => { const n = auftraege(p, laufend).length; return '<div class="kontakt eine">' + '<a class="zeile" href="#/personal/' + esc(p.id) + '"><div><b>' + esc(p.name) + '</b><small>' + esc(p.firma || (p.art === 'angestellt' ? 'Angestellt bei uns' : rolleVon(p))) + '</small></div>' + (n ? '<span class="status">' + (n === 1 ? '1 Auftrag' : n + ' Aufträge') + '</span>' : '') + I.weiter + '</a>' + anrufen(p) + '</div>'; };
-        const im = (b) => S.personen.filter((p) => R.arbeitet(p) && rolleVon(p) === b).sort((x, y) => firmaVon(x).localeCompare(firmaVon(y), 'de'));
-        if (id) return BERUFE.includes(beruf) ? zurueck('#/personal', 'Personal') + seite(beruf, '', knopf('handwerker', 'Kontakt anlegen', { i: I.plus, id: 'neu/' + beruf })) + '<section>' + liste(im(beruf).map(zeile), 'Noch niemand angelegt.') + '</section>' : SEITEN.fehlt();
+        if (id) return BERUFE.includes(beruf) ? zurueck('#/personal', 'Personal') + seite(beruf, '', knopf('handwerker', 'Kontakt anlegen', { i: I.plus, id: 'neu/' + beruf })) + '<section>' + liste(imBeruf(beruf).map(kontaktZeile), 'Noch niemand angelegt.') + '</section>' : SEITEN.fehlt();
         /* Kacheln je Handwerk oder alles als Liste; die Wahl merkt sich der Browser. */
-        const da = BERUFE.filter((b) => im(b).length), alsListe = lies(ANSICHT) === 'liste', schalter = (k, name, bild1) => '<button type="button" data-a="ansicht" data-id="' + k + '" aria-pressed="' + ((k === 'liste') === alsListe) + '" aria-label="Ansicht: ' + name + '" title="' + name + '">' + bild1 + '</button>';
+        const alsListe = lies(ANSICHT) === 'liste', schalter = (k, name, bild1) => '<button type="button" data-a="ansicht" data-id="' + k + '" aria-pressed="' + ((k === 'liste') === alsListe) + '" aria-label="Ansicht: ' + name + '" title="' + name + '">' + bild1 + '</button>';
         return seite('Personal', 'Hausmeister, Handwerker und Firmen', '<span class="ansicht" role="group">' + schalter('kacheln', 'Kacheln', I.kacheln) + schalter('liste', 'Liste', I.liste) + '</span>' + knopf('handwerker', 'Kontakt anlegen', { i: I.plus })) +
-          (alsListe ? da.map((b) => abschnitt(b, liste(im(b).map(zeile), ''))).join('') : '<ul class="kacheln viele">' + da.map((b) => { const n = im(b).length; return '<li><a href="#/personal/handwerk/' + encodeURIComponent(b) + '"><span class="kachel">' + BERUFBILD[b] + '</span><b>' + b + '</b><small>' + (n === 1 ? '1 Kontakt' : n + ' Kontakte') + '</small></a></li>'; }).join('') + '</ul>');
+          suchfeld() + '<div id="kontakte">' + kontakte() + '</div>';
       }
       const p = finde(S.personen, id); if (!p || !R.arbeitet(p)) return SEITEN.fehlt();
       /* Historie: selbst Eingetragenes und geschlossene Aufträge, das Neueste zuerst. */
@@ -728,6 +730,52 @@
       '<p class="demo klein leise">Vorführung: Alle Häuser, Personen und Beträge sind erfunden. Eingaben bleiben nur in diesem Browser. Bitte keine echten Daten eintragen.</p></main></div>';
   }
   let letzteSeite = null;
+  /* Personal: Kontakte nach Beruf, dazu die Suche nach Person, Firma oder Beruf mit Vorschlägen. */
+  let kontaktSuche = '';
+  const AUCH = { Schornsteinfeger: 'Kaminkehrer', 'Sanitär': 'Klempner Installateur', Schreiner: 'Tischler', Reinigung: 'Putzfirma Putzkraft', Winterdienst: 'Streudienst' };
+  const flach = (t) => t.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const passt = (text) => { const t = flach(text); return flach(kontaktSuche).split(/\s+/).every((wort) => t.includes(wort)); };
+  const berufText = (b) => b + ' ' + (AUCH[b] || '');
+  const imBeruf = (b) => S.personen.filter((p) => R.arbeitet(p) && rolleVon(p) === b).sort(nachName);
+  const wieViele = (n) => (n === 1 ? '1 Kontakt' : n + ' Kontakte');
+  function kontaktZeile(p) {
+    const n = S.meldungen.filter((m) => m.auftragnehmer === p.id && m.status === 'beauftragt').length;
+    return '<div class="kontakt eine"><a class="zeile" href="#/personal/' + esc(p.id) + '"><div><b>' + esc(p.name) + '</b><small>' + esc(p.firma || (p.art === 'angestellt' ? 'Angestellt bei uns' : rolleVon(p))) + '</small></div>' + (n ? '<span class="status">' + (n === 1 ? '1 Auftrag' : n + ' Aufträge') + '</span>' : '') + I.weiter + '</a>' + anrufen(p) + '</div>';
+  }
+  function kontakte() {
+    const treffer = (b) => imBeruf(b).filter((p) => !kontaktSuche || passt([p.name, p.firma || '', berufText(b)].join(' ')));
+    const da = BERUFE.map((b) => [b, treffer(b)]).filter((x) => x[1].length);
+    if (!da.length) return '<p class="leer">Kein Kontakt gefunden.</p>';
+    if (kontaktSuche || lies(ANSICHT) === 'liste') return da.map((x) => abschnitt(x[0], liste(x[1].map(kontaktZeile), ''))).join('');
+    return '<ul class="kacheln viele">' + da.map((x) => '<li><a href="#/personal/handwerk/' + encodeURIComponent(x[0]) + '"><span class="kachel">' + BERUFBILD[x[0]] + '</span><b>' + x[0] + '</b><small>' + wieViele(x[1].length) + '</small></a></li>').join('') + '</ul>';
+  }
+  const suchfeld = () => '<div class="suche">' + I.suche + '<input type="search" id="kontaktsuche" aria-label="Name oder Beruf suchen" placeholder="Name oder Beruf suchen" value="' + esc(kontaktSuche) + '" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="vorschlaege"><div class="vorschlaege" id="vorschlaege" role="listbox" aria-label="Vorschläge" hidden></div></div>';
+  /* Höchstens drei Berufe und fünf Personen; was mit der Eingabe anfängt, steht vorn. */
+  function vorschlaege(zeigen) {
+    const feld = document.getElementById('kontaktsuche'), box = document.getElementById('vorschlaege'); if (!feld) return;
+    let html = '';
+    if (zeigen && kontaktSuche) {
+      const vorn = (text) => (flach(text).split(/[\s-]+/).some((w) => w.startsWith(flach(kontaktSuche))) ? 0 : 1), sortiert = (liste1, text) => liste1.map((x) => [vorn(text(x)), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+      const text = (p) => p.name + ' ' + (p.firma || '');
+      const eintrag = (href, bild, titel, dazu) => '<a role="option" aria-selected="false" tabindex="-1" href="' + href + '">' + bild + '<span><b>' + esc(titel) + '</b><small>' + esc(dazu) + '</small></span></a>';
+      html = sortiert(BERUFE.filter((b) => passt(berufText(b))), berufText).slice(0, 3).map((b) => eintrag('#/personal/handwerk/' + encodeURIComponent(b), BERUFBILD[b], b, imBeruf(b).length ? wieViele(imBeruf(b).length) : 'Noch kein Kontakt')).join('') +
+        sortiert(S.personen.filter((p) => R.arbeitet(p) && passt(text(p))).sort(nachName), text).slice(0, 5).map((p) => eintrag('#/personal/' + encodeURIComponent(p.id), I.person, p.name, [rolleVon(p), p.firma].filter(Boolean).join(', '))).join('');
+    }
+    box.innerHTML = html; box.hidden = !html;
+    box.querySelectorAll('a').forEach((a, i) => { a.id = 'vorschlag-' + i; });
+    feld.setAttribute('aria-expanded', String(!!html)); feld.removeAttribute('aria-activedescendant');
+  }
+  function vorschlagTaste(ev) {
+    const box = document.getElementById('vorschlaege'), alle = Array.from(box.querySelectorAll('a')), jetzt = alle.findIndex((a) => a.getAttribute('aria-selected') === 'true');
+    if (ev.key === 'Escape' && !box.hidden) { ev.preventDefault(); vorschlaege(false); }
+    if (ev.key === 'Enter') { ev.preventDefault(); if (jetzt >= 0) alle[jetzt].click(); else { vorschlaege(false); ev.target.blur(); } }
+    if (ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp') return;
+    ev.preventDefault(); if (box.hidden) return vorschlaege(true);
+    const neu = Math.max(-1, Math.min(alle.length - 1, jetzt + (ev.key === 'ArrowDown' ? 1 : -1)));
+    alle.forEach((a, i) => a.setAttribute('aria-selected', String(i === neu)));
+    if (neu < 0) ev.target.removeAttribute('aria-activedescendant'); else { ev.target.setAttribute('aria-activedescendant', alle[neu].id); alle[neu].scrollIntoView({ block: 'nearest' }); }
+  }
+
   function zeichne() {
     const teile = (location.hash.slice(2) || 'start').split('/').map((t) => { try { return decodeURIComponent(t); } catch (e) { return ''; } });
     const wo = ich ? ich.id + location.hash : 'tuer', neu = wo !== letzteSeite;
@@ -917,7 +965,7 @@
     konto() {
       oeffne(ich.name, '<p class="leise">' + rolleVon(ich) + '</p>' + knopf('raus', 'Zugang wechseln', { i: I.wechsel }) + knopf('neustart', 'Vorführung zurücksetzen', { k: 'knopf zwei' }) + '<p class="klein leise">Vorführung mit erfundenen Daten. Zurücksetzen löscht alle Eingaben in diesem Browser.</p>');
     },
-    raus() { blatt.close(); ich = null; schreib(WER, null); hinweisEl.textContent = ''; zeichne(); },
+    raus() { blatt.close(); ich = null; kontaktSuche = ''; schreib(WER, null); hinweisEl.textContent = ''; zeichne(); },
     neustart() { blatt.close(); schreib(SPEICHER, null); S = D.beispieldaten(); ich = finde(S.personen, ich.id) || null; if (!ich) schreib(WER, null); letzteSeite = null; if (location.hash !== '#/start') location.hash = '#/start'; zeichne(); hinweis('Alles steht wieder auf Anfang'); },
 
     melden() {
@@ -1127,7 +1175,7 @@
       const frei = m.art === 'schaden' && m.wohnung && !m.freigegeben, firmen = S.personen.filter((p) => p.rolle === 'handwerker'), firmaMit = (name) => firmen.find((p) => firmaVon(p).toLowerCase() === name.trim().toLowerCase());
       formular(['beantragt', 'bearbeitung'].includes(war) || m.firma === 'Hausmeister' ? 'Firma beauftragen' : 'Firma oder Kosten ändern', [
         { n: 'firma', label: 'Welche Firma?', wert: kontakt ? firmaVon(kontakt) : m.firma === 'Hausmeister' ? '' : m.firma, pflicht: true, vorschlaege: firmen.map(firmaVon) },
-        { n: 'zugang', typ: 'haken', label: 'Neue Firma unter Personal anlegen', wert: true, versteckt: true }, { n: 'beruf', typ: 'wahl', label: 'Beruf', opt: BERUFE.slice(1).map((b) => [b, b]), wert: berufeFuer(m)[0] || 'Andere Handwerker', versteckt: true }, { n: 'tel', typ: 'tel', label: 'Telefon der Firma', versteckt: true },
+        { n: 'zugang', typ: 'haken', label: 'Neue Firma unter Personal anlegen', wert: true, versteckt: true }, { n: 'beruf', typ: 'wahl', label: 'Beruf', opt: BERUFE.filter((b) => b !== 'Hausmeister').map((b) => [b, b]), wert: berufeFuer(m)[0] || 'Andere Handwerker', versteckt: true }, { n: 'tel', typ: 'tel', label: 'Telefon der Firma', versteckt: true },
         { n: 'kosten', typ: 'geld', label: 'Voraussichtliche Kosten in Euro', wert: angebot1 ? angebot1.kosten : m.kosten == null ? '' : m.kosten, hilfe: frei ? 'Über ' + euro(S.grenze) + ' fragt die App zuerst den Vermieter.' : '' },
         zahltFeld(m, 'Wer zahlt voraussichtlich?')
       ].concat(angebot1 ? [] : [{ n: 'datei', typ: 'datei', label: 'Angebot der Firma', hilfe: 'Freiwillig. PDF, JPG oder PNG. Bitte nichts Echtes. Der Mieter sieht es nicht.' }], frei ? [{ n: 'notfall', typ: 'haken', label: 'Notfall, sofort beauftragen. Der Vermieter wird informiert.', wert: !!m.notfall }] : []), 'Speichern', async (f) => {
@@ -1412,7 +1460,7 @@
       D.terminAbsagen(S, id, heute());
     }, 'Termin gelöscht'); },
     /* Die Art füllt Uhrzeit, Dauer, Hinweis und wer den Termin sieht; alles bleibt änderbar. */
-    ansicht(k) { schreib(ANSICHT, k); zeichne(); app.querySelector('[data-a=ansicht][data-id="' + k + '"]').focus({ preventScroll: true }); },
+    ansicht(k) { schreib(ANSICHT, k); kontaktSuche = ''; zeichne(); app.querySelector('[data-a=ansicht][data-id="' + k + '"]').focus({ preventScroll: true }); },
     /* Zugang anlegen oder ändern. Einblick in ein Haus bekommt nur der Hausmeister; bei allen anderen
      * ist die Zuständigkeit eine Angabe für die Hausverwaltung. */
     handwerker(id) {
@@ -1627,6 +1675,15 @@
     if (ev.target.id === 'andere' && ev.target.value) A.rein(ev.target.value);
     if (titel) { statusFilter[titel] = ev.target.value; zeichne(); app.querySelector('[data-filter="' + CSS.escape(titel) + '"]').focus({ preventScroll: true }); }
   });
+  document.addEventListener('input', (ev) => {
+    if (ev.target.id !== 'kontaktsuche') return;
+    kontaktSuche = ev.target.value.trim(); document.getElementById('kontakte').innerHTML = kontakte(); vorschlaege(true);
+  });
+  document.addEventListener('keydown', (ev) => { if (ev.target.id === 'kontaktsuche') vorschlagTaste(ev); });
+  document.addEventListener('focusin', (ev) => { if (ev.target.id === 'kontaktsuche') vorschlaege(true); });
+  document.addEventListener('focusout', (ev) => { if (ev.target.id === 'kontaktsuche') vorschlaege(false); });
+  /* Das Feld behält beim Antippen eines Vorschlags den Fokus, sonst wäre die Liste vor dem Klick weg. */
+  document.addEventListener('mousedown', (ev) => { if (ev.target.closest('.vorschlaege')) ev.preventDefault(); });
   window.addEventListener('hashchange', () => { if (blatt.open) blatt.close(); zeichne(); });
   zeichne();
 })();
