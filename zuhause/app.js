@@ -989,10 +989,15 @@
   const GEHOERT = { frueher: 'haeuser', ordner: 'haeuser', ablage: 'haeuser', kosten: 'geld', todo: 'todos', dokumente: 'haeuser', meldung: 'meldungen', haus: 'haeuser', wohnung: 'haeuser' };
 
   /* Name, Zeichen und Slogan stehen an einer Stelle: D.FIRMA in daten.js und MARKE oben. */
-  const TUER_BILD = () => '<div class="tuer"><div class="tuer-bild"><div class="tuer-marke"><p class="tuer-name">' + MARKE + esc(D.FIRMA.name) + '</p><p class="tuer-slogan">' + esc(D.FIRMA.slogan) + '</p><p class="tuer-unter">' + esc(D.FIRMA.unter) + '</p></div>' + fassade(D.beispieldaten().haeuser[0], false, true) + '</div>';
+  const TUER_BILD = () => '<div class="tuer"><div class="tuer-bild"><div class="tuer-marke"><a class="tuer-name" href="#/">' + MARKE + esc(D.FIRMA.name) + '</a><p class="tuer-slogan">' + esc(D.FIRMA.slogan) + '</p><p class="tuer-unter">' + esc(D.FIRMA.unter) + '</p></div>' + fassade(D.beispieldaten().haeuser[0], false, true) + '</div>';
+  /* Die Startseite für alle: Name und Slogan, oben rechts der Login. Wer über einen Link auf eine bestimmte Seite kommt,
+   * steht gleich bei der Auswahl des Zugangs. */
+  const aufStartseite = () => ['', '#', '#/', '#/start'].includes(location.hash);
+  const startseite = () => '<div class="empfang"><header><a class="tuer-name" href="#/">' + MARKE + esc(D.FIRMA.name) + '</a><a class="knopf hell" href="#/login">Login</a></header><main><h1 class="tuer-slogan" tabindex="-1">' + esc(D.FIRMA.slogan) + '</h1><p class="tuer-unter">' + esc(D.FIRMA.unter) + '</p></main>' + fassade(D.beispieldaten().haeuser[0], false, true) + '</div>';
   function anmeldung() {
+    if (aufStartseite()) return startseite();
     const wahl = [['hartmann', 'Mieter', 'Schäden melden, Dokumente und Daten ansehen'], ['seidl', 'Vermieter', 'Häuser und Mieter im Blick, Aufträge erteilen'], ['brandt', 'Hausverwaltung', 'Meldungen, To-dos, Häuser und Geld']];
-    return TUER_BILD() + '<main class="tuer-wahl"><h1 tabindex="-1">Willkommen</h1><p class="leise">Welcher Zugang soll es sein?</p><div class="rollen">' +
+    return TUER_BILD() + '<main class="tuer-wahl"><h1 tabindex="-1">Login</h1><p class="leise">Welcher Zugang soll es sein?</p><div class="rollen">' +
       wahl.filter((w) => finde(S.personen, w[0])).map((w) => '<button type="button" class="rolle" data-a="rein" data-id="' + w[0] + '"><b>' + w[1] + '</b><span>' + w[2] + '</span>' + I.weiter + '</button>').join('') +
       '<button type="button" class="rolle" data-a="wer-arbeitet"><b>Handwerker</b><span>Hausmeister, Schornsteinfeger, Schlosser und andere</span>' + I.weiter + '</button></div><details><summary>Als andere Person ansehen</summary><div class="feld"><label for="andere">Person</label><select id="andere"><option value="">Bitte wählen</option>' + S.personen.filter((p) => !p.ohneApp && (p.rolle !== 'mieter' || p.wohnung)).map((p) => '<option value="' + esc(p.id) + '">' + esc(p.name + ', ' + rolleVon(p)) + '</option>').join('') + '</select></div></details>' +
       '<p class="demo klein leise">Vorführung: Alle Häuser, Personen und Beträge sind erfunden. Eingaben bleiben nur in diesem Browser. Bitte keine echten Daten eintragen.</p></main></div>';
@@ -1046,8 +1051,9 @@
 
   function zeichne() {
     const teile = (location.hash.slice(2) || (ich && R.verwalten(ich) ? 'dashboard' : 'start')).split('/').map((t) => { try { return decodeURIComponent(t); } catch (e) { return ''; } });
-    const wo = ich ? ich.id + location.hash : 'tuer', neu = wo !== letzteSeite;
+    const wo = ich ? ich.id + location.hash : 'tuer' + aufStartseite(), neu = wo !== letzteSeite;
     if (neu) { statusFilter = {}; dokumentSuche = ''; }
+    if (!ich && !neu) return; /* sonst klappte ein zweites Zeichnen die Auswahl wieder zu */
     if (!ich) { app.innerHTML = anmeldung(); document.title = 'Zuhause'; } else {
       const name = Object.prototype.hasOwnProperty.call(SEITEN, teile[0]) ? teile[0] : 'fehlt', punkte = NAV[ich.rolle];
       const erlaubt = punkte.some((p) => p[0] === name) || (name === 'dokumente' ? teile[2] : GEHOERT[name]);
@@ -1248,7 +1254,7 @@
     konto() {
       oeffne(ich.name, '<p class="leise">' + rolleVon(ich) + '</p>' + knopf('raus', 'Zugang wechseln', { i: I.wechsel }) + knopf('neustart', 'Vorführung zurücksetzen', { k: 'knopf zwei' }) + '<p class="klein leise">Vorführung mit erfundenen Daten. Zurücksetzen löscht alle Eingaben in diesem Browser. Postleitzahlen: GeoNames, geonames.org, CC BY 4.0.</p>');
     },
-    raus() { blatt.close(); ich = null; kontaktSuche = ''; schreib(WER, null); hinweisEl.textContent = ''; zeichne(); },
+    raus() { blatt.close(); ich = null; kontaktSuche = ''; schreib(WER, null); hinweisEl.textContent = ''; if (location.hash !== '#/login') location.hash = '#/login'; zeichne(); },
     neustart() { blatt.close(); schreib(SPEICHER, null); S = D.beispieldaten(); ich = finde(S.personen, ich.id) || null; if (!ich) schreib(WER, null); letzteSeite = null; if (location.hash !== '#/start') location.hash = '#/start'; zeichne(); hinweis('Alles steht wieder auf Anfang'); },
 
     melden() {

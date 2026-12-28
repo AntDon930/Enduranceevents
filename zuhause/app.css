@@ -47,6 +47,15 @@ p + .knoepfe { margin-top: 14px; }
 .tuer-slogan { margin-top: 12px; font-size: clamp(1.75rem, 4.2vw, 3.25rem); font-weight: 650; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
 .tuer-unter { margin-top: 10px; color: #C9DDEB; font-size: 1.0625rem; }
 .tuer-bild .fassade svg { max-height: 22vh; width: 100%; }
+.tuer-name { color: #fff; text-decoration: none; }
+.empfang { min-height: 100vh; min-height: 100dvh; display: grid; grid-template: auto 1fr auto / minmax(0, 1fr); gap: 28px; padding: 20px 24px 0; background: var(--blau); color: #fff; overflow: hidden; }
+.empfang header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.empfang main { align-self: center; width: auto; max-width: none; margin: 0; padding: 0; }
+.empfang .tuer-slogan { margin: 0; color: #fff; font-size: clamp(2rem, 6vw, 5rem); }
+.empfang .fassade { justify-self: center; width: min(100%, 360px); }
+.empfang .fassade svg { display: block; width: 100%; max-height: 40vh; }
+.knopf.hell { background: #fff; color: var(--blau); border-color: #fff; }
+.knopf.hell:hover { background: var(--stein-hell); }
 .tuer-wahl { padding: 28px 24px calc(28px + env(safe-area-inset-bottom)); width: 100%; max-width: 480px; margin: 0 auto; }
 .tuer-wahl > p { margin: 8px 0 20px; }
 .rollen { display: grid; gap: 10px; }
@@ -342,6 +351,11 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   .tuer-unter { margin-top: 16px; font-size: 1.1875rem; }
   .tuer-bild .fassade { width: min(100%, 520px); }
   .tuer-bild .fassade svg { max-height: 50vh; }
+  .empfang { grid-template: auto 1fr / minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 48px; padding: 36px 48px 0; }
+  .empfang header { grid-area: 1 / 1 / 2 / 3; }
+  .empfang main { grid-area: 2 / 1; padding-bottom: 12vh; }
+  .empfang .fassade { grid-area: 2 / 2; align-self: end; width: min(100%, 560px); }
+  .empfang .fassade svg { max-height: 68vh; }
   .tuer-wahl { align-self: center; padding: 48px; max-width: 560px; }
   .rahmen { display: grid; grid-template-columns: 236px minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: 100vh; }
   .kopf { grid-column: 1; grid-row: 1; position: static; flex-direction: column; align-items: stretch; gap: 14px; padding: 22px 16px 18px; }
