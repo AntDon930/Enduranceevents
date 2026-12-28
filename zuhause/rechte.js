@@ -64,7 +64,8 @@
     /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
     kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
     /* Rechnungen: Verwaltung alle, Vermieter nur die für eigene Wohnungen, die sie selbst zahlen, alle anderen keine. */
-    rechnung: (S, ich, r) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)),
+    /* `eigen`: Der Vermieter hat sie selbst für seine Unterlagen eingetragen, dann sieht nur er sie. */
+    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung))),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     verwalten: (ich) => ich.rolle === 'verwaltung',

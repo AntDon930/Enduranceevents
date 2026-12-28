@@ -213,7 +213,9 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
   assert(t.faellig > D.tag(200) && !t.zeitraum);
 }
 /* Rechnungen: Vermieter nur für eigene Wohnungen, nie die des Hauses; Mieter und Handwerker keine. */
-assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6', 'r7', 'r8']);
+assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6', 'r7', 'r8', 'r34', 'r35', 'r36', 'r37', 'r38', 'r39']);
+/* Selbst Eingetragenes sieht nur der Vermieter, auch die Hausverwaltung nicht. */
+assert(S.rechnungen.some((x) => x.eigen) && S.rechnungen.filter((x) => x.eigen).every((x) => S.personen.every((w) => R.rechnung(S, w, x) === (w.id === x.eigen))));
 ['hartmann', 'huber', 'klein', 'falk'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).some((x) => ['r1', 'r2', 'r5', 'r6'].includes(x))));
 /* PDF: Die Verweistabelle muss auf den Anfang jedes Objekts zeigen, Umlaute und Klammern müssen stimmen. */
 { const roh = Buffer.from(D.pdf('Prüfung', [{ t: 'Straße (Grün) č €', x: 50, y: 700, g: 11 }, { linie: [50, 600, 200] }])).toString('latin1');
