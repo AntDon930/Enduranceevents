@@ -134,6 +134,7 @@
     [/kontrolle von dach/i, 'Der Dachdecker sucht nach losen oder kaputten Ziegeln und undichten Stellen und reinigt die Dachrinnen.', 'Liegen Fotos oder ein kurzer Bericht vor?'],
     [/spielplatz/i, 'Geräte und Boden des Spielplatzes werden auf Schäden und lose Teile geprüft.', 'Liegt der Prüfbericht vor?'],
     [/kontrolle der bäume/i, 'Die Bäume werden auf morsche Äste und festen Stand angesehen.', 'Liegt das Ergebnis schriftlich vor?'],
+    [/besichtigung/i, 'Jemand möchte die Wohnung mieten und sieht sie sich an. Die Hausverwaltung ist dabei.', ''],
     [/eigentümerversammlung/i, 'Die Eigentümer besprechen, was im Haus ansteht, und stimmen darüber ab.', ''],
     [/bewegungsmelder/i, 'Das Licht geht künftig von selbst an, wenn jemand kommt, und danach wieder aus.', 'Schaltet das Licht zuverlässig an und aus?']
   ];
@@ -395,6 +396,7 @@
         { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'mieter' },
         { id: 'e5', haus: 'l', titel: 'Prüfung der Feuerlöscher', start: werktag(5, '10:00'), minuten: 60, ort: '', text: 'Im Treppenhaus und im Keller.', fuer: 'info' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' },
+        { id: 'e21', haus: 'l', wohnung: 'l6', besichtigung: true, interessent: 'Mara Sander', tel: '0171 39200 88', angelegt: zeit(-1, '11:20'), titel: 'Wohnungsbesichtigung', start: werktag(7, '17:00'), minuten: 30, ort: '', text: '', fuer: 'mieter' },
         /* Frühere Besuche: Daran sieht die Hausverwaltung, wer zuletzt da war. */
         ...[['e10', 'k', 'weiss', 'Schornsteinfeger', -323], ['e11', 'k', 'brandl', 'Schornsteinfeger', -688], ['e12', 'l', 'weiss', 'Schornsteinfeger', -347], ['e13', 'a', 'weiss', 'Schornsteinfeger', -293],
           ['e14', 'l', 'kern', 'Prüfung der Rauchmelder', -311], ['e15', 'a', 'kern', 'Prüfung der Rauchmelder', -18], ['e16', 'l', 'kern', 'Ablesung der Heizkostenverteiler', -356], ['e17', 'a', 'sommer', 'Dachrinne reinigen lassen', -367], ['e19', 'a', 'berg', 'Wartung der Duplex-Parker', -290], ['e20', 'l', 'klein', 'Wartung der Heizung', -200]]

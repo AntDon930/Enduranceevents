@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-28', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-29', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -331,7 +331,9 @@
   }
   /* Nur wenn eine Firma wegen einer Meldung in eine Wohnung kommt, lohnt eine Bestätigung. Schornsteinfeger und Ablesung stehen fest.
    * Der Termin gilt auch ohne sie; die Hausverwaltung kann sie für den Mieter eintragen. */
-  const bestaetigbar = (t) => !!(t.meldung && t.wohnung && t.fuer === 'mieter') && t.start > jetzt();
+  const bestaetigbar = (t) => !!((t.meldung || t.besichtigung) && t.wohnung && t.fuer === 'mieter') && t.start > jetzt() && !(t.besichtigung && !mieterVon(t.wohnung));
+  /* Bei einer Besichtigung kommen Fremde in die Wohnung: Sie gilt erst, wenn der Mieter zugestimmt hat. */
+  const wartetAufJa = (t) => !!t.besichtigung && bestaetigbar(t) && !t.bestaetigt;
   const bestaetigtText = (t) => { if (!t.bestaetigt) return 'noch nicht bestätigt'; const p = finde(S.personen, t.bestaetigt); return p && p.rolle === 'mieter' ? 'vom Mieter bestätigt' : 'von der Hausverwaltung bestätigt'; };
   const besuchZu = (m) => S.termine.find((t) => t.meldung === m.id && D.terminEnde(t) >= jetzt());
   const meldungZeile = (m) => '<a class="zeile" href="#/meldung/' + esc(m.id) + '">' + zeichen(m.titel) + '<div><b>' + esc(m.titel) + '</b><small>' + esc((ich.rolle === 'mieter' ? (m.wohnung ? istGarage(finde(S.wohnungen, m.wohnung)) ? finde(S.wohnungen, m.wohnung).lage : 'Meine Wohnung' : 'Im Haus') : ortVon(m)) + ' · ' + zeitVon(m)) + '</small></div>' + marke(m) + '</a>';
@@ -346,7 +348,7 @@
   const neuFuerMich = (t) => ['mieter', 'vermieter'].includes(ich.rolle) && !!t.angelegt && !(S.gesehen[ich.id] || []).includes(t.id);
   function terminZeile(t, mitHaus) {
     const d = alsDatum(t.start);
-    return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start)) + '</small></div>' + (neuFuerMich(t) ? NEU : '') + I.weiter + '</button>';
+    return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start)) + '</small></div>' + (wartetAufJa(t) ? '<span class="status' + (ich.rolle === 'mieter' ? ' rot">Bitte bestätigen' : '">Wartet auf Mieter') + '</span>' : neuFuerMich(t) ? NEU : '') + I.weiter + '</button>';
   }
   const terminListe = (hId, rechts) => abschnitt('Termine', liste(termine(hId).slice(0, hId ? 20 : 8).map((t) => terminZeile(t, !hId)), 'Keine Termine geplant.'), rechts);
   /* Der Mieter sieht an einem frisch abgelegten Dokument „Neu“, bis er es geöffnet hat. Aushänge fürs Haus von vor dem Einzug zählen nicht. */
@@ -741,7 +743,7 @@
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') + '</div></div>';
       const kopf = v ? (p ? knopf('auszug', 'Auszug eintragen', { id: id, k: 'knopf zwei' }) : knopf('mieter-neu', 'Mieter eintragen', { i: I.plus, id: id })) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id + '/' + id });
       return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, p ? p.name : 'Zurzeit frei', w.lage + ', ' + w.qm + ' m²' + (w.mea ? ', Anteil ' + zahl2(w.mea) + '/' + zahl2(nennerVon(h.id)) : '') + (v && e ? ', Vermieter: ' + e.name : ''), kopf) +
-        '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p), v ? knopf('haushalt', 'Haushalt ändern', { id: p.id, k: 'textknopf' }) : '') + schluesselAbschnitt(p) : '') + inventarAbschnitt(w) + '</div><div>' +
+        '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p), v ? knopf('haushalt', 'Haushalt ändern', { id: p.id, k: 'textknopf' }) : '') + schluesselAbschnitt(p) : '') + neuvermietung(w) + inventarAbschnitt(w) + '</div><div>' +
         abschnitt('Dokumente', kacheln(id), p ? plus('hochladen', 'Hochladen', id) : '', '#/dokumente/alle/' + esc(id)) +
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') +
         abschnitt('Wohnungsprotokoll', liste(protokoll((x) => x.wohnung === id || (x.wohnungen || []).includes(id)).map((x) => protokollZeile(x)), 'Noch nichts eingetragen.')) + '</div></div>';
@@ -778,7 +780,7 @@
     fehlt: () => seite('Hier gibt es nichts zu sehen', 'Die Seite existiert nicht oder gehört zu einem anderen Zugang.') + '<a class="knopf" href="#/start">Zur Startseite</a>'
   };
   /* Einen Besuch trägt ein, wer davon weiß: die Firma mit Zugang selbst, sobald sie im Haus ist, sonst die Hausverwaltung. Mieter müssen nie etwas bestätigen. */
-  const besuchOffen = (t) => ['mieter', 'info'].includes(t.fuer) && !t.meldung && !t.erledigt && (R.verwalten(ich) ? D.terminEnde(t) < jetzt() : t.handwerker === ich.id && ich.rolle === 'handwerker' && t.start <= jetzt());
+  const besuchOffen = (t) => ['mieter', 'info'].includes(t.fuer) && !t.meldung && !t.besichtigung && !t.erledigt && (R.verwalten(ich) ? D.terminEnde(t) < jetzt() : t.handwerker === ich.id && ich.rolle === 'handwerker' && t.start <= jetzt());
   /* Besuche, die vorbei sind: Erst wenn die Hausverwaltung sie bestätigt, stehen sie im Wohnungsprotokoll der Vermieter. */
   function vergangeneBesuche(hId) {
     const ts = S.termine.filter((t) => besuchOffen(t) && (!hId || t.haus === hId)).sort(neuesteZuerst('start'));
@@ -804,6 +806,12 @@
     if (v.enthalten) return kopf + '<p>Steckt in der Heizkostenabrechnung ' + esc(D.jahrVon(r)) + ' und wird dort je Wohnung verteilt.</p>';
     return kopf + (v.vorlaeufig ? '<p class="leise">Vorläufig nach Wohnfläche. Endgültig wird es mit der Heizkostenabrechnung ' + esc(D.jahrVon(r)) + '.</p>' : '') + liste(vs.map((x) => { const p = finde(S.personen, x.vermieter), h = hausName(hausVon(r.haus)), mail = '?subject=' + encodeURIComponent((r.heizkosten ? '' : 'Rechnung ') + r.text + ', ' + h) + '&body=' + encodeURIComponent('Guten Tag ' + p.name + ',\n\nfür ' + h + (r.heizkosten ? ' liegt die ' : ' ist eine Rechnung eingegangen: ') + r.text + (r.heizkosten ? ' vor, zusammen ' : ', ') + euro(r.betrag) + '.\n\nAuf Sie entfallen ' + euro(x.betrag) + ', ' + teilText(r, x) + '.\n\nAlles steht in der App unter „Rechnungen“.\n\nViele Grüße\n' + ich.name);
       return '<div class="kontakt"><div class="angebot"><b>' + esc(p.name) + '</b><span class="zahl">' + esc(euro(x.betrag)) + '</span></div><small>' + esc(teilText(r, x)) + '</small>' + (p.mail ? '<div class="wege">' + mailen(p, mail) + '</div>' : '') + '</div>'; }), 'Für dieses Haus sind noch keine Anteile eingetragen.') + (vs.length && summe !== r.betrag ? '<p class="rot-text">' + esc(euro(Math.round((r.betrag - summe) * 100) / 100)) + ' sind noch nicht verteilt, weil Anteile fehlen.</p>' : '');
+  }
+  /* Neuvermietung: die Besichtigungen einer Wohnung. Der Vermieter sieht, dass etwas geschieht, aber nicht, wer kommt. */
+  function neuvermietung(w) {
+    const v = R.verwalten(ich), ts = S.termine.filter((t) => t.besichtigung && t.wohnung === w.id).sort(neuesteZuerst('start'));
+    if (!v && !ts.length) return '';
+    return abschnitt('Neuvermietung', liste(ts.map((t) => { const vorbei = D.terminEnde(t) < jetzt(), stand = vorbei ? 'War am ' + datum(t.start) : wartetAufJa(t) ? 'Wartet auf Mieter' : 'Bestätigt', text = I.kalender + '<div><b>' + esc(v ? 'Besichtigung mit ' + t.interessent : 'Besichtigung') + '</b><small>' + esc(wann(t.start)) + '</small></div><span class="status">' + esc(stand) + '</span>'; return v ? '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '">' + text + I.weiter + '</button>' : '<div class="zeile">' + text + '</div>'; }), 'Noch keine Besichtigung.'), v ? plus('besichtigung', 'Besichtigung', w.id) : '') + (v && !mieterVon(w.id) ? '<p class="leise">Ist jemand gefunden, oben „Mieter eintragen“. Dabei lassen sich Mietvertrag und Rechnung für den Vermieter gleich mit anlegen.</p>' : '');
   }
   /* Miteigentumsanteile eines Hauses. Die Hausverwaltung sieht alle, der Vermieter nur seine. */
   function anteile(h) {
@@ -1262,17 +1270,31 @@
       });
     },
     'termin-passt'(id) {
-      const t = finde(S.termine, id), m = t && finde(S.meldungen, t.meldung); if (!t || !m || !bestaetigbar(t) || t.bestaetigt || !(darfVerwalten() || (ich.rolle === 'mieter' && R.termin(S, ich, t)))) return;
+      const t = finde(S.termine, id), m = t && finde(S.meldungen, t.meldung); if (!t || !(m || t.besichtigung) || !bestaetigbar(t) || t.bestaetigt || !(darfVerwalten() || (ich.rolle === 'mieter' && R.termin(S, ich, t)))) return;
       blatt.close();
-      aendern(() => { t.bestaetigt = ich.id; eintragen(m, { text: ich.rolle === 'mieter' ? 'Termin bestätigt: ' + wann(t.start) : 'Termin für den Mieter bestätigt: ' + wann(t.start) }); }, ich.rolle === 'mieter' ? 'Bestätigt. Hausverwaltung und Firma sehen es.' : 'Bestätigung eingetragen');
+      aendern(() => { t.bestaetigt = ich.id; if (m) eintragen(m, { text: ich.rolle === 'mieter' ? 'Termin bestätigt: ' + wann(t.start) : 'Termin für den Mieter bestätigt: ' + wann(t.start) }); }, ich.rolle !== 'mieter' ? 'Bestätigung eingetragen' : t.besichtigung ? 'Bestätigt. Die Hausverwaltung sieht es.' : 'Bestätigt. Hausverwaltung und Firma sehen es.');
     },
     'termin-passt-nicht'(id) {
-      const da = () => { const t = finde(S.termine, id), m = t && finde(S.meldungen, t.meldung); return ich.rolle === 'mieter' && t && m && bestaetigbar(t) && R.termin(S, ich, t) ? [t, m] : null; }; if (!da()) return;
+      const da = () => { const t = finde(S.termine, id), m = t && finde(S.meldungen, t.meldung); return ich.rolle === 'mieter' && t && (m || t.besichtigung) && bestaetigbar(t) && R.termin(S, ich, t) ? [t, m] : null; }; if (!da()) return;
       formular('Der Termin passt nicht', [{ n: 'text', label: 'Wann würde es passen?', hilfe: 'Zum Beispiel: Dienstag oder Mittwoch ab 16 Uhr', pflicht: true }], 'Absagen', (f) => {
         const x = da(); if (!x) return VERALTET;
-        aendern(() => { S.termine = S.termine.filter((t) => t !== x[0]); eintragen(x[1], { text: 'Termin am ' + datum(x[0].start) + ' passt dem Mieter nicht. Möglich wäre: ' + f.text }); x[1].terminNeu = 'Der Termin am ' + datum(x[0].start) + ' passt dem Mieter nicht. Möglich wäre: ' + f.text + '.'; }, 'Abgesagt. Die Hausverwaltung vereinbart einen neuen Termin.');
+        const [t, m] = x, grund = datum(t.start) + ' passt dem Mieter nicht. Möglich wäre: ' + f.text;
+        aendern(() => {
+          S.termine = S.termine.filter((y) => y !== t);
+          if (m) { eintragen(m, { text: 'Termin am ' + grund }); m.terminNeu = 'Der Termin am ' + grund + '.'; }
+          else S.todos.push({ id: neueId('t'), haus: t.haus, text: 'Neue Besichtigung vereinbaren, ' + (finde(S.wohnungen, t.wohnung) || { lage: '' }).lage, info: 'Die Besichtigung mit ' + t.interessent + (t.tel ? ' (' + t.tel + ')' : '') + ' am ' + grund + '.', rhythmus: null, faellig: heute(), foto: false });
+        }, 'Abgesagt. Die Hausverwaltung vereinbart einen neuen Termin.');
       });
     },
+    besichtigung(wId) {
+      const w = finde(S.wohnungen, wId); if (!w || istGarage(w) || !darfVerwalten()) return;
+      const p = mieterVon(wId);
+      formular('Besichtigung anlegen', [{ n: 'wer', label: 'Name des Interessenten', pflicht: true, hilfe: 'Vorführung: bitte einen erfundenen Namen. Der Mieter sieht ihn nicht.' }, { n: 'tel', typ: 'tel', label: 'Telefon' }, { n: 'tag', typ: 'date', label: 'Tag', pflicht: true }, { n: 'uhr', typ: 'time', label: 'Beginn', wert: '17:00', pflicht: true }, { n: 'minuten', typ: 'wahl', label: 'Dauer', opt: [['15', '15 Minuten'], ['30', '30 Minuten'], ['60', '1 Stunde']], wert: '30' }, { n: 'text', typ: 'lang', label: p ? 'Hinweis für den Mieter' : 'Hinweis' }], p ? 'Mieter um Bestätigung bitten' : 'Eintragen', (f) => {
+        const start = f.tag + 'T' + f.uhr; if (start < jetzt()) return 'Dieser Termin liegt in der Vergangenheit.';
+        aendern(() => S.termine.push({ id: neueId('e'), haus: w.haus, wohnung: wId, besichtigung: true, interessent: f.wer, tel: f.tel, angelegt: jetzt(), titel: 'Wohnungsbesichtigung', start: start, minuten: +f.minuten, ort: '', text: f.text, fuer: 'mieter' }), p ? 'Angelegt. Sie gilt, sobald ' + p.name + ' bestätigt.' : 'Besichtigung eingetragen');
+      });
+    },
+    'besichtigung-weg'(id) { const t = finde(S.termine, id); if (!t || !t.besichtigung || !darfVerwalten()) return; blatt.close(); aendern(() => { S.termine = S.termine.filter((x) => x !== t); }, 'Besichtigung abgesagt'); },
     /* Bei größeren Arbeiten erst mehrere Firmen fragen, dann vergleichen. */
     'angebote-anfragen'(id) {
       const m0 = finde(S.meldungen, id); if (!m0 || !darfVerwalten() || !['bearbeitung', 'freigabe'].includes(m0.status)) return;
@@ -1594,13 +1616,13 @@
     'rechnung-zeigen'(id) {
       const r = finde(S.rechnungen, id); if (!r || !R.rechnung(S, ich, r)) return;
       const d = r.dokument && finde(S.dokumente, r.dokument), m = r.meldung && finde(S.meldungen, r.meldung);
-      const a = r.beispiel && !r.heizkosten && !r.inhalt && D.aufstellung(r);
+      const a = (r.beispiel || r.ausgestellt) && !r.heizkosten && !r.inhalt && D.aufstellung(r);
       const datei = a ? '<h3 class="kalender-titel">' + esc(a.leistung || 'Aufstellung') + '</h3><div class="leistungen">' + angaben(a.positionen.map((x) => [x[0], euro(x[1])]).concat([['Netto', euro(a.netto)], [r.frei ? 'Ohne Umsatzsteuer' : '19 % Umsatzsteuer', euro(a.steuer)], ['Gesamt', euro(r.betrag), 1]])) + '</div><p>' + knopf('rechnung-pdf', r.eigen ? 'Beispiel als PDF' : 'Rechnung als PDF', { id: r.id, k: 'knopf zwei' }) + '</p>' : d && R.dokument(S, ich, d) ? knopf('dokument', 'Datei ansehen', { id: d.id }) : r.inhalt ? (/^data:image/.test(r.inhalt) ? '<div class="gross">' + bild(r.inhalt) + '</div>' : knopf('oeffnen', 'PDF öffnen', { id: r.id })) : '<p class="leise">' + (r.datei ? esc(r.datei) + ' ist größer als 1 MB. Die Vorführung merkt sich nur den Namen.' : 'Zu dieser Rechnung ist keine Datei abgelegt.') + '</p>';
       oeffne(r.eigen ? 'Eigene Kosten' : r.heizkosten ? r.text : 'Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], a && !r.eigen ? ['Rechnungsnummer', a.nr] : null, ['Datum', datum(r.datum)], r.bezahlt || r.heizkosten ? null : ['Zahlbar bis', datum(D.zahlbarBis(r))], [r.heizkosten ? 'Heizkosten im Haus' : anteilig(r) ? 'Rechnungsbetrag' : 'Betrag', euro(r.betrag)], anteilig(r) ? ['Mein Anteil', teilText(r, meinTeil(r)).replace(/^./, (c) => c.toUpperCase())] : null, anteilig(r) && meinTeil(r) ? ['Mein Betrag', euro(meinBetrag(r)), 1] : null, ['Art', rechnungsArt(r)], R.gemeinschaft(r) ? ['Verteilt nach', D.SCHLUESSEL[D.verteilung(S, r).schluessel]] : null, r.eigen ? ['Eingetragen von', 'Mir selbst, nur für mich sichtbar. Zählt nicht für die Abrechnung der Hausverwaltung.'] : ['Zahlt', zahltName(r.zahlt || (r.wohnung ? 'vermieter' : 'gemeinschaft'))], r.heizkosten ? null : ['Status', r.bezahlt ? 'Bezahlt' + (r.bezahltAm ? ' am ' + datum(r.bezahltAm) : '') : ueberfaellig(r) ? 'Überfällig' : 'Offen']]) + (anteilig(r) && !r.heizkosten ? '<p class="leise">' + (D.verteilung(S, r).enthalten ? 'Diese Rechnung steckt in der Heizkostenabrechnung ' + D.jahrVon(r) + ' und zählt deshalb nicht noch einmal.' : D.verteilung(S, r).vorlaeufig ? 'Vorläufig nach Wohnfläche. Am Jahresende gilt, was die Heizkostenabrechnung für jede Wohnung ausweist.' : 'Die Gemeinschaft bezahlt diese Rechnung. Sie zählt hier mit dem eigenen Anteil.') + '</p>' : '') + (r.heizkosten ? heizBlatt(r) : datei) + (R.verwalten(ich) && R.gemeinschaft(r) ? aufteilung(r) : '') + (r.eigen ? '<div class="knoepfe">' + (r.bezahlt ? '' : knopf('bezahlt', 'Als bezahlt', { id: r.id })) + knopf('rechnung-weg', 'Eintrag entfernen', { id: r.id, k: 'textknopf' }) + '</div>' : '') + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
     },
     /* Die Beispielrechnungen haben keine Datei, die App setzt das Blatt aus den Angaben zusammen. */
     'rechnung-pdf'(id) {
-      const r = finde(S.rechnungen, id); if (!r || !r.beispiel || !R.rechnung(S, ich, r)) return;
+      const r = finde(S.rechnungen, id); if (!r || !(r.beispiel || r.ausgestellt) || !R.rechnung(S, ich, r)) return;
       const a = D.aufstellung(r), h = hausVon(r.haus), w = r.wohnung && finde(S.wohnungen, r.wohnung), z = [], L = 62, stift = document.createElement('canvas').getContext('2d');
       const text = (t, x, y, g, fett) => z.push({ t: t, x: x, y: y, g: g || 11, fett: fett }), rechts = (t, y, fett) => { stift.font = (fett ? 'bold ' : '') + '11px Helvetica, Arial, sans-serif'; text(t, Math.round((533 - stift.measureText(t).width) * 10) / 10, y, 11, fett); };
       const euro2 = (n) => n.toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
@@ -1636,17 +1658,18 @@
       const ort = t.ort || D.adresse(hausVon(t.haus)), l = D.kalenderLinks(t, ort);
       const v = R.verwalten(ich), e = erklaerung(t), firma = finde(S.personen, t.handwerker), m = t.meldung && finde(S.meldungen, t.meldung), vorbei = D.terminEnde(t) < jetzt(), offenerBesuch = besuchOffen(t);
       oeffne(t.titel, (e.was ? '<p class="beschreibung">' + esc(e.was) + '</p>' : '') + (t.text ? '<p class="beschreibung">' + esc(t.text) + '</p>' : '') +
-        angaben([['Wann', wann(t.start).replace(' Uhr', '') + ' bis ' + D.terminEnde(t).slice(11) + ' Uhr'], ['Haus', hausName(hausVon(t.haus))], ['Ort', ort], firma || (v && !istVersammlung(t)) ? [vorbei ? 'Firma' : 'Wer kommt', firma ? firmaVon(firma) : 'Nicht eingetragen'] : null, v && t.fuer === 'mieter' && !t.wohnung && !m ? ['Betrifft', wohnungen(t.haus).length + ' Wohnungen'] : null, v ? ['Sichtbar für', { alle: 'Alle im Haus', mieter: 'Nur Mieter', vermieter: 'Nur Vermieter', info: 'Alle im Haus, nur zur Information' }[t.fuer]] : null, v && !m && (vorbei || t.erledigt) ? ['Stand', t.erledigt ? 'Bestätigt' : offenerBesuch ? 'Vorbei, noch nicht bestätigt' : 'Vorbei'] : null]) +
+        angaben([['Wann', wann(t.start).replace(' Uhr', '') + ' bis ' + D.terminEnde(t).slice(11) + ' Uhr'], ['Haus', hausName(hausVon(t.haus))], ['Ort', ort], t.besichtigung ? (v ? ['Interessent', t.interessent + (t.tel ? ', ' + t.tel : '')] : null) : firma || (v && !istVersammlung(t)) ? [vorbei ? 'Firma' : 'Wer kommt', firma ? firmaVon(firma) : 'Nicht eingetragen'] : null, v && t.fuer === 'mieter' && !t.wohnung && !m ? ['Betrifft', wohnungen(t.haus).length + ' Wohnungen'] : null, v ? ['Sichtbar für', { alle: 'Alle im Haus', mieter: 'Nur Mieter', vermieter: 'Nur Vermieter', info: 'Alle im Haus, nur zur Information' }[t.fuer]] : null, v && !m && (vorbei || t.erledigt) ? ['Stand', t.erledigt ? 'Bestätigt' : offenerBesuch ? 'Vorbei, noch nicht bestätigt' : 'Vorbei'] : null]) +
         ((v || R.arbeitet(ich)) && !(t.ort || '').startsWith('Online') && !istVersammlung(t) && !vorbei ? wegZu(hausVon(t.haus)) : '') +
         (v && firma ? '<div class="wege">' + anrufen(firma) + mailen(firma) + '</div>' : '') + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : '') +
         (offenerBesuch && !v ? '<div class="knoepfe">' + knopf('besuch-erledigt', 'Erledigt', { id: t.id }) + '</div>' : offenerBesuch ? '<p class="leise">' + esc('Vor dem Bestätigen: ' + (e.pruefen || 'War die Firma da und ist alles erledigt?') + (firma ? (firma.ohneApp ? ' Die Firma nutzt die App nicht, also kurz nachfragen.' : ' Die Firma kann den Besuch auch selbst eintragen.') : '')) + '</p><div class="knoepfe">' + knopf('besuch-erledigt', 'Bestätigen', { id: t.id }) + knopf('besuch-ausgefallen', 'Hat nicht stattgefunden', { id: t.id, k: 'knopf zwei' }) + '</div>' : '') +
-        (ich.rolle === 'mieter' && t.fuer === 'mieter' && !vorbei ? '<p class="leise">Nach dem Besuch ist nichts einzutragen. Das macht die Firma oder die Hausverwaltung.</p>' : '') +
+        (ich.rolle === 'mieter' && t.fuer === 'mieter' && !t.besichtigung && !vorbei ? '<p class="leise">Nach dem Besuch ist nichts einzutragen. Das macht die Firma oder die Hausverwaltung.</p>' : '') +
         (bestaetigbar(t) ? '<h3 class="kalender-titel">' + (ich.rolle === 'mieter' ? 'Passt der Termin?' : 'Bestätigung') + '</h3>' + (t.bestaetigt ? '<p class="beruhigt">' + I.haken + '<span>' + esc(bestaetigtText(t).replace(/^./, (c) => c.toUpperCase())) + '.</span></p>' : '') +
-          (ich.rolle === 'mieter' ? '<div class="knoepfe">' + (t.bestaetigt ? '' : knopf('termin-passt', 'Termin bestätigen', { id: t.id })) + knopf('termin-passt-nicht', 'Passt nicht', { id: t.id, k: 'knopf zwei' }) + '</div>' + (t.bestaetigt ? '' : '<p class="klein leise">Der Termin gilt auch ohne Bestätigung.</p>')
-            : t.bestaetigt ? '' : '<p class="leise">Noch nicht bestätigt. Der Termin gilt trotzdem.</p>' + (v ? knopf('termin-passt', 'Für den Mieter bestätigen', { id: t.id, k: 'knopf zwei' }) : '')) : '') +
-        (vorbei ? '' : (istVersammlung(t) ? '<h3 class="kalender-titel">Nicht dabei?</h3>' + knopf('vollmacht', 'Vollmacht herunterladen', { id: t.id, k: 'knopf zwei' }) : '') +
+          (ich.rolle === 'mieter' ? '<div class="knoepfe">' + (t.bestaetigt ? '' : knopf('termin-passt', 'Termin bestätigen', { id: t.id })) + knopf('termin-passt-nicht', 'Passt nicht', { id: t.id, k: 'knopf zwei' }) + '</div>' + (t.bestaetigt ? '' : '<p class="klein leise">' + (t.besichtigung ? 'Die Besichtigung findet nur statt, wenn der Termin hier bestätigt ist.' : 'Der Termin gilt auch ohne Bestätigung.') + '</p>')
+            : t.bestaetigt ? '' : '<p class="' + (t.besichtigung ? 'rot-text' : 'leise') + '">Noch nicht bestätigt. ' + (t.besichtigung ? 'Die Besichtigung gilt erst, wenn der Mieter zustimmt.' : 'Der Termin gilt trotzdem.') + '</p>' + (v ? knopf('termin-passt', 'Für den Mieter bestätigen', { id: t.id, k: 'knopf zwei' }) : '')) : '') +
+        (v && t.besichtigung && !vorbei ? '<p>' + knopf('besichtigung-weg', 'Besichtigung absagen', { id: t.id, k: 'textknopf' }) + '</p>' : '') +
+        (vorbei || wartetAufJa(t) ? '' : (istVersammlung(t) ? '<h3 class="kalender-titel">Nicht dabei?</h3>' + knopf('vollmacht', 'Vollmacht herunterladen', { id: t.id, k: 'knopf zwei' }) : '') +
         '<h3 class="kalender-titel">In den Kalender eintragen</h3><div class="knoepfe"><a class="knopf zwei" href="' + esc(l.google) + '" target="_blank" rel="noopener noreferrer">Google</a><a class="knopf zwei" href="' + esc(l.outlook) + '" target="_blank" rel="noopener noreferrer">Outlook</a>' + knopf('ics', 'Apple und andere', { id: t.id, k: 'knopf zwei' }) + '</div>' +
-        '<p class="klein leise">„Apple und andere“ lädt eine Kalenderdatei. Auf iPhone und iPad danach unter Downloads antippen.</p>' + (v ? knopf('termin-weg', 'Termin löschen', { id: t.id, k: 'textknopf' }) : '')));
+        '<p class="klein leise">„Apple und andere“ lädt eine Kalenderdatei. Auf iPhone und iPad danach unter Downloads antippen.</p>' + (v && !t.besichtigung ? knopf('termin-weg', 'Termin löschen', { id: t.id, k: 'textknopf' }) : '')));
     },
     /* Alles ist ausgefüllt; offen bleiben nur Weisungen und Unterschrift. Was leer bleibt, ist im PDF eine leere Zeile. */
     vollmacht(id) {
@@ -1819,12 +1842,23 @@
         aendern(() => { p1.haushalt = f.haushalt; }, 'Gespeichert');
       });
     },
+    /* Schließt die Neuvermietung ab: Mieter, Mietvertrag und auf Wunsch die Rechnung der Hausverwaltung an den Vermieter. */
     'mieter-neu'(wId) {
       if (!darfVerwalten() || mieterVon(wId)) return;
-      formular('Mieter eintragen', [{ n: 'name', label: 'Name', pflicht: true, hilfe: 'Vorführung: bitte einen erfundenen Namen' }, HAUSHALTFELD(''), { n: 'geboren', typ: 'date', label: 'Geboren am' }, { n: 'tel', typ: 'tel', label: 'Telefon' }, { n: 'mail', typ: 'email', label: 'E-Mail' }, { n: 'seit', typ: 'date', label: 'Mietbeginn', wert: heute(), pflicht: true }, { n: 'kalt', typ: 'geld', label: 'Kaltmiete in Euro', pflicht: true }, { n: 'neben', typ: 'geld', label: 'Nebenkosten in Euro' }, { n: 'kaution', typ: 'geld', label: 'Kaution in Euro' }], 'Eintragen', (f) => {
+      const w = finde(S.wohnungen, wId), e = finde(S.personen, w.vermieter) || { name: 'den Vermieter' };
+      formular('Mieter eintragen', [{ n: 'name', label: 'Name', pflicht: true, hilfe: 'Vorführung: bitte einen erfundenen Namen' }, HAUSHALTFELD(''), { n: 'geboren', typ: 'date', label: 'Geboren am' }, { n: 'tel', typ: 'tel', label: 'Telefon' }, { n: 'mail', typ: 'email', label: 'E-Mail' }, { n: 'seit', typ: 'date', label: 'Mietbeginn', wert: heute(), pflicht: true }, { n: 'kalt', typ: 'geld', label: 'Kaltmiete in Euro', pflicht: true }, { n: 'neben', typ: 'geld', label: 'Nebenkosten in Euro' }, { n: 'kaution', typ: 'geld', label: 'Kaution in Euro' },
+        { n: 'vertrag', typ: 'datei', label: 'Mietvertrag', hilfe: 'Freiwillig. ' + DATEIHILFE + ' Mieter und Vermieter sehen ihn unter Dokumente.' }, { n: 'rechnung', typ: 'haken', label: 'Rechnung für die Neuvermietung an ' + e.name },
+        { n: 'wofuer', label: 'Wofür?', wert: 'Service bei der Neuvermietung', pflicht: true, versteckt: true }, { n: 'betrag', typ: 'geld', label: 'Betrag mit Umsatzsteuer in Euro', pflicht: true, versteckt: true, hilfe: 'So, wie mit dem Vermieter vereinbart. Vorher rechtlich klären, was bei selbst verwalteten Wohnungen berechnet werden darf.' }], 'Eintragen', async (f) => {
+        const vertrag = f.vertrag && await dateiInhalt(f.vertrag);
         if (mieterVon(wId)) return 'Diese Wohnung ist schon vermietet.';
-        aendern(() => S.personen.push({ id: neueId('u'), name: f.name, rolle: 'mieter', haushalt: f.haushalt, wohnung: wId, geboren: f.geboren, seit: f.seit, kalt: f.kalt, neben: f.neben || 0, kaution: f.kaution || 0, tel: f.tel, mail: f.mail }), 'Eingetragen. Der Zugang steht bei der Anmeldung unter „Als andere Person ansehen“.');
-      });
+        aendern(() => {
+          const id = neueId('u');
+          S.personen.push({ id: id, name: f.name, rolle: 'mieter', haushalt: f.haushalt, wohnung: wId, geboren: f.geboren, seit: f.seit, kalt: f.kalt, neben: f.neben || 0, kaution: f.kaution || 0, tel: f.tel, mail: f.mail });
+          if (vertrag) S.dokumente.push({ id: neueId('d'), haus: w.haus, wohnung: wId, mieter: id, titel: 'Mietvertrag ' + f.name, art: 'Mietvertrag', datum: heute(), von: ich.id, neu: true, datei: vertrag.name, inhalt: vertrag.inhalt });
+          if (f.rechnung) S.rechnungen.push({ id: neueId('r'), haus: w.haus, wohnung: wId, art: 'Sonstiges', text: firmaVon(ich) + ', ' + f.wofuer, betrag: f.betrag, datum: heute(), bezahlt: false, ausgestellt: true });
+          S.termine = S.termine.filter((t) => !(t.besichtigung && t.wohnung === wId && t.start > jetzt()));
+        }, 'Eingetragen.' + (f.rechnung ? ' ' + e.name + ' sieht die Rechnung unter „Rechnungen“.' : ' Der Zugang steht bei der Anmeldung unter „Als andere Person ansehen“.'));
+      }, (form) => { ['wofuer', 'betrag'].forEach((n) => { form.querySelector('[data-feld=' + n + ']').hidden = !form.elements.rechnung.checked; }); });
     },
     auszug(wId) {
       const p = mieterVon(wId); if (!p || !darfVerwalten()) return;
