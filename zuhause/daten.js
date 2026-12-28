@@ -210,6 +210,12 @@
   const SCHLUESSEL = { mea: 'Miteigentumsanteil', flaeche: 'Wohnfläche', einheit: 'Gleich je Wohnung', heizung: 'Heizkostenabrechnung' };
   const standardSchluessel = (S, hausId, art) => ((S.haeuser.find((h) => h.id === hausId) || {}).schluessel || {})[art] || (art === HEIZUNG ? 'heizung' : art === 'Verwaltung' ? 'einheit' : 'mea');
   const schluesselVon = (S, r) => r.schluessel || standardSchluessel(S, r.haus, artVon(r));
+  /* Was ein Vermieter meist auf den Mieter umlegen kann (§ 2 BetrKV: laufende Kosten). Eine Annahme als Vorschlag: Es gilt der
+   * Mietvertrag, deshalb lässt es sich je Kostenart ändern. Kaufnebenkosten und Rechtsschutz sind nie Betriebskosten. */
+  const UMLEGBAR = ['Wartung', HEIZUNG, 'Hausreinigung', 'Garten und Winterdienst', 'Strom', 'Versicherung', 'Steuern, Gebühren'];
+  const NIE_UMLEGBAR = /grunderwerb|notar|makler|grundbuch|rechtsschutz|einkommensteuer|steuerberat/i;
+  const artUmlegbar = (person, art) => { const u = (person.umlage || {})[art]; return u === undefined ? UMLEGBAR.includes(art) : u; };
+  const umlegbar = (person, r) => !NIE_UMLEGBAR.test(r.text) && artUmlegbar(person, artVon(r));
   const jahrVon = (r) => r.heizkosten || r.datum.slice(0, 4);
   const heizAbrechnung = (S, hausId, jahr) => S.rechnungen.find((r) => r.haus === hausId && r.heizkosten === String(jahr));
   /* Eine Rechnung für das ganze Haus auf die Wohnungen verteilt, auf den Cent genau: Was beim Runden übrig bleibt, bekommt,
@@ -492,6 +498,6 @@
 
   /* Alles, was sich für eine andere Verwaltung austauschen lässt; dazu das Zeichen (MARKE in app.js) und die drei Farben oben in app.css. */
   const FIRMA = { name: 'A&C Hausverwaltung', app: 'Zuhause', slogan: 'Hausverwaltung, neu gedacht.', unter: 'Einfacher für Mieter, transparenter für Eigentümer.' };
-  const D = { FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
+  const D = { FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, artUmlegbar: artUmlegbar, umlegbar: umlegbar, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

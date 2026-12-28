@@ -26,6 +26,12 @@ Object.keys(S).filter((k) => Array.isArray(S[k])).forEach((k) => assert.strictEq
 S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); assert.strictEqual(p(w.vermieter).rolle, 'vermieter'); });
 [...S.meldungen, ...S.protokoll, ...S.dokumente].forEach((x) => { if (x.wohnung) assert.strictEqual(S.wohnungen.find((w) => w.id === x.wohnung).haus, x.haus, x.id); });
 
+/* Umlage: Vorschlag je Kostenart, änderbar, und nichts geht verloren */
+{ const v = { rolle: 'vermieter' }, re = (art, text) => ({ art: art, text: text || 'x', datum: '2026-01-01' });
+  ['Heizung und Wasser', 'Hausreinigung', 'Versicherung', 'Strom', 'Steuern, Gebühren'].forEach((a) => assert(D.umlegbar(v, re(a)), a));
+  ['Reparatur', 'Verwaltung', 'Einrichtung', 'Kauf der Immobilie', 'Sonstiges'].forEach((a) => assert(!D.umlegbar(v, re(a)), a));
+  assert(!D.umlegbar(v, re('Steuern, Gebühren', 'Grunderwerbsteuer'))); assert(!D.umlegbar({ umlage: { Strom: false } }, re('Strom'))); assert(D.umlegbar({ umlage: { Sonstiges: true } }, re('Sonstiges'))); }
+
 /* Mieter: nur Eigenes und das Haus */
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3', 'm6']);
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3', 'm6'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');

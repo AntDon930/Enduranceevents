@@ -435,3 +435,5 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   @keyframes hoch { from { transform: translateY(24px); opacity: 0; } }
 }
 .tafel + p { margin-top: 12px; }
+.balken-titel { margin: 18px 0 -6px; font-size: 1rem; font-weight: 650; }
+.gesamt-zeile { display: flex; justify-content: space-between; margin: 14px 0 12px; font-size: 1.0625rem; font-weight: 650; }
