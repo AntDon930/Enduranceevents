@@ -52,8 +52,10 @@
      * Unterlagen an einer Meldung (Angebot, Rechnung) nennen Kosten; `mieter` tragen
      * sie nur, wenn der Mieter sie selbst angehängt hat. */
     /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
-    hausDokument: (d) => !d.wohnung && !d.meldung,
-    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
+    hausDokument: (d) => !d.wohnung && !d.meldung && !d.ordner,
+    /* Ordner, die die Hausverwaltung für einen Vermieter anlegt, auch mit Bewerbungen: nur für genau diesen Vermieter. */
+    ordner: (S, ich, o) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!o && o.vermieter === ich.id),
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (d.ordner ? R.ordner(S, ich, finde(S.ordner, d.ordner)) : R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
      * 'alle' oder 'info': Arbeiten außerhalb der Wohnungen. Niemand im Haus muss dafür etwas tun, also ist es für Mieter und
      * Vermieter kein Termin; sie lesen es im Hausprotokoll. Vermieter lesen den Besuch eines Schornsteinfegers erst danach im Wohnungsprotokoll. */

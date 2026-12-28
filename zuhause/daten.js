@@ -377,7 +377,15 @@
         { id: 'd25', haus: 'l', titel: 'Brandschutzbestimmungen', art: 'Brandschutz', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd26', haus: 'a', titel: 'Brandschutzbestimmungen', art: 'Brandschutz', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd16', haus: 'a', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
-        { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' }
+        { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' },
+        ...[['b1', 'Selbstauskunft'], ['b1', 'Einkommensnachweise'], ['b1', 'Bonitätsauskunft'], ['b2', 'Selbstauskunft'], ['b2', 'Einkommensnachweise'], ['b3', 'Selbstauskunft'], ['b3', 'Steuerbescheid']]
+          .map((x, i) => ({ id: 'o1-' + i, haus: 'l', ordner: 'o1', bewerber: x[0], titel: x[1], art: 'Bewerbung', datum: tag(-3), von: 'brandt' }))
+      ],
+      /* Ein Ordner für den Vermieter. Mit Wohnung ist es eine Neuvermietung mit ausgewählten Bewerbern. */
+      ordner: [
+        { id: 'o1', haus: 'l', wohnung: 'l6', vermieter: 'seidl', name: 'Vermietung ' + new Date(+tag(45).slice(0, 4), +tag(45).slice(5, 7) - 1, 1).toLocaleDateString('de-DE', { month: 'long', year: 'numeric' }), datum: tag(-3), empfehlung: 'b1',
+          grund: 'Sicheres Einkommen, vollständige Unterlagen und ein sehr angenehmer Eindruck. Frau Sander möchte lange bleiben und kommt noch zu einer zweiten Besichtigung.',
+          bewerber: [{ id: 'b1', name: 'Mara Sander', kurz: 'Eine Person, unbefristet angestellt, 3.900 € netto, Einzug zum Monatsanfang' }, { id: 'b2', name: 'Lea und Jonas Keil', kurz: 'Paar, beide angestellt, zusammen 5.100 € netto, Einzug erst einen Monat später' }, { id: 'b3', name: 'Familie Demir', kurz: 'Paar mit einem Kind, selbstständig, 4.600 € netto, Einzug sofort' }] }
       ],
       rechnungen: [
         { id: 'r1', haus: 'l', wohnung: 'l6', meldung: 'm4', text: 'Malerbetrieb Horn, Bad streichen', betrag: 640, datum: tag(-4), bezahlt: false },

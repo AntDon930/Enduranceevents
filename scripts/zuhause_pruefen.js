@@ -53,6 +53,11 @@ assert(R.freigeben(S, p('seidl'), m('m1')) && !R.freigeben(S, p('brandt'), m('m1
 assert(!R.kosten(S, p('seidl'), m('m3')) && R.kosten(S, p('seidl'), m('m1')));
 assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berger')));
 
+/* Ordner mit Bewerbungen: nur der eine Vermieter und die Verwaltung */
+S.personen.forEach((x) => { const darf = ['brandt', 'seidl'].includes(x.id); assert.strictEqual(!!R.ordner(S, x, S.ordner[0]), darf, x.id); S.dokumente.filter((d) => d.ordner).forEach((d) => assert.strictEqual(!!R.dokument(S, x, d), darf, x.id + d.id)); });
+S.dokumente.filter((d) => d.bewerber).forEach((d) => assert(S.ordner.find((o) => o.id === d.ordner).bewerber.some((b) => b.id === d.bewerber)));
+assert(!R.dokument(S, p('seidl'), { id: 'x', haus: 'l', ordner: 'weg' }));
+
 /* Angebot an einer Meldung: Vermieter der Wohnung und Verwaltung, nie der Mieter */
 assert(ids(S.dokumente, R.dokument, 'seidl').includes('d9') && !ids(S.dokumente, R.dokument, 'falk').includes('d9'));
 assert(!ids(S.dokumente, R.dokument, 'peters').includes('d9'), 'Angebote nennen Kosten');
