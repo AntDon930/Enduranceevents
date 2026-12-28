@@ -933,8 +933,8 @@
     weg: (hId, r, jahr) => WEG.seite(hId, r, jahr) || SEITEN.fehlt(),
     protokoll(hId, was) {
       const h = hausVon(hId), v = R.verwalten(ich); if (!h || !['verwaltung', 'vermieter'].includes(ich.rolle) || !R.haus(S, ich, hId) || !['hausprotokoll', 'wohnungsprotokoll'].includes(was)) return SEITEN.fehlt();
-      const imHausTeil = was === 'hausprotokoll', w = imHausTeil ? '' : WEG.gewaehlt(hId, true), im = (x) => x.haus === hId && inWohnung(x) !== imHausTeil && (!w || x.wohnung === w || (x.wohnungen || []).includes(w));
-      const offene = meldungen().filter((m) => im(m) && offen(m)).map((m) => (nurInfo(m) ? infoZeile(m) : meldungZeile(m))).concat(imHausTeil ? infoTermine(hId).map((t) => geplantZeile({ id: t.id, haus: t.haus, text: t.titel, faellig: t.start })).concat(geplant(hId).map((t) => geplantZeile(t))) : termine(hId).filter((t) => t.wohnung && (!w || t.wohnung === w)).map((t) => terminZeile(t)));
+      const imHausTeil = was === 'hausprotokoll', w = imHausTeil ? [] : WEG.gewaehlt(hId, true), im = (x) => x.haus === hId && inWohnung(x) !== imHausTeil && (!w.length || w.includes(x.wohnung) || (x.wohnungen || []).some((y) => w.includes(y)));
+      const offene = meldungen().filter((m) => im(m) && offen(m)).map((m) => (nurInfo(m) ? infoZeile(m) : meldungZeile(m))).concat(imHausTeil ? infoTermine(hId).map((t) => geplantZeile({ id: t.id, haus: t.haus, text: t.titel, faellig: t.start })).concat(geplant(hId).map((t) => geplantZeile(t))) : termine(hId).filter((t) => t.wohnung && WEG.passt(w, t.wohnung)).map((t) => terminZeile(t)));
       const fertig = protokoll(im), monate = [...new Set(fertig.map((p) => p.zeit.slice(0, 7)))];
       return seite(imHausTeil ? 'Hausprotokoll' : 'Wohnungsprotokoll', hausName(h) + (imHausTeil ? ', alles rund ums Haus' : ', Arbeiten in den Wohnungen'), (v && imHausTeil ? knopf('eintrag', 'Eintragen', { i: I.plus, id: hId }) : '') + werkzeuge('seite-pdf', '')) + (imHausTeil ? '' : WEG.leiste(hId, true)) +
         '<div class="spalten"><div>' + abschnitt('Steht an', liste(offene, 'Gerade steht nichts an.')) + '</div><div>' + (monate.length ? monate.map((mo, i) => abschnitt((i ? '' : 'Erledigt, ') + alsDatum(mo + '-01').toLocaleDateString('de-DE', { month: 'long', year: 'numeric' }), liste(fertig.filter((p) => p.zeit.startsWith(mo)).map((p) => protokollZeile(p)), ''))).join('') : abschnitt('Erledigt', '<p class="leer">Noch nichts erledigt.</p>')) + '</div></div>';
@@ -1991,7 +1991,10 @@
       });
     },
     teilen(kennung) { const i = kennung.indexOf('|'), a = kennung.slice(0, i); if (!A[a] || !R.aktion(S, ich, a)) return; teilen = true; try { A[a](kennung.slice(i + 1)); } finally { teilen = false; } },
-    'seite-pdf'() { const main = app.querySelector('main'), h = main.querySelector('h1'); alsDatei(WEG.seitenPdf(main), dateiname(h.textContent + ' ' + (main.querySelector('.titel p') || { textContent: '' }).textContent.split(',')[0]) + '.pdf'); },
+    'seite-pdf'() {
+      const teile = location.hash.slice(2).split('/'), datei = (zusatz) => { const main = app.querySelector('main'), h = main.querySelector('h1'); alsDatei(WEG.seitenPdf(main), dateiname(h.textContent + ' ' + (main.querySelector('.titel p') || { textContent: '' }).textContent.split(',')[0]) + zusatz + '.pdf'); };
+      if (app.querySelector('main .wohnungswahl, main [data-wohnung]')) WEG.seiteFuer(teile[1], teile[0] === 'protokoll', datei); else datei('');
+    },
     /* Ein hochgeladenes Dokument, so wie es ist. */
     async datei(id) {
       const d = finde(S.dokumente, id), t = teilen; if (!d || !d.inhalt || !R.dokument(S, ich, d)) return;
@@ -2361,7 +2364,7 @@
   window.addEventListener('hashchange', () => { if (blatt.open) blatt.close(); zeichne(); });
   /* Was zur Versammlung gehört und welche Belege die prüfende Person braucht. */
   const versammlungsDokumente = (hId) => termine(hId).filter(istVersammlung).map(vollmachtZeile).concat(hausDokumente(hId).filter((d) => ['Tagesordnung', 'Teilungserklärung'].includes(d.art) || (d.art === 'Protokoll' && /versammlung/i.test(d.titel))).map((d) => dokumentZeile(d)));
-  const KASTEN = { get S() { return S; }, get ich() { return ich; }, esc: esc, finde: finde, heute: heute, jetzt: jetzt, neueId: neueId, aendern: aendern, hinweis: hinweis, formular: formular, VERALTET: VERALTET, I: I, seite: seite, abschnitt: abschnitt, knopf: knopf, liste: liste, datum: datum, wann: wann, hausName: hausName, mieterVon: mieterVon, anrufen: anrufen, mailen: mailen, alsDatei: alsDatei, dateiname: dateiname,
+  const KASTEN = { get S() { return S; }, get ich() { return ich; }, esc: esc, finde: finde, heute: heute, jetzt: jetzt, neueId: neueId, aendern: aendern, hinweis: hinweis, formular: formular, VERALTET: VERALTET, I: I, seite: seite, abschnitt: abschnitt, knopf: knopf, liste: liste, datum: datum, wann: wann, hausName: hausName, mieterVon: mieterVon, anrufen: anrufen, mailen: mailen, alsDatei: alsDatei, dateiweg: () => { const t = teilen; return { teilen: t, tu: (f) => { teilen = t; try { f(); } finally { teilen = false; } } }; }, dateiname: dateiname,
     versammlungen: (hId) => abschnitt('Nächste Versammlung', liste(termine(hId).filter(istVersammlung).map((t) => terminZeile(t)), 'Zurzeit keine geplant.'), R.verwalten(ich) ? plus('termin-neu', 'Termin', hId) : ''), versammlungsDokumente: versammlungsDokumente, belege: (hId, jahr) => dokumente((d) => d.haus === hId && d.art === 'Kontoauszug' && d.titel.includes(jahr)).map((d) => dokumentZeile(d)),
     zurueck: zurueck, rolleVon: rolleVon, betrag: betrag, oeffne: oeffne, blatt: blatt, MARKE: MARKE, TUER_BILD: TUER_BILD, rein: (id) => A.rein(id), stempel: stempel, werkzeuge: werkzeuge, zeichne: () => zeichne(),
     einladen: MIT_SERVER ? (ps, text) => SERVER.einladen(ps.map((p) => p.id), text) : null };
