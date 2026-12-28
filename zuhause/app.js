@@ -217,8 +217,8 @@
   const MARKE = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 31 32 16l18 15v18H14z" fill="#fff"/><path d="M10 33 32 14l22 19" fill="none" stroke="#639CC5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 49V37h10v12z" fill="#EB2F33"/></svg>';
 
   /* Die Fassade: zwei Wohnungen je Stockwerk, dazwischen das Treppenhaus.
-   * Reihenfolge der Wohnungen = von unten links nach oben rechts. */
-  function fassade(h, zeige, anonym) {
+   * Reihenfolge der Wohnungen = von unten links nach oben rechts. `klein` ist das Bild in der Liste: ohne Links und Zahlen. */
+  function fassade(h, zeige, anonym, klein) {
     const ws = wohnungen(h.id), etagen = Math.max(1, Math.ceil(ws.length / 2)), H = 58, oben = 34, hoehe = oben + etagen * H + 10;
     let g = '<rect x="8" y="' + (oben - 6) + '" width="304" height="' + (etagen * H + 10) + '" fill="#639CC5"/>' +
       '<path d="M2 ' + (oben - 6) + 'h316v-6H2z" fill="#C9DCE9"/><path d="M20 ' + (oben - 12) + 'L40 8h240l20 ' + (oben - 20) + 'z" fill="#4C81A8"/>';
@@ -229,15 +229,15 @@
       g += '<path d="M8 ' + (y + H - 2) + 'h' + (e ? 304 : 129) + (e ? '' : 'm46 0h129') + '" stroke="#4C81A8" stroke-width="2"/>';
       for (let s = 0; s < 2; s++) {
         const w = ws[e * 2 + s]; if (!w) continue;
-        const x = s ? 196 : 22, darf = zeige && R.meine(S, ich, w.id);
+        const x = s ? 196 : 22, darf = (zeige || klein) && (R.meine(S, ich, w.id) || ich.rolle === 'hausmeister');
         const bew = mieterVon(w.id);
-        const rot = darf ? offeneIn(w.id) : 0;
+        const rot = darf && !klein ? offeneIn(w.id) : 0;
         const farbe = anonym || darf ? (bew || anonym ? '#FFF6DF' : '#C9DCE9') : '#A9C8DE';
         let f = '';
         [0, 52].forEach((dx) => { f += '<rect class="fenster" x="' + (x + dx) + '" y="' + (y + 11) + '" width="38" height="33" fill="' + farbe + '"/><path d="M' + (x + dx + 19) + ' ' + (y + 11) + 'v33M' + (x + dx) + ' ' + (y + 22) + 'h38" stroke="#4C81A8" stroke-width="1.500"/><path d="M' + (x + dx - 3) + ' ' + (y + 46) + 'h44" stroke="#E7F0F6" stroke-width="4"/>'; });
         f = '<rect class="rand" x="' + (x - 8) + '" y="' + (y + 4) + '" width="106" height="50" rx="4" fill="transparent"/>' + f;
         if (rot) f += '<circle cx="' + (x + 90) + '" cy="' + (y + 11) + '" r="9" fill="#D3262A" stroke="#fff" stroke-width="2"/><text x="' + (x + 90) + '" y="' + (y + 14.8) + '" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">' + rot + '</text>';
-        g += darf ? '<a href="#/wohnung/' + esc(w.id) + '" aria-label="' + esc(w.lage + (bew ? ', ' + bew.name : ', frei') + (rot ? ', ' + rot + ' offen' : '')) + '"><title>' + esc(w.lage + (bew ? ', ' + bew.name : ', frei')) + '</title>' + f + '</a>' : f;
+        g += darf && !klein ? '<a href="#/wohnung/' + esc(w.id) + '" aria-label="' + esc(w.lage + (bew ? ', ' + bew.name : ', frei') + (rot ? ', ' + rot + ' offen' : '')) + '"><title>' + esc(w.lage + (bew ? ', ' + bew.name : ', frei')) + '</title>' + f + '</a>' : f;
       }
     }
     return '<div class="fassade"><svg viewBox="0 0 320 ' + hoehe + '" ' + (zeige ? 'role="group" aria-label="Wohnungen in ' + esc(hausName(h)) + '"' : 'aria-hidden="true"') + '>' + g + '<path d="M0 ' + (hoehe - 3) + 'h320" stroke="' + (anonym ? '#9CC4DF' : '#03203D') + '" stroke-width="4"/></svg></div>';
@@ -843,14 +843,16 @@
         meldungsListe('Laufende Aufträge', auftraege(p, laufend), 'Kein laufender Auftrag.') + (besuche.length ? abschnitt('Termine', liste(besuche.map((t) => terminZeile(t, true)), '')) : '') + '</div><div>' +
         abschnitt('Historie', liste(historie.map((x) => x[1]), 'Noch nichts erledigt.')) + '</div></div>';
     },
-    /* Eine Zeile je Haus, das Haus öffnet sich in einem eigenen Tab. */
+    /* Eine Zeile je Haus mit kleiner Zeichnung. Hell sind die Fenster der eigenen, vermieteten Wohnungen. */
     haeuser() {
       const hm = ich.rolle === 'hausmeister', v = R.verwalten(ich) || hm, hs = meineHaeuser(), eigene = (h) => wohnungen(h.id).filter((w) => hm || R.meine(S, ich, w.id)).length;
       const offene = (h) => (v ? todos((t) => t.haus === h.id) : meldungen().filter((m) => m.haus === h.id && offen(m) && !nurInfo(m))).length;
+      const leute = (h) => { const alle = wohnungen(h.id).concat(garagen(h.id)).filter((w) => R.meine(S, ich, w.id)), ws = alle.filter((w) => !istGarage(w)); return (ws.length ? ws : alle).map((w) => [(mieterVon(w.id) || { name: 'Zurzeit frei' }).name, w.lage]); };
       const was = v ? 'offene To-dos' : 'offene Meldungen', einheiten = hs.reduce((n, h) => n + eigene(h), 0);
       return seite(v ? 'Häuser' : 'Häuser und Mieter', hs.length + (hs.length === 1 ? ' Haus, ' : ' Häuser, ') + einheiten + (v ? ' Wohneinheiten' : ' eigene Wohneinheiten') + (n => n ? ', ' + n + (n === 1 ? ' Garage oder Stellplatz' : ' Garagen und Stellplätze') : '')(hs.reduce((k, h) => k + garagen(h.id).filter((g) => R.meine(S, ich, g.id)).length, 0)), R.verwalten(ich) ? knopf('haus-neu', 'Haus anlegen', { i: I.plus }) : '') +
-        '<section class="tabelle"><div class="reihe kopfreihe" aria-hidden="true"><span>Nr.</span><span>Adresse</span><span>Wohn&shy;einheiten</span><span>' + (v ? 'Offene To&#8209;dos' : 'Offene Meldungen') + '</span><span></span></div><ul>' +
-        hs.map((h, i) => '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" aria-label="' + esc((i + 1) + ': ' + hausName(h) + ', ' + h.ort + ', ' + eigene(h) + ' Wohneinheiten, ' + offene(h) + ' ' + was) + '"><span>' + (i + 1) + '</span><span><b>' + esc(hausName(h)) + '</b><small>' + esc((hm ? '' : h.weg ? 'WEG, ' : 'Miethaus, ') + h.ort) + '</small></span><span>' + eigene(h) + '</span><span>' + offene(h) + '</span>' + I.weiter + '</a></li>').join('') + '</ul></section>';
+        '<section class="tabelle' + (v ? '' : ' gross') + '"><div class="reihe kopfreihe" aria-hidden="true"><span></span><span>Haus</span><span>' + (v ? 'Wohnungen' : 'Mieter') + '</span><span>' + (v ? 'To&#8209;dos' : 'Meldungen') + '</span><span></span></div><ul>' +
+        hs.map((h) => { const n = offene(h), ws = v ? [] : leute(h), zahl = eigene(h), text = zahl + (zahl === 1 ? ' Wohnung' : ' Wohnungen');
+          return '<li><a class="reihe" href="#/haus/' + esc(h.id) + '" aria-label="' + esc(hausName(h) + ', ' + h.ort + ', ' + (v ? text : ws.map((w) => w[0] + ', ' + w[1]).join(', ')) + ', ' + n + ' ' + was) + '">' + fassade(h, false, false, true) + '<span><b>' + esc(hausName(h)) + '</b><small>' + esc((hm ? '' : h.weg ? 'WEG, ' : 'Miethaus, ') + h.ort) + '</small></span><span>' + (v ? text : ws.slice(0, 4).map((w) => '<span class="mieterzeile">' + esc(w[0]) + ' <small>' + esc(w[1]) + '</small></span>').join('') + (ws.length > 4 ? '<small>und ' + (ws.length - 4) + ' weitere</small>' : '')) + '</span><span>' + (n ? '<span class="status">' + n + ' offen</span>' : '<small>Keine</small>') + '</span>' + I.weiter + '</a></li>'; }).join('') + '</ul></section>';
     },
     haus(id) {
       const h = hausVon(id);
