@@ -56,6 +56,25 @@
     return { plan: k + r, jahr: summe(vs, (v) => v.jahr), kosten: kosten, ruecklage: rl, summe: kosten + rl, ok: [kosten, rl].every((x) => x >= 0 && x <= 11 * vs.length) };
   }
 
+  /* Der Plan je Kostenart, zerlegt auf die Einheiten; die letzte Zeile ist die Rücklage. */
+  function planTeile(S, plan) {
+    const ws = einheiten(S, plan.haus), je = (betrag, k) => ({ schluessel: k, betrag: betrag, je: verteile(betrag, ws.map(teil(k === 'heizung' ? 'flaeche' : k))) || ws.map(() => 0) });
+    return plan.positionen.map((p) => Object.assign({ art: p.art }, je(cent(p.betrag), D.standardSchluessel(S, plan.haus, p.art)))).concat(Object.assign({ art: 'Erhaltungsrücklage' }, je(cent(plan.ruecklage), 'mea')));
+  }
+
+  /* Das Rücklagenkonto mit dem rechnerischen Anteil jeder Einheit. Verteilt wird immer der Stand; der Anteil an einer Buchung ist
+   * der Unterschied zwischen vorher und nachher. So ergeben alle Zeilen einer Wohnung auf den Cent ihren Anteil am Stand. */
+  function ruecklageJe(S, h) {
+    const start = (S.kontostaende || []).filter((k) => k.haus === h && k.konto === 'ruecklage').sort((a, b) => (a.datum < b.datum ? -1 : 1))[0]; if (!start) return null;
+    const ws = einheiten(S, h), auf = (s) => verteile(s, ws.map(teil('mea'))) || ws.map(() => 0); let stand1 = cent(start.betrag), teile = auf(stand1);
+    const zeilen = [{ datum: start.datum, art: 'anfang', betrag: 0, stand: stand1, je: ws.map(() => 0), anteile: teile }];
+    (S.ruecklage || []).filter((b) => b.haus === h && b.datum > start.datum).sort((a, b) => (a.datum < b.datum ? -1 : 1)).forEach((b) => {
+      const c = (b.art === 'entnahme' ? -1 : 1) * cent(b.betrag), neu = auf(stand1 + c); stand1 += c;
+      zeilen.push({ datum: b.datum, art: b.art, text: b.text, betrag: c, stand: stand1, je: neu.map((n, i) => n - teile[i]), anteile: neu }); teile = neu;
+    });
+    return { einheiten: ws, zeilen: zeilen, stand: stand1, anteile: teile };
+  }
+
   /* Hausgeld einer Wohnung: Soll bis zum Stichtag, Eingänge und was offen ist. */
   function hausgeld(S, h, jahr, bis) {
     const plan = planVon(S, h, jahr); if (!plan) return null;
@@ -164,7 +183,7 @@
     S.plaene.forEach((p) => { const vs = vorschuesse(S, p), r = summe(vs, (v) => 3 * v.ruecklage) / 100;
       for (let m = 1; m <= 12; m += 1) { const mm = String(m).padStart(2, '0'), tag = p.jahr + '-' + mm + '-03'; if (tag > heute) break;
         vs.forEach((v) => { if ((p.jahr === vj && v.wohnung === 'l8' && m === 12) || (p.jahr === jahr && v.wohnung === 'l5' && tag.slice(0, 7) >= D.tag(-40).slice(0, 7))) return; S.zahlungen.push({ id: 'z' + (n += 1), haus: 'l', wohnung: v.wohnung, jahr: p.jahr, datum: tag, betrag: v.monat / 100 }); });
-        if (m % 3 === 0 && p.jahr + '-' + mm + '-20' <= heute) S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: p.jahr + '-' + mm + '-20', art: 'zufuehrung', betrag: r, text: 'für ein Quartal' }); } });
+        if (m % 3 === 0 && p.jahr + '-' + mm + '-20' <= heute) S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: p.jahr + '-' + mm + '-20', art: 'zufuehrung', betrag: r, text: (m / 3) + '. Quartal' }); } });
     const dach = S.rechnungen.find((x) => x.ausRuecklage); S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: dach.bezahltAm, art: 'entnahme', betrag: dach.betrag, text: 'Dach über dem Eingang' }, { id: 'b' + (n += 1), haus: 'l', datum: vj + '-12-30', art: 'zinsen', betrag: 212.36, text: '' });
     S.kontostaende = [{ id: 'k1', haus: 'l', konto: 'giro', datum: String(+vj - 1) + '-12-31', betrag: 4210.55 }, { id: 'k2', haus: 'l', konto: 'ruecklage', datum: String(+vj - 1) + '-12-31', betrag: 38500 }];
     S.abrechnungen = [];
@@ -177,6 +196,6 @@
     return S;
   };
 
-  const W = { cent: cent, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
+  const W = { cent: cent, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planTeile: planTeile, ruecklageJe: ruecklageJe, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
   if (typeof module !== 'undefined') module.exports = W; else G.ZuhauseWeg = W;
 })(typeof window !== 'undefined' ? window : globalThis);

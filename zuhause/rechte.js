@@ -90,10 +90,11 @@
     /* Ordner, die die Hausverwaltung für einen Vermieter anlegt, auch mit Bewerbungen: nur für genau diesen Vermieter. */
     ordner: (S, ich, o) => recht(S, ich, 'vertraege') || (ich.rolle === 'vermieter' && !!o && o.vermieter === ich.id),
     dokument: (S, ich, d) => (ich.rolle === 'verwaltung' && (!d.ordner || recht(S, ich, 'vertraege'))) || (d.ordner ? R.ordner(S, ich, finde(S.ordner, d.ordner)) : R.hausDokument(d) ? d.fuer !== 'verwaltung' && haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
-    /* fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
+    /* `eigen`: Der Vermieter hat den Termin selbst eingetragen. Ihn sieht nur er, auf Wunsch auch die Verwaltung.
+     * fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
      * 'alle' oder 'info': Arbeiten außerhalb der Wohnungen. Niemand im Haus muss dafür etwas tun, also ist es für Mieter und
      * Vermieter kein Termin; sie lesen es im Hausprotokoll. Vermieter lesen den Besuch eines Schornsteinfegers erst danach im Wohnungsprotokoll. */
-    termin: (S, ich, t) => t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (ich.rolle === 'verwaltung' || t.fuer === 'alle' || (t.fuer === 'info' ? ich.rolle === 'hausmeister' : t.fuer === (ich.rolle === 'vermieter' ? 'vermieter' : 'mieter')))),
+    termin: (S, ich, t) => t.eigen ? t.eigen === ich.id || (ich.rolle === 'verwaltung' && t.fuer === 'verwaltung') : t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (ich.rolle === 'verwaltung' || t.fuer === 'alle' || (t.fuer === 'info' ? ich.rolle === 'hausmeister' : t.fuer === (ich.rolle === 'vermieter' ? 'vermieter' : 'mieter')))),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && (meine(S, ich, p.wohnung) || S.wohnungen.some((w) => meine(S, ich, w.id) && (w.frueher || []).some((f) => f.mieter === p.id)))),

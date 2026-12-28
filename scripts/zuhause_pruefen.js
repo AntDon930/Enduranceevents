@@ -40,6 +40,13 @@ S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); ass
   ['geld', 'kosten', 'uebernahme', 'zugaenge', 'rollen', 'ordner'].forEach((x) => assert(!R.seite(S, sb, [x]), x)); assert(!R.seite(S, sb, ['weg', 'l', 'plan']) && R.seite(S, sb, ['weg', 'l', 'versammlung']) && R.seite(S, sb, ['meldungen']));
   assert(!R.beauftragen(S, sb, { haus: 'l' }, 251) && R.beauftragen(S, sb, { haus: 'l' }, 250) && R.beauftragen(S, sb, { haus: 'l' }, 900, true) && R.beauftragen(S, chefin, { haus: 'l' }, 900)); assert(R.aktion(S, p('seidl'), 'rechnung')); }
 
+/* Eigene Termine des Vermieters und die Rücklage je Wohnung */
+{ const t = { id: 'x', eigen: 'seidl', fuer: 'eigen', haus: 'l' }, g = Object.assign({}, t, { fuer: 'verwaltung' });
+  assert(R.termin(S, p('seidl'), t) && !R.termin(S, p('brandt'), t) && R.termin(S, p('brandt'), g)); ['falk', 'hartmann', 'huber', 'adler'].forEach((w) => assert(!R.termin(S, p(w), t) && !R.termin(S, p(w), g), w));
+  const rl = W.ruecklageJe(S, 'l'), s = (l) => l.reduce((a, b) => a + b, 0); assert.strictEqual(s(rl.anteile), rl.stand);
+  rl.zeilen.forEach((z) => { assert.strictEqual(s(z.je), z.betrag); assert.strictEqual(s(z.anteile), z.stand); }); rl.einheiten.forEach((w, i) => assert.strictEqual(rl.zeilen[0].anteile[i] + s(rl.zeilen.map((z) => z.je[i])), rl.anteile[i]));
+  S.plaene.forEach((pl) => W.planTeile(S, pl).forEach((q) => assert.strictEqual(s(q.je), q.betrag, q.art))); }
+
 /* Mieter: nur Eigenes und das Haus */
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3', 'm6']);
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3', 'm6'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');
@@ -150,7 +157,7 @@ assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.le
 { const texte = D.LEISTUNGEN.map((l) => (D.ERKLAERT.find((e) => e[0].test(l.name)) || [])[1]);
   D.LEISTUNGEN.forEach((l, i) => assert(texte[i], 'ohne Erklärung: ' + l.name));
   assert.strictEqual(new Set(texte).size, texte.length, 'zwei Leistungen mit derselben Erklärung');
-  [...S.todos, ...S.termine].forEach((x) => assert(D.ERKLAERT.some((e) => e[0].test(x.text && !x.titel ? x.text : x.titel)), x.id)); }
+  [...S.todos, ...S.termine.filter((t) => !t.eigen)].forEach((x) => assert(D.ERKLAERT.some((e) => e[0].test(x.text && !x.titel ? x.text : x.titel)), x.id)); }
 
 /* Navigation: nur mit vollständiger Adresse, sonst landet jemand in der gleichnamigen Straße einer anderen Stadt. */
 assert(D.route({ strasse: 'Lindenhof', nr: '4', plz: '80331', ort: 'München' }).endsWith('destination=' + encodeURIComponent('Lindenhof 4, 80331 München, Deutschland')));
@@ -188,7 +195,7 @@ assert.strictEqual(D.naechster(null, '2026-12-25'), null);
 /* Der Termin mit einer Firma in der Wohnung geht nur deren Mieter und Vermieter etwas an. */
 { const t = { haus: 'l', wohnung: 'l3', fuer: 'alle' }; assert(R.termin(S, p('seidl'), t) && R.termin(S, p('brandt'), t) && !R.termin(S, p('wirth'), t) && !R.termin(S, p('falk'), t)); }
 assert.deepStrictEqual(ids(kommende, R.termin, 'hartmann'), ['e2', 'e4']);
-assert.deepStrictEqual(ids(kommende, R.termin, 'seidl'), ['e1', 'e3']);
+assert.deepStrictEqual(ids(kommende, R.termin, 'seidl'), ['e40', 'e1', 'e3']);
 /* Ein bestätigter Besuch steht beim Vermieter der Wohnung im Protokoll, nicht bei anderen und nicht beim Mieter. */
 assert(ids(S.protokoll, R.protokoll, 'seidl').includes('p7') && !ids(S.protokoll, R.protokoll, 'peters').includes('p7'));
 { const x = { haus: 'l', wohnungen: ['l1'], wer: 'brandt' }; assert(!R.protokoll(S, p('seidl'), x) && R.protokoll(S, p('brandt'), x)); }

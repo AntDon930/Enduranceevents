@@ -440,3 +440,40 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 .zeile.recht { min-height: 0; padding: 9px 0; }
 .zeile.recht.aus b { color: var(--grau); font-weight: 400; }
 .zeile.recht.aus > svg { color: var(--grau); }
+
+.tafel .links { text-align: left; }
+.tafel.breit td.links { min-width: 9rem; white-space: normal; }
+@media (max-width: 899px) { .nav.sechs a { padding-left: 2px; padding-right: 2px; font-size: .6875rem; } .nav.sechs .status.neu { padding: 1px 5px; font-size: .625rem; } .titel { flex-wrap: nowrap; } .titel:has(.knopf) { flex-wrap: wrap; } }
+.werkzeuge { display: inline-flex; gap: 8px; }
+.werkzeuge button { display: grid; place-items: center; width: 46px; height: 46px; border: 1.5px solid var(--stein); border-radius: var(--rund); background: #fff; color: var(--blau); cursor: pointer; }
+.werkzeuge button:hover { border-color: var(--blau); }
+.werkzeuge svg { width: 22px; height: 22px; }
+.wohnungswahl { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.wohnungswahl button { min-height: 52px; padding: 6px 16px; border: 1.5px solid var(--stein); border-radius: var(--rund); background: #fff; font: inherit; text-align: left; color: inherit; cursor: pointer; }
+.wohnungswahl b { display: block; font-size: .9375rem; font-weight: 600; }
+.wohnungswahl small { display: block; font-size: .8125rem; color: var(--grau); }
+.wohnungswahl [aria-pressed=true] { background: var(--stein-hell); border-color: var(--blau); box-shadow: inset 0 0 0 1px var(--blau); }
+.kal-kopf { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.kal-kopf button { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: var(--rund); background: none; color: var(--blau); cursor: pointer; }
+.kal-kopf button:hover { background: var(--stein-hell); }
+.kal-kopf svg { width: 22px; }
+.kal-kopf .vor svg { transform: rotate(180deg); }
+.kal, .kal-tage { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.kal-tage span { padding: 6px; font-size: .8125rem; font-weight: 600; color: var(--grau); }
+.kal { gap: 1px; border: 1px solid var(--stein-linie); background: var(--stein-linie); }
+.kal i, .kal button { min-height: 58px; background: #fff; }
+.kal button { display: flex; flex-direction: column; align-items: stretch; gap: 3px; padding: 5px; border: 0; font: inherit; text-align: left; color: inherit; cursor: pointer; }
+.kal button:hover { background: var(--stein-hell); }
+.kal button b { width: 26px; height: 26px; font-size: .9375rem; font-weight: 550; line-height: 26px; text-align: center; border-radius: 50%; }
+.kal [aria-current] b { background: var(--blau); color: #fff; }
+.kal [aria-pressed=true] { background: var(--stein-hell); box-shadow: inset 0 0 0 2px var(--blau); }
+.kal span { height: 7px; border-radius: 4px; background: var(--blau); overflow: hidden; font-size: 0; }
+.kal span.eigen { background: var(--stein); }
+.kal span.mehr { height: auto; background: none; font-size: .75rem; color: var(--grau); }
+.kalenderseite { display: grid; gap: 0 44px; }
+@media (min-width: 1000px) {
+  .kalenderseite { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+  .kal i, .kal button { min-height: 92px; }
+  .kal span:not(.mehr) { height: auto; padding: 2px 6px; font-size: .75rem; font-weight: 600; line-height: 1.35; color: #fff; white-space: nowrap; text-overflow: ellipsis; }
+  .kal span.eigen { color: var(--blau); }
+}
