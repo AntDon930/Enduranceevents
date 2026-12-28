@@ -53,6 +53,11 @@ assert(R.freigeben(S, p('seidl'), m('m1')) && !R.freigeben(S, p('brandt'), m('m1
 assert(!R.kosten(S, p('seidl'), m('m3')) && R.kosten(S, p('seidl'), m('m1')));
 assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berger')));
 
+/* Frühere Mieter: Verwaltung und der Vermieter der Wohnung, nie der Nachmieter */
+{ const f = S.wohnungen.find((w) => w.id === 'l3').frueher[0], alte = S.dokumente.filter((d) => d.mieter === f.mieter);
+  assert(alte.length > 3 && R.person(S, p('seidl'), p(f.mieter)) && !R.person(S, p('falk'), p(f.mieter)) && !R.person(S, p('hartmann'), p(f.mieter)));
+  alte.forEach((d) => { assert(R.dokument(S, p('seidl'), d) && R.dokument(S, p('brandt'), d)); S.personen.filter((x) => x.rolle === 'mieter' && x.id !== f.mieter).forEach((x) => assert(!R.dokument(S, x, d), x.id)); }); }
+
 /* Ordner mit Bewerbungen: nur der eine Vermieter und die Verwaltung */
 S.personen.forEach((x) => { const darf = ['brandt', 'seidl'].includes(x.id); assert.strictEqual(!!R.ordner(S, x, S.ordner[0]), darf, x.id); S.dokumente.filter((d) => d.ordner).forEach((d) => assert.strictEqual(!!R.dokument(S, x, d), darf, x.id + d.id)); });
 S.dokumente.filter((d) => d.bewerber).forEach((d) => assert(S.ordner.find((o) => o.id === d.ordner).bewerber.some((b) => b.id === d.bewerber)));

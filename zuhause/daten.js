@@ -282,6 +282,9 @@
     mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225, 'familie');
     mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225, '');
 
+    /* Ausgezogen: Die Person bleibt, das Mietverhältnis steht an der Wohnung. */
+    mieter('kramer', 'Stefan Kramer', null, '1975-09-19', '2016-06-01', 980, 210, 'mann');
+    wohnungen.find((w) => w.id === 'l3').frueher = [{ id: 'f1', mieter: 'kramer', name: 'Stefan Kramer', von: '2016-06-01', bis: '2023-04-15', kalt: 980, neben: 210, kaution: 2940, anschrift: 'Beispielweg 9, 20000 Hamburg', schluessel: [['wohnung', 'Wohnungsschlüssel', 3, 3], ['haus', 'Hausschlüssel', 2, 1]], moebel: ['Einbauküche', 'Herd und Backofen'], moebelFehlen: 'Kratzer in der Arbeitsplatte' }];
     /* Ausgegebene Schlüssel stehen beim Mieter, Garagendrücker an der Garage. */
     [['hartmann', 3, 2, 1, 1], ['berger', 4, 2, 2, 1], ['peters', 2, 2, 1, 0], ['wirth', 2, 1, 1, 1]].forEach((k) => {
       const p = personen.find((x) => x.id === k[0]); p.schluessel = { wohnung: k[1], haus: k[2], briefkasten: k[3], keller: k[4], am: p.seit };
@@ -349,6 +352,7 @@
         { id: 'p5', todo: 't1', haus: 'l', zeit: zeit(-10, '09:20'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p6', todo: 't3', haus: 'a', zeit: zeit(-2, '10:00'), text: 'Treppenhaus gereinigt', wer: 'huber', fotos: [] },
         { id: 'p7', haus: 'a', wohnungen: ['a1', 'a2', 'a3', 'a4'], handwerker: 'kern', zeit: zeit(-18, '10:45'), text: 'Prüfung der Rauchmelder erledigt', wer: 'brandt', fotos: [] },
+        { id: 'p9', haus: 'l', wohnung: 'l3', zeit: '2021-11-08T14:00', text: 'Heizkörper im Bad getauscht', wer: 'brandt', fotos: [] },
         { id: 'p8', haus: 'k', zeit: zeit(-2, '08:00'), text: 'Treppenhaus gereinigt', wer: 'brandt', fotos: [] }
       ],
       dokumente: [
@@ -360,6 +364,8 @@
         { id: 'd13', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Nachtrag: Anpassung der Nebenkosten', art: 'Nachtrag zum Mietvertrag', datum: vj + '-01-15', von: 'brandt' },
         { id: 'd3', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Übergabeprotokoll Einzug', art: 'Übergabeprotokoll', datum: '2023-05-01', von: 'brandt' },
         { id: 'd4', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Nachweis Haftpflichtversicherung', art: 'Sonstiges', datum: tag(-40), von: 'hartmann' },
+        ...[['Mietvertrag', 'Mietvertrag', '2016-05-12'], ['Übergabeprotokoll Einzug', 'Übergabeprotokoll', '2016-06-01'], ['Übergabeprotokoll Auszug', 'Übergabeprotokoll', '2023-04-15'], ['Jahresabrechnung 2022', 'Jahresabrechnung', '2023-10-20'], ['Abrechnung der Kaution', 'Kaution', '2023-07-03']]
+          .map((x, i) => ({ id: 'alt-' + i, haus: 'l', wohnung: 'l3', mieter: 'kramer', titel: x[0], art: x[1], datum: x[2], von: 'brandt' })),
         { id: 'd5', haus: 'l', wohnung: 'l6', mieter: 'berger', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2021-01-20', von: 'brandt' },
         { id: 'd6', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2020-06-10', von: 'brandt' },
         { id: 'd7', haus: 'a', wohnung: 'a2', mieter: 'peters', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', datum: tag(-15), von: 'seidl' },

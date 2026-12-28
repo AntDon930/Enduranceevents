@@ -62,7 +62,7 @@
     termin: (S, ich, t) => t.handwerker === ich.id || (R.arbeitet(ich) && t.meldung ? R.meldung(S, ich, finde(S.meldungen, t.meldung) || {}) : sieht(S, ich, t) && (ich.rolle === 'verwaltung' || t.fuer === 'alle' || (t.fuer === 'info' ? ich.rolle === 'hausmeister' : t.fuer === (ich.rolle === 'vermieter' ? 'vermieter' : 'mieter')))),
     /* An eine Meldung anhängen: Verwaltung, der Vermieter der Wohnung und wer sie aufgegeben hat. */
     anhaengen: (S, ich, m) => R.meldung(S, ich, m) && (ich.rolle === 'verwaltung' || m.von === ich.id || m.mieter === ich.id || (ich.rolle === 'vermieter' && meine(S, ich, m.wohnung))),
-    person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
+    person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && (meine(S, ich, p.wohnung) || S.wohnungen.some((w) => meine(S, ich, w.id) && (w.frueher || []).some((f) => f.mieter === p.id)))),
     /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
     kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
     /* Rechnungen: Verwaltung alle; Vermieter die für eigene Wohnungen, die sie selbst zahlen, und die der Gemeinschaft in Häusern, an denen sie beteiligt sind; alle anderen keine. */
