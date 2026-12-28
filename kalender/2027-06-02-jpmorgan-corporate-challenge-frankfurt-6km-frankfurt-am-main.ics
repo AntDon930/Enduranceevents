@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-02-jpmorgan-corporate-challenge-frankfurt-6km-frankfurt-am-mai
+ n@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:JPMorgan Corporate Challenge Frankfurt
+LOCATION:Frankfurt am Main\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.jpmorganch
+ asecc.com/en/home/our-locations/frankfurt
+TRANSP:TRANSPARENT
+URL:https://www.jpmorganchasecc.com/en/home/our-locations/frankfurt
+END:VEVENT
+END:VCALENDAR

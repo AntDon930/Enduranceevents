@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-18-swiss-mountain-backyard-graatzug-x-simplon@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Swiss Mountain Backyard – Graatzug
+LOCATION:Simplon\, Schweiz
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://gr
+ aatzug.ch/
+TRANSP:TRANSPARENT
+URL:https://graatzug.ch/
+END:VEVENT
+END:VCALENDAR

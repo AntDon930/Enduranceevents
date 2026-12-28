@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-24h-mainburg-24h-mainburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:24h Mainburg
+LOCATION:Mainburg\, Deutschland
+DESCRIPTION:Sportart: Schwimmen\nLänge: 24 h\nhttp://www.mainburg-schwimme
+ n.de
+TRANSP:TRANSPARENT
+URL:http://www.mainburg-schwimmen.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-tour-de-herz-310km-passau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Tour de Herz – Radmarathon 310 km
+LOCATION:Passau\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 310 km\nhttps://herzbewegt.
+ org/tour-de-herz/
+TRANSP:TRANSPARENT
+URL:https://herzbewegt.org/tour-de-herz/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-29-grosser-osterpreis-der-bade-und-rotweinstadt-ahr-36km-ahrwe
+ iler@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Großer Osterpreis der Bade- und Rotweinstadt Ahrweiler – Hobbyrenn
+ en 36 km (Termin vorläufig)
+LOCATION:Ahrweiler\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 36 km\nhttps://www.rsvsturmvogel.de/details-registrierung/gr
+ osser-osterpreis-bad-neuenahr-ahrweiler
+TRANSP:TRANSPARENT
+URL:https://www.rsvsturmvogel.de/details-registrierung/grosser-osterpreis-
+ bad-neuenahr-ahrweiler
+END:VEVENT
+END:VCALENDAR

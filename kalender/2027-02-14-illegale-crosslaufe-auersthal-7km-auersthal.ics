@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-illegale-crosslaufe-auersthal-7km-auersthal@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Illegale Crossläufe - Auersthal
+LOCATION:Auersthal\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttps://tri-team-muske
+ tiere.at/
+TRANSP:TRANSPARENT
+URL:https://tri-team-musketiere.at/
+END:VEVENT
+END:VCALENDAR

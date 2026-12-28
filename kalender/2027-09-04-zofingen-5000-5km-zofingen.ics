@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-zofingen-5000-5km-zofingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Zofingen 5000
+LOCATION:Zofingen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://powerman.ch/zo
+ fingen_5000/
+TRANSP:TRANSPARENT
+URL:https://powerman.ch/zofingen_5000/
+END:VEVENT
+END:VCALENDAR

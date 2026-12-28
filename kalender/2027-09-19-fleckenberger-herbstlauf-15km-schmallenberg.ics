@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-fleckenberger-herbstlauf-15km-schmallenberg@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Fleckenberger Herbstlauf
+LOCATION:Schmallenberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 15 km\nhttps://www.lac-velti
+ ns-hochsauerland.de/de/veranstaltungen/termine/40-Herbstlauf-und-30-Wande
+ rtag.php?splitId=7&from=2027-09-19%2009:30:00&to=2027-09-19%2012:00:00
+TRANSP:TRANSPARENT
+URL:https://www.lac-veltins-hochsauerland.de/de/veranstaltungen/termine/40
+ -Herbstlauf-und-30-Wandertag.php?splitId=7&from=2027-09-19%2009:30:00&to=
+ 2027-09-19%2012:00:00
+END:VEVENT
+END:VCALENDAR

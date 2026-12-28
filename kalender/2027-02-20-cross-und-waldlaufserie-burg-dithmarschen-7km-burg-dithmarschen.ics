@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-cross-und-waldlaufserie-burg-dithmarschen-7km-burg-dithmars
+ chen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Cross- und Waldlaufserie - Burg (Dithmarschen) – 7.000 m Crs. Lang
+LOCATION:Burg (Dithmarschen)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://ladv.de/ausschr
+ eibung/detail/50146/3.-Crosslauf-Cross-und-Waldlaufserie-2027-%28KM-Cross
+ %29-Burg-%28Dithmarschen%29.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50146/3.-Crosslauf-Cross-und-Wald
+ laufserie-2027-%28KM-Cross%29-Burg-%28Dithmarschen%29.htm
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-berg-radrennen-kamenz-50km-kamenz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Berg-Radrennen Kamenz – Jedermannrennen 50 km
+LOCATION:Kamenz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 50 km\nhttp://www.lausitzer
+ -bluetenlauf.de/
+TRANSP:TRANSPARENT
+URL:http://www.lausitzer-bluetenlauf.de/
+END:VEVENT
+END:VCALENDAR

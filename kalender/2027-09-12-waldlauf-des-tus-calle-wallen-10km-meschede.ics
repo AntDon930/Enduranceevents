@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-waldlauf-des-tus-calle-wallen-10km-meschede@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Waldlauf des TuS Calle-Wallen
+LOCATION:Meschede\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.lac-velti
+ ns-hochsauerland.de/de/veranstaltungen/termine/47-Waldlauf-des-TuS-Calle-
+ Wallen.php?splitId=3&from=2027-09-12%2009:30:00&to=2027-09-12%2012:00:00
+TRANSP:TRANSPARENT
+URL:https://www.lac-veltins-hochsauerland.de/de/veranstaltungen/termine/47
+ -Waldlauf-des-TuS-Calle-Wallen.php?splitId=3&from=2027-09-12%2009:30:00&t
+ o=2027-09-12%2012:00:00
+END:VEVENT
+END:VCALENDAR

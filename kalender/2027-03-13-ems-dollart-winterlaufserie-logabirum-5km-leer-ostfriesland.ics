@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-ems-dollart-winterlaufserie-logabirum-5km-leer-ostfriesland
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ems-Dollart-Winterlaufserie Logabirum
+LOCATION:Leer (Ostfriesland)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://tus-holthusen.
+ de/winterlauf/
+TRANSP:TRANSPARENT
+URL:https://tus-holthusen.de/winterlauf/
+END:VEVENT
+END:VCALENDAR

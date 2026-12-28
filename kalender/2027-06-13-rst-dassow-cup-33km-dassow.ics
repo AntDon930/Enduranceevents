@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-rst-dassow-cup-33km-dassow@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:RST-Dassow Cup – Hobbyrennen 33 km (Termin vorläufig)
+LOCATION:Dassow\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 33 km\nhttps://www.rst-dassow.de/cup/
+TRANSP:TRANSPARENT
+URL:https://www.rst-dassow.de/cup/
+END:VEVENT
+END:VCALENDAR

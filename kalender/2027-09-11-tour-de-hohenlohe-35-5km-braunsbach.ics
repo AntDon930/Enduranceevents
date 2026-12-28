@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-tour-de-hohenlohe-35-5km-braunsbach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Tour de Hohenlohe – Gravel Ride 35.5 km
+LOCATION:Braunsbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 35.5 km\nhttps://www.hohenl
+ ohe.de/erleben/auf-dem-weg/radfahren/tour-de-hohenlohe/
+TRANSP:TRANSPARENT
+URL:https://www.hohenlohe.de/erleben/auf-dem-weg/radfahren/tour-de-hohenlo
+ he/
+END:VEVENT
+END:VCALENDAR

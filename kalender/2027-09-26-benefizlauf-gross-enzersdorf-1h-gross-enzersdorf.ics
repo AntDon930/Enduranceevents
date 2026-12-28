@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-benefizlauf-gross-enzersdorf-1h-gross-enzersdorf@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Benefizlauf Groß-Enzersdorf – 1 hr
+LOCATION:Groß-Enzersdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: 1 h\nhttps://gross
+ enzersdorf.sportunion.at/wp-content/uploads/Terminuebersicht-2027-A0.pdf
+TRANSP:TRANSPARENT
+URL:https://grossenzersdorf.sportunion.at/wp-content/uploads/Terminuebersi
+ cht-2027-A0.pdf
+END:VEVENT
+END:VCALENDAR

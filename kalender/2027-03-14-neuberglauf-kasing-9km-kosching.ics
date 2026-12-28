@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-neuberglauf-kasing-9km-kosching@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Neuberglauf Kasing
+LOCATION:Kösching\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9 km\nhttps://sport-in-blog.d
+ e/2026/01/13/neuberglauf-kasing-2/
+TRANSP:TRANSPARENT
+URL:https://sport-in-blog.de/2026/01/13/neuberglauf-kasing-2/
+END:VEVENT
+END:VCALENDAR

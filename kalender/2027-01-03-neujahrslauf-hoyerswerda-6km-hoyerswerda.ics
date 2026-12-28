@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-neujahrslauf-hoyerswerda-6km-hoyerswerda@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Neujahrslauf Hoyerswerda
+LOCATION:Hoyerswerda\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://leichtathletik
+ .sportclub-hoyerswerda.de/2026/12/15/28-neujahrlauf/
+TRANSP:TRANSPARENT
+URL:https://leichtathletik.sportclub-hoyerswerda.de/2026/12/15/28-neujahrl
+ auf/
+END:VEVENT
+END:VCALENDAR

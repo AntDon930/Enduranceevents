@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-rund-um-merken-36km-duren-merken@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Rund um Merken – Hobbyrennen 36 km (Termin vorläufig)
+LOCATION:Düren-Merken\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 36 km\nhttps://www.rrc-dueren-merken.de/
+TRANSP:TRANSPARENT
+URL:https://www.rrc-dueren-merken.de/
+END:VEVENT
+END:VCALENDAR

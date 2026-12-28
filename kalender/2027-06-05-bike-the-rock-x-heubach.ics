@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-bike-the-rock-x-heubach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Bike the Rock – MTB-Marathon
+LOCATION:Heubach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.heubac
+ h.de/22585814.html
+TRANSP:TRANSPARENT
+URL:https://www.heubach.de/22585814.html
+END:VEVENT
+END:VCALENDAR

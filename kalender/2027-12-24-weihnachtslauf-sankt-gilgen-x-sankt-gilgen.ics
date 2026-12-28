@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-24-weihnachtslauf-sankt-gilgen-x-sankt-gilgen@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Weihnachtslauf - Sankt Gilgen
+LOCATION:Sankt Gilgen\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://weihnachtslauf.at
+ /
+TRANSP:TRANSPARENT
+URL:https://weihnachtslauf.at/
+END:VEVENT
+END:VCALENDAR

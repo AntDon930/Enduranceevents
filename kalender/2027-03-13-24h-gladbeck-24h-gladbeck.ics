@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-24h-gladbeck-24h-gladbeck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:24h Gladbeck
+LOCATION:Gladbeck\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Becken\nLänge: 24 h\nhttps://gladbeck.dl
+ rg.de
+TRANSP:TRANSPARENT
+URL:https://gladbeck.dlrg.de
+END:VEVENT
+END:VCALENDAR

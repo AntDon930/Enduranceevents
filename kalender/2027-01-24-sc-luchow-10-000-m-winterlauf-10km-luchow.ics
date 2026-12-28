@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-sc-luchow-10-000-m-winterlauf-10km-luchow@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:SC Lüchow 10.000 m-Winterlauf
+LOCATION:Lüchow\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.sc-luecho
+ w.de/de/sportangebot/sportangebote-und-abteilungen/leichtathletik/sportka
+ lender/
+TRANSP:TRANSPARENT
+URL:https://www.sc-luechow.de/de/sportangebot/sportangebote-und-abteilunge
+ n/leichtathletik/sportkalender/
+END:VEVENT
+END:VCALENDAR

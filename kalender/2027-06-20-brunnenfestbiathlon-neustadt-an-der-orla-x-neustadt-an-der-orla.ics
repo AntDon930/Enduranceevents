@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-brunnenfestbiathlon-neustadt-an-der-orla-x-neustadt-an-der-
+ orla@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Brunnenfestbiathlon Neustadt an der Orla
+LOCATION:Neustadt an der Orla\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.fsv-neusta
+ dt-orla.de/Veranstaltungen/index.php/\;focus=STRATP_cm4all_com_widgets_Ev
+ entCalendar_33940911&path=?m=d&a=20261222131745-9706&cp=1
+TRANSP:TRANSPARENT
+URL:https://www.fsv-neustadt-orla.de/Veranstaltungen/index.php/\;focus=STR
+ ATP_cm4all_com_widgets_EventCalendar_33940911&path=?m=d&a=20261222131745-
+ 9706&cp=1
+END:VEVENT
+END:VCALENDAR

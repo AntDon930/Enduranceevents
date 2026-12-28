@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-run-up-hausen-x-hausen-landkreis-rhon-grabfeld@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Run-Up Hausen
+LOCATION:Hausen (Landkreis Rhön-Grabfeld)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.tsv-hausen.de
+ /neuigkeiten-und-termine/
+TRANSP:TRANSPARENT
+URL:https://www.tsv-hausen.de/neuigkeiten-und-termine/
+END:VEVENT
+END:VCALENDAR

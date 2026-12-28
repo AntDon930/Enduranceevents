@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-bleckeder-storchenlauf-6km-bleckede@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Bleckeder Storchenlauf – 6 km Laufen und Walken
+LOCATION:Bleckede\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.vfl-blecke
+ de.de/seite/850301/bleckeder-storchenlauf
+TRANSP:TRANSPARENT
+URL:https://www.vfl-bleckede.de/seite/850301/bleckeder-storchenlauf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-30-st-ingberter-fruhlingslauf-x-sankt-ingbert@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:St. Ingberter Frühlingslauf
+LOCATION:Sankt Ingbert\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://djksg1963.de/frue
+ hlingslauf-2027/
+TRANSP:TRANSPARENT
+URL:https://djksg1963.de/fruehlingslauf-2027/
+END:VEVENT
+END:VCALENDAR

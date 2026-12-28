@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-zwickauer-hochhaus-treppenlauf-x-zwickau@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Zwickauer Hochhaus Treppenlauf
+LOCATION:Zwickau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://sv-vorwaerts-zwick
+ au.de/events/13-ggz-hochhaus-treppenlauf/?occurrence=2027-04-25
+TRANSP:TRANSPARENT
+URL:https://sv-vorwaerts-zwickau.de/events/13-ggz-hochhaus-treppenlauf/?oc
+ currence=2027-04-25
+END:VEVENT
+END:VCALENDAR

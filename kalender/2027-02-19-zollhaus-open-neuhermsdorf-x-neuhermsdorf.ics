@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-19-zollhaus-open-neuhermsdorf-x-neuhermsdorf@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:Zollhaus Open Neuhermsdorf
+LOCATION:Neuhermsdorf\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: -\nhttps://landhotel-
+ altes-zollhaus.com
+TRANSP:TRANSPARENT
+URL:https://landhotel-altes-zollhaus.com
+END:VEVENT
+END:VCALENDAR

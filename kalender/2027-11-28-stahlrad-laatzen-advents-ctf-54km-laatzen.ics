@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-28-stahlrad-laatzen-advents-ctf-54km-laatzen@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Stahlrad Laatzen Advents-CTF – CTF 54 km
+LOCATION:Laatzen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 54 km\nhttps://www.st
+ ahlradlaatzen.de
+TRANSP:TRANSPARENT
+URL:https://www.stahlradlaatzen.de
+END:VEVENT
+END:VCALENDAR

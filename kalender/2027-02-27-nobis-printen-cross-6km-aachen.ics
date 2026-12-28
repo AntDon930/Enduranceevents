@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-nobis-printen-cross-6km-aachen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Nobis Printen-Cross
+LOCATION:Aachen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://atg-aachen.de/n
+ obis-printen-cross/
+TRANSP:TRANSPARENT
+URL:https://atg-aachen.de/nobis-printen-cross/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2028-07-15-swiss-orienteering-week-x-saas-fee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280723
+SUMMARY:Swiss Orienteering Week
+LOCATION:Saas-Fee\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://swiss-o-week.ch/d
+ e/
+TRANSP:TRANSPARENT
+URL:https://swiss-o-week.ch/de/
+END:VEVENT
+END:VCALENDAR

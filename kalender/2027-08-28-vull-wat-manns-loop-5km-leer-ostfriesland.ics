@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-vull-wat-manns-loop-5km-leer-ostfriesland@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:Vull wat Manns Loop
+LOCATION:Leer (Ostfriesland)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.vull-wat-m
+ anns-loop.de/
+TRANSP:TRANSPARENT
+URL:https://www.vull-wat-manns-loop.de/
+END:VEVENT
+END:VCALENDAR

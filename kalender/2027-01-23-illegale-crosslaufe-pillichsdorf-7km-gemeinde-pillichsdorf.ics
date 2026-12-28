@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-illegale-crosslaufe-pillichsdorf-7km-gemeinde-pillichsdorf@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Illegale Crossläufe - Pillichsdorf
+LOCATION:Gemeinde Pillichsdorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttps://tri-team-muske
+ tiere.at/
+TRANSP:TRANSPARENT
+URL:https://tri-team-musketiere.at/
+END:VEVENT
+END:VCALENDAR

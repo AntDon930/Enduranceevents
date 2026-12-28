@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-drei-talsperren-marathon-23km-eibenstock@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Drei-Talsperren-Marathon
+LOCATION:Eibenstock\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 23 km\nhttps://drei-talsperr
+ en-marathon.de/
+TRANSP:TRANSPARENT
+URL:https://drei-talsperren-marathon.de/
+END:VEVENT
+END:VCALENDAR

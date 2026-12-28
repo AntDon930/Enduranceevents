@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Berliner Firmenlauf
 LOCATION:Berlin\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.davengo.co
- m/event/overview/25-berliner-firmenlauf-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://berliner-firme
+ nlauf.de
 TRANSP:TRANSPARENT
-URL:https://www.davengo.com/event/overview/25-berliner-firmenlauf-2027
+URL:https://berliner-firmenlauf.de
 END:VEVENT
 END:VCALENDAR

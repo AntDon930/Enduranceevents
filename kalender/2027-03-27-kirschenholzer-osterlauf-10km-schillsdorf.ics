@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-kirschenholzer-osterlauf-10km-schillsdorf@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Kirschenholzer Osterlauf
+LOCATION:Schillsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://kirschenholz.
+ de/osterlauf/
+TRANSP:TRANSPARENT
+URL:https://kirschenholz.de/osterlauf/
+END:VEVENT
+END:VCALENDAR

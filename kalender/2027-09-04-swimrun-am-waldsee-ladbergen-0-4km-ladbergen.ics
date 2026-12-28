@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-swimrun-am-waldsee-ladbergen-0-4km-ladbergen@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:SwimRun am Waldsee - Ladbergen – 400 m Laufen pro Runde
+LOCATION:Ladbergen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 0.4 km\nhttps://greven.d
+ lrg.de/die-ortsgruppe/seminare-und-veranstaltungen/swimrun-am-waldsee-in-
+ ladbergen-375367-s/
+TRANSP:TRANSPARENT
+URL:https://greven.dlrg.de/die-ortsgruppe/seminare-und-veranstaltungen/swi
+ mrun-am-waldsee-in-ladbergen-375367-s/
+END:VEVENT
+END:VCALENDAR

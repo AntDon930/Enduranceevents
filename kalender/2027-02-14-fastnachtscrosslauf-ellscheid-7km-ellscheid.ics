@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-fastnachtscrosslauf-ellscheid-7km-ellscheid@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:FastnachtsCrosslauf Ellscheid – 7\,0 km Langstrecke\, 12 bis 99 Ja
+ hre
+LOCATION:Ellscheid\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://www.lernelaufen
+ .de/fastnachtslauf.php
+TRANSP:TRANSPARENT
+URL:https://www.lernelaufen.de/fastnachtslauf.php
+END:VEVENT
+END:VCALENDAR

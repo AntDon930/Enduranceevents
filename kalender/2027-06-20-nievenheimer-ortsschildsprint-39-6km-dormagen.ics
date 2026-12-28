@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-nievenheimer-ortsschildsprint-39-6km-dormagen@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Nievenheimer Ortsschildsprint – Hobbyrennen 39.6 km (Termin vorläu
+ fig)
+LOCATION:Dormagen\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 39.6 km\nhttps://rsc-nievenheim.de/
+TRANSP:TRANSPARENT
+URL:https://rsc-nievenheim.de/
+END:VEVENT
+END:VCALENDAR

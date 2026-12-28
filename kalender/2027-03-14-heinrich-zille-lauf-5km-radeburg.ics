@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Heinrich-Zille-Lauf – 5 km Lauf für Kinder und Erwachsene
 LOCATION:Radeburg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://lausitzer-spor
- tevents.de/anmeldung/anm.php?N=2027046
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.zillelauf.
+ de/
 TRANSP:TRANSPARENT
-URL:https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027046
+URL:https://www.zillelauf.de/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-gurbetal-duathlon-und-panoramalauf-8km-thurnen@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Gürbetal Duathlon und Panoramalauf
+LOCATION:Thurnen\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 8 km\nhttps://my.racere
+ sult.com/430424/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/430424/
+END:VEVENT
+END:VCALENDAR

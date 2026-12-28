@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:Grenzpfad Napfbergland
 LOCATION:Langenthal\, Schweiz
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 51 km\nhttps://my.raceresult
- .com/438155/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 51 km\nhttps://100mcs.ch/lau
+ f.php?l=grenzpfad-napfbergland-2027
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/438155/
+URL:https://100mcs.ch/lauf.php?l=grenzpfad-napfbergland-2027
 END:VEVENT
 END:VCALENDAR

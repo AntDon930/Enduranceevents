@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-lingener-citylauf-10km-lingen-ems@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Lingener Citylauf – 10 km Straßenlauf auf flachem Rundkurs
+LOCATION:Lingen (Ems)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://vfl-lingen.de
+ /citylauf-lingen/
+TRANSP:TRANSPARENT
+URL:https://vfl-lingen.de/citylauf-lingen/
+END:VEVENT
+END:VCALENDAR

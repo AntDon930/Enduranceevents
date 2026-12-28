@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-bergklosterlauf-bestwig-21-1km-bestwig@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Bergklosterlauf Bestwig – Halbmarathon
+LOCATION:Bestwig\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.lac-vel
+ tins-hochsauerland.de/de/veranstaltungen/termine/5-Bergklosterlauf.php?sp
+ litId=13&from=2027-09-26%2010:30:00&to=2027-09-26%2013:00:00
+TRANSP:TRANSPARENT
+URL:https://www.lac-veltins-hochsauerland.de/de/veranstaltungen/termine/5-
+ Bergklosterlauf.php?splitId=13&from=2027-09-26%2010:30:00&to=2027-09-26%2
+ 013:00:00
+END:VEVENT
+END:VCALENDAR

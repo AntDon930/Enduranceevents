@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-donauschwimmen-neuburg-x-neuburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Donauschwimmen Neuburg
+LOCATION:Neuburg\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: -\nhttps://www.kvndso
+ b.brk.de/ehrenamt/wasserwacht/ortsgruppe-neuburg/donauschwimmen.html
+TRANSP:TRANSPARENT
+URL:https://www.kvndsob.brk.de/ehrenamt/wasserwacht/ortsgruppe-neuburg/don
+ auschwimmen.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-friedrichshafen-romanshorn-friedrichshafen-22km-friedrichsh
+ afen-romanshorn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Friedrichshafen/Romanshorn(/Friedrichshafen)
+LOCATION:Friedrichshafen/Romanshorn\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 22 km\nhttp://www.bod
+ ensee-openwater.com
+TRANSP:TRANSPARENT
+URL:http://www.bodensee-openwater.com
+END:VEVENT
+END:VCALENDAR

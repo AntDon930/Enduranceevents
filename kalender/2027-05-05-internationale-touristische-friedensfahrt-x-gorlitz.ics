@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-05-internationale-touristische-friedensfahrt-x-gorlitz@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Internationale Touristische Friedensfahrt
+LOCATION:Görlitz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttps://www.itf-radreise
+ n.de/
+TRANSP:TRANSPARENT
+URL:https://www.itf-radreisen.de/
+END:VEVENT
+END:VCALENDAR

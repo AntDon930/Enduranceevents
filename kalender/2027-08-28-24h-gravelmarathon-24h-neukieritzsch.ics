@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-24h-gravelmarathon-24h-neukieritzsch@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:24h Gravelmarathon – Gravel Race
+LOCATION:Neukieritzsch\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 24 h\nhttp://www.tretpirate
+ n.de
+TRANSP:TRANSPARENT
+URL:http://www.tretpiraten.de
+END:VEVENT
+END:VCALENDAR

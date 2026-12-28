@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-24h-merzdorf-24h-merzdorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:24h Merzdorf
+LOCATION:Merzdorf\, Deutschland
+DESCRIPTION:Sportart: Schwimmen\nLänge: 24 h\nhttps://oazis.app/en/event/2
+ 4-stunden-schwimmen-grossthiemig
+TRANSP:TRANSPARENT
+URL:https://oazis.app/en/event/24-stunden-schwimmen-grossthiemig
+END:VEVENT
+END:VCALENDAR

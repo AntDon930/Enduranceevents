@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-24-roe-cross-herbstlauf-x-heidenfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Roe-Cross Herbstlauf
+LOCATION:Heidenfeld\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://roe-cross.de/
+TRANSP:TRANSPARENT
+URL:https://roe-cross.de/
+END:VEVENT
+END:VCALENDAR

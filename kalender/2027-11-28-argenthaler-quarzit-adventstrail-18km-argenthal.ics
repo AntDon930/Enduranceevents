@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-28-argenthaler-quarzit-adventstrail-18km-argenthal@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Argenthaler Quarzit Adventstrail
+LOCATION:Argenthal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 18 km\nhttps://www.llghunsrue
+ ck.de/adventstrail/
+TRANSP:TRANSPARENT
+URL:https://www.llghunsrueck.de/adventstrail/
+END:VEVENT
+END:VCALENDAR

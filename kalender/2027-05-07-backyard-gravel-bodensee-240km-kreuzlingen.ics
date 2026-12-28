@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-07-backyard-gravel-bodensee-240km-kreuzlingen@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:BACKYARD GRAVEL Bodensee – Bikepacking Zwei Tage 240 km
+LOCATION:Kreuzlingen\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 240 km\nhttps://bodensee.ba
+ ckyardgravel.com/
+TRANSP:TRANSPARENT
+URL:https://bodensee.backyardgravel.com/
+END:VEVENT
+END:VCALENDAR

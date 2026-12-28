@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-15-strongdog-wild-dirty-north-8km-westergellersen@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:StrongDog Wild & Dirty North
+LOCATION:Westergellersen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://strongdog.de/e
+ vent/wild-dirty-north-2027/
+TRANSP:TRANSPARENT
+URL:https://strongdog.de/event/wild-dirty-north-2027/
+END:VEVENT
+END:VCALENDAR

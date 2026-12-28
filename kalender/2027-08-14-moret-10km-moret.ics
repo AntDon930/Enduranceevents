@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-moret-10km-moret@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Moret
+LOCATION:Moret\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 10 km\nhttps://www.vf
+ l-muenster.de/
+TRANSP:TRANSPARENT
+URL:https://www.vfl-muenster.de/
+END:VEVENT
+END:VCALENDAR

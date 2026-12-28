@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-flecker-tunnellauf-10km-freudenberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Flecker Tunnellauf
+LOCATION:Freudenberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ausdauer-cup.
+ de/termine#freudenberg
+TRANSP:TRANSPARENT
+URL:https://ausdauer-cup.de/termine#freudenberg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-fraunhofer-kriterium-22km-straubing@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Fraunhofer Kriterium – Jedermannrennen 22 km (Termin vorläufig)
+LOCATION:Straubing\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 22 km\nhttps://rsc-straubing.de/
+TRANSP:TRANSPARENT
+URL:https://rsc-straubing.de/
+END:VEVENT
+END:VCALENDAR

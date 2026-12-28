@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-herbstwaldlauf-des-ski-club-fretter-20km-finnentrop@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Herbstwaldlauf des Ski-Club Fretter – 20 km Mountainbike
+LOCATION:Finnentrop\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 20 km\nhttps://www.la
+ c-veltins-hochsauerland.de/de/veranstaltungen/termine/63-Herbstwaldlauf.p
+ hp?splitId=2&from=2027-09-04%2014:30:00&to=2027-09-04%2016:00:00
+TRANSP:TRANSPARENT
+URL:https://www.lac-veltins-hochsauerland.de/de/veranstaltungen/termine/63
+ -Herbstwaldlauf.php?splitId=2&from=2027-09-04%2014:30:00&to=2027-09-04%20
+ 16:00:00
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-01-trail-tarmac-pursuit-240km-st-gallen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Trail & Tarmac Pursuit
+LOCATION:St. Gallen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 240 km\nhttps://trailtarmacpu
+ rsuit.com/
+TRANSP:TRANSPARENT
+URL:https://trailtarmacpursuit.com/
+END:VEVENT
+END:VCALENDAR

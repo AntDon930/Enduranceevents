@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-silvesterlauf-westerhausen-6km-westerhausen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvesterlauf Westerhausen
+LOCATION:Westerhausen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://tsvwesterhause
+ n.de/tsv-events/silvesterlauf
+TRANSP:TRANSPARENT
+URL:https://tsvwesterhausen.de/tsv-events/silvesterlauf
+END:VEVENT
+END:VCALENDAR

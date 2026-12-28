@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-ville-lauf-im-naturpark-rheinland-10km-weilerswist@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Ville-Lauf im Naturpark Rheinland – 10 km Lauf auf zwei Runden
+LOCATION:Weilerswist\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.lc-weiler
+ swist.de/seite/728740/villelauf.html
+TRANSP:TRANSPARENT
+URL:https://www.lc-weilerswist.de/seite/728740/villelauf.html
+END:VEVENT
+END:VCALENDAR

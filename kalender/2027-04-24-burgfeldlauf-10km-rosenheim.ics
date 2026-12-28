@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-burgfeldlauf-10km-rosenheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Burgfeldlauf – Hauptlauf ( 5 km und 10 km Rundkurs)
+LOCATION:Rosenheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://burgfeldlauf.
+ skiclub-aising-pang.de/
+TRANSP:TRANSPARENT
+URL:https://burgfeldlauf.skiclub-aising-pang.de/
+END:VEVENT
+END:VCALENDAR

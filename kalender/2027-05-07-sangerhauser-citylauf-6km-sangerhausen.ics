@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Sangerhäuser Citylauf – 6 km City Runde
 LOCATION:Sangerhausen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://ladv.de/aussch
- reibung/detail/49634/1.-Sangerh%C3%A4user-Citylauf-Sangerhausen.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.asv-sanger
+ hausen.de/sangerhaeuser-citylauf/
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/49634/1.-Sangerh%C3%A4user-Cityla
- uf-Sangerhausen.htm
+URL:https://www.asv-sangerhausen.de/sangerhaeuser-citylauf/
 END:VEVENT
 END:VCALENDAR
