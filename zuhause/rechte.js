@@ -69,9 +69,11 @@
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     verwalten: (ich) => ich.rolle === 'verwaltung',
     freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
+    /* Ist beim Haus nichts vereinbart, gilt der allgemeine Wert. */
+    grenze: (S, hausId) => { const h = S.haeuser.find((x) => x.id === hausId); return h && h.grenze != null ? h.grenze : S.grenze; },
     /* Über der Grenze fragt die App zuerst den Vermieter. Notfälle, eigene
      * Aufträge des Vermieters, Arbeiten am Haus und was jemand anderes zahlt, werden direkt beauftragt. */
-    naechsterStatus: (S, m, kosten, notfall, zahlt) => ((zahlt || 'vermieter') === 'vermieter' && m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > S.grenze ? 'freigabe' : 'beauftragt')
+    naechsterStatus: (S, m, kosten, notfall, zahlt) => ((zahlt || 'vermieter') === 'vermieter' && m.art === 'schaden' && m.wohnung && !notfall && !m.freigegeben && kosten > R.grenze(S, m.haus) ? 'freigabe' : 'beauftragt')
   };
   if (typeof module !== 'undefined') module.exports = R; else G.ZuhauseRechte = R;
 })(typeof window !== 'undefined' ? window : globalThis);

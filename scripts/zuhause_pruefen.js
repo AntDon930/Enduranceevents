@@ -93,7 +93,7 @@ S.haeuser.forEach((h) => {
 /* Lückenloser Verlauf: jeder Schritt bis zum heutigen Status steht drin, in der richtigen Reihenfolge. */
 D.beispieldaten().meldungen.forEach((x) => {
   const t = x.verlauf.map((v) => v.text), hat = (a) => t.some((y) => y.startsWith(a));
-  assert(hat(x.art === 'auftrag' ? 'Auftrag erteilt' : 'Gemeldet'), x.id);
+  assert(hat(x.art === 'auftrag' ? 'Auftrag erteilt' : x.notfall ? 'Als Notfall gemeldet' : 'Gemeldet'), x.id);
   if (x.status !== 'beantragt') assert(hat('Gesehen und in Bearbeitung'), x.id);
   if (x.status === 'freigabe') assert(hat('Freigabe beim Vermieter angefragt'), x.id);
   if (['beauftragt', 'abgeschlossen'].includes(x.status)) assert(hat('Beauftragt: '), x.id);
@@ -124,6 +124,15 @@ assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.le
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 251, false), 'freigabe');
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'beauftragt');
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 900, true), 'beauftragt');
+/* Je Haus einstellbar, die anderen Häuser behalten den Standard; 0 heißt: immer fragen. */
+const hausG = S.haeuser.find((h) => h.id === m('m2').haus), andereG = S.haeuser.find((h) => h !== hausG);
+hausG.grenze = 500;
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 500, false), 'beauftragt');
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 501, false), 'freigabe');
+assert.strictEqual(R.grenze(S, andereG.id), 250);
+hausG.grenze = 0;
+assert.strictEqual(R.naechsterStatus(S, m('m2'), 1, false), 'freigabe');
+delete hausG.grenze;
 assert.strictEqual(R.naechsterStatus(S, m('m4'), 900, false), 'beauftragt');
 assert.strictEqual(R.naechsterStatus(S, m('m3'), 900, false), 'beauftragt');
 

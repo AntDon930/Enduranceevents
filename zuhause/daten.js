@@ -13,6 +13,7 @@
   const vonIso = (s) => new Date(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), 12);
   function tag(n) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return iso(d); }
   const zeit = (n, uhr) => tag(n) + 'T' + uhr;
+  const vorMinuten = (n) => { const d = new Date(Date.now() - n * 60000); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); };
   /* Hausbesuche fallen nicht aufs Wochenende. */
   const werktag = (n, uhr) => { const w = new Date(tag(n) + 'T12:00').getDay(); return zeit(n + (w === 6 ? 2 : w === 0 ? 1 : 0), uhr); };
 
@@ -189,6 +190,7 @@
     garage('lg3', 'l', 'Stellplatz 1', 'Stellplatz im Freien', 'seidl');
     garage('ag1', 'a', 'Duplex 1', 'Duplex-Parker', 'falk', { selbst: true });
 
+    const vorhin = vorMinuten(35);
     return {
       haeuser: [
         { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
@@ -211,6 +213,8 @@
           verlauf: [{ zeit: zeit(-2, '17:20'), wer: 'wirth', text: 'Gemeldet' }, { zeit: zeit(-1, '08:25'), wer: 'brandt', text: 'Gesehen und in Bearbeitung' }, { zeit: zeit(-1, '08:30'), wer: 'brandt', text: 'Beauftragt: Hausmeister' }] },
         { id: 'm7', art: 'schaden', haus: 'k', wohnung: null, titel: 'Kellertür klemmt', text: 'Das Schloss lässt sich kaum drehen.', von: 'winter', zeit: zeit(-34, '10:05'), status: 'abgeschlossen', kosten: 95, firma: 'Schlosserei Adler', auftragnehmer: 'adler', fotos: [],
           verlauf: [{ zeit: zeit(-34, '10:05'), wer: 'winter', text: 'Gemeldet' }, { zeit: zeit(-33, '08:05'), wer: 'brandt', text: 'Gesehen und in Bearbeitung' }, { zeit: zeit(-33, '08:20'), wer: 'brandt', text: 'Beauftragt: Schlosserei Adler' }, { zeit: zeit(-30, '14:00'), wer: 'brandt', text: 'Geschlossen. Das Schloss ist getauscht.' }] },
+        { id: 'm8', art: 'schaden', haus: 'k', wohnung: 'k4', mieter: 'ostler', notfall: true, titel: 'Wasser läuft durch die Decke', text: 'Im Bad läuft Wasser aus der Decke, der Boden steht schon unter Wasser.', von: 'ostler', zeit: vorhin, status: 'beantragt', kosten: null, firma: '', fotos: [],
+          verlauf: [{ zeit: vorhin, wer: 'ostler', text: 'Als Notfall gemeldet' }] },
         { id: 'm5', art: 'schaden', haus: 'k', wohnung: null, titel: 'Müll wurde nicht abgeholt', text: 'Die Papiertonne ist seit letzter Woche voll.', von: 'winter', zeit: zeit(-1, '07:35'), status: 'beantragt', kosten: null, firma: '', fotos: [],
           verlauf: [{ zeit: zeit(-1, '07:35'), wer: 'winter', text: 'Gemeldet' }] }
       ],
@@ -257,7 +261,7 @@
         { id: 'd23', haus: 'a', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-01-01', von: 'brandt', auszug: vertrag('30 €') },
         { id: 'd24', haus: 'k', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-04-01', von: 'brandt', auszug: vertrag('28 €') },
         { id: 'd21', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Protokoll Heizungsbau Klein', art: 'Protokoll', datum: tag(-2), von: 'brandt' },
-        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt' },
+        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt', neu: true },
         { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd18', haus: 'l', thema: 'Dach erneuern', titel: 'Vergleich der Angebote mit Empfehlung', art: 'Empfehlung', fuer: 'vermieter', datum: tag(-6), von: 'brandt' },
         { id: 'd19', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Dachdeckerei Nord', art: 'Angebot', fuer: 'vermieter', datum: tag(-12), von: 'brandt' },
