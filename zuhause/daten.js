@@ -178,7 +178,11 @@
     ['a', 'a2', null, 'Stadtkasse', 'Grundsteuer für ein Quartal', [['Grundsteuer', 74]], 44, true, true, 'Steuern, Gebühren', 'seidl'],
     ['l', 'l6', null, 'Beispielversicherung', 'Haftpflicht für Vermieter', [['Jahresbeitrag', 96]], 110, true, true, 'Versicherung', 'seidl'],
     ['a', 'a2', null, 'Finanzamt', 'Grunderwerbsteuer', [['Grunderwerbsteuer', 7350]], '2019-11-18', true, true, 'Kauf der Immobilie', 'seidl'],
-    ['a', 'a2', null, 'Notariat', 'Kaufvertrag und Grundbuch', [['Beurkundung und Grundbuch', 1680]], '2019-09-30', true, false, 'Kauf der Immobilie', 'seidl']
+    ['a', 'a2', null, 'Notariat', 'Kaufvertrag und Grundbuch', [['Beurkundung und Grundbuch', 1680]], '2019-09-30', true, false, 'Kauf der Immobilie', 'seidl'],
+    ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 1. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 20.500 kWh', 2050]], 'VJ-07-08', true],
+    ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 2. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 18.900 kWh', 1890]], 'VJ-12-20', true],
+    ['l', null, null, 'Messdienst Kern', 'Heizkosten erfasst und abgerechnet', [['Ablesung und Abrechnung, 8 Wohnungen', 260]], 'VJ-12-28', true],
+    ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 1. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 21.400 kWh', 2140]], 172, true]
   ];
   const rund = (n) => Math.round(n * 100) / 100;
   /* Aufstellung einer Beispielrechnung: Positionen und Netto, dazu 19 % Umsatzsteuer, wenn sie anfällt. */
@@ -186,21 +190,45 @@
     const netto = r.frei ? r.betrag : rund(r.betrag / 1.19), i = r.text.indexOf(', ');
     return { firma: i < 0 ? r.text : r.text.slice(0, i), leistung: i < 0 ? '' : r.text.slice(i + 2), nr: 'RE-' + r.datum.slice(0, 4) + '-' + String(100 + +r.id.replace(/\D/g, '')), positionen: r.positionen || [[i < 0 ? r.text : r.text.slice(i + 2).replace(/^./, (c) => c.toUpperCase()), netto]], netto: netto, steuer: rund(r.betrag - netto) };
   }
-  /* Eine Rechnung für das ganze Haus auf die Eigentümer verteilt, nach Miteigentumsanteil. Auf den Cent genau: Was beim
-   * Runden übrig bleibt, bekommt, wer am meisten abgerundet wurde. Fehlen Anteile im Haus, bleibt der Rest unverteilt. */
+  /* Kostenarten und wie sie auf die Wohnungen verteilt werden. Je Haus und je Rechnung lässt sich der Schlüssel ändern. */
+  const HEIZUNG = 'Heizung und Wasser';
+  const ARTEN = ['Reparatur', 'Wartung', HEIZUNG, 'Versicherung', 'Steuern, Gebühren', 'Einrichtung', 'Kauf der Immobilie', 'Sonstiges'];
+  const artVon = (r) => r.art || (/heizkosten|fernwärme|heizöl|\bgas\b/i.test(r.text) ? HEIZUNG : /wartung|prüf|ablesung|filter/i.test(r.text) ? 'Wartung' : /versicherung/i.test(r.text) ? 'Versicherung' : 'Reparatur');
+  const SCHLUESSEL = { mea: 'Miteigentumsanteil', flaeche: 'Wohnfläche', einheit: 'Gleich je Wohnung', heizung: 'Heizkostenabrechnung' };
+  const standardSchluessel = (S, hausId, art) => ((S.haeuser.find((h) => h.id === hausId) || {}).schluessel || {})[art] || (art === HEIZUNG ? 'heizung' : 'mea');
+  const schluesselVon = (S, r) => r.schluessel || standardSchluessel(S, r.haus, artVon(r));
+  const jahrVon = (r) => r.heizkosten || r.datum.slice(0, 4);
+  const heizAbrechnung = (S, hausId, jahr) => S.rechnungen.find((r) => r.haus === hausId && r.heizkosten === String(jahr));
+  /* Eine Rechnung für das ganze Haus auf die Wohnungen verteilt, auf den Cent genau: Was beim Runden übrig bleibt, bekommt,
+   * wer am meisten abgerundet wurde. Fehlen Miteigentumsanteile, bleibt der Rest unverteilt.
+   * Heizkosten: Was der Messdienst je Wohnung berechnet hat, gilt genau so. Die einzelnen Rechnungen des Jahres stecken
+   * darin und zählen dann nicht noch einmal (`enthalten`). Bis die Abrechnung da ist, wird vorläufig nach Wohnfläche verteilt. */
+  function jeWohnung(S, r) {
+    const h = S.haeuser.find((x) => x.id === r.haus), ws = S.wohnungen.filter((w) => w.haus === r.haus), wohnen = ws.filter((w) => w.art !== 'garage');
+    if (r.heizkosten) return { schluessel: 'heizung', summe: r.betrag, zeilen: wohnen.filter((w) => r.einzeln[w.id]).map((w) => ({ wohnung: w.id, vermieter: w.vermieter, teil: r.einzeln[w.id], betrag: r.einzeln[w.id] })) };
+    let k = schluesselVon(S, r), vorlaeufig = false;
+    if (k === 'heizung') { if (heizAbrechnung(S, r.haus, jahrVon(r))) return { schluessel: k, enthalten: true, summe: 0, zeilen: [] }; vorlaeufig = true; }
+    const teil = k === 'mea' ? (w) => w.mea || 0 : k === 'einheit' ? (w) => (w.art === 'garage' ? 0 : 1) : (w) => (w.art === 'garage' ? 0 : w.qm || 0);
+    const da = ws.filter(teil), alle = rund(da.reduce((n, w) => n + teil(w), 0)), summe = k === 'mea' ? h.nenner || 1000 : alle, cent = Math.round(r.betrag * 100);
+    const z = da.map((w) => { const genau = cent * teil(w) / summe, ganz = Math.floor(genau + 1e-9); return { wohnung: w.id, vermieter: w.vermieter, teil: teil(w), cent: ganz, rest: genau - ganz }; });
+    if (alle === summe) { let uebrig = cent - z.reduce((n, x) => n + x.cent, 0); z.slice().sort((a, b) => b.rest - a.rest).forEach((x) => { if (uebrig > 0) { x.cent += 1; uebrig -= 1; } }); } else z.forEach((x) => { x.cent = Math.round(x.cent + x.rest); });
+    return { schluessel: k, vorlaeufig: vorlaeufig, summe: summe, zeilen: z.map((x) => ({ wohnung: x.wohnung, vermieter: x.vermieter, teil: x.teil, betrag: x.cent / 100 })) };
+  }
+  /* Dasselbe je Eigentümer zusammengezählt. */
   function verteilung(S, r) {
-    const h = S.haeuser.find((x) => x.id === r.haus), nenner = h.nenner || 1000, je = {};
-    S.wohnungen.forEach((w) => { if (w.haus === r.haus && w.mea) je[w.vermieter] = rund((je[w.vermieter] || 0) + w.mea); });
-    const cent = Math.round(r.betrag * 100), aus = Object.keys(je).map((v) => { const genau = cent * je[v] / nenner; return { vermieter: v, mea: je[v], nenner: nenner, cent: Math.floor(genau + 1e-9), rest: genau - Math.floor(genau + 1e-9) }; });
-    if (rund(aus.reduce((a, x) => a + x.mea, 0)) === nenner) { let uebrig = cent - aus.reduce((a, x) => a + x.cent, 0); aus.slice().sort((a, b) => b.rest - a.rest || (a.vermieter < b.vermieter ? -1 : 1)).forEach((x) => { if (uebrig > 0) { x.cent += 1; uebrig -= 1; } }); } else aus.forEach((x) => { x.cent = Math.round(x.cent + x.rest); });
-    return aus.map((x) => ({ vermieter: x.vermieter, mea: x.mea, nenner: x.nenner, betrag: x.cent / 100 })).sort((a, b) => b.mea - a.mea);
+    const v = jeWohnung(S, r), je = {};
+    v.zeilen.forEach((z) => { const x = je[z.vermieter] = je[z.vermieter] || { vermieter: z.vermieter, teil: 0, betrag: 0, wohnungen: 0 }; x.teil = rund(x.teil + z.teil); x.betrag = rund(x.betrag + z.betrag); x.wohnungen += 1; });
+    return Object.assign({}, v, { zeilen: Object.values(je).sort((a, b) => b.betrag - a.betrag) });
   }
   const zahlbarBis = (r) => plusTage(r.datum, 14);
 
   function beispieldaten() {
     const S = rohdaten(), nr = ((n) => (x) => x + 'w' + (n += 1))(0);
     S.rechnungen.forEach((r) => { r.beispiel = true; });
-    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6] : tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10], text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); });
+    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6].replace('VJ', new Date().getFullYear() - 1) : tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10], text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); });
+    /* Heizkostenabrechnung des Vorjahres vom Messdienst: zusammen genau die drei Rechnungen dieses Jahres */
+    { const vj = String(new Date().getFullYear() - 1), im = tag(-1) < (+vj + 1) + '-02-20' ? tag(-1) : (+vj + 1) + '-02-20', je = [602.1, 748.3, 571.45, 705.2, 588.9, 812.65, 498.35, 685.25];
+      S.rechnungen.push({ id: 'h1', haus: 'l', heizkosten: vj, art: HEIZUNG, text: 'Heizkostenabrechnung ' + vj, einzeln: Object.fromEntries(je.map((b, i) => ['l' + (i + 1), b])), betrag: rund(je.reduce((a, b) => a + b, 0)), datum: im, bezahlt: true, beispiel: true }); }
     leistungenFestlegen(S, 'a', { duplex: '12', tor: '12', dach: '12' }, tag(0), nr, { tor: tag(-240), dach: tag(-100) });
     leistungenFestlegen(S, 'l', { heizung: '12', loescher: '24', rwa: '12' }, tag(0), nr, { loescher: tag(-300), rwa: tag(-150) });
     return S;
@@ -426,6 +454,6 @@
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 
-  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
+  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

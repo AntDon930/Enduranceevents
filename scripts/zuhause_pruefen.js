@@ -222,10 +222,18 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
 assert(S.rechnungen.filter((x) => x.eigen).every((x) => !R.gemeinschaft(x)) && !R.gemeinschaft({ haus: 'l', eigen: 'seidl' }));
 /* Miteigentumsanteile: je Haus 1000, und die Teile einer Rechnung ergeben auf den Cent den ganzen Betrag. */
 S.haeuser.forEach((h) => assert.strictEqual(S.wohnungen.filter((w) => w.haus === h.id).reduce((n, w) => n + (w.mea || 0), 0), 1000, h.id));
-{ const X = { haeuser: [{ id: 'x' }], wohnungen: [['a', 333], ['b', 333], ['c', 334]].map((w) => ({ haus: 'x', vermieter: w[0], mea: w[1] })) };
-  [100, 0.01, 99.99, 1480, 361.76].forEach((betrag) => assert.strictEqual(Math.round(D.verteilung(X, { haus: 'x', betrag: betrag }).reduce((n, v) => n + v.betrag, 0) * 100), Math.round(betrag * 100)));
-  const Y = { haeuser: [{ id: 'x' }], wohnungen: [{ haus: 'x', vermieter: 'a', mea: 50 }] };
-  assert.deepStrictEqual(D.verteilung(Y, { haus: 'x', betrag: 1480 }), [{ vermieter: 'a', mea: 50, nenner: 1000, betrag: 74 }]); }
+{ const W = (v, mea, qm, art) => ({ id: v + mea, haus: 'x', vermieter: v, mea: mea, qm: qm, art: art }), X = { haeuser: [{ id: 'x' }], rechnungen: [], wohnungen: [W('a', 333, 50), W('b', 333, 70), W('c', 334, 81)] }, cent = (v) => Math.round(v.zeilen.reduce((n, z) => n + z.betrag, 0) * 100);
+  ['mea', 'flaeche', 'einheit'].forEach((k) => [100, 0.01, 99.99, 1480, 361.76].forEach((b) => { const r = { haus: 'x', betrag: b, datum: '2026-03-01', text: 'x', schluessel: k }; assert.strictEqual(cent(D.jeWohnung(X, r)), Math.round(b * 100)); assert.strictEqual(cent(D.verteilung(X, r)), Math.round(b * 100)); }));
+  const Y = { haeuser: [{ id: 'x' }], rechnungen: [], wohnungen: [W('a', 50, 60)] };
+  assert.strictEqual(D.verteilung(Y, { haus: 'x', betrag: 1480, datum: '2026-03-01', text: 'Versicherung' }).zeilen[0].betrag, 74);
+  /* Heizkosten: erst vorläufig nach Wohnfläche, nach der Abrechnung zählen nur noch deren Beträge, nicht beides. */
+  const gas = { haus: 'x', betrag: 201, datum: '2026-05-01', text: 'Stadtwerke, Gas' };
+  X.rechnungen = [gas]; assert(D.artVon(gas) === D.HEIZUNG && D.jeWohnung(X, gas).vorlaeufig && D.jeWohnung(X, gas).zeilen[0].betrag === 50);
+  const ab = { haus: 'x', heizkosten: '2026', betrag: 201, datum: '2027-02-01', text: 'Heizkostenabrechnung 2026', einzeln: { a333: 20, b333: 80, c334: 101 } };
+  X.rechnungen.push(ab); assert(D.jeWohnung(X, gas).enthalten && !D.jeWohnung(X, gas).zeilen.length); assert.deepStrictEqual(D.verteilung(X, ab).zeilen.map((z) => z.betrag), [101, 80, 20]); assert.strictEqual(D.jahrVon(ab), '2026');
+  X.haeuser[0].schluessel = { Reparatur: 'einheit' }; assert.strictEqual(D.schluesselVon(X, { haus: 'x', text: 'Dach', datum: '2026-01-01' }), 'einheit'); }
+/* Beispiel: Die Heizkostenabrechnung ergibt genau die Rechnungen des Jahres. */
+{ const h = S.rechnungen.find((r) => r.heizkosten), teile = S.rechnungen.filter((r) => D.jeWohnung(S, Object.assign({ einzeln: {} }, r)).enthalten && R.gemeinschaft(r)); assert.strictEqual(Math.round(teile.reduce((n, r) => n + r.betrag, 0) * 100), Math.round(h.betrag * 100)); assert.strictEqual(teile.length, 3); }
 /* Selbst Eingetragenes sieht nur der Vermieter, auch die Hausverwaltung nicht. */
 assert(S.rechnungen.some((x) => x.eigen) && S.rechnungen.filter((x) => x.eigen).every((x) => S.personen.every((w) => R.rechnung(S, w, x) === (w.id === x.eigen))));
 /* PDF: Die Verweistabelle muss auf den Anfang jedes Objekts zeigen, Umlaute und Klammern müssen stimmen. */

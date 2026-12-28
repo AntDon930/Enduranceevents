@@ -174,6 +174,13 @@ span.abhaken.rot-text svg { color: var(--rot-text); }
 .tafel thead th { font-size: .8125rem; line-height: 1.25; font-weight: 600; color: var(--grau); vertical-align: bottom; }
 .tafel tbody a { display: block; font-weight: 600; text-decoration: none; }
 .tafel tbody a:hover { text-decoration: underline; }
+tr.summe th, tr.summe td { font-weight: 650; border-bottom: 0; }
+.tafel th small { display: block; font-size: .8125rem; font-weight: 400; color: var(--grau); }
+.tafel tbody th { font-weight: 600; }
+.tafel { overflow-x: auto; }
+.tafel td { hyphens: auto; }
+.tafel.breit td { white-space: nowrap; }
+section > .wege { margin: 12px 0 4px; }
 @media (max-width: 600px) { .nur-breit { display: none; } }
 @media (max-width: 370px) { .kennzahl { padding: 12px; } .kennzahl b { font-size: 1.5rem; } .tafel { font-size: .875rem; } .tafel th, .tafel td { padding-left: 6px; } .tafel thead th { font-size: .75rem; } .balken a { grid-template-columns: 8.5rem minmax(0, 1fr) 1.25rem; font-size: .9375rem; } }
 .notruf { margin: 0 0 18px; padding: 14px 16px; border-radius: var(--rund); background: var(--rot-hell); }
