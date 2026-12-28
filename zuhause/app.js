@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-25', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-26', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -453,15 +453,10 @@
       themen.map((t) => teil(esc(t), da.filter((d) => d.thema === t).map((d) => dokumentZeile(d)), '')).join('');
   }
   /* Je Haus links die Mieter, rechts was für das ganze Haus gilt. Angebote und Aushänge stehen auf der Seite des Hauses. */
-  /* Oben die Rechnungen auf einen Blick, darunter je Haus die Mieter und das Haus. */
-  function rechnungsBlick() {
-    const rs = meineRechnungen(), jahr = +heute().slice(0, 4), im = (j) => rs.filter((r) => r.datum.startsWith(String(j))), offen1 = rs.filter((r) => !r.bezahlt);
-    const kachel = (betrag, text, dazu, j) => '<a class="kennzahl" href="#/rechnungen' + (j ? '//' + j : '') + '"><b>' + esc(euro(betrag)) + '</b><span>' + esc(text) + '</span><small>' + esc(dazu) + '</small></a>';
-    return abschnitt('Rechnungen', '<div class="kennzahlen drei">' + kachel(summeVon(im(jahr)), 'im Jahr ' + jahr, anzahlRechnungen(im(jahr).length), jahr) + kachel(summeVon(im(jahr - 1)), 'im Jahr ' + (jahr - 1), anzahlRechnungen(im(jahr - 1).length), jahr - 1) + kachel(summeVon(offen1), 'noch offen', anzahlRechnungen(offen1.length)) + '</div>', plus('rechnung', 'Eintragen'), '#/rechnungen');
-  }
-  const dokumenteJeMieter = () => seite('Dokumente', 'Rechnungen, Mieter und Häuser') + rechnungsBlick() + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
+  /* Nur Dokumente; die Rechnungen haben ihren eigenen Menüpunkt. */
+  const dokumenteJeMieter = () => seite('Dokumente', 'Links die Mieter, rechts das Haus') + meineHaeuser().map((h) => abschnitt(hausName(h), '<div class="spalten"><div>' +
     teil('Mieter', wohnungen(h.id).concat(garagen(h.id)).filter((w) => R.meine(S, ich, w.id) && mieterVon(w.id)).map((w) => '<a class="zeile" href="#/dokumente/alle/' + esc(w.id) + '">' + (istGarage(w) ? garageBild : haushaltBild(mieterVon(w.id))) + '<div><b>' + esc(mieterVon(w.id).name) + '</b><small>' + esc(w.lage) + '</small></div>' + I.weiter + '</a>'), 'Zurzeit kein Mieter.') + '</div><div>' +
-    teil('Haus', termine(h.id).filter(istVersammlung).map(vollmachtZeile).concat(hausDokumente(h.id).filter((d) => !d.thema && d.art !== 'Bekanntmachung').map((d) => dokumentZeile(d))), 'Noch keine Dokumente.') + rechnungenVerweis(h.id) + '</div></div>')).join('');
+    teil('Haus', termine(h.id).filter(istVersammlung).map(vollmachtZeile).concat(hausDokumente(h.id).filter((d) => !d.thema && d.art !== 'Bekanntmachung').map((d) => dokumentZeile(d))), 'Noch keine Dokumente.') + '</div></div>')).join('');
   const istVersammlung = (t) => t.titel === 'Eigentümerversammlung' && ['vermieter', 'verwaltung'].includes(ich.rolle);
   const vollmachtZeile = (t) => '<button type="button" class="zeile" data-a="vollmacht" data-id="' + esc(t.id) + '">' + I.dokument + '<div><b>Vollmacht für die Eigentümerversammlung</b><small>' + esc('Am ' + datum(t.start) + ' · fertig ausgefüllt zum Unterschreiben') + '</small></div></button>';
   /* Die Vollmacht für genau eine Versammlung. Nach § 25 Abs. 3 WEG genügt Textform, die Unterschrift ist trotzdem vorgesehen.
@@ -492,24 +487,27 @@
   }
   /* Rechnungen des Vermieters: gesammelt auf einer Seite, von jedem Haus aus schon nach dem Haus gefiltert. */
   const meineRechnungen = (hId) => S.rechnungen.filter((r) => R.rechnung(S, ich, r) && (!hId || r.haus === hId)).sort(neuesteZuerst('datum'));
-  const summeVon = (rs) => rs.reduce((s, r) => s + r.betrag, 0);
+  /* Der Vermieter sieht bei Rechnungen für das ganze Haus den Betrag, der auf seine Wohnungen entfällt. */
+  const meinAnteil = (hId) => S.wohnungen.filter((w) => w.haus === hId && w.vermieter === ich.id && w.mea).reduce((n, w) => Math.round((n + w.mea) * 100) / 100, 0);
+  const nennerVon = (hId) => hausVon(hId).nenner || 1000;
+  const zahl2 = (n) => n.toLocaleString('de-DE', { maximumFractionDigits: 2, useGrouping: false });
+  const anteilText = (mea, hId) => zahl2(mea) + '/' + zahl2(nennerVon(hId)) + ' (' + (mea / nennerVon(hId) * 100).toLocaleString('de-DE', { maximumFractionDigits: 2 }) + ' %)';
+  const anteilig = (r) => ich.rolle === 'vermieter' && R.gemeinschaft(r);
+  const meinBetrag = (r) => (anteilig(r) ? (D.verteilung(S, r).find((x) => x.vermieter === ich.id) || { betrag: 0 }).betrag : r.betrag);
+  const summeVon = (rs) => Math.round(rs.reduce((s, r) => s + meinBetrag(r), 0) * 100) / 100;
   /* Für die Übersicht: wofür das Geld ausgegeben wurde. Ohne Angabe entscheidet der Text. */
   const RECHNUNGSARTEN = ['Reparatur', 'Wartung', 'Versicherung', 'Steuern, Gebühren', 'Einrichtung', 'Sonstiges'];
   const rechnungsArt = (r) => r.art || (/wartung|prüf|ablesung|filter/i.test(r.text) ? RECHNUNGSARTEN[1] : /versicherung/i.test(r.text) ? RECHNUNGSARTEN[2] : RECHNUNGSARTEN[0]);
-  const summeJe = (rs, was) => Object.entries(rs.reduce((o, r) => { o[was(r)] = (o[was(r)] || 0) + r.betrag; return o; }, {}));
+  const summeJe = (rs, was) => Object.entries(rs.reduce((o, r) => { o[was(r)] = (o[was(r)] || 0) + meinBetrag(r); return o; }, {}));
   const anzahlRechnungen = (n) => (n === 1 ? '1 Rechnung' : n + ' Rechnungen');
-  function rechnungenVerweis(hId) {
-    const rs = meineRechnungen(hId);
-    return teil('Rechnungen', rs.length ? ['<a class="zeile" href="#/rechnungen/' + esc(hId) + '">' + I.abrechnung + '<div><b>' + anzahlRechnungen(rs.length) + '</b><small>' + esc('Zusammen ' + euro(summeVon(rs))) + '</small></div>' + I.weiter + '</a>'] : [], 'Noch keine Rechnungen.');
-  }
   /* Was die Seite gerade zeigt; dieselbe Auswahl landet in der heruntergeladenen Liste. */
-  function rechnungsAuswahl(hId, jahr0) {
+  function rechnungsAuswahl(hId) {
     const alle = meineRechnungen(), jahre = [...new Set(alle.map((r) => r.datum.slice(0, 4)))].sort().reverse(), f = statusFilter;
-    const haus = f['r-haus'] === undefined ? hId || '' : f['r-haus'], jahr = f['r-jahr'] === undefined ? (jahre.includes(jahr0) ? jahr0 : '') : f['r-jahr'], art = f['r-art'] || '', sort = f['r-sort'] || 'haus';
-    const rs = alle.filter((r) => (!haus || r.haus === haus) && (!jahr || r.datum.startsWith(jahr)) && (!art || rechnungsArt(r) === art));
+    const haus = f['r-haus'] === undefined ? hId || '' : f['r-haus'], jahr = f['r-jahr'] || '', art = f['r-art'] || '', ws = [...new Set(alle.filter((r) => r.wohnung && (!haus || r.haus === haus)).map((r) => r.wohnung))], wohnung = f['r-wohnung'] === 'haus' || ws.includes(f['r-wohnung']) ? f['r-wohnung'] : '', sort = f['r-sort'] || 'haus';
+    const rs = alle.filter((r) => (!haus || r.haus === haus) && (!jahr || r.datum.startsWith(jahr)) && (!art || rechnungsArt(r) === art) && (!wohnung || (wohnung === 'haus' ? !r.wohnung : r.wohnung === wohnung)));
     if (sort === 'alt') rs.reverse();
     if (sort === 'haus') rs.sort((a, b) => hausName(hausVon(a.haus)).localeCompare(hausName(hausVon(b.haus)), 'de') || (a.datum < b.datum ? 1 : -1));
-    return { alle: alle, jahre: jahre, haus: haus, jahr: jahr, art: art, sort: sort, rs: rs };
+    return { alle: alle, jahre: jahre, haus: haus, jahr: jahr, art: art, ws: ws, wohnung: wohnung, sort: sort, rs: rs };
   }
   const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const ds = ordnerInhalt(o[0], wId), n = ds.length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + (ds.some(neuesDokument) ? NEU : '') + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
   /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
@@ -634,15 +632,15 @@
         (hm ? '' : '<div>' + kontakteFuer({ titel: t.text, haus: t.haus, beruf: l && l.beruf }, (p) => (geplanter ? '' : termin(p, 'kontaktweg')), frueher) + '</div>') + '</div>';
     },
     /* Für die Steuer: alle Rechnungen an einem Ort, nach Haus, Jahr und Datum. */
-    rechnungen(hId, jahr0) {
+    rechnungen(hId) {
       if (ich.rolle !== 'vermieter' || (hId && !meineHaeuser().some((h) => h.id === hId))) return SEITEN.fehlt();
-      const a = rechnungsAuswahl(hId, jahr0), wahl = (k, name, opt, wert) => '<label><span>' + name + '</span><select class="filter" data-filter="' + k + '">' + opt.map((o) => '<option value="' + esc(o[0]) + '"' + (o[0] === wert ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select></label>';
+      const a = rechnungsAuswahl(hId), wahl = (k, name, opt, wert) => '<label><span>' + name + '</span><select class="filter" data-filter="' + k + '">' + opt.map((o) => '<option value="' + esc(o[0]) + '"' + (o[0] === wert ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select></label>';
       const nachArt = summeJe(a.rs, rechnungsArt).sort((x, y) => y[1] - x[1]), nachJahr = summeJe(a.rs, (r) => r.datum.slice(0, 4)).sort((x, y) => (x[0] < y[0] ? 1 : -1));
-      const offen1 = a.rs.filter((r) => !r.bezahlt), hs = meineHaeuser().filter((h) => a.rs.some((r) => r.haus === h.id));
-      return zurueck('#/dokumente', 'Dokumente') + seite('Rechnungen', 'Alle Rechnungen für die eigenen Wohnungen', knopf('rechnung', 'Rechnung eintragen', { i: I.plus, id: hId || '' }) + (a.rs.length ? knopf('rechnungen-laden', 'Liste herunterladen', { id: hId || '', k: 'knopf zwei' }) : '')) +
-        '<div class="auswahl">' + wahl('r-haus', 'Haus', [['', 'Alle Häuser']].concat(meineHaeuser().map((h) => [h.id, hausName(h)])), a.haus) + wahl('r-jahr', 'Jahr', [['', 'Alle Jahre']].concat(a.jahre.map((j) => [j, j])), a.jahr) + wahl('r-art', 'Art', [['', 'Alle Arten']].concat(RECHNUNGSARTEN.filter((x) => a.alle.some((r) => rechnungsArt(r) === x)).map((x) => [x, x])), a.art) +
+      const offen1 = a.rs.filter((r) => !r.bezahlt && !anteilig(r)), hausKosten = a.rs.filter(anteilig), hs = meineHaeuser().filter((h) => a.rs.some((r) => r.haus === h.id));
+      return seite('Rechnungen', 'Für die eigenen Wohnungen, dazu der Anteil an den Hauskosten', knopf('rechnung', 'Rechnung eintragen', { i: I.plus, id: hId || '' }) + (a.rs.length ? knopf('rechnungen-laden', 'Liste herunterladen', { id: hId || '', k: 'knopf zwei' }) : '')) +
+        '<div class="auswahl">' + wahl('r-haus', 'Haus', [['', 'Alle Häuser']].concat(meineHaeuser().map((h) => [h.id, hausName(h)])), a.haus) + wahl('r-wohnung', 'Gehört zu', [['', 'Alles'], ['haus', 'Ganzes Haus, mein Anteil']].concat(a.ws.map((id) => { const w = finde(S.wohnungen, id), p = mieterVon(id); return [id, (p ? p.name : 'Zurzeit frei') + ', ' + (a.haus ? '' : hausName(hausVon(w.haus)) + ', ') + w.lage]; })), a.wohnung) + wahl('r-jahr', 'Jahr', [['', 'Alle Jahre']].concat(a.jahre.map((j) => [j, j])), a.jahr) + wahl('r-art', 'Art', [['', 'Alle Arten']].concat(RECHNUNGSARTEN.filter((x) => a.alle.some((r) => rechnungsArt(r) === x)).map((x) => [x, x])), a.art) +
         wahl('r-sort', 'Sortieren', [['haus', 'Nach Haus'], ['neu', 'Neueste zuerst'], ['alt', 'Älteste zuerst']], a.sort) + '</div>' +
-        '<div class="summen"><div><b>' + esc(euro(summeVon(a.rs))) + '</b><span>' + anzahlRechnungen(a.rs.length) + '</span></div><div><b>' + esc(euro(summeVon(offen1))) + '</b><span>davon noch offen</span></div></div>' +
+        '<div class="summen"><div><b>' + esc(euro(summeVon(a.rs))) + '</b><span>' + anzahlRechnungen(a.rs.length) + '</span></div><div><b>' + esc(euro(summeVon(hausKosten))) + '</b><span>davon Anteil an Hauskosten</span></div><div><b>' + esc(euro(summeVon(offen1))) + '</b><span>für Wohnungen noch offen</span></div></div>' +
         (nachArt.length > 1 || nachJahr.length > 1 ? '<div class="spalten">' + (nachArt.length > 1 ? abschnitt('Nach Art', betragsBalken(nachArt, 'r-art')) : '') + (nachJahr.length > 1 ? abschnitt('Nach Jahr', betragsBalken(nachJahr, 'r-jahr')) : '') + '</div>' : '') +
         (a.sort === 'haus' && hs.length ? hs.slice().sort((x, y) => hausName(x).localeCompare(hausName(y), 'de')).map((h) => { const rs = a.rs.filter((r) => r.haus === h.id); return abschnitt(hausName(h), liste(rs.map((r) => rechnungZeile(r)), ''), '<span class="spalte">' + esc(euro(summeVon(rs))) + '</span>'); }).join('')
           : '<section>' + liste(a.rs.map((r) => rechnungZeile(r, true)), 'Keine Rechnungen in dieser Auswahl.') + '</section>');
@@ -717,7 +715,7 @@
           abschnitt('To-dos', liste(todos((t) => t.haus === id && t.faellig <= D.tag(60)).map((t) => todoZeile(t)), 'Nichts in den nächsten zwei Monaten.'), plus('todo', 'To-do', h.id)) +
           abschnitt('Hausprotokoll', liste(protokoll((p) => p.haus === id && !inWohnung(p)).map((p) => protokollZeile(p)), 'Noch nichts eingetragen.')) : imHaus(id, 20)) +
         abschnitt('Dokumente fürs Haus', hausAblage(id), plus('haus-dokument', 'Dokument', id)) +
-        (v ? abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben([['Hausmeister', (finde(S.personen, h.hausmeister) || { name: 'Keiner' }).name]].concat(ALLTAG.filter((l) => (h.leistungen[l.k] || '0') !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])]))) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) + wartungen(h) + abschnitt('Adresse', wegZu(h) + (h.plz ? '' : '<p class="rot-text">Die Postleitzahl fehlt noch. Erst damit finden Handwerker sicher hin.</p>'), knopf('adresse', 'Ändern', { id: h.id, k: 'textknopf' })) + abschnitt('Gebühr und Freigabe', '<div class="leistungen">' + angaben([['Gebühr je Wohnung', euro(h.gebuehr) + ' im Monat'], ['Freigabe nötig', R.grenze(S, h.id) ? 'Über ' + euro(R.grenze(S, h.id)) : 'Immer']]) + '</div>', knopf('gebuehr', 'Ändern', { id: h.id, k: 'textknopf' })) + abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : '') + '</div></div>';
+        (v ? abschnitt('Leistungen', h.leistungen ? '<div class="leistungen">' + angaben([['Hausmeister', (finde(S.personen, h.hausmeister) || { name: 'Keiner' }).name]].concat(ALLTAG.filter((l) => (h.leistungen[l.k] || '0') !== '0').map((l) => [l.name, wieOft(h.leistungen[l.k])]))) + '</div>' : '<p class="leer">Noch nicht festgelegt.</p>', knopf('leistungen', h.leistungen ? 'Ändern' : 'Festlegen', { id: h.id, k: 'textknopf' })) + wartungen(h) + anteile(h) + abschnitt('Adresse', wegZu(h) + (h.plz ? '' : '<p class="rot-text">Die Postleitzahl fehlt noch. Erst damit finden Handwerker sicher hin.</p>'), knopf('adresse', 'Ändern', { id: h.id, k: 'textknopf' })) + abschnitt('Gebühr und Freigabe', '<div class="leistungen">' + angaben([['Gebühr je Wohnung', euro(h.gebuehr) + ' im Monat'], ['Freigabe nötig', R.grenze(S, h.id) ? 'Über ' + euro(R.grenze(S, h.id)) : 'Immer']]) + '</div>', knopf('gebuehr', 'Ändern', { id: h.id, k: 'textknopf' })) + abschnitt('Rechnungen', rechnungen(h), plus('rechnung', 'Rechnung', h.id)) : anteile(h)) + '</div></div>';
     },
     wohnung(id) {
       const w = finde(S.wohnungen, id);
@@ -729,7 +727,7 @@
         (p ? abschnitt('Dokumente', kacheln(id), plus('hochladen', 'Hochladen', id), '#/dokumente/alle/' + esc(id)) : '') +
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') + '</div></div>';
       const kopf = v ? (p ? knopf('auszug', 'Auszug eintragen', { id: id, k: 'knopf zwei' }) : knopf('mieter-neu', 'Mieter eintragen', { i: I.plus, id: id })) : knopf('auftrag', 'Auftrag erteilen', { i: I.plus, id: h.id + '/' + id });
-      return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, p ? p.name : 'Zurzeit frei', w.lage + ', ' + w.qm + ' m²' + (v && e ? ', Vermieter: ' + e.name : ''), kopf) +
+      return zurueck('#/haus/' + h.id, hausName(h)) + seiteHaus(h, p ? p.name : 'Zurzeit frei', w.lage + ', ' + w.qm + ' m²' + (w.mea ? ', Anteil ' + zahl2(w.mea) + '/' + zahl2(nennerVon(h.id)) : '') + (v && e ? ', Vermieter: ' + e.name : ''), kopf) +
         '<div class="spalten"><div>' + (p ? abschnitt('Mieter', personAngaben(p), v ? knopf('haushalt', 'Haushalt ändern', { id: p.id, k: 'textknopf' }) : '') + schluesselAbschnitt(p) : '') + inventarAbschnitt(w) + '</div><div>' +
         abschnitt('Dokumente', kacheln(id), p ? plus('hochladen', 'Hochladen', id) : '', '#/dokumente/alle/' + esc(id)) +
         meldungsListe('Meldungen und Aufträge', meldungen().filter((m) => m.wohnung === id), 'Noch keine.') +
@@ -765,9 +763,20 @@
       abschnitt('Heute', liste((mitNotfall ? notfaelle().map(notfallTodo) : []).concat(todos((t) => t.faellig === heute()).map((t) => todoZeile(t, true))), 'Für heute ist alles erledigt.'), rechts);
   }
   const ueberfaellig = (r) => !r.bezahlt && R.verwalten(ich) && D.zahlbarBis(r) < heute();
+  /* Für die Hausverwaltung: was auf jeden Eigentümer entfällt, mit einer fertigen E-Mail an ihn. */
+  function aufteilung(r) {
+    const vs = D.verteilung(S, r), summe = Math.round(vs.reduce((n, x) => n + x.betrag, 0) * 100) / 100;
+    return '<h3 class="kalender-titel">Aufteilung auf die Eigentümer</h3>' + liste(vs.map((x) => { const p = finde(S.personen, x.vermieter), mail = '?subject=' + encodeURIComponent('Rechnung ' + r.text + ', ' + hausName(hausVon(r.haus))) + '&body=' + encodeURIComponent('Guten Tag ' + p.name + ',\n\nfür ' + hausName(hausVon(r.haus)) + ' ist eine Rechnung eingegangen: ' + r.text + ', ' + euro(r.betrag) + '.\n\nIhr Miteigentumsanteil beträgt ' + anteilText(x.mea, r.haus) + '. Darauf entfallen ' + euro(x.betrag) + '.\n\nDie Rechnung steht in der App unter „Rechnungen“.\n\nViele Grüße\n' + ich.name);
+      return '<div class="kontakt"><div class="angebot"><b>' + esc(p.name) + '</b><span class="zahl">' + esc(euro(x.betrag)) + '</span></div><small>' + esc('Anteil ' + anteilText(x.mea, r.haus)) + '</small>' + (p.mail ? '<div class="wege">' + mailen(p, mail) + '</div>' : '') + '</div>'; }), 'Für dieses Haus sind noch keine Anteile eingetragen.') + (vs.length && summe !== r.betrag ? '<p class="rot-text">' + esc(euro(Math.round((r.betrag - summe) * 100) / 100)) + ' sind noch nicht verteilt, weil Anteile fehlen.</p>' : '');
+  }
+  /* Miteigentumsanteile eines Hauses. Die Hausverwaltung sieht alle, der Vermieter nur seine. */
+  function anteile(h) {
+    const v = R.verwalten(ich), ws = S.wohnungen.filter((w) => w.haus === h.id && (v || w.vermieter === ich.id) && (w.mea || !istGarage(w))), summe = Math.round(ws.reduce((n, w) => n + (w.mea || 0), 0) * 100) / 100, fehlt = v && summe !== nennerVon(h.id);
+    return abschnitt(v ? 'Miteigentumsanteile' : 'Mein Anteil am Gemeinschaftseigentum', '<div class="leistungen">' + angaben(ws.map((w) => [w.lage + (v ? ', ' + (finde(S.personen, w.vermieter) || { name: '' }).name : ''), w.mea ? anteilText(w.mea, h.id) : 'Noch nicht eingetragen']).concat([['Zusammen', anteilText(summe, h.id), 1]])) + '</div>' + (fehlt ? '<p class="rot-text">Zusammen müssen es ' + zahl2(nennerVon(h.id)) + ' sein. Die Anteile stehen in der Teilungserklärung.</p>' : ''), v ? knopf('anteile', summe ? 'Ändern' : 'Eintragen', { id: h.id, k: 'textknopf' }) : '');
+  }
   function rechnungZeile(r, mitHaus) {
-    const ort = r.wohnung ? (finde(S.wohnungen, r.wohnung) || {}).lage : R.verwalten(ich) ? 'Ganzes Haus' : '';
-    return '<button type="button" class="zeile" data-a="rechnung-zeigen" data-id="' + esc(r.id) + '">' + I.abrechnung + '<div><b>' + esc(r.text) + '</b><small>' + esc([mitHaus === true ? hausName(hausVon(r.haus)) : '', ort, datum(r.datum)].filter(Boolean).join(' · ')) + '</small></div><span class="rechnungswert"><span class="zahl">' + esc(euro(r.betrag)) + '</span><small>' + (r.bezahlt ? 'Bezahlt' : ueberfaellig(r) ? '<span class="rot-text">Überfällig</span>' : 'Offen') + '</small></span></button>';
+    const ort = r.wohnung ? (finde(S.wohnungen, r.wohnung) || {}).lage + (ich.rolle === 'vermieter' && mieterVon(r.wohnung) ? ', ' + mieterVon(r.wohnung).name : '') : anteilig(r) ? 'Ganzes Haus, mein Anteil ' + (meinAnteil(r.haus) ? zahl2(meinAnteil(r.haus)) + '/' + zahl2(nennerVon(r.haus)) : 'fehlt noch') : 'Ganzes Haus';
+    return '<button type="button" class="zeile" data-a="rechnung-zeigen" data-id="' + esc(r.id) + '">' + I.abrechnung + '<div><b>' + esc(r.text) + '</b><small>' + esc([mitHaus === true ? hausName(hausVon(r.haus)) : '', ort, datum(r.datum)].filter(Boolean).join(' · ')) + '</small></div><span class="rechnungswert"><span class="zahl">' + esc(euro(meinBetrag(r))) + '</span><small>' + (anteilig(r) ? 'von ' + esc(euro(r.betrag)) : r.bezahlt ? 'Bezahlt' : ueberfaellig(r) ? '<span class="rot-text">Überfällig</span>' : 'Offen') + '</small></span></button>';
   }
   function rechnungen(h) {
     const rs = meineRechnungen(h.id).sort((a, b) => a.bezahlt - b.bezahlt || neuesteZuerst('datum')(a, b));
@@ -811,12 +820,12 @@
 
   const NAV = {
     mieter: [['start', 'Start', I.start], ['dokumente', 'Dokumente', I.dokument], ['daten', 'Meine Daten', I.person]],
-    vermieter: [['start', 'Start', I.start], ['haeuser', 'Häuser', I.haus], ['meldungen', 'Aufträge', I.meldung], ['dokumente', 'Dokumente', I.dokument]],
+    vermieter: [['start', 'Start', I.start], ['haeuser', 'Häuser', I.haus], ['meldungen', 'Aufträge', I.meldung], ['dokumente', 'Dokumente', I.dokument], ['rechnungen', 'Rechnungen', I.abrechnung]],
     handwerker: [['start', 'Aufträge', I.meldung]],
     hausmeister: [['start', 'Heute', I.start], ['haeuser', 'Häuser', I.haus]],
     verwaltung: [['dashboard', 'Dashboard', I.dashboard], ['start', 'Heute', I.start], ['meldungen', 'Meldungen', I.meldung], ['todos', 'To-dos', I.todo], ['haeuser', 'Häuser', I.haus], ['geld', 'Finanzen', I.geld], ['personal', 'Personal', I.person]]
   };
-  const GEHOERT = { rechnungen: 'dokumente', todo: 'todos', dokumente: 'haeuser', meldung: 'meldungen', haus: 'haeuser', wohnung: 'haeuser' };
+  const GEHOERT = { todo: 'todos', dokumente: 'haeuser', meldung: 'meldungen', haus: 'haeuser', wohnung: 'haeuser' };
 
   function anmeldung() {
     const wahl = [['hartmann', 'Mieter', 'Schäden melden, Dokumente und Daten ansehen'], ['seidl', 'Vermieter', 'Häuser und Mieter im Blick, Aufträge erteilen'], ['brandt', 'Hausverwaltung', 'Meldungen, To-dos, Häuser und Geld']];
@@ -1527,8 +1536,8 @@
     'rechnungen-filtern'(kennung) { const i = kennung.indexOf('/'), k = kennung.slice(0, i); statusFilter[k] = kennung.slice(i + 1); zeichne(); app.querySelector('[data-filter="' + k + '"]').focus({ preventScroll: true }); },
     'rechnungen-laden'(hId) {
       if (ich.rolle !== 'vermieter') return;
-      const a = rechnungsAuswahl(hId, location.hash.split('/')[3]), zelle = (x) => '"' + String(x).replace(/^[=+\-@\t]/, "'$&").replace(/"/g, '""') + '"', zahl = (b) => b.toFixed(2).replace('.', ',');
-      const zeilen = [['Haus', 'Wohnung', 'Firma und Leistung', 'Art', 'Rechnungsdatum', 'Betrag in Euro', 'Status', 'Bezahlt am']].concat(a.rs.map((r) => [hausName(hausVon(r.haus)), (finde(S.wohnungen, r.wohnung) || {}).lage || '', r.text, rechnungsArt(r), datum(r.datum), zahl(r.betrag), r.bezahlt ? 'Bezahlt' : 'Offen', r.bezahltAm ? datum(r.bezahltAm) : '']));
+      const a = rechnungsAuswahl(hId), zelle = (x) => '"' + String(x).replace(/^[=+\-@\t]/, "'$&").replace(/"/g, '""') + '"', zahl = (b) => b.toFixed(2).replace('.', ',');
+      const zeilen = [['Haus', 'Wohnung', 'Firma und Leistung', 'Art', 'Rechnungsdatum', 'Rechnungsbetrag in Euro', 'Mein Betrag in Euro', 'Mein Anteil', 'Status', 'Bezahlt am']].concat(a.rs.map((r) => [hausName(hausVon(r.haus)), (finde(S.wohnungen, r.wohnung) || {}).lage || 'Ganzes Haus', r.text, rechnungsArt(r), datum(r.datum), zahl(r.betrag), zahl(meinBetrag(r)), anteilig(r) ? anteilText(meinAnteil(r.haus), r.haus) : '', r.bezahlt ? 'Bezahlt' : 'Offen', r.bezahltAm ? datum(r.bezahltAm) : '']));
       const url = URL.createObjectURL(new Blob(['\ufeff' + zeilen.map((z) => z.map(zelle).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' })), l = document.createElement('a');
       l.href = url; l.download = 'Rechnungen' + (a.jahr ? '-' + a.jahr : '') + '.csv'; l.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
     },
@@ -1537,7 +1546,7 @@
       const d = r.dokument && finde(S.dokumente, r.dokument), m = r.meldung && finde(S.meldungen, r.meldung);
       const a = r.beispiel && !r.inhalt && D.aufstellung(r);
       const datei = a ? '<h3 class="kalender-titel">' + esc(a.leistung || 'Aufstellung') + '</h3><div class="leistungen">' + angaben(a.positionen.map((x) => [x[0], euro(x[1])]).concat([['Netto', euro(a.netto)], [r.frei ? 'Ohne Umsatzsteuer' : '19 % Umsatzsteuer', euro(a.steuer)], ['Gesamt', euro(r.betrag), 1]])) + '</div><p>' + knopf('rechnung-pdf', 'Rechnung als PDF', { id: r.id, k: 'knopf zwei' }) + '</p>' : d && R.dokument(S, ich, d) ? knopf('dokument', 'Datei ansehen', { id: d.id }) : r.inhalt ? (/^data:image/.test(r.inhalt) ? '<div class="gross">' + bild(r.inhalt) + '</div>' : knopf('oeffnen', 'PDF öffnen', { id: r.id })) : '<p class="leise">' + (r.datei ? esc(r.datei) + ' ist größer als 1 MB. Die Vorführung merkt sich nur den Namen.' : 'Zu dieser Rechnung ist keine Datei abgelegt.') + '</p>';
-      oeffne('Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], a ? ['Rechnungsnummer', a.nr] : null, ['Datum', datum(r.datum)], r.bezahlt ? null : ['Zahlbar bis', datum(D.zahlbarBis(r))], ['Betrag', euro(r.betrag)], ['Art', rechnungsArt(r)], r.eigen ? ['Eingetragen von', 'Mir selbst, nur für mich sichtbar'] : ['Zahlt', zahltName(r.zahlt || (r.wohnung ? 'vermieter' : 'gemeinschaft'))], ['Status', r.bezahlt ? 'Bezahlt' + (r.bezahltAm ? ' am ' + datum(r.bezahltAm) : '') : ueberfaellig(r) ? 'Überfällig' : 'Offen']]) + datei + (r.eigen ? '<div class="knoepfe">' + (r.bezahlt ? '' : knopf('bezahlt', 'Als bezahlt', { id: r.id })) + knopf('rechnung-weg', 'Rechnung entfernen', { id: r.id, k: 'textknopf' }) + '</div>' : '') + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
+      oeffne('Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], a ? ['Rechnungsnummer', a.nr] : null, ['Datum', datum(r.datum)], r.bezahlt ? null : ['Zahlbar bis', datum(D.zahlbarBis(r))], [anteilig(r) ? 'Rechnungsbetrag' : 'Betrag', euro(r.betrag)], anteilig(r) ? ['Mein Anteil', meinAnteil(r.haus) ? anteilText(meinAnteil(r.haus), r.haus) : 'Noch nicht eingetragen'] : null, anteilig(r) && meinAnteil(r.haus) ? ['Mein Betrag', euro(meinBetrag(r)), 1] : null, ['Art', rechnungsArt(r)], r.eigen ? ['Eingetragen von', 'Mir selbst, nur für mich sichtbar'] : ['Zahlt', zahltName(r.zahlt || (r.wohnung ? 'vermieter' : 'gemeinschaft'))], ['Status', r.bezahlt ? 'Bezahlt' + (r.bezahltAm ? ' am ' + datum(r.bezahltAm) : '') : ueberfaellig(r) ? 'Überfällig' : 'Offen']]) + (anteilig(r) ? '<p class="leise">Die Gemeinschaft bezahlt diese Rechnung. Sie zählt hier mit dem eigenen Anteil.</p>' : '') + datei + (R.verwalten(ich) && R.gemeinschaft(r) ? aufteilung(r) : '') + (r.eigen ? '<div class="knoepfe">' + (r.bezahlt ? '' : knopf('bezahlt', 'Als bezahlt', { id: r.id })) + knopf('rechnung-weg', 'Rechnung entfernen', { id: r.id, k: 'textknopf' }) + '</div>' : '') + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
     },
     /* Die Beispielrechnungen haben keine Datei, die App setzt das Blatt aus den Angaben zusammen. */
     'rechnung-pdf'(id) {
@@ -1551,7 +1560,8 @@
       let y = 510; text('Leistung', L, y, 11, true); rechts('Betrag', y, true); z.push({ linie: [L, y - 8, 533] });
       a.positionen.forEach((x) => { y -= 26; text(x[0], L, y); rechts(euro2(x[1]), y); });
       y -= 14; z.push({ linie: [L, y, 533] }); y -= 20; text('Netto', L, y); rechts(euro2(a.netto), y); y -= 20; text(r.frei ? 'Ohne Umsatzsteuer' : '19 % Umsatzsteuer', L, y); rechts(euro2(a.steuer), y);
-      y -= 24; text('Gesamt', L, y, 11, true); rechts(euro2(r.betrag), y, true); y -= 46; text('Zahlbar bis ' + datum(D.zahlbarBis(r)) + ' ohne Abzug.', L, y);
+      y -= 24; text('Gesamt', L, y, 11, true); rechts(euro2(r.betrag), y, true); if (anteilig(r) && meinAnteil(r.haus)) { y -= 40; z.push({ linie: [L, y + 18, 533] }); text('Anteil ' + ich.name + ', ' + anteilText(meinAnteil(r.haus), r.haus), L, y, 11, true); rechts(euro2(meinBetrag(r)), y, true); }
+      y -= 46; text('Zahlbar bis ' + datum(D.zahlbarBis(r)) + ' ohne Abzug.', L, y);
       const url = URL.createObjectURL(new Blob([D.pdf('Rechnung ' + a.nr, z)], { type: 'application/pdf' })), l = document.createElement('a');
       l.href = url; l.download = 'Rechnung-' + a.nr + '.pdf'; l.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
     },
@@ -1835,6 +1845,17 @@
         const datei = f.datei && await dateiInhalt(f.datei), o = f.ort.split('/');
         aendern(() => S.rechnungen.push(Object.assign({ id: neueId('r'), haus: o[0], text: f.text, art: f.art, betrag: f.betrag, datum: f.datum, bezahlt: f.bezahlt, bezahltAm: f.bezahlt ? heute() : undefined }, v ? {} : { eigen: ich.id }, o[1] ? { wohnung: o[1] } : {}, datei ? { datei: datei.name, inhalt: datei.inhalt } : {})), 'Rechnung eingetragen');
       }, ortNachHaus());
+    },
+    /* Aus der Teilungserklärung. Die Summe muss aufgehen, sonst bleibt bei jeder Rechnung etwas unverteilt. */
+    anteile(hId) {
+      const h0 = hausVon(hId); if (!h0 || !darfVerwalten()) return;
+      const ws = wohnungen(hId).concat(garagen(hId)), name = (w) => w.lage + ', ' + (finde(S.personen, w.vermieter) || { name: '' }).name;
+      formular('Miteigentumsanteile, ' + hausName(h0), [{ n: 'nenner', typ: 'geld', label: 'Anteile im Haus zusammen', wert: nennerVon(hId), pflicht: true, hilfe: 'Steht in der Teilungserklärung, meist 1000 oder 10000' }].concat(ws.map((w) => ({ n: 'w-' + w.id, typ: 'geld', label: name(w), wert: w.mea == null ? '' : w.mea, hilfe: istGarage(w) ? 'Nur, wenn sie einen eigenen Anteil hat' : '' })), [{ n: 'trotzdem', typ: 'haken', label: 'Trotzdem speichern, der Rest folgt später', versteckt: true }]), 'Speichern', (f) => {
+        const summe = Math.round(ws.reduce((n, w) => n + (f['w-' + w.id] || 0), 0) * 100) / 100;
+        if (!f.nenner) return 'Bitte angeben, wie viele Anteile es zusammen sind.';
+        if (summe !== f.nenner && !f.trotzdem) { blatt.querySelector('[data-feld=trotzdem]').hidden = false; return 'Zusammen sind es ' + zahl2(summe) + ' statt ' + zahl2(f.nenner) + '. Bitte prüfen.'; }
+        aendern(() => { hausVon(hId).nenner = f.nenner; ws.forEach((w0) => { const w = finde(S.wohnungen, w0.id); if (w) w.mea = f['w-' + w0.id] || undefined; }); }, 'Anteile gespeichert');
+      });
     },
     'rechnung-weg'(id) { const r = finde(S.rechnungen, id); if (!r || r.eigen !== ich.id) return; blatt.close(); aendern(() => { S.rechnungen = S.rechnungen.filter((x) => x !== r); }, 'Rechnung entfernt'); },
     bezahlt(id) { const r = finde(S.rechnungen, id); if (!r || !(r.eigen ? r.eigen === ich.id : darfVerwalten())) return; if (blatt.open) blatt.close(); aendern(() => { r.bezahlt = true; r.bezahltAm = heute(); }, 'Als bezahlt vermerkt'); },

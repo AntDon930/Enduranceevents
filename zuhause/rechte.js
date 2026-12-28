@@ -63,9 +63,10 @@
     person: (S, ich, p) => ich.rolle === 'verwaltung' || p.id === ich.id || (p.rolle === 'mieter' && ich.rolle === 'vermieter' && meine(S, ich, p.wohnung)),
     /* Kosten: Verwaltung immer, Vermieter nur für die eigene Wohnung, Mieter nie. */
     kosten: (S, ich, m) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung)),
-    /* Rechnungen: Verwaltung alle, Vermieter nur die für eigene Wohnungen, die sie selbst zahlen, alle anderen keine. */
+    /* Rechnungen: Verwaltung alle; Vermieter die für eigene Wohnungen, die sie selbst zahlen, und die der Gemeinschaft in Häusern, an denen sie beteiligt sind; alle anderen keine. */
+    gemeinschaft: (r) => !r.wohnung && !r.eigen && (r.zahlt || 'gemeinschaft') === 'gemeinschaft',
     /* `eigen`: Der Vermieter hat sie selbst für seine Unterlagen eingetragen, dann sieht nur er sie. */
-    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung))),
+    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && (R.gemeinschaft(r) ? haus(S, ich, r.haus) : !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)))),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     verwalten: (ich) => ich.rolle === 'verwaltung',

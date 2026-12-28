@@ -212,11 +212,20 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
   D.terminVereinbart(X, { id: 'neu', haus: 'k', titel: 'Schornsteinfeger', start: D.tag(5) + 'T08:00', minuten: 60 });
   assert(t.faellig > D.tag(200) && !t.zeitraum);
 }
-/* Rechnungen: Vermieter nur für eigene Wohnungen, nie die des Hauses; Mieter und Handwerker keine. */
-assert.deepStrictEqual(ids(S.rechnungen, R.rechnung, 'seidl'), ['r1', 'r5', 'r6', 'r7', 'r8', 'r34', 'r35', 'r36', 'r37', 'r38', 'r39']);
+/* Rechnungen: Vermieter die für eigene Wohnungen und die der Gemeinschaft in ihren Häusern; Mieter und Handwerker keine. */
+{ const seidl = ids(S.rechnungen, R.rechnung, 'seidl'), hat = (x) => seidl.includes(x);
+  assert(['r1', 'r5', 'r6', 'r7', 'r8', 'r34', 'r39', 'r2', 'r3', 'r23'].every(hat) && !hat('r4'), 'Kastanienhof gehört nicht zu seinen Häusern');
+  assert(!ids(S.rechnungen, R.rechnung, 'falk').some((x) => ['r1', 'r5', 'r6'].includes(x)) && ids(S.rechnungen, R.rechnung, 'falk').includes('r4'));
+  assert(!R.rechnung(S, p('seidl'), { haus: 'l', zahlt: 'versicherung' }));
+  ['hartmann', 'huber', 'klein', 'reuter'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).length, w)); }
+/* Miteigentumsanteile: je Haus 1000, und die Teile einer Rechnung ergeben auf den Cent den ganzen Betrag. */
+S.haeuser.forEach((h) => assert.strictEqual(S.wohnungen.filter((w) => w.haus === h.id).reduce((n, w) => n + (w.mea || 0), 0), 1000, h.id));
+{ const X = { haeuser: [{ id: 'x' }], wohnungen: [['a', 333], ['b', 333], ['c', 334]].map((w) => ({ haus: 'x', vermieter: w[0], mea: w[1] })) };
+  [100, 0.01, 99.99, 1480, 361.76].forEach((betrag) => assert.strictEqual(Math.round(D.verteilung(X, { haus: 'x', betrag: betrag }).reduce((n, v) => n + v.betrag, 0) * 100), Math.round(betrag * 100)));
+  const Y = { haeuser: [{ id: 'x' }], wohnungen: [{ haus: 'x', vermieter: 'a', mea: 50 }] };
+  assert.deepStrictEqual(D.verteilung(Y, { haus: 'x', betrag: 1480 }), [{ vermieter: 'a', mea: 50, nenner: 1000, betrag: 74 }]); }
 /* Selbst Eingetragenes sieht nur der Vermieter, auch die Hausverwaltung nicht. */
 assert(S.rechnungen.some((x) => x.eigen) && S.rechnungen.filter((x) => x.eigen).every((x) => S.personen.every((w) => R.rechnung(S, w, x) === (w.id === x.eigen))));
-['hartmann', 'huber', 'klein', 'falk'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).some((x) => ['r1', 'r2', 'r5', 'r6'].includes(x))));
 /* PDF: Die Verweistabelle muss auf den Anfang jedes Objekts zeigen, Umlaute und Klammern müssen stimmen. */
 { const roh = Buffer.from(D.pdf('Prüfung', [{ t: 'Straße (Grün) č €', x: 50, y: 700, g: 11 }, { linie: [50, 600, 200] }])).toString('latin1');
   [...roh.matchAll(/^(\d{10}) 00000 n /gm)].forEach((m, i) => assert(roh.slice(+m[1]).startsWith((i + 1) + ' 0 obj')));

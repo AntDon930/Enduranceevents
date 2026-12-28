@@ -184,6 +184,15 @@
     const netto = r.frei ? r.betrag : rund(r.betrag / 1.19), i = r.text.indexOf(', ');
     return { firma: i < 0 ? r.text : r.text.slice(0, i), leistung: i < 0 ? '' : r.text.slice(i + 2), nr: 'RE-' + r.datum.slice(0, 4) + '-' + String(100 + +r.id.replace(/\D/g, '')), positionen: r.positionen || [[i < 0 ? r.text : r.text.slice(i + 2).replace(/^./, (c) => c.toUpperCase()), netto]], netto: netto, steuer: rund(r.betrag - netto) };
   }
+  /* Eine Rechnung für das ganze Haus auf die Eigentümer verteilt, nach Miteigentumsanteil. Auf den Cent genau: Was beim
+   * Runden übrig bleibt, bekommt, wer am meisten abgerundet wurde. Fehlen Anteile im Haus, bleibt der Rest unverteilt. */
+  function verteilung(S, r) {
+    const h = S.haeuser.find((x) => x.id === r.haus), nenner = h.nenner || 1000, je = {};
+    S.wohnungen.forEach((w) => { if (w.haus === r.haus && w.mea) je[w.vermieter] = rund((je[w.vermieter] || 0) + w.mea); });
+    const cent = Math.round(r.betrag * 100), aus = Object.keys(je).map((v) => { const genau = cent * je[v] / nenner; return { vermieter: v, mea: je[v], nenner: nenner, cent: Math.floor(genau + 1e-9), rest: genau - Math.floor(genau + 1e-9) }; });
+    if (rund(aus.reduce((a, x) => a + x.mea, 0)) === nenner) { let uebrig = cent - aus.reduce((a, x) => a + x.cent, 0); aus.slice().sort((a, b) => b.rest - a.rest || (a.vermieter < b.vermieter ? -1 : 1)).forEach((x) => { if (uebrig > 0) { x.cent += 1; uebrig -= 1; } }); } else aus.forEach((x) => { x.cent = Math.round(x.cent + x.rest); });
+    return aus.map((x) => ({ vermieter: x.vermieter, mea: x.mea, nenner: x.nenner, betrag: x.cent / 100 })).sort((a, b) => b.mea - a.mea);
+  }
   const zahlbarBis = (r) => plusTage(r.datum, 14);
 
   function beispieldaten() {
@@ -201,10 +210,11 @@
     const andererTag = ((heuteTag + 2) % 7) + 1;
     const lage = ['EG links', 'EG rechts', '1. OG links', '1. OG rechts', '2. OG links', '2. OG rechts', '3. OG links', '3. OG rechts'];
     const wohnungen = [];
-    const haus = (id, qm, v) => qm.forEach((q, i) => wohnungen.push({ id: id + (i + 1), haus: id, lage: lage[i], qm: q, vermieter: v[i] }));
-    haus('l', [62, 74, 62, 74, 62, 74, 58, 70], ['falk', 'falk', 'seidl', 'falk', 'falk', 'seidl', 'falk', 'falk']);
-    haus('a', [48, 66, 48, 66, 48, 66], ['falk', 'seidl', 'falk', 'falk', 'falk', 'falk']);
-    haus('k', [55, 68, 55, 68, 55, 68], ['falk', 'falk', 'falk', 'falk', 'falk', 'falk']);
+    /* mea: Miteigentumsanteil laut Teilungserklärung, je Haus zusammen 1000 */
+    const haus = (id, qm, v, mea) => qm.forEach((q, i) => wohnungen.push({ id: id + (i + 1), haus: id, lage: lage[i], qm: q, vermieter: v[i], mea: mea[i] }));
+    haus('l', [62, 74, 62, 74, 62, 74, 58, 70], ['falk', 'falk', 'seidl', 'falk', 'falk', 'seidl', 'falk', 'falk'], [115, 138, 116, 138, 115, 138, 109, 131]);
+    haus('a', [48, 66, 48, 66, 48, 66], ['falk', 'seidl', 'falk', 'falk', 'falk', 'falk'], [140, 193, 140, 194, 140, 193]);
+    haus('k', [55, 68, 55, 68, 55, 68], ['falk', 'falk', 'falk', 'falk', 'falk', 'falk'], [149, 184, 149, 184, 149, 185]);
 
     const personen = [
       { id: 'huber', name: 'Josef Huber', rolle: 'hausmeister', beruf: 'Hausmeister', art: 'angestellt', mail: 'huber@example.org', tel: '089 99998 140' },
@@ -414,6 +424,6 @@
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 
-  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
+  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);
