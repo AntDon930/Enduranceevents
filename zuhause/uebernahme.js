@@ -94,6 +94,15 @@
         const p = person(id); if (!p || !darf() || !p.mail) return; const m = mail(p);
         x.oeffne('Einladung an ' + p.name, '<dl class="angaben"><div><dt>An</dt><dd>' + esc(m.an) + '</dd></div><div><dt>Betreff</dt><dd>' + esc(m.betreff) + '</dd></div></dl><div class="mailbild">' + m.html + '</div>' + x.knopf('einladung-senden', 'Einladung senden', { id: id }) + (x.einladen ? '' : '<p class="klein leise">Vorführung: Es geht keine E-Mail hinaus.</p>'));
       },
+      /* Für das Vier-Augen-Prinzip braucht die Hausverwaltung mindestens zwei Personen. */
+      kollege() {
+        if (!darf()) return;
+        x.formular('Person der Hausverwaltung anlegen', [{ n: 'info', typ: 'html', html: '<p class="leise">Sie sieht und bearbeitet alle Häuser, genau wie Sie.</p>' }, { n: 'name', label: 'Name', pflicht: true }, { n: 'mail', typ: 'email', label: 'E-Mail', pflicht: true, hilfe: 'Dorthin geht die Einladung.' }, { n: 'tel', typ: 'tel', label: 'Telefon' }], 'Anlegen', (f) => {
+          if (!/^\S+@\S+\.\S+$/.test(f.mail)) return 'Bitte die E-Mail-Adresse prüfen.';
+          if (x.S.personen.some((p) => (p.mail || '').toLowerCase() === f.mail.toLowerCase())) return 'Diese E-Mail-Adresse gehört schon zu einer anderen Person.';
+          x.aendern(() => x.S.personen.push({ id: x.neueId('f'), name: f.name, rolle: 'verwaltung', firma: x.ich.firma, anschrift: x.ich.anschrift, mail: f.mail, tel: f.tel || x.ich.tel }), 'Angelegt. Jetzt fehlt noch die Einladung.');
+        });
+      },
       'einladung-senden'(id) { const p = person(id); if (!p || !darf() || !p.mail) return; x.blatt.close(); if (x.einladen) x.einladen([p], p.name + ' ist eingeladen'); else x.aendern(() => einladen(p), p.name + ' ist eingeladen'); },
       'alle-einladen'(hId) {
         const h = finde(x.S.haeuser, hId); if (!h || !darf()) return; const ps = eigentuemer(hId).concat(mieter(hId)).filter((p) => !p.ohneApp && p.mail && !p.eingeladen && !p.aktiv); if (!ps.length) return;
@@ -109,7 +118,7 @@
     function zugaenge() {
       if (!darf()) return null;
       const g = [['vermieter', 'Vermieter'], ['mieter', 'Mieter'], ['hausmeister', 'Hausmeister'], ['handwerker', 'Handwerker'], ['verwaltung', 'Hausverwaltung']];
-      return x.zurueck('#/personal', 'Personal') + x.seite('Zugänge', 'Wer eingeladen ist und wer sich schon angemeldet hat') + g.map((r) => { const ps = x.S.personen.filter((p) => p.rolle === r[0] && (r[0] !== 'mieter' || p.wohnung)); return x.abschnitt(r[1], zugangsListe(ps)); }).join('');
+      return x.zurueck('#/personal', 'Personal') + x.seite('Zugänge', 'Wer eingeladen ist und wer sich schon angemeldet hat') + g.map((r) => { const ps = x.S.personen.filter((p) => p.rolle === r[0] && (r[0] !== 'mieter' || p.wohnung)); return x.abschnitt(r[1], zugangsListe(ps), r[0] === 'verwaltung' ? x.knopf('kollege', 'Kollegen anlegen', { k: 'textknopf', i: x.I.plus }) : ''); }).join('');
     }
     return { seite: seite, zugaenge: zugaenge, passwortSeite: passwortSeite, offene: offene, aktionen: A };
   };
