@@ -2378,5 +2378,21 @@
     hinein: () => { letzteSeite = null; const ziel = R.verwalten(ich) ? '#/dashboard' : '#/start'; if (location.hash !== ziel) location.hash = ziel; else zeichne(); },
     beschaeftigt: () => blatt.open || !!app.querySelector('main form') || (app.contains(document.activeElement) && /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName))
   }) : null;
+  /* Ein offener Tab merkt selbst, dass es eine neue Fassung gibt, und lädt sich neu. Eingaben stehen im Speicher des Browsers,
+     nur ein offenes Formular geht vor. Jede Fassung wird höchstens einmal versucht. */
+  if (!MIT_SERVER) {
+    const stempelVon = (d) => [...d.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => e.getAttribute('src') || e.getAttribute('href')).join(), meine = stempelVon(document);
+    let zuletzt = Date.now();
+    const neueFassung = async () => {
+      if (document.hidden || blatt.open || Date.now() - zuletzt < 60000) return; zuletzt = Date.now();
+      try {
+        const r = await fetch(location.pathname, { cache: 'reload' }); if (!r.ok) return;
+        const neu = stempelVon(new DOMParser().parseFromString(await r.text(), 'text/html'));
+        if (!neu.includes('app.js') || neu === meine || blatt.open || sessionStorage.getItem('zuhause-fassung') === neu) return;
+        sessionStorage.setItem('zuhause-fassung', neu); location.reload();
+      } catch (e) { /* ohne Netz bleibt die Seite, wie sie ist */ }
+    };
+    document.addEventListener('visibilitychange', neueFassung); window.addEventListener('hashchange', neueFassung); window.addEventListener('pageshow', neueFassung);
+  }
   if (MIT_SERVER) SERVER.anfang().catch((e) => hinweis(e.message, null, true)).then(zeichne); else zeichne();
 })();
