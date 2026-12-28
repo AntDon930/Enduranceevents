@@ -227,9 +227,9 @@
     const vorhin = vorMinuten(35);
     return {
       haeuser: [
-        { id: 'l', strasse: 'Lindenhof', nr: '4', ort: 'München', gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
-        { id: 'a', strasse: 'Ahornzeile', nr: '3', ort: 'München', gebuehr: 30, hausmeister: 'huber', leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
-        { id: 'k', strasse: 'Kastanienhof', nr: '11', ort: 'München', gebuehr: 28, leistungen: { treppe: '0', dampf: '0', muell: 'd' + heuteTag, streu: '0', schorn: '12', ablesung: '0', rauch: '0' } }
+        { id: 'l', strasse: 'Lindenhof', nr: '4', plz: '80331', ort: 'München', gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
+        { id: 'a', strasse: 'Ahornzeile', nr: '3', plz: '80331', ort: 'München', gebuehr: 30, hausmeister: 'huber', leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
+        { id: 'k', strasse: 'Kastanienhof', nr: '11', plz: '80331', ort: 'München', gebuehr: 28, leistungen: { treppe: '0', dampf: '0', muell: 'd' + heuteTag, streu: '0', schorn: '12', ablesung: '0', rauch: '0' } }
       ],
       wohnungen: wohnungen,
       personen: personen,
@@ -355,6 +355,11 @@
       outlook: 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=' + e(t.titel) + '&startdt=' + e(start.toISOString()) + '&enddt=' + e(ende.toISOString()) + '&location=' + e(ort) + '&body=' + e(t.text || '')
     };
   }
+  /* Immer mit Postleitzahl, Ort und Land: Dieselbe Straße gibt es in vielen Städten. Ohne Postleitzahl gibt es keinen Weg dorthin. */
+  const adresse = (h) => h.strasse + ' ' + h.nr + ', ' + (h.plz ? h.plz + ' ' : '') + h.ort;
+  const eindeutig = (h) => !!(h.strasse && h.nr && h.ort && /^\d{5}$/.test(h.plz || ''));
+  const route = (h) => (eindeutig(h) ? 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(adresse(h) + ', Deutschland') : '');
+  const karte = (h) => (eindeutig(h) ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(adresse(h) + ', Deutschland') : '');
   /* ---------- PDF: eine Seite A4 mit Text und Linien, ohne fremde Bibliothek ----------
    * inhalt: [{ t: Text, x, y, g: Größe, fett }] oder [{ linie: [x1, y, x2] }], gemessen in Punkt von links unten.
    * Die Schrift ist die eingebaute Helvetica, sie kennt westeuropäische Zeichen; andere verlieren ihr Häkchen. */
@@ -376,6 +381,6 @@
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 
-  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
+  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

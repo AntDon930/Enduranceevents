@@ -127,6 +127,12 @@ assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.le
   assert.strictEqual(new Set(texte).size, texte.length, 'zwei Leistungen mit derselben Erklärung');
   [...S.todos, ...S.termine].forEach((x) => assert(D.ERKLAERT.some((e) => e[0].test(x.text && !x.titel ? x.text : x.titel)), x.id)); }
 
+/* Navigation: nur mit vollständiger Adresse, sonst landet jemand in der gleichnamigen Straße einer anderen Stadt. */
+assert(D.route({ strasse: 'Lindenhof', nr: '4', plz: '80331', ort: 'München' }).endsWith('destination=' + encodeURIComponent('Lindenhof 4, 80331 München, Deutschland')));
+assert.strictEqual(D.route({ strasse: 'Lindenhof', nr: '4', ort: 'München' }), '');
+assert(S.haeuser.every((h) => D.route(h)));
+{ const plz = JSON.parse(fs.readFileSync(path.join(ORT, 'plz.json'), 'utf8')); assert(Object.keys(plz).length > 8000 && plz['80331'] === 'München' && S.haeuser.every((h) => plz[h.plz].split('|').includes(h.ort))); }
+
 /* Freigabegrenze */
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 251, false), 'freigabe');
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'beauftragt');
