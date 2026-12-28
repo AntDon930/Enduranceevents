@@ -32,6 +32,14 @@ S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); ass
   ['Reparatur', 'Verwaltung', 'Einrichtung', 'Kauf der Immobilie', 'Sonstiges'].forEach((a) => assert(!D.umlegbar(v, re(a)), a));
   assert(!D.umlegbar(v, re('Steuern, Gebühren', 'Grunderwerbsteuer'))); assert(!D.umlegbar({ umlage: { Strom: false } }, re('Strom'))); assert(D.umlegbar({ umlage: { Sonstiges: true } }, re('Sonstiges'))); }
 
+/* Rollen in der Hausverwaltung */
+{ const chefin = p('brandt'), sb = p('albers');
+  R.RECHTE.forEach((q) => { assert(R.recht(S, chefin, q[0])); assert(!R.recht(S, sb, q[0]), q[0]); }); assert(!R.recht(S, sb, 'leitung'));
+  ['annehmen', 'bearbeiten', 'termin-neu', 'todo-fertig', 'abschliessen', 'rueckfrage'].forEach((a) => assert(R.aktion(S, sb, a), a));
+  ['rechnung', 'bezahlt', 'mieter-neu', 'haus-neu', 'handwerker', 'kollege', 'freigabe-weg', 'einladen'].forEach((a) => assert(!R.aktion(S, sb, a) && R.aktion(S, chefin, a), a));
+  ['geld', 'kosten', 'uebernahme', 'zugaenge', 'rollen', 'ordner'].forEach((x) => assert(!R.seite(S, sb, [x]), x)); assert(!R.seite(S, sb, ['weg', 'l', 'plan']) && R.seite(S, sb, ['weg', 'l', 'versammlung']) && R.seite(S, sb, ['meldungen']));
+  assert(!R.beauftragen(S, sb, { haus: 'l' }, 251) && R.beauftragen(S, sb, { haus: 'l' }, 250) && R.beauftragen(S, sb, { haus: 'l' }, 900, true) && R.beauftragen(S, chefin, { haus: 'l' }, 900)); assert(R.aktion(S, p('seidl'), 'rechnung')); }
+
 /* Mieter: nur Eigenes und das Haus */
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3', 'm6']);
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'berger'), ['m3', 'm6'], 'Auftrag des Vermieters bleibt dem Mieter verborgen');

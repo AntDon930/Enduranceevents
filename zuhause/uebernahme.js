@@ -29,7 +29,7 @@
       nr.push({ k: 'einladungen', titel: 'Einladungen verschicken', ok: leute.length > 0 && !offen.length, stand: !leute.length ? 'Zuerst Eigentümer und Mieter eintragen' : offen.length ? offen.length + ' von ' + leute.length + ' sind noch nicht eingeladen' : 'Alle eingeladen', tun: offen.filter((p) => p.mail).length > 1 ? x.knopf('alle-einladen', 'Alle einladen', { id: h.id, k: 'textknopf' }) : '', mehr: zugangsListe(leute) });
       return nr;
     }
-    const zugangsListe = (leute) => x.liste(leute.map((p) => '<div class="zeile"><div><b>' + esc(p.name) + '</b><small>' + esc(x.rolleVon(p) + ' · ' + (p.mail || 'E-Mail fehlt') + ' · ' + zugang(p)) + '</small></div>' + (p.ohneApp ? '' : p.mail ? x.knopf('einladen', p.aktiv ? 'Neues Passwort' : p.eingeladen ? 'Neu einladen' : 'Einladen', { id: p.id, k: 'textknopf' }) : '') + '</div>'), 'Noch niemand.');
+    const zugangsListe = (leute) => x.liste(leute.map((p) => '<div class="zeile"><div><b>' + esc(p.name) + '</b><small>' + esc(x.rolleVon(p) + ' · ' + (p.mail || 'E-Mail fehlt') + ' · ' + zugang(p)) + '</small></div>' + (p.rolle === 'verwaltung' && p.id !== x.ich.id ? x.knopf('rolle-zuteilen', 'Rolle', { id: p.id, k: 'textknopf' }) : '') + (p.ohneApp || (p.rolle === 'verwaltung' && !R.leitung(x.ich)) ? '' : p.mail ? x.knopf('einladen', p.aktiv ? 'Neues Passwort' : p.eingeladen ? 'Neu einladen' : 'Einladen', { id: p.id, k: 'textknopf' }) : '') + '</div>'), 'Noch niemand.');
     const offene = (h) => schritte(h).filter((s) => !s.ok).length;
 
     function seite(hId, teil) {
@@ -65,7 +65,32 @@
       return x.TUER_BILD() + '<main class="tuer-wahl"><h1 tabindex="-1">Passwort festlegen</h1><p class="leise">Für ' + esc(p.name) + ', ' + esc(p.mail) + '</p><form id="passwortform" class="blatt-form" novalidate style="display:grid;gap:16px"><div class="feld"><label for="pw1">Neues Passwort</label><input id="pw1" type="password" autocomplete="new-password" minlength="10" required aria-describedby="pwhilfe"><small id="pwhilfe">Mindestens 10 Zeichen. Gut sind drei oder vier Wörter hintereinander.</small></div><div class="feld"><label for="pw2">Noch einmal</label><input id="pw2" type="password" autocomplete="new-password" required></div><p class="fehler" role="alert" hidden></p>' + x.knopf('passwort-setzen', 'Speichern und anmelden', { id: p.id }) + '</form><p class="demo klein leise">Vorführung: Das Passwort wird nicht gespeichert. Bitte kein echtes eingeben.</p></main></div>';
     }
 
+    /* ---------- Rollen in der Hausverwaltung ---------- */
+    const rollenFeld = (wert) => ({ n: 'rolle', typ: 'wahl', label: 'Rolle', pflicht: true, wert: wert, opt: [['', 'Bitte wählen']].concat(x.S.rollen.map((r) => [r.id, r.name]), [['leitung', 'Geschäftsführung, darf alles']]) });
+    const kollegen = (id) => x.S.personen.filter((p) => p.rolle === 'verwaltung' && (id === 'leitung' ? R.leitung(p) : p.aufgabe === id));
+    function rollen() {
+      if (!R.leitung(x.ich)) return null;
+      const zeile = (gut, titel, text) => '<div class="zeile recht' + (gut ? '' : ' aus') + '">' + (gut ? x.I.haken : x.I.zu) + '<div><b>' + esc(titel) + '</b><small>' + esc(text) + '</small></div></div>', wer = (id) => '<p class="leise">' + esc(kollegen(id).map((p) => p.name).join(', ') || 'Noch niemand') + '</p>';
+      const immer = zeile(true, 'Tagesgeschäft', 'Meldungen annehmen und beantworten, Termine, To-dos, Firmen bis zur Freigabegrenze beauftragen. Notfälle immer.');
+      return x.zurueck('#/zugaenge', 'Zugänge') + x.seite('Rollen und Rechte', 'Wer in der Hausverwaltung was darf', x.knopf('rolle-aendern', 'Neue Rolle', { i: x.I.plus, id: 'neu' })) +
+        x.S.rollen.map((r) => x.abschnitt(r.name, wer(r.id) + immer + R.RECHTE.map((q) => zeile(r.rechte.includes(q[0]), q[1], q[2])).join(''), x.knopf('rolle-aendern', 'Ändern', { id: r.id, k: 'textknopf' }))).join('') +
+        x.abschnitt('Geschäftsführung', wer('leitung') + zeile(true, 'Alles', 'Nur sie vergibt Rollen und legt Personen der Hausverwaltung an.'));
+    }
+
     const A = {
+      'rolle-aendern'(id) {
+        if (!R.leitung(x.ich)) return; const r0 = finde(x.S.rollen, id) || { rechte: [], neu: true };
+        x.formular(r0.neu ? 'Neue Rolle' : 'Rolle ändern', [{ n: 'name', label: 'Name', wert: r0.name, pflicht: true, hilfe: r0.neu ? 'Zum Beispiel: Buchhaltung' : '' }, { n: 'info', typ: 'html', html: '<p class="leise">Das Tagesgeschäft gehört zu jeder Rolle. Was darf sie zusätzlich?</p>' }].concat(R.RECHTE.map((q) => ({ n: 'r-' + q[0], typ: 'haken', label: q[1] + ': ' + q[2], wert: r0.rechte.includes(q[0]) }))).concat(!r0.neu && !kollegen(id).length ? [{ n: 'weg', typ: 'html', html: x.knopf('rolle-loeschen', 'Rolle löschen', { id: id, k: 'textknopf' }) }] : []), 'Speichern', (f) => {
+          const rechte = R.RECHTE.map((q) => q[0]).filter((k) => f['r-' + k]), r = finde(x.S.rollen, id); if (!r0.neu && !r) return x.VERALTET;
+          if (f.name.toLowerCase() === 'geschäftsführung' || x.S.rollen.some((q) => q !== r && q.name.toLowerCase() === f.name.toLowerCase())) return 'Diese Rolle gibt es schon.';
+          x.aendern(() => { if (r) { r.name = f.name; r.rechte = rechte; } else x.S.rollen.push({ id: x.neueId('ro'), name: f.name, rechte: rechte }); }, 'Gespeichert. Gilt sofort.');
+        });
+      },
+      'rolle-loeschen'(id) { if (!R.leitung(x.ich) || kollegen(id).length) return; x.blatt.close(); x.aendern(() => { x.S.rollen = x.S.rollen.filter((r) => r.id !== id); }, 'Rolle gelöscht'); },
+      'rolle-zuteilen'(id) {
+        const p0 = person(id); if (!R.leitung(x.ich) || !p0 || p0.rolle !== 'verwaltung' || id === x.ich.id) return;
+        x.formular('Rolle von ' + p0.name, [rollenFeld(R.leitung(p0) ? 'leitung' : p0.aufgabe)], 'Speichern', (f) => { const p = person(id); if (!p) return x.VERALTET; x.aendern(() => { if (f.rolle === 'leitung') delete p.aufgabe; else p.aufgabe = f.rolle; }, 'Gespeichert. Gilt sofort.'); });
+      },
       'uebernahme-fertig'(hId) {
         const h = finde(x.S.haeuser, hId); if (!h || !darf()) return; const n = offene(h);
         if (!n) { x.aendern(() => { h.uebernommen = x.heute(); }, 'Übernahme abgeschlossen', '#/haus/' + hId); return; }
@@ -97,10 +122,10 @@
       /* Für das Vier-Augen-Prinzip braucht die Hausverwaltung mindestens zwei Personen. */
       kollege() {
         if (!darf()) return;
-        x.formular('Person der Hausverwaltung anlegen', [{ n: 'info', typ: 'html', html: '<p class="leise">Sie sieht und bearbeitet alle Häuser, genau wie Sie.</p>' }, { n: 'name', label: 'Name', pflicht: true }, { n: 'mail', typ: 'email', label: 'E-Mail', pflicht: true, hilfe: 'Dorthin geht die Einladung.' }, { n: 'tel', typ: 'tel', label: 'Telefon' }], 'Anlegen', (f) => {
+        x.formular('Person der Hausverwaltung anlegen', [{ n: 'info', typ: 'html', html: '<p class="leise">Was sie darf, bestimmt ihre Rolle.</p>' }, { n: 'name', label: 'Name', pflicht: true }, { n: 'mail', typ: 'email', label: 'E-Mail', pflicht: true, hilfe: 'Dorthin geht die Einladung.' }, { n: 'tel', typ: 'tel', label: 'Telefon' }, rollenFeld('')], 'Anlegen', (f) => {
           if (!/^\S+@\S+\.\S+$/.test(f.mail)) return 'Bitte die E-Mail-Adresse prüfen.';
           if (x.S.personen.some((p) => (p.mail || '').toLowerCase() === f.mail.toLowerCase())) return 'Diese E-Mail-Adresse gehört schon zu einer anderen Person.';
-          x.aendern(() => x.S.personen.push({ id: x.neueId('f'), name: f.name, rolle: 'verwaltung', firma: x.ich.firma, anschrift: x.ich.anschrift, mail: f.mail, tel: f.tel || x.ich.tel }), 'Angelegt. Jetzt fehlt noch die Einladung.');
+          x.aendern(() => x.S.personen.push({ id: x.neueId('f'), name: f.name, rolle: 'verwaltung', firma: x.ich.firma, anschrift: x.ich.anschrift, mail: f.mail, tel: f.tel || x.ich.tel, aufgabe: f.rolle === 'leitung' ? undefined : f.rolle }), 'Angelegt. Jetzt fehlt noch die Einladung.');
         });
       },
       'einladung-senden'(id) { const p = person(id); if (!p || !darf() || !p.mail) return; x.blatt.close(); if (x.einladen) x.einladen([p], p.name + ' ist eingeladen'); else x.aendern(() => einladen(p), p.name + ' ist eingeladen'); },
@@ -118,8 +143,8 @@
     function zugaenge() {
       if (!darf()) return null;
       const g = [['vermieter', 'Vermieter'], ['mieter', 'Mieter'], ['hausmeister', 'Hausmeister'], ['handwerker', 'Handwerker'], ['verwaltung', 'Hausverwaltung']];
-      return x.zurueck('#/personal', 'Personal') + x.seite('Zugänge', 'Wer eingeladen ist und wer sich schon angemeldet hat') + g.map((r) => { const ps = x.S.personen.filter((p) => p.rolle === r[0] && (r[0] !== 'mieter' || p.wohnung)); return x.abschnitt(r[1], zugangsListe(ps), r[0] === 'verwaltung' ? x.knopf('kollege', 'Kollegen anlegen', { k: 'textknopf', i: x.I.plus }) : ''); }).join('');
+      return x.zurueck('#/personal', 'Personal') + x.seite('Zugänge', 'Wer eingeladen ist und wer sich schon angemeldet hat', R.leitung(x.ich) ? '<a class="knopf zwei" href="#/rollen">Rollen und Rechte</a>' : '') + g.map((r) => { const ps = x.S.personen.filter((p) => p.rolle === r[0] && (r[0] !== 'mieter' || p.wohnung)); return x.abschnitt(r[1], zugangsListe(ps), r[0] === 'verwaltung' ? x.knopf('kollege', 'Kollegen anlegen', { k: 'textknopf', i: x.I.plus }) : ''); }).join('');
     }
-    return { seite: seite, zugaenge: zugaenge, passwortSeite: passwortSeite, offene: offene, aktionen: A };
+    return { seite: seite, zugaenge: zugaenge, rollen: rollen, passwortSeite: passwortSeite, offene: offene, aktionen: A };
   };
 })();

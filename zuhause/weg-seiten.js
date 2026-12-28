@@ -20,7 +20,7 @@
     const schluessel = (k) => D.SCHLUESSEL[k];
 
     /* ---------- Reiter ---------- */
-    const reiter = (h, jetzt, klasse) => '<div class="' + klasse + '" role="navigation" aria-label="Bereiche der WEG">' + REITER.map((r) => '<a href="' + link(h, r[0]) + '"' + (r[0] === jetzt ? ' aria-current="page"' : '') + '>' + r[1] + '</a>').join('') + '</div>';
+    const reiter = (h, jetzt, klasse) => '<div class="' + klasse + '" role="navigation" aria-label="Bereiche der WEG">' + REITER.filter((r) => !r[0] || R.seite(x.S, x.ich, ['weg', h, r[0]])).map((r) => '<a href="' + link(h, r[0]) + '"' + (r[0] === jetzt ? ' aria-current="page"' : '') + '>' + r[1] + '</a>').join('') + '</div>';
 
     /* ---------- Wirtschaftsplan ---------- */
     const planTabelle = (h, p) => tafel(['Kostenart', 'Verteilt nach', 'Euro im Jahr'], p.positionen.map((q) => [q.art, D.standardSchluessel(x.S, h, q.art) === 'heizung' ? 'Wohnfläche, geschätzt' : schluessel(D.standardSchluessel(x.S, h, q.art)), geld(W.cent(q.betrag))]).concat([['Erhaltungsrücklage', schluessel('mea'), geld(W.cent(p.ruecklage))], summe(['Zusammen', '', geld(p.positionen.reduce((n, q) => n + W.cent(q.betrag), 0) + W.cent(p.ruecklage))])]));

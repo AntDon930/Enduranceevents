@@ -22,7 +22,41 @@
    * was das ganze Haus betrifft, sehen alle im Haus. */
   const sieht = (S, ich, x) => (x.wohnung ? meine(S, ich, x.wohnung) : haus(S, ich, x.haus));
 
+  /* Rollen in der Hausverwaltung. Meldungen, Termine, To-dos und Aufträge bis zur Freigabegrenze gehören zu jeder Rolle, alles
+   * andere wird einzeln erlaubt. Die Geschäftsführung (ohne `aufgabe`) darf immer alles; nur sie vergibt Rollen. */
+  const RECHTE = [
+    ['teuer', 'Über der Grenze beauftragen', 'Aufträge über der Freigabegrenze vergeben und ohne Antwort des Vermieters weitermachen'],
+    ['geld', 'Geld', 'Finanzen, Rechnungen, Gebühren, Hausgeld, Rücklage und Abrechnungen sehen und bearbeiten'],
+    ['freigabe', 'Jahresabrechnung prüfen und freigeben', 'Als zweite Person nach dem Vier-Augen-Prinzip'],
+    ['vertraege', 'Mieter und Verträge', 'Ein- und Auszug, Mietverträge, Schlüssel, Bewerber und Ordner für Vermieter'],
+    ['haeuser', 'Häuser', 'Häuser, Wohnungen und Leistungen anlegen und ändern, neue Häuser übernehmen'],
+    ['personen', 'Personen', 'Vermieter, Handwerker und Firmen anlegen und ändern, Zugänge einladen']];
+  const AKTIONEN = {
+    geld: 'rechnung heizkosten schluessel-haus anteile bezahlt gebuehr plan plan-beschluss plan-oeffnen plan-pdf zahlung monat-verbuchen zahlung-weg ruecklage-neu kontostand einreichen zurueckziehen korrektur abrechnung-pdf beschluss beschluss-vermerk',
+    freigabe: 'handzahlen zurueckgeben freigabe-weg',
+    vertraege: 'mieter-neu auszug haushalt garage-vermieten garage-frei inventar schluessel frueher-anschrift frueher-dokument frueher-weg ordner-neu ordner-name ordner-weg bewerber bewerber-weg ordner-dokument hochladen wohnung-nutzung',
+    haeuser: 'haus-neu adresse wohnung-neu garage-neu leistungen wartungen uebernahme-fertig wohnungen-speichern dokument-ohne',
+    personen: 'handwerker eigentuemer einladen einladung-senden alle-einladen',
+    leitung: 'kollege rolle-zuteilen rolle-aendern rolle-loeschen'
+  };
+  const BRAUCHT = {}; Object.keys(AKTIONEN).forEach((k) => AKTIONEN[k].split(' ').forEach((a) => { BRAUCHT[a] = k; }));
+  const leitung = (ich) => ich.rolle === 'verwaltung' && (!ich.aufgabe || ich.aufgabe === 'leitung');
+  const recht = (S, ich, k) => ich.rolle === 'verwaltung' && (leitung(ich) || (k !== 'leitung' && ((finde(S.rollen || [], ich.aufgabe) || {}).rechte || []).includes(k)));
+
   const R = {
+    RECHTE: RECHTE,
+    leitung: leitung,
+    recht: recht,
+    /* Gilt nur für die Hausverwaltung; bei allen anderen prüft die Aktion selbst. */
+    aktion: (S, ich, a) => !ich || ich.rolle !== 'verwaltung' || !BRAUCHT[a] || recht(S, ich, BRAUCHT[a]),
+    seite(S, ich, teile) {
+      if (ich.rolle !== 'verwaltung') return true;
+      const k = { geld: 'geld', kosten: 'geld', uebernahme: 'haeuser', zugaenge: 'personen', rollen: 'leitung', ordner: 'vertraege' }[teile[0]];
+      if (teile[0] !== 'weg') return !k || recht(S, ich, k);
+      return ['versammlung', 'eigentuemer'].includes(teile[2]) || recht(S, ich, 'geld') || (teile[2] === 'abrechnung' && recht(S, ich, 'freigabe'));
+    },
+    /* Darf diese Person einen Auftrag zu diesem Betrag direkt vergeben? Notfälle immer. */
+    beauftragen: (S, ich, m, kosten, notfall) => recht(S, ich, 'teuer') || notfall || !!m.freigegeben || !(kosten > R.grenze(S, m.haus)),
     meine: meine,
     haus: haus,
     /* Alle, die am Haus arbeiten, haben denselben Zugang; der Beruf steht an der Person. Nur der Hausmeister
@@ -54,8 +88,8 @@
     /* Betrifft das ganze Haus, zum Beispiel eine Bekanntmachung. */
     hausDokument: (d) => !d.wohnung && !d.meldung && !d.ordner,
     /* Ordner, die die Hausverwaltung für einen Vermieter anlegt, auch mit Bewerbungen: nur für genau diesen Vermieter. */
-    ordner: (S, ich, o) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!o && o.vermieter === ich.id),
-    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (d.ordner ? R.ordner(S, ich, finde(S.ordner, d.ordner)) : R.hausDokument(d) ? d.fuer !== 'verwaltung' && haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
+    ordner: (S, ich, o) => recht(S, ich, 'vertraege') || (ich.rolle === 'vermieter' && !!o && o.vermieter === ich.id),
+    dokument: (S, ich, d) => (ich.rolle === 'verwaltung' && (!d.ordner || recht(S, ich, 'vertraege'))) || (d.ordner ? R.ordner(S, ich, finde(S.ordner, d.ordner)) : R.hausDokument(d) ? d.fuer !== 'verwaltung' && haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
      * 'alle' oder 'info': Arbeiten außerhalb der Wohnungen. Niemand im Haus muss dafür etwas tun, also ist es für Mieter und
      * Vermieter kein Termin; sie lesen es im Hausprotokoll. Vermieter lesen den Besuch eines Schornsteinfegers erst danach im Wohnungsprotokoll. */
@@ -68,16 +102,16 @@
     /* Rechnungen: Verwaltung alle; Vermieter die für eigene Wohnungen, die sie selbst zahlen, und die der Gemeinschaft in Häusern, an denen sie beteiligt sind; alle anderen keine. */
     gemeinschaft: (r) => !r.wohnung && !r.eigen && (r.zahlt || 'gemeinschaft') === 'gemeinschaft',
     /* `eigen`: Der Vermieter hat sie selbst für seine Unterlagen eingetragen, dann sieht nur er sie. */
-    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && (R.gemeinschaft(r) ? haus(S, ich, r.haus) : !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)))),
+    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' ? recht(S, ich, 'geld') || !!r.meldung : (ich.rolle === 'vermieter' && (R.gemeinschaft(r) ? haus(S, ich, r.haus) : !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)))),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     /* WEG: Den Eigentümern gehört das alles gemeinsam, also sehen sie Pläne, Rücklage und Beschlüsse. Die Jahresabrechnung erst nach der
      * Freigabe durch eine zweite Person, Zahlungen anderer Eigentümer nie. */
     weg: (S, ich, hId) => (finde(S.haeuser, hId) || {}).weg === true && (ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && haus(S, ich, hId))),
-    abrechnung: (S, ich, a) => ich.rolle === 'verwaltung' || (R.weg(S, ich, a.haus) && ['freigegeben', 'ersetzt'].includes(a.status)),
-    zahlung: (S, ich, z) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && meine(S, ich, z.wohnung)),
+    abrechnung: (S, ich, a) => recht(S, ich, 'geld') || recht(S, ich, 'freigabe') || ich.rolle !== 'verwaltung' && (R.weg(S, ich, a.haus) && ['freigegeben', 'ersetzt'].includes(a.status)),
+    zahlung: (S, ich, z) => recht(S, ich, 'geld') || recht(S, ich, 'freigabe') || (ich.rolle === 'vermieter' && meine(S, ich, z.wohnung)),
     /* Vier Augen: Wer eingereicht hat, prüft nicht selbst. */
-    pruefen: (S, ich, a) => ich.rolle === 'verwaltung' && a.status === 'pruefung' && a.erstellt.wer !== ich.id,
+    pruefen: (S, ich, a) => recht(S, ich, 'freigabe') && a.status === 'pruefung' && a.erstellt.wer !== ich.id,
     verwalten: (ich) => ich.rolle === 'verwaltung',
     freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
     /* Ist beim Haus nichts vereinbart, gilt der allgemeine Wert. */

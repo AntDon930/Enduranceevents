@@ -279,6 +279,7 @@
       { id: 'berg', name: 'Anke Berg', firma: 'Parktechnik Berg', rolle: 'handwerker', beruf: 'Garagentechnik', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'berg@example.org', tel: '089 99998 198' },
       { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'sommer@example.org', tel: '089 99998 196' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'A&C Hausverwaltung', anschrift: 'Beispielweg 10, 80000 München' },
+      { id: 'albers', name: 'Nina Albers', rolle: 'verwaltung', aufgabe: 'sachbearbeitung', mail: 'albers@example.org', tel: '089 99998 102', firma: 'A&C Hausverwaltung', anschrift: 'Beispielweg 10, 80000 München' },
       { id: 'richter', name: 'Jonas Richter', rolle: 'verwaltung', mail: 'richter@example.org', tel: '089 99998 101', firma: 'A&C Hausverwaltung', anschrift: 'Beispielweg 10, 80000 München' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112', anschrift: 'Musterallee 7, 20000 Hamburg' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119', anschrift: 'Musterstraße 21, 80000 München' }
@@ -410,6 +411,8 @@
           .map((x, i) => ({ id: 'o1-' + i, haus: 'l', ordner: 'o1', bewerber: x[0], titel: x[1], art: 'Bewerbung', datum: tag(-3), von: 'brandt' }))
       ],
       /* Ein Ordner für den Vermieter. Mit Wohnung ist es eine Neuvermietung mit ausgewählten Bewerbern. */
+      /* Ein Vorschlag: Die Rechte je Rolle legt die Geschäftsführung unter Personal, Zugänge fest. */
+      rollen: [{ id: 'sachbearbeitung', name: 'Sachbearbeitung', rechte: [] }],
       ordner: [
         { id: 'o1', haus: 'l', wohnung: 'l6', vermieter: 'seidl', name: 'Vermietung ' + new Date(+tag(45).slice(0, 4), +tag(45).slice(5, 7) - 1, 1).toLocaleDateString('de-DE', { month: 'long', year: 'numeric' }), datum: tag(-3), empfehlung: 'b1',
           grund: 'Sicheres Einkommen, vollständige Unterlagen und ein sehr angenehmer Eindruck. Frau Sander möchte lange bleiben und kommt noch zu einer zweiten Besichtigung.',
