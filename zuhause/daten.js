@@ -378,6 +378,8 @@
         { id: 'd26', haus: 'a', titel: 'Brandschutzbestimmungen', art: 'Brandschutz', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd16', haus: 'a', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' },
+        { id: 'd27', haus: 'l', termin: 'e1', versammlung: { start: zeit(24, '18:30') }, titel: 'Tagesordnung zum ' + tag(24).split('-').reverse().join('.'), art: 'Tagesordnung', fuer: 'vermieter', datum: tag(-5), von: 'brandt', punkte: ['Begrüßung und Feststellung der Beschlussfähigkeit', 'Bericht der Hausverwaltung', 'Beschluss über den Wirtschaftsplan', 'Beschluss über den Anstrich der Fassade', 'Verschiedenes'] },
+        { id: 'd28', haus: 'a', termin: 'e3', versammlung: { start: zeit(38, '19:00') }, titel: 'Tagesordnung zum ' + tag(38).split('-').reverse().join('.'), art: 'Tagesordnung', fuer: 'vermieter', datum: tag(-2), von: 'brandt', punkte: ['Begrüßung und Feststellung der Beschlussfähigkeit', 'Beschluss über die Jahresabrechnung', 'Beschluss über den Wirtschaftsplan', 'Verschiedenes'] },
         ...[['b1', 'Selbstauskunft'], ['b1', 'Einkommensnachweise'], ['b1', 'Bonitätsauskunft'], ['b2', 'Selbstauskunft'], ['b2', 'Einkommensnachweise'], ['b3', 'Selbstauskunft'], ['b3', 'Steuerbescheid']]
           .map((x, i) => ({ id: 'o1-' + i, haus: 'l', ordner: 'o1', bewerber: x[0], titel: x[1], art: 'Bewerbung', datum: tag(-3), von: 'brandt' }))
       ],
@@ -399,7 +401,7 @@
       ],
       gesehen: {}, mitgeteilt: {},
       termine: [
-        { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: 'Tagesordnung: Wirtschaftsplan, Anstrich der Fassade, Verschiedenes.', fuer: 'vermieter' },
+        { id: 'e1', haus: 'l', titel: 'Eigentümerversammlung', start: zeit(24, '18:30'), minuten: 120, ort: 'Gasthof Lindenwirt, Nebenzimmer', text: '', fuer: 'vermieter' },
         { id: 'e2', haus: 'l', titel: 'Ablesung der Heizkostenverteiler', start: werktag(9, '09:00'), minuten: 180, ort: 'In allen Wohnungen', text: 'Bitte den Zugang zu den Heizkörpern frei machen.', fuer: 'mieter' },
         { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'mieter' },
         { id: 'e5', haus: 'l', titel: 'Prüfung der Feuerlöscher', start: werktag(5, '10:00'), minuten: 60, ort: '', text: 'Im Treppenhaus und im Keller.', fuer: 'info' },

@@ -71,6 +71,8 @@ p + .knoepfe { margin-top: 14px; }
 .nav a[aria-current] { color: var(--blau); background: var(--stein-hell); }
 .punkt { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D3262A; color: #fff; font-size: .75rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .nav .status.neu { padding: 2px 7px; font-size: .75rem; }
+.punkte { margin: 0 0 14px; padding-left: 24px; }
+.punkte li { padding: 3px 0; }
 .textwege { display: flex; flex-wrap: wrap; gap: 0 18px; }
 .zur-person { display: grid; justify-items: start; gap: 8px; padding: 14px 0 6px; }
 .zur-person:empty { display: none; }
