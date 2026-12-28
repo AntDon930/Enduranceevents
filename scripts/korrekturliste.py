@@ -117,7 +117,7 @@ STATUS_WERTE = ["Stimmt so", "Korrigiert", "Löschen", "Fällt aus", "Unklar", N
 SPORTARTEN = ["Laufen", "Fahrrad", "Schwimmen", "Triathlon"]
 KATEGORIEN = ["Straße", "Trail", "Mountainbike", "Cyclecross", "Gravel", "Hindernis",
               "Duathlon", "Bahn", "Backyard Ultra", "Freiwasser", "Cross", "Swimrun",
-              "Becken", "Zeitfahren", "Aquathlon", "Indoor"]
+              "Becken", "Zeitfahren", "Aquathlon", "Indoor", "Marsch"]
 LAENDER = ["Deutschland", "Österreich", "Schweiz", "Italien (Südtirol)"]
 
 ROT = PatternFill("solid", fgColor="F8C9C4")       # fehlt
