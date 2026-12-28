@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-41-silvesterlauf-der-lav-hamburg-nord-5-2km-hamburg-volksdo
+ rf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:41. Silvesterlauf der LAV Hamburg-Nord
+LOCATION:Hamburg-Volksdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.2 km\nhttps://walddoerfer-
+ sv.de/sportangebot/leichtathletik/berichte/41.volksdorfer-silvesterlauf/
+TRANSP:TRANSPARENT
+URL:https://walddoerfer-sv.de/sportangebot/leichtathletik/berichte/41.volk
+ sdorfer-silvesterlauf/
+END:VEVENT
+END:VCALENDAR

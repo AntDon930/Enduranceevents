@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-kantonale-vs-crosstournee-monthey-8km-monthey@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Kantonale VS CrossTournee - Monthey – 8 km Elite/Veteranen Männer
+LOCATION:Monthey\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://t-r-t.ch/
+TRANSP:TRANSPARENT
+URL:https://t-r-t.ch/
+END:VEVENT
+END:VCALENDAR

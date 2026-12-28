@@ -8,11 +8,11 @@ UID:2026-12-31-otb-silvesterlauf-5-6km-osnabruck@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:OTB - Silvesterlauf
+SUMMARY:OTB - Silvesterlauf – Kurzstrecke 5\,6 km
 LOCATION:Osnabrück\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.6 km\nhttps://www.laufen-o
- s.de/wettkaempfe/45-otb-silvesterlauf-2026
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.6 km\nhttps://otb.de/sport
+ angebot/silvesterlauf
 TRANSP:TRANSPARENT
-URL:https://www.laufen-os.de/wettkaempfe/45-otb-silvesterlauf-2026
+URL:https://otb.de/sportangebot/silvesterlauf
 END:VEVENT
 END:VCALENDAR

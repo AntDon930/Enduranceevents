@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Silvesterlauf Sögel
 LOCATION:Sögel\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/437876/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.sigiltra.d
+ e/silvesterlauf/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/437876/
+URL:https://www.sigiltra.de/silvesterlauf/
 END:VEVENT
 END:VCALENDAR

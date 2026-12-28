@@ -8,13 +8,12 @@ UID:2026-12-31-brigittes-nachtlauf-in-einen-glucklichen-un-ruhe-16h-salzgi
  tter-bad@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:Brigittes Nachtlauf in einen glücklichen "Un...Ruhestand"
 LOCATION:Salzgitter-Bad\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 16 h\nhttps://www.kilometerl
- iebe.de/events/brigittes-nachtlauf-in-einen-gluecklichen-un-ruhestand
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 16 h\nhttps://laufen-im-vorha
+ rz.webnode.page/unsere-weine/
 TRANSP:TRANSPARENT
-URL:https://www.kilometerliebe.de/events/brigittes-nachtlauf-in-einen-glue
- cklichen-un-ruhestand
+URL:https://laufen-im-vorharz.webnode.page/unsere-weine/
 END:VEVENT
 END:VCALENDAR

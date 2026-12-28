@@ -55,1051 +55,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "Serienwertung Syke-Weyhe Crossläufe",
-    "standort": "Syke",
-    "lat": 52.912679,
-    "lon": 8.8181348,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-21",
-    "datum_ende": "2026-12-21",
-    "veranstalter_url": "https://my.raceresult.com/438177/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Charity Run zum Ö3 Weihnachtswunder - Adlwang",
-    "standort": "Adlwang",
-    "lat": 47.9922947,
-    "lon": 14.2167646,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-22",
-    "datum_ende": "2026-12-22",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://time2win.at/event/1182",
-    "charity": true,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Charity Run zum Ö3 Weihnachtswunder - Adlwang",
-    "standort": "Adlwang",
-    "lat": 47.9922947,
-    "lon": 14.2167646,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-22",
-    "datum_ende": "2026-12-22",
-    "laenge_km": 12.0,
-    "wettbewerb": "12 km",
-    "veranstalter_url": "https://time2win.at/event/1182",
-    "charity": true,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Charity Run zum Ö3 Weihnachtswunder - Adlwang",
-    "standort": "Adlwang",
-    "lat": 47.9922947,
-    "lon": 14.2167646,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-22",
-    "datum_ende": "2026-12-22",
-    "laenge_km": 22.0,
-    "wettbewerb": "22 km",
-    "veranstalter_url": "https://time2win.at/event/1182",
-    "charity": true,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "FEM Teichwiesen Marathon",
-    "standort": "Hamburg-Teichwiesen",
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://my.raceresult.com/groups/62/",
-    "inoffiziell": true,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Fun & Erlebnis Marathons",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/424292/",
-    "pruefung_offen": true,
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Fun & Erlebnis Marathons",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 50.0,
-    "wettbewerb": "50 km",
-    "veranstalter_url": "https://my.raceresult.com/424292/",
-    "pruefung_offen": true,
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Fun & Erlebnis Marathons",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 22.0,
-    "wettbewerb": "22 km",
-    "veranstalter_url": "https://my.raceresult.com/424292/",
-    "inoffiziell": true,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Idaturm-Marathon",
-    "standort": "Bad Eilsen",
-    "lat": 52.240705,
-    "lon": 9.0997685,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 42.2,
-    "veranstalter_url": "http://jobst-von-palombini.webnode.com",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Vaihingen Marathon",
-    "standort": "Stuttgart-Vaihingen",
-    "lat": 48.7264626,
-    "lon": 9.1131764,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://www.100-marathon-club.de/de/node/2259",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Wir wollen doch nur laufen (Marathon-Serie)",
-    "standort": "Berlin",
-    "lat": 52.5200066,
-    "lon": 13.404954,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-23",
-    "datum_ende": "2026-12-23",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/410899/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "24. Bärenfels Heiligabend-Lauf",
-    "standort": "Neubrücke",
-    "lat": 49.6059296,
-    "lon": 7.1715988,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 42.2,
-    "wettbewerb": "42,2 km",
-    "veranstalter_url": "https://www.baerenfelslauf.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "24. Bärenfels Heiligabend-Lauf",
-    "standort": "Neubrücke",
-    "lat": 49.6061935,
-    "lon": 7.1728826,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 16.2,
-    "wettbewerb": "10-Meilen-Lauf",
-    "veranstalter_url": "https://www.baerenfelslauf.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "24. Bärenfels Heiligabend-Lauf",
-    "standort": "Neubrücke",
-    "lat": 49.6061935,
-    "lon": 7.1728826,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 8.5,
-    "wettbewerb": "Hauptlauf",
-    "veranstalter_url": "https://www.baerenfelslauf.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "24. Bärenfels Heiligabend-Lauf",
-    "standort": "Neubrücke",
-    "lat": 49.6059296,
-    "lon": 7.1715988,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.baerenfelslauf.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "24. Bärenfelslauf Heiligabend-Marathon",
-    "standort": "Neubrücke/Nohfelden",
-    "lat": 49.602275,
-    "lon": 7.1595733,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://baerenfelsteam.de",
-    "pruefung_offen": true,
-    "instagram": "baer.enfelslauf"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Bärenfels Heiligabend Lauf",
-    "standort": "Hoppstädten-Weiersbach",
-    "lat": 49.6147714,
-    "lon": 7.1886458,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 32.4,
-    "wettbewerb": "20 Meilen 32,4 km (4 Runden, 800 Hm)",
-    "veranstalter_url": "https://baerenfelsteam.de/",
-    "instagram": "baer.enfelslauf",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Bärenfels Heiligabend Lauf",
-    "standort": "Hoppstädten-Weiersbach",
-    "lat": 49.6147714,
-    "lon": 7.1886458,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 8.1,
-    "wettbewerb": "Sprint 8,1 km (1 Runde, 200 Hm)",
-    "veranstalter_url": "https://baerenfelsteam.de/",
-    "instagram": "baer.enfelslauf",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Heiligabend-Lauf - Schmiedefeld am Rennsteig",
-    "standort": "Schmiedefeld am Rennsteig",
-    "lat": 50.6082051,
-    "lon": 10.8123411,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.rennsteiglauf.de/laufkalender/heiligabend-lauf/",
-    "pruefung_offen": true,
-    "instagram": "rennsteiglauf"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Mendener Weihnachtstrail HM",
-    "standort": "Balve",
-    "lat": 51.3309319,
-    "lon": 7.8646236,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 22.0,
-    "wettbewerb": "22 km",
-    "veranstalter_url": "https://my.raceresult.com/426915/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Northeimer Heiligabend Marathon",
-    "standort": "Northeim",
-    "lat": 51.7013769,
-    "lon": 9.995866,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/419707/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Sachsenhagen-Marathon",
-    "standort": "Sachsenhagen",
-    "lat": 52.397227,
-    "lon": 9.2683439,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://lauffieber-schaumburg.de/2026/11/04/9-sachsenhagen-marathon/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Wassermühlen-Ultra Rulle",
-    "standort": "Wallenhorst",
-    "lat": 52.3491544,
-    "lon": 8.0052769,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 47.0,
-    "wettbewerb": "47 km",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Wassermühlen-Ultra Rulle",
-    "standort": "Wallenhorst",
-    "lat": 52.3491544,
-    "lon": 8.0052769,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 23.0,
-    "wettbewerb": "23 km",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Wassermühlen-Ultra Rulle",
-    "standort": "Wallenhorst",
-    "lat": 52.3491544,
-    "lon": 8.0052769,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 46.8,
-    "wettbewerb": "Ultramarathon",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Weihnachtslauf",
-    "standort": "Sankt Gilgen",
-    "lat": 47.7722129,
-    "lon": 13.3578462,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "veranstalter_url": "https://weihnachtslauf.at/",
-    "pruefung_offen": true,
-    "instagram": "stgweihnachtslauf"
-  },
-  {
-    "land": "Deutschland",
-    "name": "WeihnachtsRide 2026 🎄🎅🏻🎉🥶🎄🚀🎅",
-    "standort": "Magdeburg",
-    "lat": 52.1260522,
-    "lon": 11.6335524,
-    "art1": "Fahrrad",
-    "art2": "Gravel",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 25.0,
-    "dauer_h": 2.0,
-    "wettbewerb": "Gravel Ride 25 km",
-    "veranstalter_url": "https://radsport-events.de/events/28164",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Weihnachtsultra",
-    "standort": "Darmstadt",
-    "lat": 49.872775,
-    "lon": 8.651177,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-24",
-    "datum_ende": "2026-12-24",
-    "laenge_km": 45.0,
-    "wettbewerb": "45 km",
-    "veranstalter_url": "https://www.kilometerliebe.de/events/weihnachtsultra",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "100 MCS Green Marathon",
-    "standort": "Zürich",
-    "lat": 47.4138487,
-    "lon": 8.5454908,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://www.100marathonclub.ch/termine/100mcs_marathons",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "20. Ahnetal-Marathon in Ahnatal",
-    "standort": "Ahnatal",
-    "lat": 51.365326,
-    "lon": 9.4051218,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://www.marathonsammlerberndneumann.com/marathonveranstaltungen/ahnetal"
-  },
-  {
-    "land": "Schweiz",
-    "name": "Runners Are Smilers Zürich",
-    "standort": "Zürich",
-    "lat": 47.4138487,
-    "lon": 8.5454908,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "veranstalter_url": "https://ch.srichinmoyraces.org/self-transcendence-testlaufe-zurich/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Vom See zum Schloss Ultramarathon",
-    "standort": "Münster",
-    "lat": 51.9606649,
-    "lon": 7.6261347,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "laenge_km": 45.0,
-    "wettbewerb": "45 km",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Vom See zum Schloss Ultramarathon",
-    "standort": "Münster",
-    "lat": 51.9606649,
-    "lon": 7.6261347,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Vom See zum Schloss Ultramarathon",
-    "standort": "Münster",
-    "lat": 51.9606649,
-    "lon": 7.6261347,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "laenge_km": 42.2,
-    "wettbewerb": "Ultramarathon",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Wir wollen doch nur laufen (Marathon-Serie)",
-    "standort": "Berlin",
-    "lat": 52.5200066,
-    "lon": 13.404954,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-25",
-    "datum_ende": "2026-12-25",
-    "laenge_km": 44.0,
-    "wettbewerb": "44 km",
-    "veranstalter_url": "https://my.raceresult.com/410855/",
-    "pruefung_offen": true,
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "18. Schokocross",
-    "standort": "Bremen",
-    "lat": 53.0758196,
-    "lon": 8.8071646,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 8.2,
-    "veranstalter_url": "https://atsbuntentor.de/veranstaltungen/bremer-schokocrosslauf.html",
-    "wettbewerb": "8 km"
-  },
-  {
-    "land": "Deutschland",
-    "name": "19. Spreehafeninsel Marathon",
-    "standort": "Hamburg-Freihafen",
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://my.raceresult.com/431782",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Brühler Schlosspark Marathon",
-    "standort": "Brühl",
-    "lat": 50.8291313,
-    "lon": 6.9037057,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://triathlonsteckelcologne.de/veranstaltungen"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silbersee-Hüggel UltraTrail",
-    "standort": "Hasbergen",
-    "lat": 52.2355545,
-    "lon": 7.9639723,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silbersee-Hüggel UltraTrail",
-    "standort": "Hasbergen",
-    "lat": 52.2355545,
-    "lon": 7.9639723,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 46.0,
-    "wettbewerb": "46 km",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silbersee-Hüggel UltraTrail",
-    "standort": "Hasbergen",
-    "lat": 52.2355545,
-    "lon": 7.9639723,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 23.0,
-    "wettbewerb": "23 km",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Speckweglauf",
-    "standort": "Rothenburg/Oberlausitz",
-    "lat": 51.3357091,
-    "lon": 14.9665253,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 6.0,
-    "wettbewerb": "6 km Lauf (Jahrgang 2014 und älter)",
-    "veranstalter_url": "https://speckweglauf.com/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Speckweglauf",
-    "standort": "Rothenburg/Oberlausitz",
-    "lat": 51.3357091,
-    "lon": 14.9665253,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 12.0,
-    "wettbewerb": "12 km Lauf (Jahrgang 2014 und älter)",
-    "veranstalter_url": "https://speckweglauf.com/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Wiesbadener Gänsebratenvernichtungslauf",
-    "standort": "Wiesbaden",
-    "lat": 50.0782184,
-    "lon": 8.2397608,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-26",
-    "datum_ende": "2026-12-26",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
-    "veranstalter_url": "https://www.lcolympia.de/index.php/events-menue/gbvl/programm"
-  },
-  {
-    "land": "Deutschland",
-    "name": "21. Speck-Weg Marathon-Serie im Volkspark Prenzlauer Berg",
-    "standort": "Berlin",
-    "lat": 52.5173885,
-    "lon": 13.3951309,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://my.raceresult.com/groups/3832",
-    "pruefung_offen": true,
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "52. Internationaler Sparverein Silvesterlauf Saarbrücken",
-    "standort": "Saarbrücken",
-    "lat": 49.234362,
-    "lon": 6.996379,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 10.0,
-    "veranstalter_url": "https://www.silvesterlauf-sb.de/",
-    "wettbewerb": "10 km"
-  },
-  {
-    "land": "Österreich",
-    "name": "Altacher Silvesterlauf",
-    "standort": "Altach",
-    "lat": 47.35356,
-    "lon": 9.64996,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 6.2,
-    "wettbewerb": "Kurzer Lauf",
-    "veranstalter_url": "https://altacher-silvesterlauf.com/",
-    "instagram": "altacher_silvesterlauf"
-  },
-  {
-    "land": "Österreich",
-    "name": "Altacher Silvesterlauf",
-    "standort": "Altach",
-    "lat": 47.35356,
-    "lon": 9.64996,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 12.4,
-    "wettbewerb": "Langer Lauf",
-    "veranstalter_url": "https://altacher-silvesterlauf.com/",
-    "instagram": "altacher_silvesterlauf"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Jahreswendlauf - Königsee",
-    "standort": "Königsee",
-    "lat": 50.6619782,
-    "lon": 11.1003734,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "veranstalter_url": "https://laufvereinkoenigsee.de/jahreswendlauf",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "L'Hivern'Alle",
-    "standort": "Alle",
-    "lat": 47.4260575,
-    "lon": 7.1278409,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 7.0,
-    "wettbewerb": "7 km",
-    "veranstalter_url": "https://lhivernalle.ch/",
-    "instagram": "lhivernalle"
-  },
-  {
-    "land": "Schweiz",
-    "name": "L'Hivern'Alle",
-    "standort": "Alle",
-    "lat": 47.4260575,
-    "lon": 7.1278409,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 5.3,
-    "wettbewerb": "5,30 km Hauptlauf.",
-    "veranstalter_url": "https://defichrono.ch/pages/informations.php?IdRace=165"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Manhattan-Lauf",
-    "standort": "Breklum",
-    "lat": 54.6049736,
-    "lon": 8.9865724,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 6.0,
-    "wettbewerb": "6 km",
-    "veranstalter_url": "https://www.sv-enge-sande.de"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Manhattan-Lauf",
-    "standort": "Breklum",
-    "lat": 54.6049736,
-    "lon": 8.9865724,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 9.0,
-    "wettbewerb": "9 km",
-    "veranstalter_url": "https://www.sv-enge-sande.de"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Megalithgrab Sloopsteene Ultramarathon",
-    "standort": "Westerkappeln",
-    "lat": 52.3151023,
-    "lon": 7.8817046,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 23.0,
-    "wettbewerb": "23 km",
-    "veranstalter_url": "https://my.raceresult.com/412994/",
-    "pruefung_offen": true,
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Megalithgrab Sloopsteene Ultramarathon",
-    "standort": "Westerkappeln",
-    "lat": 52.3151023,
-    "lon": 7.8817046,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 47.0,
-    "wettbewerb": "47 km",
-    "veranstalter_url": "https://my.raceresult.com/412994/",
-    "pruefung_offen": true,
-    "inoffiziell": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "Mittelland Marathon",
-    "standort": "Härkingen",
-    "lat": 47.3073359,
-    "lon": 7.8189943,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://mittelland-marathon.ch",
-    "instagram": "mittelland_marathon"
-  },
-  {
-    "land": "Schweiz",
-    "name": "Mittelland Marathon",
-    "standort": "Wangen an der Aare",
-    "lat": 47.23458,
-    "lon": 7.6556331,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 7.0,
-    "wettbewerb": "7.04 km",
-    "veranstalter_url": "https://mittelland-marathon.ch",
-    "instagram": "mittelland_marathon"
-  },
-  {
-    "land": "Schweiz",
-    "name": "Mittelland Marathon",
-    "standort": "Wangen an der Aare",
-    "lat": 47.23458,
-    "lon": 7.6556331,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://mittelland-marathon.ch",
-    "instagram": "mittelland_marathon"
-  },
-  {
-    "land": "Schweiz",
-    "name": "Mittelland Marathon",
-    "standort": "Wangen an der Aare",
-    "lat": 47.23458,
-    "lon": 7.6556331,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 63.3,
-    "wettbewerb": "63.3 km",
-    "veranstalter_url": "https://mittelland-marathon.ch",
-    "instagram": "mittelland_marathon"
-  },
-  {
-    "land": "Deutschland",
-    "name": "OSC Vorsilvesterlauf",
-    "standort": "Bremerhaven",
-    "lat": 53.5505392,
-    "lon": 8.5851945,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://osc-bremerhaven.de/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Pollhäger Marathon",
-    "standort": "Pollhagen",
-    "lat": 52.3877691,
-    "lon": 9.1912171,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://lauffieber-schaumburg.de/2026/11/14/pollhaeger-marathon/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf Oeversee",
-    "standort": "Oeversee",
-    "lat": 54.6988144,
-    "lon": 9.4309841,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 11.0,
-    "wettbewerb": "11 km",
-    "veranstalter_url": "https://www.silvesterlauf-oeversee.de/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf Oeversee",
-    "standort": "Oeversee",
-    "lat": 54.6988144,
-    "lon": 9.4309841,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 9.0,
-    "wettbewerb": "9 km",
-    "veranstalter_url": "https://www.silvesterlauf-oeversee.de/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf Oeversee",
-    "standort": "Oeversee",
-    "lat": 54.6988144,
-    "lon": 9.4309841,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.silvesterlauf-oeversee.de/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Sloopsteener Seenrunden Ultramarathon",
-    "standort": "Westerkappeln",
-    "lat": 52.3151023,
-    "lon": 7.8817046,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 46.9,
-    "wettbewerb": "Ultra",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Sloopsteener Seenrunden Ultramarathon",
-    "standort": "Westerkappeln",
-    "lat": 52.3151023,
-    "lon": 7.8817046,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 23.0,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Speck weg Serie Brockenläufe",
-    "standort": "Berlin",
-    "lat": 52.5200066,
-    "lon": 13.404954,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/414030/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Speck weg Serie Brockenläufe",
-    "standort": "Berlin",
-    "lat": 52.5200066,
-    "lon": 13.404954,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/414030/",
-    "inoffiziell": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie Alfter",
-    "standort": "Alfter",
-    "lat": 50.7380266,
-    "lon": 7.0107023,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 20.0,
-    "wettbewerb": "20 km",
-    "veranstalter_url": "https://www.alfterer-sc.de/?pageID=48"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie Alfter",
-    "standort": "Alfter",
-    "lat": 50.7380266,
-    "lon": 7.0107023,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 15.0,
-    "wettbewerb": "15 km",
-    "veranstalter_url": "https://www.alfterer-sc.de/?pageID=48"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie Alfter",
-    "standort": "Alfter",
-    "lat": 50.7380266,
-    "lon": 7.0107023,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-27",
-    "datum_ende": "2026-12-27",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.alfterer-sc.de/?pageID=48"
-  },
-  {
-    "land": "Deutschland",
     "name": "Aschauer Vorsilvesterlauf",
     "standort": "Aschau im Chiemgau",
     "lat": 47.7434746,
@@ -1348,8 +303,7 @@
     "datum_ende": "2026-12-29",
     "laenge_km": 200.0,
     "wettbewerb": "Brevet 200 km",
-    "veranstalter_url": "https://aramuc.de/brevets/200-km-lechtal-rundfahrt-2026",
-    "pruefung_offen": true
+    "veranstalter_url": "https://aramuc.de/brevets/200-km-lechtal-rundfahrt-2026"
   },
   {
     "land": "Deutschland",
@@ -1379,7 +333,6 @@
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/414032/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -1395,7 +348,6 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/414032/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -1405,12 +357,12 @@
     "lat": 48.8119166,
     "lon": 9.4330544,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-30",
     "datum_ende": "2026-12-30",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://www.juergen-weinrauch.de",
-    "pruefung_offen": true
+    "laenge_km": 42.5,
+    "veranstalter_url": "https://www.juergen-weinrauch.de/rh1000-marathon/",
+    "wettbewerb": "Marathon"
   },
   {
     "land": "Deutschland",
@@ -1497,8 +449,7 @@
     "datum_ende": "2026-12-30",
     "laenge_km": 300.0,
     "wettbewerb": "Brevet 300 km",
-    "veranstalter_url": "https://aramuc.de/brevets/300-km-inn-isar-rundfahrt-2026",
-    "pruefung_offen": true
+    "veranstalter_url": "https://aramuc.de/brevets/300-km-inn-isar-rundfahrt-2026"
   },
   {
     "land": "Deutschland",
@@ -1553,36 +504,6 @@
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
     "veranstalter_url": "https://sportpay24.com/events/1438"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf der Feuerwehren",
-    "standort": "Andechs",
-    "lat": 47.9669242,
-    "lon": 11.1844137,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-30",
-    "datum_ende": "2026-12-30",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.sas-online.net/eventportal_bs/852/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf der Feuerwehren",
-    "standort": "Andechs",
-    "lat": 47.9669242,
-    "lon": 11.1844137,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-30",
-    "datum_ende": "2026-12-30",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.sas-online.net/eventportal_bs/852/",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -1597,7 +518,6 @@
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/414033/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -1613,21 +533,7 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/414033/",
-    "pruefung_offen": true,
     "inoffiziell": true
-  },
-  {
-    "land": "Österreich",
-    "name": "10. Silvesterlauf Klagenfurt 2026",
-    "standort": "Loretto",
-    "lat": 47.9155019,
-    "lon": 16.517984,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "veranstalter_url": "https://www.trispoat-events.at/silvesterlauf-klagenfurt/",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -1842,20 +748,6 @@
   {
     "land": "Deutschland",
     "name": "31. Griesheimer REWE/Michael Weisbrod-Silvesterlauf",
-    "standort": "Flörsheim-Weilbach",
-    "lat": 50.0421522,
-    "lon": 8.4459078,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 12.5,
-    "veranstalter_url": "https://www.tg-weilbach.de/index.php?index=LASL",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "31. Griesheimer REWE/Michael Weisbrod-Silvesterlauf",
     "standort": "Griesheim",
     "lat": 49.861426,
     "lon": 8.5676441,
@@ -1865,8 +757,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.tusgriesheim.de/de/vereinssport/sportarten/leichtathletik/silvesterlauf2026/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.tusgriesheim.de/de/vereinssport/sportarten/leichtathletik/silvesterlauf2026/"
   },
   {
     "land": "Deutschland",
@@ -2030,8 +921,8 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
-    "veranstalter_url": "https://www.sc-altenrheine.de/kalender/silvesterlauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sc-altenrheine.de/ausdauer/silvesterlauf",
+    "wettbewerb": "10 km"
   },
   {
     "land": "Deutschland",
@@ -2086,8 +977,7 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
-    "veranstalter_url": "https://www.sig-run.de/silvesterlauf-sigmaringen/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sig-run.de/silvesterlauf-sigmaringen/"
   },
   {
     "land": "Deutschland",
@@ -2100,8 +990,7 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
-    "veranstalter_url": "https://www.sig-run.de/silvesterlauf-sigmaringen/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sig-run.de/silvesterlauf-sigmaringen/"
   },
   {
     "land": "Deutschland",
@@ -2114,23 +1003,21 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
-    "veranstalter_url": "http://www.sv-burgwedel.de",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sv-burgwedel.de/triathlon/burgwedeler-silvesterlauf/"
   },
   {
     "land": "Deutschland",
     "name": "41. MRRC Silvesterlauf München 2026",
-    "standort": "Olympiapark",
-    "lat": 48.1687059,
-    "lon": 11.5503638,
+    "standort": "München",
+    "lat": 48.144,
+    "lon": 11.56,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
-    "veranstalter_url": "https://www.silvesterlauf-muenchen.de",
-    "wettbewerb": "10 km",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mrrc-muenchen.de/de/silvesterlauf/",
+    "wettbewerb": "10 km"
   },
   {
     "land": "Deutschland",
@@ -2144,8 +1031,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.mrrc-muenchen.de/de/silvesterlauf",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mrrc-muenchen.de/de/silvesterlauf"
   },
   {
     "land": "Deutschland",
@@ -2186,38 +1072,35 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 10.4,
-    "veranstalter_url": "https://walddoerfer-sv.de/events-mit-paypal-buchung/anmeldung-silvesterlauf-2026/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://walddoerfer-sv.de/sportangebot/leichtathletik/berichte/41.volksdorfer-silvesterlauf/"
   },
   {
     "land": "Deutschland",
     "name": "41. Silvesterlauf der LAV Hamburg-Nord",
-    "standort": "Hamburg",
-    "lat": 53.5293836,
-    "lon": 9.9868308,
+    "standort": "Hamburg-Volksdorf",
+    "lat": 53.64856,
+    "lon": 10.16475,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 5.2,
     "wettbewerb": "5,2 km",
-    "veranstalter_url": "https://walddoerfer-sv.de/events-mit-paypal-buchung/anmeldung-silvesterlauf-2026/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://walddoerfer-sv.de/sportangebot/leichtathletik/berichte/41.volksdorfer-silvesterlauf/"
   },
   {
     "land": "Deutschland",
     "name": "41. Silvesterlauf der LAV Hamburg-Nord",
-    "standort": "Hamburg",
-    "lat": 53.5293836,
-    "lon": 9.9868308,
+    "standort": "Hamburg-Volksdorf",
+    "lat": 53.64856,
+    "lon": 10.16475,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 7.8,
     "wettbewerb": "7,8 km",
-    "veranstalter_url": "https://walddoerfer-sv.de/events-mit-paypal-buchung/anmeldung-silvesterlauf-2026/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://walddoerfer-sv.de/sportangebot/leichtathletik/berichte/41.volksdorfer-silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -2312,39 +1195,8 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 9.2,
-    "veranstalter_url": "https://www.sg-oberlichtenau.de/",
-    "wettbewerb": "9 km",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "46. Oberlichtenauer Silvesterlauf",
-    "standort": "Haselbachtal",
-    "lat": 51.240734,
-    "lon": 14.0327492,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.sg-oberlichtenau.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "46. Oberlichtenauer Silvesterlauf",
-    "standort": "Pulsnitz",
-    "lat": 51.1835084,
-    "lon": 14.015403,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.sg-oberlichtenau.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sg-oberlichtenau.de/Oberlichtenauer_Silvesterlauf.html",
+    "wettbewerb": "9,2 km"
   },
   {
     "land": "Deutschland",
@@ -2370,8 +1222,22 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
-    "veranstalter_url": "http://www.sv-bad-dueben.de",
-    "pruefung_offen": true
+    "veranstalter_url": "https://sv-bad-dueben.de/veranstaltungsreader/leichtathletik-silvesterlauf-2"
+  },
+  {
+    "land": "Deutschland",
+    "name": "48. Dübener Silvesterlauf",
+    "standort": "Bad Düben",
+    "lat": 51.584592,
+    "lon": 12.5570011,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2026-12-31",
+    "datum_ende": "2026-12-31",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km",
+    "veranstalter_url": "https://sv-bad-dueben.de/veranstaltungsreader/leichtathletik-silvesterlauf-2"
   },
   {
     "land": "Deutschland",
@@ -2509,8 +1375,7 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 6.0,
-    "veranstalter_url": "https://www.tsv1862-neuburg.de/abteilungen/leichtathletik/ausschreibungen/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.tsv1862-neuburg.de/2026/12/07/ausschreibung-zum-50-silvesterlauf-am-31-12-2026/"
   },
   {
     "land": "Deutschland",
@@ -2589,10 +1454,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 7.7,
+    "laenge_km": 7.3,
     "wettbewerb": "Hauptlauf",
-    "veranstalter_url": "https://sg-kisslegg-de.jimdofree.com/silvesterlauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://sg-kisslegg-de.jimdofree.com/silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -2783,11 +1647,10 @@
     "lat": 51.8866888,
     "lon": 10.5522144,
     "art1": "Laufen",
-    "art2": "Bahn",
+    "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "veranstalter_url": "https://www.mtk1886.de/Silvesterlauf/",
-    "pruefung_offen": true,
+    "veranstalter_url": "https://www.mtk1886.de/node/656/",
     "laenge_km": 10.0
   },
   {
@@ -2802,8 +1665,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.mtk1886.de/node/656/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.mtk1886.de/node/656/"
   },
   {
     "land": "Deutschland",
@@ -2894,13 +1756,12 @@
     "lat": 52.0462988,
     "lon": 10.3721997,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
+    "datum_ende": "2027-01-01",
     "dauer_h": 16.0,
     "wettbewerb": "16 h",
-    "veranstalter_url": "https://www.kilometerliebe.de/events/brigittes-nachtlauf-in-einen-gluecklichen-un-ruhestand",
-    "pruefung_offen": true
+    "veranstalter_url": "https://laufen-im-vorharz.webnode.page/unsere-weine/"
   },
   {
     "land": "Deutschland",
@@ -3090,13 +1951,12 @@
     "lat": 52.2815691,
     "lon": 7.4434092,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 46.0,
-    "wettbewerb": "46 km",
+    "laenge_km": 45.6,
+    "wettbewerb": "45,6 km Ultramarathon (4 Runden à 11,4 km)",
     "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -3106,13 +1966,13 @@
     "lat": 52.2815691,
     "lon": 7.4434092,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 34.2,
-    "wettbewerb": "3/4 Marathon",
-    "veranstalter_url": "https://my.raceresult.com/414235/",
-    "pruefung_offen": true
+    "wettbewerb": "34,2 km (3 Runden à 11,4 km)",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -3121,13 +1981,13 @@
     "lat": 52.2815691,
     "lon": 7.4434092,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 22.8,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/414235/",
-    "pruefung_offen": true
+    "wettbewerb": "22,8 km (2 Runden à 11,4 km)",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -3266,8 +2126,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 8.1,
     "wettbewerb": "ca. 8.100 m Top-Lauf",
-    "veranstalter_url": "https://my.raceresult.com/408225/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.djk-vfl-forstwald.de/events/show?id=4"
   },
   {
     "land": "Deutschland",
@@ -3276,12 +2135,11 @@
     "lat": 48.7784485,
     "lon": 9.1800132,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 42.2,
     "veranstalter_url": "https://www.100-marathon-club.de/index.php/de/node/1157",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -3411,8 +2269,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/404588/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://postsportverein-guetersloh.de/blog/2026/11/16/silvesterlauf-2026/"
   },
   {
     "land": "Deutschland",
@@ -3491,12 +2348,12 @@
     "lat": 52.2546673,
     "lon": 8.4829099,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "veranstalter_url": "https://www.cvjm-roedinghausen-silvesterlauf.de/",
-    "pruefung_offen": true,
-    "laenge_km": 6.0
+    "laenge_km": 5.5,
+    "wettbewerb": "5,5 km"
   },
   {
     "land": "Deutschland",
@@ -3505,13 +2362,12 @@
     "lat": 52.2546673,
     "lon": 8.4829099,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 11.0,
     "wettbewerb": "11 km",
-    "veranstalter_url": "https://www.cvjm-roedinghausen-silvesterlauf.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.cvjm-roedinghausen-silvesterlauf.de/"
   },
   {
     "land": "Deutschland",
@@ -3526,20 +2382,6 @@
     "laenge_km": 11.0,
     "wettbewerb": "11 km",
     "veranstalter_url": "https://my.raceresult.com/407796/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Kißlegger Silvesterlauf",
-    "standort": "Kißlegg",
-    "lat": 47.789715,
-    "lon": 9.8857952,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 7.0,
-    "wettbewerb": "7 km",
-    "veranstalter_url": "https://sg-kisslegg-de.jimdofree.com/silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -3567,8 +2409,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.4,
     "veranstalter_url": "https://www.leimueller-silvesterlauf.at/",
-    "wettbewerb": "Silvesterlauf",
-    "pruefung_offen": true
+    "wettbewerb": "Silvesterlauf"
   },
   {
     "land": "Deutschland",
@@ -3581,8 +2422,9 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 42.2,
-    "veranstalter_url": "https://triathlonsteckelcologne.de/veranstaltungen",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.100-marathon-club.de/de/node/1392",
+    "wettbewerb": "Marathon (5 Runden)",
+    "inoffiziell": true
   },
   {
     "land": "Österreich",
@@ -3750,8 +2592,8 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 5.6,
-    "veranstalter_url": "https://www.laufen-os.de/wettkaempfe/45-otb-silvesterlauf-2026",
-    "pruefung_offen": true
+    "veranstalter_url": "https://otb.de/sportangebot/silvesterlauf",
+    "wettbewerb": "Kurzstrecke 5,6 km"
   },
   {
     "land": "Deutschland",
@@ -3765,7 +2607,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
     "veranstalter_url": "https://otb.de/sportangebot/silvesterlauf",
-    "pruefung_offen": true
+    "wettbewerb": "Hauptlauf 10 km"
   },
   {
     "land": "Österreich",
@@ -3777,10 +2619,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 8.0,
-    "wettbewerb": "Laufen normal",
-    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf/",
-    "pruefung_offen": true
+    "laenge_km": 8.5,
+    "wettbewerb": "Laufen mittel (ca. 8,5 km)",
+    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf-2026/"
   },
   {
     "land": "Österreich",
@@ -3793,24 +2634,8 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 11.0,
-    "wettbewerb": "Laufen schnell",
-    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Pischelsdorfer Rote Nasen Lauf",
-    "standort": "Pischelsdorf in der Steiermark",
-    "lat": 47.1750311,
-    "lon": 15.8042941,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 7.0,
-    "wettbewerb": "7 km",
-    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf/",
-    "pruefung_offen": true
+    "wettbewerb": "Laufen lang (ca. 11 km)",
+    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf-2026/"
   },
   {
     "land": "Österreich",
@@ -3823,9 +2648,8 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 6.0,
-    "wettbewerb": "6 km",
-    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf/",
-    "pruefung_offen": true
+    "wettbewerb": "Laufen kurz (ca. 6 km)",
+    "veranstalter_url": "https://www.kulmx.at/rote-nasen-lauf-2026/"
   },
   {
     "land": "Deutschland",
@@ -3890,13 +2714,12 @@
     "lat": 54.4700537,
     "lon": 11.132927,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 71.0,
     "wettbewerb": "71 km",
     "veranstalter_url": "https://my.raceresult.com/423242/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -3906,13 +2729,12 @@
     "lat": 54.4700537,
     "lon": 11.132927,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 54.0,
     "wettbewerb": "54 km",
     "veranstalter_url": "https://my.raceresult.com/423242/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -3997,8 +2819,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/439211/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/439211/"
   },
   {
     "land": "Deutschland",
@@ -4248,10 +3069,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
-    "veranstalter_url": "https://my.raceresult.com/409880/",
-    "pruefung_offen": true
+    "laenge_km": 7.8,
+    "wettbewerb": "7,8 km Lauf",
+    "veranstalter_url": "https://www.sc-neubrandenburg.de/veranstaltung/17-neu-sw-silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -4264,23 +3084,7 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "veranstalter_url": "https://tus-wasserstrasse.de/sport/laufen",
-    "pruefung_offen": true,
     "laenge_km": 10.0
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf - Petershagen",
-    "standort": "Petershagen",
-    "lat": 52.3745951,
-    "lon": 8.9648938,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/433237/",
-    "pruefung_offen": true
   },
   {
     "land": "Österreich",
@@ -4294,8 +3098,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/410069/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://christoph-wenzel.at/news"
   },
   {
     "land": "Deutschland",
@@ -4323,8 +3126,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/436433/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.laufexperten.de/event-list"
   },
   {
     "land": "Deutschland",
@@ -4359,33 +3161,30 @@
   {
     "land": "Deutschland",
     "name": "Silvesterlauf Amberg",
-    "standort": "Kallmünz",
-    "lat": 49.1602786,
-    "lon": 11.9597735,
+    "standort": "Amberg",
+    "lat": 49.4446,
+    "lon": 11.858,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "veranstalter_url": "https://cis-amberg.de/silvesterlauf/",
-    "pruefung_offen": true,
-    "instagram": "cisamberg",
-    "laenge_km": 5.0
+    "laenge_km": 5.0,
+    "wettbewerb": "5 km Hobbylauf"
   },
   {
     "land": "Deutschland",
     "name": "Silvesterlauf Amberg",
-    "standort": "Kallmünz",
-    "lat": 49.1602786,
-    "lon": 11.9597735,
+    "standort": "Amberg",
+    "lat": 49.4446,
+    "lon": 11.858,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "laenge_km": 7.5,
     "wettbewerb": "7,5 km Hauptlauf, Jahrgang 2014 und älter.",
-    "veranstalter_url": "https://cis-amberg.de/silvesterlauf/",
-    "instagram": "cisamberg",
-    "pruefung_offen": true
+    "veranstalter_url": "https://cis-amberg.de/silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -4588,21 +3387,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "Silvesterlauf des LC Auensee Leipzig",
-    "standort": "Leipzig",
-    "lat": 51.3396955,
-    "lon": 12.3730747,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://baer-service.de/veranstaltung/SAL/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "Silvesterlauf des PSV-Hot",
     "standort": "Hohenstein-Ernstthal",
     "lat": 50.8009829,
@@ -4645,18 +3429,17 @@
   },
   {
     "land": "Deutschland",
-    "name": "Silvesterlauf des TV 1887 Oberrodenbach",
-    "standort": "Rodenbach",
-    "lat": 50.1313348,
-    "lon": 9.0601196,
+    "name": "Silvesterlauf des VfL Wingst",
+    "standort": "Wingst",
+    "lat": 53.7525138,
+    "lon": 9.0361139,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 10.2,
-    "wettbewerb": "10.200 m Hauptlauf",
-    "veranstalter_url": "https://my.raceresult.com/409357/",
-    "pruefung_offen": true
+    "laenge_km": 9.5,
+    "wettbewerb": "ca. 9,5 km",
+    "veranstalter_url": "https://my.raceresult.com/377802/"
   },
   {
     "land": "Deutschland",
@@ -4668,25 +3451,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://my.raceresult.com/377802/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf des VfL Wingst",
-    "standort": "Wingst",
-    "lat": 53.7525138,
-    "lon": 9.0361139,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 6.0,
-    "wettbewerb": "6 km",
-    "veranstalter_url": "https://my.raceresult.com/377802/",
-    "pruefung_offen": true
+    "laenge_km": 5.5,
+    "wettbewerb": "ca. 5,5 km",
+    "veranstalter_url": "https://my.raceresult.com/377802/"
   },
   {
     "land": "Deutschland",
@@ -4726,21 +3493,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "veranstalter_url": "https://my.raceresult.com/435334/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf Fischbachtal",
-    "standort": "Fischbachtal",
-    "lat": 49.7723758,
-    "lon": 8.8163899,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "veranstalter_url": "https://www.lauftreff-fischbachtal.de/veranstaltungen/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://eichgraben.gv.at/unsere-marktgemeinde/veranstaltungen-und-termine",
+    "laenge_km": 5.0,
+    "wettbewerb": "Hauptlauf 5 km"
   },
   {
     "land": "Deutschland",
@@ -4808,25 +3563,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 7.0,
-    "wettbewerb": "7 km",
-    "veranstalter_url": "https://my.raceresult.com/433509/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Silvesterlauf Gmünd",
-    "standort": "Gmünd",
-    "lat": 48.77156,
-    "lon": 14.98511,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
     "laenge_km": 6.5,
     "wettbewerb": "Hauptlauf",
-    "veranstalter_url": "https://my.raceresult.com/433509/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://lt-gmuend.at/14-silvesterlauf-in-gmuend-jetzt-anmelden/"
   },
   {
     "land": "Österreich",
@@ -5163,36 +3902,6 @@
     "instagram": "silvesterlauf_peuerbach"
   },
   {
-    "land": "Österreich",
-    "name": "Silvesterlauf Peuerbach",
-    "standort": "Peuerbach",
-    "lat": 48.3447243,
-    "lon": 13.7708033,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 7.0,
-    "wettbewerb": "7 km",
-    "veranstalter_url": "https://time2win.at/event/953",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Silvesterlauf Peuerbach",
-    "standort": "Peuerbach",
-    "lat": 48.3447243,
-    "lon": 13.7708033,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://time2win.at/event/953",
-    "pruefung_offen": true
-  },
-  {
     "land": "Deutschland",
     "name": "Silvesterlauf Pfaffenhofen a.d. Glonn",
     "standort": "Pfaffenhofen an der Glonn",
@@ -5230,8 +3939,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "veranstalter_url": "https://www.lc-euskirchen.de/seite/742722/silvesterlauf-2025.html",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.lc-euskirchen.de/seite/742722/aktueller-lauf.html",
+    "laenge_km": 10.5,
+    "wettbewerb": "10,5 km Silvesterlauf (Hauptlauf, 3 Runden)"
   },
   {
     "land": "Deutschland",
@@ -5311,8 +4021,8 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "veranstalter_url": "https://www.medius-fitness.de/jasnas-testseite/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.medius-fitness.de/silvesterlauf/",
+    "wettbewerb": "Einmal um den Schliersee"
   },
   {
     "land": "Deutschland",
@@ -5327,21 +4037,6 @@
     "laenge_km": 10.0,
     "wettbewerb": "10 km Lauf",
     "veranstalter_url": "https://schwaibach-lauf-mit.de/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Silvesterlauf Schwaibach",
-    "standort": "Gengenbach",
-    "lat": 48.4098117,
-    "lon": 8.0095997,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 7.0,
-    "wettbewerb": "7 km Lauf",
-    "veranstalter_url": "https://my.raceresult.com/428436/",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -5453,8 +4148,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/437876/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sigiltra.de/silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -5468,8 +4162,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://my.raceresult.com/437876/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sigiltra.de/silvesterlauf/"
   },
   {
     "land": "Deutschland",
@@ -5611,21 +4304,6 @@
     "veranstalter_url": "https://www.silvesterlauf.com"
   },
   {
-    "land": "Deutschland",
-    "name": "Spessart Silvester Trail",
-    "standort": "Laufach",
-    "lat": 50.0129128,
-    "lon": 9.2967674,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2026-12-31",
-    "datum_ende": "2026-12-31",
-    "laenge_km": 20.0,
-    "wettbewerb": "L (ca. 20 km)",
-    "veranstalter_url": "https://www.crossdog.de/",
-    "pruefung_offen": true
-  },
-  {
     "land": "Österreich",
     "name": "St. Martiner Silvesterlauf",
     "standort": "Markt Sankt Martin",
@@ -5635,10 +4313,9 @@
     "art2": "Straße",
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
-    "laenge_km": 6.0,
-    "wettbewerb": "6 km",
-    "veranstalter_url": "https://my.raceresult.com/439389/",
-    "pruefung_offen": true
+    "laenge_km": 5.6,
+    "wettbewerb": "Allgemeine Klasse 5,6 km (2 Runden)",
+    "veranstalter_url": "https://www.thiesz.com/"
   },
   {
     "land": "Schweiz",
@@ -5710,7 +4387,7 @@
     "datum_ende": "2026-12-31",
     "veranstalter_url": "https://www.sylvesterlauf.de/",
     "laenge_km": 5.0,
-    "pruefung_offen": true
+    "wettbewerb": "5 km Jedermann-/Jogging-Lauf"
   },
   {
     "land": "Deutschland",
@@ -5724,8 +4401,7 @@
     "datum_ende": "2026-12-31",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.sylvesterlauf.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sylvesterlauf.de/"
   },
   {
     "land": "Deutschland",
@@ -5851,7 +4527,6 @@
     "datum_start": "2026-12-31",
     "datum_ende": "2026-12-31",
     "veranstalter_url": "https://my.raceresult.com/439078/",
-    "pruefung_offen": true,
     "dauer_h": 5.0
   },
   {
@@ -6895,35 +5570,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "Schnelsener Moorlauf",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-03",
-    "datum_ende": "2027-01-03",
-    "veranstalter_url": "http://schnelsener-moorlauf.aghamburgwest.de/",
-    "laenge_km": 7.6,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Schnelsener Moorlauf",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-03",
-    "datum_ende": "2027-01-03",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "http://schnelsener-moorlauf.aghamburgwest.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "Silvesterlauf - Vernawahlshausen",
     "standort": "Wesertal",
     "lat": 51.602936,
@@ -6988,8 +5634,7 @@
     "datum_start": "2027-01-03",
     "datum_ende": "2027-01-03",
     "laenge_km": null,
-    "veranstalter_url": "https://my.raceresult.com/431256/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/431256/"
   },
   {
     "land": "Deutschland",
@@ -7050,16 +5695,16 @@
   {
     "land": "Deutschland",
     "name": "11. Maurener Dreikönigslauf",
-    "standort": "Harburg",
-    "lat": 53.4562216,
-    "lon": 9.9872112,
+    "standort": "Harburg (Schwaben)",
+    "lat": 48.787,
+    "lon": 10.689,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
-    "veranstalter_url": "http://www.lg-donau-ries.de",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-donau-ries.de/index.php/component/jevents/icalrepeat.detail/2027/01/06/271/-/11-maurener-dreikoenigslauf?Itemid=780",
+    "wettbewerb": "10 km Hauptlauf"
   },
   {
     "land": "Deutschland",
@@ -7073,22 +5718,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.5,
     "wettbewerb": "5,5 km Nordic Walkingstrecke / Hobbylauf",
-    "veranstalter_url": "https://my.raceresult.com/438173/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "15. Dreikönigslauf Herbolzheim",
-    "standort": "Herbolzheim",
-    "lat": 48.2212923,
-    "lon": 7.7777553,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 10.0,
-    "veranstalter_url": "https://www.gaenslauf.de",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-donau-ries.de/index.php/component/jevents/icalrepeat.detail/2027/01/06/271/-/11-maurener-dreikoenigslauf?Itemid=780"
   },
   {
     "land": "Österreich",
@@ -7100,9 +5730,8 @@
     "art2": "Cyclecross",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
-    "wettbewerb": "Cyclocross",
-    "veranstalter_url": "https://www.radsportunion.at",
-    "pruefung_offen": true,
+    "wettbewerb": "Cyclocross 60 min (Elite, Amateure, Masters)",
+    "veranstalter_url": "https://www.3koenixcross.at",
     "dauer_h": 1.0
   },
   {
@@ -7116,24 +5745,8 @@
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
     "dauer_h": 0.67,
-    "wettbewerb": "Cyclocross 40 min",
-    "veranstalter_url": "https://www.radsportunion.at",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "3KöniXcrosS St.Pölten",
-    "standort": "St. Pölten",
-    "lat": 48.2043985,
-    "lon": 15.6229118,
-    "art1": "Fahrrad",
-    "art2": "Cyclecross",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "dauer_h": 0.08,
-    "wettbewerb": "Cyclocross 5 min",
-    "veranstalter_url": "https://www.radsportunion.at",
-    "pruefung_offen": true
+    "wettbewerb": "Frauen 40 min",
+    "veranstalter_url": "https://www.3koenixcross.at"
   },
   {
     "land": "Deutschland",
@@ -7147,8 +5760,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km Volkslauf",
-    "veranstalter_url": "https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf"
   },
   {
     "land": "Deutschland",
@@ -7162,23 +5774,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.4,
     "wettbewerb": "ca. 5,4 km 3-Königslauf",
-    "veranstalter_url": "https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Dreikönigs-Benefizlauf Unterwurmbach",
-    "standort": "Gunzenhausen",
-    "lat": 49.1161362,
-    "lon": 10.7406852,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 11.4,
-    "veranstalter_url": "https://www.altmuehlseelauf.de/dreikoenigslauf",
-    "charity": true,
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf"
   },
   {
     "land": "Deutschland",
@@ -7190,11 +5786,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
+    "laenge_km": 5.4,
+    "wettbewerb": "Kurze Strecke ca. 5,4 km",
     "veranstalter_url": "https://www.altmuehlseelauf.de/dreikoenigslauf",
-    "charity": true,
-    "pruefung_offen": true
+    "charity": true
   },
   {
     "land": "Deutschland",
@@ -7206,11 +5801,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
+    "laenge_km": 7.8,
+    "wettbewerb": "Mittlere Strecke ca. 7,8 km",
     "veranstalter_url": "https://www.altmuehlseelauf.de/dreikoenigslauf",
-    "charity": true,
-    "pruefung_offen": true
+    "charity": true
   },
   {
     "land": "Deutschland",
@@ -7222,11 +5816,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
+    "laenge_km": 10.4,
+    "wettbewerb": "Lange Strecke ca. 10,4 km",
     "veranstalter_url": "https://www.altmuehlseelauf.de/dreikoenigslauf",
-    "charity": true,
-    "pruefung_offen": true
+    "charity": true
   },
   {
     "land": "Deutschland",
@@ -7239,7 +5832,8 @@
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
     "veranstalter_url": "https://lc-aichach.jimdoweb.com/",
-    "pruefung_offen": true
+    "laenge_km": 8.2,
+    "wettbewerb": "ca. 8,2 km Hauptlauf"
   },
   {
     "land": "Deutschland",
@@ -7253,8 +5847,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.tv-dielheim.eu/index.php?id=264",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.tv-dielheim.eu/index.php?id=264"
   },
   {
     "land": "Deutschland",
@@ -7268,22 +5861,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.tus-grossweier.de/dreikoenigslauf/informationen.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Dreikönigslauf des TuS Großweier",
-    "standort": "Achern",
-    "lat": 48.6266194,
-    "lon": 8.0749207,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 5.0,
-    "veranstalter_url": "https://www.tus-grossweier.de/dreikoenigslauf/informationen.html",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.tus-grossweier.de/dreikoenigslauf/informationen.html"
   },
   {
     "land": "Deutschland",
@@ -7297,8 +5875,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/"
   },
   {
     "land": "Deutschland",
@@ -7312,8 +5889,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/"
   },
   {
     "land": "Deutschland",
@@ -7327,8 +5903,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/"
   },
   {
     "land": "Deutschland",
@@ -7343,7 +5918,6 @@
     "laenge_km": 5.0,
     "wettbewerb": "5 km Röwisch Wohnbau Cup",
     "veranstalter_url": "https://3koenigslauf.de/",
-    "pruefung_offen": true,
     "instagram": "dreikoenigslauf"
   },
   {
@@ -7359,7 +5933,6 @@
     "laenge_km": 10.0,
     "wettbewerb": "10 km VR Bank Hauptlauf",
     "veranstalter_url": "https://3koenigslauf.de/",
-    "pruefung_offen": true,
     "instagram": "dreikoenigslauf"
   },
   {
@@ -7372,9 +5945,9 @@
     "art2": "Straße",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
-    "veranstalter_url": "https://my.raceresult.com/420604/",
+    "veranstalter_url": "https://www.sperrfechter-freizeit.de/veranstaltungen",
     "laenge_km": 10.0,
-    "pruefung_offen": true
+    "wettbewerb": "10 km"
   },
   {
     "land": "Deutschland",
@@ -7388,8 +5961,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/420604/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.sperrfechter-freizeit.de/veranstaltungen"
   },
   {
     "land": "Deutschland",
@@ -7403,8 +5975,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.6,
     "wettbewerb": "5,6 km Fitnesslauf",
-    "veranstalter_url": "https://tsv-heiningen.de/leichtathletik/vor-dem-dkl-2027/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://tsv-heiningen.de/leichtathletik/vor-dem-dkl-2027/"
   },
   {
     "land": "Deutschland",
@@ -7418,8 +5989,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.4,
     "wettbewerb": "10,4 km Hauptlauf",
-    "veranstalter_url": "https://tsv-heiningen.de/leichtathletik/vor-dem-dkl-2027/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://tsv-heiningen.de/leichtathletik/vor-dem-dkl-2027/"
   },
   {
     "land": "Deutschland",
@@ -7433,8 +6003,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.gaenslauf.de/gl-dreikoenigslauf.html",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.gaenslauf.de/gl-dreikoenigslauf.html"
   },
   {
     "land": "Deutschland",
@@ -7448,8 +6017,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.gaenslauf.de/gl-dreikoenigslauf.html",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.gaenslauf.de/gl-dreikoenigslauf.html"
   },
   {
     "land": "Deutschland",
@@ -7461,10 +6029,9 @@
     "art2": "Straße",
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
-    "veranstalter_url": "https://www.riesenpfannkuchenlauf-sandau.de/anmeldung.htm",
-    "pruefung_offen": true
+    "laenge_km": 8.3,
+    "wettbewerb": "8,3 km Pokallauf",
+    "veranstalter_url": "https://www.riesenpfannkuchenlauf-sandau.de/anmeldung.htm"
   },
   {
     "land": "Österreich",
@@ -7472,14 +6039,13 @@
     "standort": "Schildorn",
     "lat": 48.144974,
     "lon": 13.4629258,
-    "art1": "Laufen",
-    "art2": "Straße",
+    "art1": "Fahrrad",
+    "art2": null,
     "datum_start": "2027-01-06",
     "datum_ende": "2027-01-06",
     "laenge_km": 60.0,
-    "wettbewerb": "60 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
+    "wettbewerb": "60 km Rad",
+    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/"
   },
   {
     "land": "Österreich",
@@ -7493,8 +6059,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 30.0,
     "wettbewerb": "30 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/"
   },
   {
     "land": "Österreich",
@@ -7508,8 +6073,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 22.0,
     "wettbewerb": "22 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/"
   },
   {
     "land": "Österreich",
@@ -7523,8 +6087,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 18.0,
     "wettbewerb": "18 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/"
   },
   {
     "land": "Österreich",
@@ -7538,8 +6101,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 14.0,
     "wettbewerb": "14 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/"
   },
   {
     "land": "Österreich",
@@ -7553,23 +6115,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Schildorner Dreikönigslauf",
-    "standort": "Schildorn",
-    "lat": 48.144974,
-    "lon": 13.4629258,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.lg-innviertel.at/dreikoenigslauf/"
   },
   {
     "land": "Deutschland",
@@ -7657,20 +6203,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "TV Lauingen",
-    "standort": "Lauingen",
-    "lat": 48.5710836,
-    "lon": 10.4305438,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 20.1,
-    "veranstalter_url": "https://www.triathlon.tvl.de",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "Winterlaufserie München",
     "standort": "Schwabinger Tor",
     "lat": 48.1713933,
@@ -7681,38 +6213,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 15.0,
     "wettbewerb": "15 km (Dreikönigslauf)",
-    "veranstalter_url": "https://laufwinter.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie München",
-    "standort": "Schwabinger Tor",
-    "lat": 48.1713933,
-    "lon": 11.5866412,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 20.0,
-    "wettbewerb": "20 km",
-    "veranstalter_url": "https://laufwinter.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie München",
-    "standort": "Schwabinger Tor",
-    "lat": 48.1713933,
-    "lon": 11.5866412,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-06",
-    "datum_ende": "2027-01-06",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://laufwinter.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://laufwinter.de/"
   },
   {
     "land": "Deutschland",
@@ -7726,8 +6227,7 @@
     "datum_ende": "2027-01-06",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://laufwinter.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://laufwinter.de/"
   },
   {
     "land": "Deutschland",
@@ -8006,19 +6506,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "DM Cyclo Cross in Baiersbronn",
-    "standort": "Baiersbronn",
-    "lat": 48.503,
-    "lon": 8.377,
-    "art1": "Fahrrad",
-    "art2": "Cyclecross",
-    "datum_start": "2027-01-09",
-    "datum_ende": "2027-01-10",
-    "veranstalter_url": "https://www.dsergebnis.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "Eifellauf Wißmannsdorf",
     "standort": "Wißmannsdorf",
     "lat": 49.9878855,
@@ -8084,8 +6571,7 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/440125/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -8100,8 +6586,7 @@
     "laenge_km": 21.5,
     "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/440125/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -8116,8 +6601,7 @@
     "laenge_km": 50.0,
     "wettbewerb": "50 km",
     "veranstalter_url": "https://my.raceresult.com/440125/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -8201,8 +6685,7 @@
     "datum_ende": "2027-01-09",
     "dauer_h": 2.0,
     "wettbewerb": "2 hr",
-    "veranstalter_url": "https://my.raceresult.com/436970/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/436970/"
   },
   {
     "land": "Deutschland",
@@ -8221,19 +6704,6 @@
     "inoffiziell": true
   },
   {
-    "land": "Schweiz",
-    "name": "La Nocturne du Loup",
-    "standort": "Crans-Montana",
-    "lat": 46.3128783,
-    "lon": 7.4893018,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-09",
-    "datum_ende": "2027-01-09",
-    "veranstalter_url": "https://nocturneduloup.ch/",
-    "pruefung_offen": true
-  },
-  {
     "land": "Deutschland",
     "name": "Ludwigshafener Neujahrslauf",
     "standort": "Ludwigshafen am Rhein",
@@ -8245,19 +6715,21 @@
     "datum_ende": "2027-01-09",
     "laenge_km": 6.2,
     "wettbewerb": "6,2 km Neujahrslauf",
-    "veranstalter_url": "https://runtix.com/sts/10021/3239",
-    "pruefung_offen": true
+    "veranstalter_url": "https://runtix.com/sts/10021/3239"
   },
   {
     "land": "Österreich",
     "name": "Mistelbacher Crosslauf",
-    "standort": "Mistelbach Martinsklause",
+    "standort": "Mistelbach",
     "art1": "Laufen",
     "art2": "Trail",
     "datum_start": "2027-01-09",
     "datum_ende": "2027-01-09",
     "veranstalter_url": "https://www.weinviertlerlaufcup.at/events/wintercup-mistelbach-09-1-2027/",
-    "pruefung_offen": true
+    "laenge_km": 5.4,
+    "wettbewerb": "Crosslauf 5,4 km",
+    "lat": 48.57751,
+    "lon": 16.56809
   },
   {
     "land": "Deutschland",
@@ -8360,34 +6832,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "Neujahrslauf in Münchenbernsdorf",
-    "standort": "Greiz",
-    "lat": 50.6556322,
-    "lon": 12.2021724,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-09",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 5.5,
-    "veranstalter_url": "https://my.raceresult.com/389094/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Neujahrslauf in Münchenbernsdorf",
-    "standort": "Greiz",
-    "lat": 50.6556322,
-    "lon": 12.2021724,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-09",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 10.8,
-    "veranstalter_url": "https://my.raceresult.com/389094/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "Oelder Berg- und Crosslauf",
     "standort": "Oelde",
     "lat": 51.8297412,
@@ -8425,8 +6869,7 @@
     "datum_ende": "2027-01-09",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "http://api.maxx-timing.de/showevents/45",
-    "pruefung_offen": true
+    "veranstalter_url": "https://skgrodgau.de/abteilungen/laufen/"
   },
   {
     "land": "Deutschland",
@@ -8440,8 +6883,7 @@
     "datum_ende": "2027-01-09",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "http://api.maxx-timing.de/showevents/45",
-    "pruefung_offen": true
+    "veranstalter_url": "https://skgrodgau.de/abteilungen/laufen/"
   },
   {
     "land": "Deutschland",
@@ -8455,8 +6897,7 @@
     "datum_ende": "2027-01-09",
     "laenge_km": 10.0,
     "wettbewerb": "10 km Repker Runde in einer Runde",
-    "veranstalter_url": "https://www.laufen-os.de/wettkaempfe/sgh-lauf-langfoerden-2027",
-    "pruefung_offen": true
+    "veranstalter_url": "https://svbwl.de/sgh/"
   },
   {
     "land": "Deutschland",
@@ -8470,8 +6911,22 @@
     "datum_ende": "2027-01-09",
     "laenge_km": 20.0,
     "wettbewerb": "20 km Erdbeer Challenge in zwei Runden",
-    "veranstalter_url": "https://www.laufen-os.de/wettkaempfe/sgh-lauf-langfoerden-2027",
-    "pruefung_offen": true
+    "veranstalter_url": "https://svbwl.de/sgh/"
+  },
+  {
+    "land": "Deutschland",
+    "name": "SGH-Lauf Langförden",
+    "standort": "Vechta",
+    "lat": 52.7292252,
+    "lon": 8.2838761,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-09",
+    "datum_ende": "2027-01-09",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km Regenbogen Sprint",
+    "veranstalter_url": "https://svbwl.de/sgh/"
   },
   {
     "land": "Schweiz",
@@ -8572,8 +7027,7 @@
     "datum_start": "2027-01-09",
     "datum_ende": "2027-01-09",
     "dauer_h": 3.0,
-    "veranstalter_url": "https://my.raceresult.com/427730/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://startschuss.run/3h_6h_12h"
   },
   {
     "land": "Schweiz",
@@ -8587,8 +7041,7 @@
     "datum_ende": "2027-01-09",
     "dauer_h": 6.0,
     "wettbewerb": "6 hr",
-    "veranstalter_url": "https://my.raceresult.com/427730/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://startschuss.run/3h_6h_12h"
   },
   {
     "land": "Schweiz",
@@ -8602,8 +7055,7 @@
     "datum_ende": "2027-01-09",
     "dauer_h": 12.0,
     "wettbewerb": "12 hr",
-    "veranstalter_url": "https://my.raceresult.com/427730/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://startschuss.run/3h_6h_12h"
   },
   {
     "land": "Deutschland",
@@ -8692,19 +7144,6 @@
     "wettbewerb": "6,5 km Eltern-Kind-Lauf.",
     "veranstalter_url": "https://tropheedesblisiers.ch/traildesblisiers/",
     "instagram": "trail.blisiers"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Volkslauf Langförden 2027",
-    "standort": "Langförden",
-    "lat": 52.7850042,
-    "lon": 8.2544657,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-09",
-    "datum_ende": "2027-01-09",
-    "veranstalter_url": "https://www.laufen-os.de/volksbanken-laufcup",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -8815,21 +7254,6 @@
     "datum_ende": "2027-01-10",
     "laenge_km": 10.0,
     "veranstalter_url": "http://tusjaderberg.de"
-  },
-  {
-    "land": "Deutschland",
-    "name": "40. Bönener Lauf - 10. Lauf am Förderturm",
-    "standort": "Bönen",
-    "lat": 51.598077,
-    "lon": 7.7588538,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 10.0,
-    "veranstalter_url": "http://www.lauffreundeboenen.de",
-    "datum_vorlaeufig": true,
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -9020,7 +7444,23 @@
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
     "veranstalter_url": "https://www.endu.net/it/events/cross-sa-n-martino-ctc",
-    "pruefung_offen": true
+    "laenge_km": 8.9,
+    "wettbewerb": "8,9 km Aktive Männer (M20)"
+  },
+  {
+    "land": "Schweiz",
+    "name": "Cross San Martino CTC",
+    "standort": "Mendrisio",
+    "lat": 45.8713339,
+    "lon": 8.9841329,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-01-10",
+    "datum_ende": "2027-01-10",
+    "laenge_km": 5.9,
+    "dauer_h": null,
+    "wettbewerb": "5,9 km Master Männer M40–M60, U20M",
+    "veranstalter_url": "https://www.endu.net/it/events/cross-sa-n-martino-ctc"
   },
   {
     "land": "Deutschland",
@@ -9051,22 +7491,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "Cyclocross Deutsche Meisterschaft Hobby",
-    "standort": "Baiersbronn",
-    "lat": 48.48198,
-    "lon": 8.3738834,
-    "art1": "Fahrrad",
-    "art2": "Cyclecross",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": null,
-    "dauer_h": 0.5,
-    "wettbewerb": "Hobbyrennen 3.2 km",
-    "veranstalter_url": "https://www.cross-baiersbronn.de/cyclocross-dm-hobbyrennen/",
-    "instagram": "cyclocross_baiersbronn"
-  },
-  {
-    "land": "Deutschland",
     "name": "DLRG-Winterschwimmen im Neckar",
     "standort": "Remseck am Neckar",
     "art1": "Schwimmen",
@@ -9082,6 +7506,21 @@
   },
   {
     "land": "Deutschland",
+    "name": "DM Cyclo Cross in Baiersbronn",
+    "standort": "Baiersbronn",
+    "lat": 48.503,
+    "lon": 8.377,
+    "art1": "Fahrrad",
+    "art2": "Cyclecross",
+    "datum_start": "2027-01-10",
+    "datum_ende": "2027-01-10",
+    "veranstalter_url": "https://www.cross-baiersbronn.de/cyclocross-dm-hobbyrennen/",
+    "dauer_h": 0.5,
+    "wettbewerb": "Hobbyrennen 30 min (ohne Lizenz)",
+    "instagram": "cyclocross_baiersbronn"
+  },
+  {
+    "land": "Deutschland",
     "name": "Dolgesheimer Neujahrslauf",
     "standort": "Dolgesheim",
     "lat": 49.7943489,
@@ -9092,8 +7531,7 @@
     "datum_ende": "2027-01-10",
     "laenge_km": 10.0,
     "wettbewerb": "10 km Lauf",
-    "veranstalter_url": "https://runtix.com/sts/10021/3246",
-    "pruefung_offen": true
+    "veranstalter_url": "https://runtix.com/sts/10021/3246"
   },
   {
     "land": "Deutschland",
@@ -9107,8 +7545,7 @@
     "datum_ende": "2027-01-10",
     "laenge_km": 5.0,
     "wettbewerb": "5 km Lauf",
-    "veranstalter_url": "https://runtix.com/sts/10021/3246",
-    "pruefung_offen": true
+    "veranstalter_url": "https://runtix.com/sts/10021/3246"
   },
   {
     "land": "Österreich",
@@ -9123,38 +7560,6 @@
     "laenge_km": 8.0,
     "wettbewerb": "8 km",
     "veranstalter_url": "https://florosportevents.at/winterlaufcup-daten/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Fun & Erlebnis Marathons",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 22.0,
-    "wettbewerb": "22 km",
-    "veranstalter_url": "https://my.raceresult.com/429444/",
-    "inoffiziell": true,
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Fun & Erlebnis Marathons",
-    "standort": "Hamburg",
-    "lat": 53.5488282,
-    "lon": 9.9871703,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/429444/",
-    "inoffiziell": true,
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -9300,45 +7705,29 @@
     "land": "Deutschland",
     "name": "Neujahrslauf in Münchenbernsdorf",
     "standort": "Münchenbernsdorf",
-    "lat": 50.8205448,
-    "lon": 11.929981,
+    "lat": 50.821,
+    "lon": 11.932,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
-    "laenge_km": 6.0,
-    "wettbewerb": "6 km",
-    "veranstalter_url": "https://my.raceresult.com/389094/",
-    "pruefung_offen": true
+    "laenge_km": 5.5,
+    "veranstalter_url": "https://www.sv-1924.de/own_pages/view/22",
+    "wettbewerb": "5,5 km Lauf zur Biereiche"
   },
   {
     "land": "Deutschland",
     "name": "Neujahrslauf in Münchenbernsdorf",
     "standort": "Münchenbernsdorf",
-    "lat": 50.8205448,
-    "lon": 11.929981,
+    "lat": 50.821,
+    "lon": 11.932,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
-    "laenge_km": 11.0,
-    "wettbewerb": "11 km",
-    "veranstalter_url": "https://my.raceresult.com/389094/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Neujahrslauf in Münchenbernsdorf",
-    "standort": "Münchenbernsdorf",
-    "lat": 50.8205448,
-    "lon": 11.929981,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 9.6,
-    "veranstalter_url": "https://my.raceresult.com/389094/",
-    "pruefung_offen": true
+    "laenge_km": 10.8,
+    "veranstalter_url": "https://www.sv-1924.de/own_pages/view/22",
+    "wettbewerb": "10,8 km Hauptlauf zur Hohen Reuth"
   },
   {
     "land": "Deutschland",
@@ -9350,8 +7739,24 @@
     "art2": "Straße",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
-    "veranstalter_url": "https://my.raceresult.com/427506/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.svhellas09oranienbaum.de/",
+    "laenge_km": 10.0,
+    "wettbewerb": "10km Lauf"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Oranienbaumer Silvesterlauf",
+    "standort": "Oranienbaum-Wörlitz",
+    "lat": 51.8427838,
+    "lon": 12.4185505,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-10",
+    "datum_ende": "2027-01-10",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5km Lauf",
+    "veranstalter_url": "https://www.svhellas09oranienbaum.de/"
   },
   {
     "land": "Deutschland",
@@ -9469,15 +7874,15 @@
   {
     "land": "Deutschland",
     "name": "Tower-Run Hochhauslauf Berlin",
-    "standort": "Schönefeld",
-    "lat": 52.3923169,
-    "lon": 13.5170006,
+    "standort": "Berlin",
+    "lat": 52.505,
+    "lon": 13.385,
     "art1": "Laufen",
     "art2": "Trail",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
-    "veranstalter_url": "http://www.tus-neukoelln.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://tus-neukoelln.de/25-tower-run-2027/",
+    "wettbewerb": "465 Stufen (29 Etagen)"
   },
   {
     "land": "Deutschland",
@@ -9489,10 +7894,10 @@
     "art2": "Trail",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
-    "laenge_km": 23.0,
-    "wettbewerb": "23 km",
-    "veranstalter_url": "https://my.raceresult.com/437427/",
-    "pruefung_offen": true
+    "laenge_km": 23.2,
+    "wettbewerb": "Halbmarathon 23,2 km (2 Runden)",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -9504,40 +7909,10 @@
     "art2": "Trail",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
-    "laenge_km": 46.0,
-    "wettbewerb": "46 km",
-    "veranstalter_url": "https://my.raceresult.com/437427/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "UltraTrail am Nassen Dreieck",
-    "standort": "Hörstel",
-    "lat": 52.2958863,
-    "lon": 7.5838639,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/437427/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "UltraTrail am Nassen Dreieck",
-    "standort": "Hörstel",
-    "lat": 52.2958863,
-    "lon": 7.5838639,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-01-10",
-    "laenge_km": 42.2,
-    "wettbewerb": "Marathon",
-    "veranstalter_url": "https://my.raceresult.com/437427/",
-    "pruefung_offen": true
+    "laenge_km": 46.4,
+    "wettbewerb": "Ultramarathon 46,4 km (4 Runden)",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -9645,41 +8020,10 @@
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-10",
-    "datum_ende": "2027-02-07",
-    "laenge_km": 21.1,
-    "wettbewerb": "21,1 km Halbmarathon (mit Zusatzkilometer)",
-    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie Eckernförde",
-    "standort": "Eckernförde",
-    "lat": 54.4689457,
-    "lon": 9.8384467,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-02-07",
-    "laenge_km": 15.0,
-    "wettbewerb": "15 km",
-    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterlaufserie Eckernförde",
-    "standort": "Eckernförde",
-    "lat": 54.4689457,
-    "lon": 9.8384467,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-10",
-    "datum_ende": "2027-02-07",
+    "datum_ende": "2027-01-10",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
   },
   {
     "land": "Deutschland",
@@ -9690,11 +8034,10 @@
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-10",
-    "datum_ende": "2027-02-07",
+    "datum_ende": "2027-01-10",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
   },
   {
     "land": "Deutschland",
@@ -9851,23 +8194,21 @@
     "datum_ende": "2027-01-10",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/49654/53.-Winterlaufserie-%285km%29-Berlin-Wilmersdorf.htm",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.bsv1892-leichtathletik.de/winterserie.html"
   },
   {
     "land": "Österreich",
     "name": "Wörthersee Extrem Trail",
-    "standort": "Innere Stadt",
-    "lat": 46.6239712,
-    "lon": 14.3088486,
+    "standort": "Klagenfurt am Wörthersee",
+    "lat": 46.625,
+    "lon": 14.305,
     "art1": "Laufen",
     "art2": "Trail",
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
     "laenge_km": 30.0,
     "wettbewerb": "30 km",
-    "veranstalter_url": "https://my.raceresult.com/433364/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.woerthersee-trail.at/trail-extrem"
   },
   {
     "land": "Österreich",
@@ -9880,8 +8221,7 @@
     "datum_start": "2027-01-10",
     "datum_ende": "2027-01-10",
     "wettbewerb": "Cyclocross",
-    "veranstalter_url": "https://www.lrv-salzburg.at",
-    "pruefung_offen": true,
+    "veranstalter_url": "https://lrv-salzburg.at/2026/12/20/cyclocross-aiderbichl-2027-staats-und-landesmeisterschaften/",
     "dauer_h": 1.0
   },
   {
@@ -9896,8 +8236,7 @@
     "datum_ende": "2027-01-10",
     "dauer_h": 0.67,
     "wettbewerb": "Cyclocross 40 min",
-    "veranstalter_url": "https://www.lrv-salzburg.at",
-    "pruefung_offen": true
+    "veranstalter_url": "https://lrv-salzburg.at/2026/12/20/cyclocross-aiderbichl-2027-staats-und-landesmeisterschaften/"
   },
   {
     "land": "Österreich",
@@ -9911,8 +8250,7 @@
     "datum_ende": "2027-01-10",
     "dauer_h": 0.83,
     "wettbewerb": "Cyclocross 50 min",
-    "veranstalter_url": "https://www.lrv-salzburg.at",
-    "pruefung_offen": true
+    "veranstalter_url": "https://lrv-salzburg.at/2026/12/20/cyclocross-aiderbichl-2027-staats-und-landesmeisterschaften/"
   },
   {
     "land": "Deutschland",
@@ -9938,11 +8276,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-13",
     "datum_ende": "2027-01-13",
-    "laenge_km": 22.0,
-    "wettbewerb": "22 km",
+    "laenge_km": 21.5,
+    "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/440136/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -9957,8 +8294,7 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/440136/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -9973,8 +8309,7 @@
     "laenge_km": 50.0,
     "wettbewerb": "50 km",
     "veranstalter_url": "https://my.raceresult.com/440136/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -9988,8 +8323,7 @@
     "datum_ende": "2027-01-13",
     "dauer_h": 0.5,
     "wettbewerb": "1/2Stdlauf",
-    "veranstalter_url": "https://www.leichtathletik-quedlinburg.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.leichtathletik-quedlinburg.de/"
   },
   {
     "land": "Deutschland",
@@ -10003,8 +8337,7 @@
     "datum_ende": "2027-01-13",
     "dauer_h": 1.0,
     "wettbewerb": "1 hr",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/49678/21.-Lothar-Fricke-Winterlaufserie-2026-2027-Quedlinburg.htm",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.leichtathletik-quedlinburg.de/21-lothar-fricke-winterlaufserie-2026-2027/"
   },
   {
     "land": "Deutschland",
@@ -10018,8 +8351,22 @@
     "datum_ende": "2027-01-13",
     "dauer_h": 1.0,
     "wettbewerb": "1 hr",
-    "veranstalter_url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de",
-    "pruefung_offen": true
+    "veranstalter_url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Sportident Winter-Stundenlaufserie mit Musik",
+    "standort": "Arnstadt",
+    "lat": 50.8354931,
+    "lon": 10.9478015,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-13",
+    "datum_ende": "2027-01-13",
+    "laenge_km": null,
+    "dauer_h": 0.5,
+    "wettbewerb": "Halbstundenlauf",
+    "veranstalter_url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de"
   },
   {
     "land": "Österreich",
@@ -10269,8 +8616,8 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 10.0,
     "veranstalter_url": "http://www.vfl-hinsbeck.de",
-    "datum_vorlaeufig": true,
-    "pruefung_offen": true
+    "datum_vorlaeufig": null,
+    "wettbewerb": "2. Hauptlauf 10 km"
   },
   {
     "land": "Österreich",
@@ -10350,7 +8697,8 @@
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
     "veranstalter_url": "https://www.tslustenau.at/crosslaufserie-2026/",
-    "pruefung_offen": true
+    "laenge_km": 6.0,
+    "wettbewerb": "Langdistanz 6 km"
   },
   {
     "land": "Deutschland",
@@ -10358,43 +8706,40 @@
     "standort": "Reutlingen",
     "lat": 48.4912389,
     "lon": 9.2046411,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-16",
-    "datum_ende": "2027-03-06",
-    "laenge_km": 10.0,
-    "wettbewerb": "10 km",
-    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Alb-Gold Winterlaufcup",
-    "standort": "Reutlingen",
-    "lat": 48.4912389,
-    "lon": 9.2046411,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-16",
-    "datum_ende": "2027-03-06",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/431181/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "Belalp Hexe",
-    "standort": "Belalp",
-    "lat": 46.369987,
-    "lon": 7.967463,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
+    "laenge_km": 10.0,
+    "wettbewerb": "10 km",
+    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Alb-Gold Winterlaufcup",
+    "standort": "Reutlingen",
+    "lat": 48.4912389,
+    "lon": 9.2046411,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-16",
+    "datum_ende": "2027-01-16",
+    "laenge_km": 5.0,
+    "wettbewerb": "5 km",
+    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html"
+  },
+  {
+    "land": "Schweiz",
+    "name": "Belalp Hexe",
+    "standort": "Blatten bei Naters",
+    "lat": 46.35905,
+    "lon": 7.9838,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-01-16",
+    "datum_ende": "2027-01-16",
     "wettbewerb": "Vertical Belalp Hexe",
-    "veranstalter_url": "https://www.belalp.ch/belalp-hexe/hexenabfahrt",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.belalp.ch/de/belalp-hexe/vertical-race"
   },
   {
     "land": "Schweiz",
@@ -10409,19 +8754,6 @@
     "laenge_km": 6.0,
     "wettbewerb": "6 km",
     "veranstalter_url": "https://cross.tveschlikon.ch"
-  },
-  {
-    "land": "Österreich",
-    "name": "Cross-Lauf St. Michael (STLV- und KLV-CrossCup 2026/27 - 6. Lauf)",
-    "standort": "St. Michael",
-    "lat": 47.1277657,
-    "lon": 16.2696536,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2027-01-16",
-    "datum_ende": "2027-01-16",
-    "veranstalter_url": "https://crosslaufcup.gknet.at",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -10544,8 +8876,9 @@
     "art2": "Trail",
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
-    "veranstalter_url": "https://my.raceresult.com/433366/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.svstmichael.at/",
+    "laenge_km": 8.0,
+    "wettbewerb": "8 km Männer/Frauen lang"
   },
   {
     "land": "Deutschland",
@@ -10559,8 +8892,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 15.0,
     "wettbewerb": "15 km",
-    "veranstalter_url": "https://my.raceresult.com/433493/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/433493/"
   },
   {
     "land": "Deutschland",
@@ -10574,8 +8906,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 8.0,
     "wettbewerb": "8 km",
-    "veranstalter_url": "https://my.raceresult.com/433493/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/433493/"
   },
   {
     "land": "Deutschland",
@@ -10589,8 +8920,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/433493/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/433493/"
   },
   {
     "land": "Deutschland",
@@ -10631,8 +8961,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 5.0,
     "wettbewerb": "5 km Lauf",
-    "veranstalter_url": "https://my.raceresult.com/434771/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://turnverein07.de/winterlaufserie/ausschreibung"
   },
   {
     "land": "Deutschland",
@@ -10686,11 +9015,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
-    "laenge_km": 42.2,
+    "laenge_km": 43.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/438845/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -10702,11 +9030,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
-    "laenge_km": 21.1,
+    "laenge_km": 21.6,
     "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/438845/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Schweiz",
@@ -10746,10 +9073,9 @@
     "art2": "Straße",
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
-    "veranstalter_url": "https://www.sas-online.net/eventportal_bs/849/",
-    "pruefung_offen": true
+    "laenge_km": 7.5,
+    "wettbewerb": "7,5 km Halber Staustufenlauf",
+    "veranstalter_url": "https://www.lg-main-spessart.de/veranstaltungen"
   },
   {
     "land": "Deutschland",
@@ -10763,8 +9089,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 15.0,
     "wettbewerb": "15 km",
-    "veranstalter_url": "https://www.sas-online.net/eventportal_bs/849/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.lg-main-spessart.de/veranstaltungen"
   },
   {
     "land": "Deutschland",
@@ -10778,38 +9103,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 5.8,
     "wettbewerb": "5750 m Cross Mittelstrecke U18 und älter (M/W 16 und älter)",
-    "veranstalter_url": "https://my.raceresult.com/432039/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "Swiss Athletics Cross Cup Welschenrohr",
-    "standort": "Welschenrohr-Gänsbrunnen",
-    "lat": 47.28078,
-    "lon": 7.5278296,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2027-01-16",
-    "datum_ende": "2027-01-16",
-    "laenge_km": 8.0,
-    "wettbewerb": "Frauen und Männer 8000 m",
-    "veranstalter_url": "https://my.raceresult.com/437736/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "Swiss Athletics Cross Cup Welschenrohr",
-    "standort": "Welschenrohr-Gänsbrunnen",
-    "lat": 47.28078,
-    "lon": 7.5278296,
-    "art1": "Laufen",
-    "art2": "Trail",
-    "datum_start": "2027-01-16",
-    "datum_ende": "2027-01-16",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://my.raceresult.com/437736/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://fc-straberg.de/"
   },
   {
     "land": "Schweiz",
@@ -10822,7 +9116,6 @@
     "datum_start": "2027-01-16",
     "datum_ende": "2027-01-16",
     "veranstalter_url": "https://my.raceresult.com/436768/",
-    "pruefung_offen": true,
     "laenge_km": null
   },
   {
@@ -10879,22 +9172,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 5.0,
     "wettbewerb": "Hauptlauf kurz",
-    "datum_vorlaeufig": true,
-    "veranstalter_url": "http://www.vfl-hinsbeck.de"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Waldlauf auf den Hinsbecker Höhen",
-    "standort": "Nettetal",
-    "lat": 51.3262794,
-    "lon": 6.2721001,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-16",
-    "datum_ende": "2027-01-16",
-    "laenge_km": 7.5,
-    "wettbewerb": "7.5 km",
-    "datum_vorlaeufig": true,
+    "datum_vorlaeufig": null,
     "veranstalter_url": "http://www.vfl-hinsbeck.de"
   },
   {
@@ -10909,8 +9187,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 7.0,
     "wettbewerb": "Mittelstrecke 7,03 km",
-    "veranstalter_url": "https://athleticon.bsvhh.de/public/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://athleticon.bsvhh.de/public/"
   },
   {
     "land": "Deutschland",
@@ -10924,8 +9201,7 @@
     "datum_ende": "2027-01-16",
     "laenge_km": 10.3,
     "wettbewerb": "Langstrecke 10,27 km",
-    "veranstalter_url": "https://athleticon.bsvhh.de/public/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://athleticon.bsvhh.de/public/"
   },
   {
     "land": "Deutschland",
@@ -10980,36 +9256,6 @@
     "laenge_km": 17.0,
     "wettbewerb": "17 km",
     "veranstalter_url": "https://winterlaufserie.net/"
-  },
-  {
-    "land": "Deutschland",
-    "name": "35. Ismaninger Winterlaufserie",
-    "standort": "Ismaning",
-    "lat": 48.2258973,
-    "lon": 11.6742738,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-17",
-    "datum_ende": "2027-02-21",
-    "laenge_km": 13.0,
-    "wettbewerb": "13 km",
-    "veranstalter_url": "https://www.sas-online.net/eventportal_bs/840/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "35. Ismaninger Winterlaufserie",
-    "standort": "Ismaning",
-    "lat": 48.2258973,
-    "lon": 11.6742738,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-17",
-    "datum_ende": "2027-02-21",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://www.sas-online.net/eventportal_bs/840/",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -11148,10 +9394,9 @@
     "art2": "Trail",
     "datum_start": "2027-01-17",
     "datum_ende": "2027-01-17",
-    "laenge_km": 6.0,
-    "wettbewerb": "6 km",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/49897/Bezirksmeisterschaft-Crosslauf-Verden.htm",
-    "pruefung_offen": true
+    "laenge_km": 5.5,
+    "wettbewerb": "Langstrecke 5,5 km (Frauen, Senioren M40 und älter)",
+    "veranstalter_url": "https://www.lgkv.de/auser/verden.htm"
   },
   {
     "land": "Deutschland",
@@ -11163,10 +9408,9 @@
     "art2": "Trail",
     "datum_start": "2027-01-17",
     "datum_ende": "2027-01-17",
-    "laenge_km": 9.0,
-    "wettbewerb": "9 km",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/49897/Bezirksmeisterschaft-Crosslauf-Verden.htm",
-    "pruefung_offen": true
+    "laenge_km": 8.8,
+    "wettbewerb": "Langstrecke 8,8 km (Männer, Senioren M30/35)",
+    "veranstalter_url": "https://www.lgkv.de/auser/verden.htm"
   },
   {
     "land": "Deutschland",
@@ -11262,9 +9506,9 @@
     "art2": "Trail",
     "datum_start": "2027-01-17",
     "datum_ende": "2027-01-17",
-    "veranstalter_url": "https://info-arnstorfer-lg.jimdofree.com/crosslauf/",
+    "veranstalter_url": "https://info-arnstorfer-lg.jimdofree.com/crosslauf-2026/",
     "laenge_km": 7.0,
-    "pruefung_offen": true
+    "wettbewerb": "Langstrecke 7 km"
   },
   {
     "land": "Deutschland",
@@ -11490,8 +9734,7 @@
     "datum_ende": "2027-01-17",
     "laenge_km": 52.0,
     "wettbewerb": "52 km",
-    "veranstalter_url": "https://my.raceresult.com/379965/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/379965/"
   },
   {
     "land": "Deutschland",
@@ -11573,13 +9816,12 @@
     "lat": 51.2427245,
     "lon": 7.5235967,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2027-01-17",
     "datum_ende": "2027-01-17",
     "laenge_km": 52.0,
     "wettbewerb": "52 km",
     "veranstalter_url": "https://my.raceresult.com/431920/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -11790,8 +10032,7 @@
     "datum_ende": "2027-01-17",
     "laenge_km": 5.0,
     "wettbewerb": "Kurzstrecke",
-    "veranstalter_url": "https://my.raceresult.com/435072/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/435072/"
   },
   {
     "land": "Deutschland",
@@ -11805,8 +10046,7 @@
     "datum_ende": "2027-01-17",
     "laenge_km": 10.0,
     "wettbewerb": "Hauptlauf",
-    "veranstalter_url": "https://my.raceresult.com/435072/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/435072/"
   },
   {
     "land": "Deutschland",
@@ -11834,8 +10074,7 @@
     "datum_ende": "2027-01-17",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/49655/53.-Winterlaufserie-%2810km-%26-3-1km%29-Berlin-Wilmersdorf.htm",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.bsv1892-leichtathletik.de/winterserie.html"
   },
   {
     "land": "Deutschland",
@@ -11859,41 +10098,10 @@
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-17",
-    "datum_ende": "2027-02-14",
-    "laenge_km": 15.0,
-    "wettbewerb": "15 km",
-    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterserie des LSV Porz",
-    "standort": "Köln",
-    "lat": 50.937531,
-    "lon": 6.9602786,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-17",
-    "datum_ende": "2027-02-14",
+    "datum_ende": "2027-01-17",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
-    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterserie des LSV Porz",
-    "standort": "Köln",
-    "lat": 50.937531,
-    "lon": 6.9602786,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-17",
-    "datum_ende": "2027-02-14",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html",
-    "pruefung_offen": true
+    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html"
   },
   {
     "land": "Schweiz",
@@ -11920,11 +10128,10 @@
     "art2": "Straße",
     "datum_start": "2027-01-20",
     "datum_ende": "2027-01-20",
-    "laenge_km": 22.0,
-    "wettbewerb": "22 km",
+    "laenge_km": 21.5,
+    "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/440201/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -11939,8 +10146,7 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/440201/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -11955,8 +10161,7 @@
     "laenge_km": 50.0,
     "wettbewerb": "50 km",
     "veranstalter_url": "https://my.raceresult.com/440201/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Schweiz",
@@ -11983,7 +10188,6 @@
     "datum_start": "2027-01-21",
     "datum_ende": "2027-01-21",
     "veranstalter_url": "https://1000lights.run/",
-    "pruefung_offen": true,
     "laenge_km": 5.0,
     "instagram": "1000lightsrun"
   },
@@ -12059,8 +10263,7 @@
     "datum_ende": "2027-01-21",
     "laenge_km": 120.0,
     "wettbewerb": "Gravel Brevet 120 km",
-    "veranstalter_url": "https://24stundenburgenland.com/bike224meilen/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://24stundenburgenland.com/bike224meilen/"
   },
   {
     "land": "Österreich",
@@ -12074,23 +10277,7 @@
     "datum_ende": "2027-01-21",
     "laenge_km": 360.0,
     "wettbewerb": "Gravel Brevet 360 km",
-    "veranstalter_url": "https://24stundenburgenland.com/bike224meilen/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Schweiz",
-    "name": "Silent Light Run",
-    "standort": "Luzern",
-    "lat": 47.0501682,
-    "lon": 8.3093072,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-21",
-    "datum_ende": "2027-01-21",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://www.6weeks.ch/mehr/news-events/event-detail/silent-light-run/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://24stundenburgenland.com/bike224meilen/"
   },
   {
     "land": "Schweiz",
@@ -12104,8 +10291,7 @@
     "datum_ende": "2027-01-21",
     "laenge_km": 6.0,
     "wettbewerb": "6 km",
-    "veranstalter_url": "https://www.6weeks.ch/mehr/news-events/event-detail/silent-light-run/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.6weeks.ch/mehr/news-events/event-detail/silent-light-run/"
   },
   {
     "land": "Österreich",
@@ -12151,21 +10337,6 @@
     "wettbewerb": "60 km Final‑Trail: Apetlon nach Oggau",
     "veranstalter_url": "https://24stundenburgenland.com/tour-2027/",
     "instagram": "burgenlandextrem"
-  },
-  {
-    "land": "Österreich",
-    "name": "24 H Burgenland Extrem",
-    "standort": "Oggau am Neusiedler See",
-    "lat": 47.8325492,
-    "lon": 16.6652783,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-22",
-    "datum_ende": "2027-01-22",
-    "laenge_km": 360.0,
-    "veranstalter_url": "https://24stundenburgenland.com/tour-2027/",
-    "instagram": "burgenlandextrem",
-    "pruefung_offen": true
   },
   {
     "land": "Österreich",
@@ -12364,20 +10535,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "70. Winterwaldlauf",
-    "standort": "Essen",
-    "lat": 51.4582235,
-    "lon": 7.0158171,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-23",
-    "datum_ende": "2027-01-23",
-    "laenge_km": 9.6,
-    "veranstalter_url": "http://www.tusem-leichtathletik.de/index.php/waldlaufserie.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "9. Bezirks-CTF Weser-Ems",
     "standort": "Goldenstedt",
     "lat": 52.8009053,
@@ -12526,12 +10683,12 @@
     "lat": 51.1520283,
     "lon": 11.8142454,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
     "veranstalter_url": "https://www.lg-rudelsburg.de/flemmingen-wintercross/",
-    "pruefung_offen": true,
-    "laenge_km": 15.0
+    "laenge_km": 15.0,
+    "wettbewerb": "Winter Cross Original 15 km"
   },
   {
     "land": "Deutschland",
@@ -12545,8 +10702,7 @@
     "datum_ende": "2027-01-23",
     "laenge_km": 8.0,
     "wettbewerb": "8 km Lauf (Winter Cross Light)",
-    "veranstalter_url": "https://www.lg-rudelsburg.de/flemmingen-wintercross/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.lg-rudelsburg.de/flemmingen-wintercross/"
   },
   {
     "land": "Deutschland",
@@ -12627,11 +10783,11 @@
     "art1": "Triathlon",
     "art2": "Indoor",
     "datum_start": "2027-01-23",
-    "datum_ende": "2027-01-24",
-    "veranstalter_url": "https://triathlon-aschersleben.de/",
+    "datum_ende": "2027-01-23",
+    "veranstalter_url": "https://triathlon-aschersleben.de/indoor/",
     "dauer_h": null,
-    "pruefung_offen": true,
-    "laenge_km": 6.0
+    "laenge_km": 5.9,
+    "wettbewerb": "Jedermann 5,9 km (0,3 km Schwimmen / 4 km Rad / 1,6 km Laufen)"
   },
   {
     "land": "Deutschland",
@@ -12764,120 +10920,114 @@
   {
     "land": "Schweiz",
     "name": "Ostschweizer Crossmeisterschaften",
-    "standort": "Eschlikon",
-    "lat": 47.463985,
-    "lon": 8.9667384,
+    "standort": "Bischofszell",
+    "lat": 47.497,
+    "lon": 9.257,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
     "veranstalter_url": "https://www.ostschweiz-athletics.ch/crossmeisterschaften",
-    "pruefung_offen": true
+    "laenge_km": 5.0,
+    "wettbewerb": "Männer / U20 Männer 5 km (5 grosse Runden)"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
-    "laenge_km": 9.0,
-    "wettbewerb": "9 km",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "laenge_km": 8.7,
+    "wettbewerb": "8,7 km (1 Runde)",
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
-    "laenge_km": 17.0,
-    "wettbewerb": "17 km",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "laenge_km": 17.4,
+    "wettbewerb": "17,4 km (2 Runden)",
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
-    "laenge_km": 52.0,
-    "wettbewerb": "52 km",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "laenge_km": 52.2,
+    "wettbewerb": "52,2 km (6 Runden)",
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
-    "laenge_km": 61.0,
-    "wettbewerb": "61 km",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "laenge_km": 60.9,
+    "wettbewerb": "60,9 km (7 Runden)",
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
     "laenge_km": 26.1,
     "wettbewerb": "26,1 km (3 Runden)",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
     "laenge_km": 34.8,
     "wettbewerb": "34,8 km (4 Runden)",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Schweiz",
     "name": "Pfäffikersee Community Ultra Run",
-    "standort": "Gossau",
-    "lat": 47.311397,
-    "lon": 8.781842,
+    "standort": "Wetzikon ZH",
+    "lat": 47.328,
+    "lon": 8.81,
     "art1": "Laufen",
     "art2": "Straße",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
     "laenge_km": 43.5,
     "wettbewerb": "43,5 km (5 Runden)",
-    "veranstalter_url": "https://my.raceresult.com/431892/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://my.raceresult.com/431892/"
   },
   {
     "land": "Deutschland",
@@ -12889,9 +11039,9 @@
     "art2": "Cyclecross",
     "datum_start": "2027-01-23",
     "datum_ende": "2027-01-23",
-    "wettbewerb": "Cyclocross",
+    "wettbewerb": "Cyclocross Hobby (Männer U40/Ü40, Frauen) 40 min",
     "veranstalter_url": "https://mrsv.de/rhoihessecross/",
-    "pruefung_offen": true
+    "dauer_h": 0.67
   },
   {
     "land": "Schweiz",
@@ -13162,20 +11312,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "42. Winterserie des LSV Porz 1. Lauf",
-    "standort": "Köln Porz Eil",
-    "lat": 50.8954659,
-    "lon": 7.0965707,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-24",
-    "datum_ende": "2027-01-24",
-    "laenge_km": 10.0,
-    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "54. Winterlaufserie",
     "standort": "Stadthagen",
     "lat": 52.3289688,
@@ -13215,19 +11351,6 @@
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
     "veranstalter_url": "https://tvlorsbach.de/lorsbacher-winterlaufserie/"
-  },
-  {
-    "land": "Österreich",
-    "name": "ALOHA Winter Lauf Linz - 2. Lauf",
-    "standort": "Lentos Linz",
-    "lat": 48.3085988,
-    "lon": 14.2888948,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-24",
-    "datum_ende": "2027-01-24",
-    "veranstalter_url": "https://winterlauf-linz.at",
-    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -13325,7 +11448,6 @@
     "laenge_km": 22.0,
     "wettbewerb": "22 km",
     "veranstalter_url": "https://my.raceresult.com/423983/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -13341,7 +11463,6 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/423983/",
-    "pruefung_offen": true,
     "inoffiziell": true
   },
   {
@@ -13376,36 +11497,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "Emsauen Rheine Ultramarathon",
-    "standort": "Rheine",
-    "lat": 52.2815691,
-    "lon": 7.4434092,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-24",
-    "datum_ende": "2027-01-24",
-    "laenge_km": 21.1,
-    "wettbewerb": "Halbmarathon",
-    "veranstalter_url": "https://my.raceresult.com/437490/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Emsauen Rheine Ultramarathon",
-    "standort": "Rheine",
-    "lat": 52.2815691,
-    "lon": 7.4434092,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-24",
-    "datum_ende": "2027-01-24",
-    "laenge_km": 32.0,
-    "wettbewerb": "32 km",
-    "veranstalter_url": "https://my.raceresult.com/437490/",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "Freinsheimer Volkslauf",
     "standort": "Freinsheim",
     "lat": 49.5060672,
@@ -13416,8 +11507,7 @@
     "datum_ende": "2027-01-24",
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
-    "veranstalter_url": "https://runtix.com/sts/10021/3252",
-    "pruefung_offen": true
+    "veranstalter_url": "https://runtix.com/sts/10021/3252"
   },
   {
     "land": "Deutschland",
@@ -13432,6 +11522,21 @@
     "veranstalter_url": "https://yeti-trail.de/aussschreibung/",
     "pruefung_offen": true,
     "instagram": "yeti.trailrun"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Indoor-Triathlon Aschersleben",
+    "standort": "Aschersleben",
+    "lat": 51.7591297,
+    "lon": 11.4619062,
+    "art1": "Triathlon",
+    "art2": "Indoor",
+    "datum_start": "2027-01-24",
+    "datum_ende": "2027-01-24",
+    "laenge_km": 17.7,
+    "dauer_h": null,
+    "wettbewerb": "Hauptwettkampf 17,7 km (3 × 0,3 km Schwimmen / 4 km Rad / 1,6 km Laufen)",
+    "veranstalter_url": "https://triathlon-aschersleben.de/indoor/"
   },
   {
     "land": "Deutschland",
@@ -13506,28 +11611,16 @@
   {
     "land": "Schweiz",
     "name": "SanBe Snow Run & Dog Trail",
-    "standort": "Rheinwald",
-    "lat": 46.5304816,
-    "lon": 9.1985525,
+    "standort": "San Bernardino",
+    "lat": 46.46266,
+    "lon": 9.19233,
     "art1": "Laufen",
     "art2": "Trail",
     "datum_start": "2027-01-24",
     "datum_ende": "2027-01-24",
-    "veranstalter_url": "https://www.performance-timing.ch/race-info/432378",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Österreich",
-    "name": "Steiermärkische Sparkasse Winter Run Graz 2026/27 (2. Lauf)",
-    "standort": "Grazer Stadtstrand",
-    "lat": 47.0462792,
-    "lon": 15.4427878,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-24",
-    "datum_ende": "2027-01-24",
-    "veranstalter_url": "https://www.graz-winterrun.at",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.visit-moesano.ch/it/cosa-fare/trail-running/sanberun",
+    "laenge_km": 7.0,
+    "wettbewerb": "SanbeSNOWrun 7 km"
   },
   {
     "land": "Deutschland",
@@ -13651,8 +11744,7 @@
     "datum_start": "2027-01-24",
     "datum_ende": "2027-01-24",
     "wettbewerb": "Cyclocross",
-    "veranstalter_url": "https://www.radsport-weser-ems.de/termine/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://www.radsport-weser-ems.de/termine/"
   },
   {
     "land": "Österreich",
@@ -13695,21 +11787,6 @@
     "laenge_km": 10.0,
     "wettbewerb": "10 km",
     "veranstalter_url": "https://www.graz-winterrun.at/"
-  },
-  {
-    "land": "Österreich",
-    "name": "Winter Run Serie Graz",
-    "standort": "Graz",
-    "lat": 47.070714,
-    "lon": 15.439504,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-24",
-    "datum_ende": "2027-02-28",
-    "laenge_km": 20.0,
-    "wettbewerb": "20 km",
-    "veranstalter_url": "https://www.graz-winterrun.at/",
-    "pruefung_offen": true
   },
   {
     "land": "Österreich",
@@ -13849,6 +11926,50 @@
     "laenge_km": 21.1,
     "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://sportinhusum.de/sportangebot/outdoor/lav/veranstaltungen/winterstrassenlaufserie-drelsdorf/"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterlaufserie Eckernförde",
+    "standort": "Eckernförde",
+    "lat": 54.4689457,
+    "lon": 9.8384467,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-24",
+    "datum_ende": "2027-01-24",
+    "laenge_km": 15.0,
+    "wettbewerb": "15 km",
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterlaufserie Eckernförde",
+    "standort": "Eckernförde",
+    "lat": 54.4689457,
+    "lon": 9.8384467,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-24",
+    "datum_ende": "2027-01-24",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km",
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterlaufserie Eckernförde",
+    "standort": "Eckernförde",
+    "lat": 54.4689457,
+    "lon": 9.8384467,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-24",
+    "datum_ende": "2027-01-24",
+    "laenge_km": 10.0,
+    "dauer_h": null,
+    "wettbewerb": "10 km",
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
   },
   {
     "land": "Deutschland",
@@ -13916,10 +12037,9 @@
     "art2": "Trail",
     "datum_start": "2027-01-24",
     "datum_ende": "2027-01-24",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
-    "veranstalter_url": "https://my.raceresult.com/430171/",
-    "pruefung_offen": true
+    "laenge_km": 7.5,
+    "wettbewerb": "ca. 7,5 km (350 hm)",
+    "veranstalter_url": "https://weidatalcross.jimdofree.com/wintertrail/"
   },
   {
     "land": "Deutschland",
@@ -13976,8 +12096,7 @@
     "laenge_km": 42.2,
     "wettbewerb": "Marathon",
     "veranstalter_url": "https://my.raceresult.com/440206/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -13992,8 +12111,7 @@
     "laenge_km": 21.5,
     "wettbewerb": "Halbmarathon",
     "veranstalter_url": "https://my.raceresult.com/440206/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Deutschland",
@@ -14008,8 +12126,7 @@
     "laenge_km": 50.0,
     "wettbewerb": "50 km",
     "veranstalter_url": "https://my.raceresult.com/440206/",
-    "inoffiziell": true,
-    "pruefung_offen": true
+    "inoffiziell": true
   },
   {
     "land": "Österreich",
@@ -14170,15 +12287,16 @@
   {
     "land": "Österreich",
     "name": "47. Neuhofner Geländecup - 2. Lauf",
-    "standort": "Neuhofen",
-    "lat": 47.929365,
-    "lon": 13.783115,
+    "standort": "Neuhofen an der Krems",
+    "lat": 48.139,
+    "lon": 14.228,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2027-01-30",
     "datum_ende": "2027-01-30",
     "veranstalter_url": "https://unionneuhofen.at/leichtathletik/",
-    "pruefung_offen": true
+    "laenge_km": 9.6,
+    "wettbewerb": "ca. 9,6 km (8 Runden)"
   },
   {
     "land": "Deutschland",
@@ -14193,8 +12311,7 @@
     "laenge_km": 50.0,
     "wettbewerb": "50 km",
     "veranstalter_url": "https://ultra.rlt-rodgau.de/",
-    "datum_vorlaeufig": true,
-    "pruefung_offen": true
+    "datum_vorlaeufig": null
   },
   {
     "land": "Österreich",
@@ -14207,7 +12324,52 @@
     "datum_start": "2027-01-30",
     "datum_ende": "2027-01-30",
     "veranstalter_url": "https://www.tslustenau.at/crosslaufserie-2026/",
-    "pruefung_offen": true
+    "laenge_km": 12.0,
+    "wettbewerb": "Langdistanz 12 km"
+  },
+  {
+    "land": "Deutschland",
+    "name": "70. Winterwaldlauf",
+    "standort": "Essen",
+    "lat": 51.4582235,
+    "lon": 7.0158171,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-30",
+    "datum_ende": "2027-01-30",
+    "laenge_km": 9.6,
+    "veranstalter_url": "https://tusem-leichtathletik.de/winter-waldlauf/",
+    "wettbewerb": "Hauptlauf 9,6 km"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Alb-Gold Winterlaufcup",
+    "standort": "Reutlingen",
+    "lat": 48.4912389,
+    "lon": 9.2046411,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-30",
+    "datum_ende": "2027-01-30",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km",
+    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Alb-Gold Winterlaufcup",
+    "standort": "Reutlingen",
+    "lat": 48.4912389,
+    "lon": 9.2046411,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-30",
+    "datum_ende": "2027-01-30",
+    "laenge_km": 10.0,
+    "dauer_h": null,
+    "wettbewerb": "10 km",
+    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html"
   },
   {
     "land": "Deutschland",
@@ -14247,10 +12409,9 @@
     "art2": "Trail",
     "datum_start": "2027-01-30",
     "datum_ende": "2027-01-30",
-    "laenge_km": 8.0,
-    "wettbewerb": "8 km",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/50144/1.-Crosslauf-Cross-und-Waldlaufserie-2027-Weddingstedt.htm",
-    "pruefung_offen": true
+    "laenge_km": 8.4,
+    "wettbewerb": "Crosslauf lang 8,4 km",
+    "veranstalter_url": "https://ladv.de/ausschreibung/detail/50144/1.-Crosslauf-Cross-und-Waldlaufserie-2027-Weddingstedt.htm"
   },
   {
     "land": "Deutschland",
@@ -14403,8 +12564,24 @@
     "art2": "Trail",
     "datum_start": "2027-01-30",
     "datum_ende": "2027-01-30",
-    "veranstalter_url": "https://www.vs-timing.ch/de-CH/Home/Event/258?fromResult=False",
-    "pruefung_offen": true
+    "veranstalter_url": "https://t-r-t.ch/",
+    "laenge_km": 8.0,
+    "wettbewerb": "8 km Elite/Veteranen Männer"
+  },
+  {
+    "land": "Schweiz",
+    "name": "Kantonale VS CrossTournee - Monthey",
+    "standort": "Monthey",
+    "lat": 46.2521873,
+    "lon": 6.9469598,
+    "art1": "Laufen",
+    "art2": "Trail",
+    "datum_start": "2027-01-30",
+    "datum_ende": "2027-01-30",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km Frauen / offene Kategorie",
+    "veranstalter_url": "https://t-r-t.ch/"
   },
   {
     "land": "Schweiz",
@@ -14455,13 +12632,12 @@
     "lat": 49.4771169,
     "lon": 10.988667,
     "art1": "Laufen",
-    "art2": "Straße",
+    "art2": "Trail",
     "datum_start": "2027-01-30",
     "datum_ende": "2027-01-30",
-    "laenge_km": 5.0,
-    "wettbewerb": "5 km",
-    "veranstalter_url": "https://ladv.de/ausschreibung/detail/49741/Mittelfr%C3%A4nkische-Crosslaufmeisterschaften-2027-F%C3%BCrth.htm",
-    "pruefung_offen": true
+    "laenge_km": 5.4,
+    "wettbewerb": "Männer/Senioren ca. 5,4 km",
+    "veranstalter_url": "https://tv-fuerth-1860.de/leichtathletik/news-leichtathletik/dm-cross-rang-6-fuer-fuerther-u20-damen-1/"
   },
   {
     "land": "Österreich",
@@ -14475,21 +12651,7 @@
     "datum_ende": "2027-01-30",
     "laenge_km": 7.4,
     "wettbewerb": "7,4 km",
-    "veranstalter_url": "https://time2win.at/event/1161",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "TRIndoor - Das Winterbattle",
-    "standort": "Erfurt",
-    "lat": 50.9847679,
-    "lon": 11.0298799,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-30",
-    "datum_ende": "2027-01-31",
-    "veranstalter_url": "https://www.trindoor.de/",
-    "pruefung_offen": true
+    "veranstalter_url": "https://time2win.at/event/1161"
   },
   {
     "land": "Deutschland",
@@ -14520,20 +12682,6 @@
     "wettbewerb": "10 km",
     "veranstalter_url": "https://athleticon.bsvhh.de/public/",
     "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winter-Waldlauf des TUSEM Essen",
-    "standort": "Essen",
-    "lat": 51.4556432,
-    "lon": 7.0115552,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-30",
-    "datum_ende": "2027-01-30",
-    "laenge_km": 9.6,
-    "wettbewerb": "9.600 m Hauptlauf",
-    "veranstalter_url": "https://tusem-leichtathletik.de/winter-waldlauf/"
   },
   {
     "land": "Deutschland",
@@ -15275,7 +13423,8 @@
     "datum_start": "2027-01-31",
     "datum_ende": "2027-01-31",
     "veranstalter_url": "https://www.trindoor.de/",
-    "pruefung_offen": true
+    "laenge_km": 12.8,
+    "wettbewerb": "Super-Sprint 12,8 km (0,4 km Schwimmen / 10 km Rad / 2,4 km Laufen)"
   },
   {
     "land": "Schweiz",
@@ -15395,19 +13544,6 @@
   {
     "land": "Deutschland",
     "name": "Winterserie des LSV Porz",
-    "standort": "Köln Porz Eil",
-    "lat": 50.8954659,
-    "lon": 7.0965707,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-01-31",
-    "datum_ende": "2027-01-31",
-    "laenge_km": 21.1,
-    "veranstalter_url": "http://www.helmuturbach.de"
-  },
-  {
-    "land": "Deutschland",
-    "name": "Winterserie des LSV Porz",
     "standort": "Köln",
     "lat": 50.937531,
     "lon": 6.9602786,
@@ -15418,6 +13554,19 @@
     "laenge_km": 15.0,
     "wettbewerb": "15 km",
     "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterserie des LSV Porz",
+    "standort": "Köln Porz Eil",
+    "lat": 50.8954659,
+    "lon": 7.0965707,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-01-31",
+    "datum_ende": "2027-01-31",
+    "laenge_km": 21.1,
+    "veranstalter_url": "http://www.helmuturbach.de"
   },
   {
     "land": "Deutschland",
@@ -15859,6 +14008,21 @@
   },
   {
     "land": "Deutschland",
+    "name": "Pohlheimer Limes-Winterlaufserie",
+    "standort": "Pohlheim",
+    "lat": 50.5083215,
+    "lon": 8.7246052,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-06",
+    "datum_ende": "2027-02-06",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km Lauf",
+    "veranstalter_url": "https://turnverein07.de/winterlaufserie/ausschreibung"
+  },
+  {
+    "land": "Deutschland",
     "name": "Rodgauer Winterlaufserie",
     "standort": "Rodgau",
     "lat": 50.0012757,
@@ -15952,19 +14116,6 @@
     "datum_ende": "2027-02-07",
     "laenge_km": 10.0,
     "veranstalter_url": "http://tusjaderberg.de"
-  },
-  {
-    "land": "Deutschland",
-    "name": "4. Eckernförder Winterlaufserie",
-    "standort": "Eckernförde",
-    "lat": 54.4716456,
-    "lon": 9.8374947,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-02-07",
-    "datum_ende": "2027-02-07",
-    "laenge_km": 21.1,
-    "veranstalter_url": "http://baltic-fit.info"
   },
   {
     "land": "Deutschland",
@@ -16249,6 +14400,50 @@
   },
   {
     "land": "Deutschland",
+    "name": "Winterlaufserie Eckernförde",
+    "standort": "Eckernförde",
+    "lat": 54.4689457,
+    "lon": 9.8384467,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-07",
+    "datum_ende": "2027-02-07",
+    "laenge_km": 21.1,
+    "wettbewerb": "21,1 km Halbmarathon (mit Zusatzkilometer)",
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterlaufserie Eckernförde",
+    "standort": "Eckernförde",
+    "lat": 54.4689457,
+    "lon": 9.8384467,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-07",
+    "datum_ende": "2027-02-07",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km",
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterlaufserie Eckernförde",
+    "standort": "Eckernförde",
+    "lat": 54.4689457,
+    "lon": 9.8384467,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-07",
+    "datum_ende": "2027-02-07",
+    "laenge_km": 10.0,
+    "dauer_h": null,
+    "wettbewerb": "10 km",
+    "veranstalter_url": "http://www.winterlaufserieeckernfoerde.de/"
+  },
+  {
+    "land": "Deutschland",
     "name": "Winterlaufserie Rheinzabern",
     "standort": "Rheinzabern",
     "lat": 49.116328,
@@ -16407,6 +14602,22 @@
     "veranstalter_url": "https://www.leichtathletik-quedlinburg.de/",
     "pruefung_offen": true,
     "dauer_h": 1.0
+  },
+  {
+    "land": "Deutschland",
+    "name": "Lothar Fricke-Winterlaufserie",
+    "standort": "Quedlinburg",
+    "lat": 51.7920562,
+    "lon": 11.141448,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-10",
+    "datum_ende": "2027-02-10",
+    "laenge_km": null,
+    "dauer_h": 0.5,
+    "wettbewerb": "Halbstundenlauf",
+    "veranstalter_url": "https://www.leichtathletik-quedlinburg.de/",
+    "pruefung_offen": true
   },
   {
     "land": "Deutschland",
@@ -16985,20 +15196,6 @@
   },
   {
     "land": "Deutschland",
-    "name": "42. Winterserie des LSV Porz 2. Lauf",
-    "standort": "Köln Porz Eil",
-    "lat": 50.8954659,
-    "lon": 7.0965707,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-02-14",
-    "datum_ende": "2027-02-14",
-    "laenge_km": 21.1,
-    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html",
-    "pruefung_offen": true
-  },
-  {
-    "land": "Deutschland",
     "name": "51. Winterlaufserie 2026/2027, 4. Wertungslauf",
     "standort": "Ahnatal",
     "lat": 51.365326,
@@ -17519,6 +15716,20 @@
     "art2": "Straße",
     "datum_start": "2027-02-14",
     "datum_ende": "2027-02-14",
+    "laenge_km": 21.1,
+    "wettbewerb": "Halbmarathon",
+    "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Winterserie des LSV Porz",
+    "standort": "Köln",
+    "lat": 50.937531,
+    "lon": 6.9602786,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-14",
+    "datum_ende": "2027-02-14",
     "laenge_km": 5.0,
     "wettbewerb": "5 km",
     "veranstalter_url": "http://www.helmuturbach.de/winterlaufserie.html"
@@ -17705,6 +15916,36 @@
     "veranstalter_url": "https://www.tria-seligenstadt.de/wls26/ausschreibung.html",
     "lat": 50.0347055,
     "lon": 8.9593719
+  },
+  {
+    "land": "Deutschland",
+    "name": "Alb-Gold Winterlaufcup",
+    "standort": "Reutlingen",
+    "lat": 48.4912389,
+    "lon": 9.2046411,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-20",
+    "datum_ende": "2027-02-20",
+    "laenge_km": 5.0,
+    "dauer_h": null,
+    "wettbewerb": "5 km",
+    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html"
+  },
+  {
+    "land": "Deutschland",
+    "name": "Alb-Gold Winterlaufcup",
+    "standort": "Reutlingen",
+    "lat": 48.4912389,
+    "lon": 9.2046411,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-02-20",
+    "datum_ende": "2027-02-20",
+    "laenge_km": 10.0,
+    "dauer_h": null,
+    "wettbewerb": "10 km",
+    "veranstalter_url": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html"
   },
   {
     "land": "Österreich",
@@ -21029,6 +19270,22 @@
   },
   {
     "land": "Deutschland",
+    "name": "Lothar Fricke-Winterlaufserie",
+    "standort": "Quedlinburg",
+    "lat": 51.7920562,
+    "lon": 11.141448,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-03-03",
+    "datum_ende": "2027-03-03",
+    "laenge_km": null,
+    "dauer_h": 1.0,
+    "wettbewerb": "Stundenlauf",
+    "veranstalter_url": "https://www.leichtathletik-quedlinburg.de/21-lothar-fricke-winterlaufserie-2026-2027/",
+    "pruefung_offen": true
+  },
+  {
+    "land": "Deutschland",
     "name": "Chemnitzer Friedenslauf",
     "standort": "Chemnitz",
     "lat": 50.8282222,
@@ -23788,6 +22045,22 @@
     "pruefung_offen": true
   },
   {
+    "land": "Deutschland",
+    "name": "Sportident Winter-Stundenlaufserie mit Musik",
+    "standort": "Arnstadt",
+    "lat": 50.8354931,
+    "lon": 10.9478015,
+    "art1": "Laufen",
+    "art2": "Straße",
+    "datum_start": "2027-03-10",
+    "datum_ende": "2027-03-10",
+    "laenge_km": null,
+    "dauer_h": 0.5,
+    "wettbewerb": "Halbstundenlauf",
+    "veranstalter_url": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de",
+    "pruefung_offen": true
+  },
+  {
     "land": "Schweiz",
     "name": "Engadin Nachtlauf",
     "standort": "Sils im Engadin",
@@ -25685,19 +23958,6 @@
     "veranstalter_url": "https://bienwald-marathon.de/",
     "pruefung_offen": true,
     "instagram": "bienwald_marathon_kandel"
-  },
-  {
-    "land": "Deutschland",
-    "name": "53. Königsforst-Marathon Bensberg",
-    "standort": "Bensberg",
-    "lat": 51.2323776,
-    "lon": 9.3541143,
-    "art1": "Laufen",
-    "art2": "Straße",
-    "datum_start": "2027-03-14",
-    "datum_ende": "2027-03-14",
-    "laenge_km": 42.2,
-    "veranstalter_url": "https://koenigsforst-marathon.de"
   },
   {
     "land": "Deutschland",

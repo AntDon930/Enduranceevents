@@ -11,11 +11,9 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Winterserie des Berliner Sport-Vereins 1892
 LOCATION:Berlin\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ladv.de/aussc
- hreibung/detail/49655/53.-Winterlaufserie-%2810km-%26-3-1km%29-Berlin-Wil
- mersdorf.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.bsv1892-l
+ eichtathletik.de/winterserie.html
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/49655/53.-Winterlaufserie-%2810km
- -%26-3-1km%29-Berlin-Wilmersdorf.htm
+URL:https://www.bsv1892-leichtathletik.de/winterserie.html
 END:VEVENT
 END:VCALENDAR

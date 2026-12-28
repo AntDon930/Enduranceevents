@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:41. Burgwedeler Silvesterlauf
 LOCATION:Burgwedel\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.sv-burgwed
- el.de
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.sv-burgwe
+ del.de/triathlon/burgwedeler-silvesterlauf/
 TRANSP:TRANSPARENT
-URL:http://www.sv-burgwedel.de
+URL:https://www.sv-burgwedel.de/triathlon/burgwedeler-silvesterlauf/
 END:VEVENT
 END:VCALENDAR

@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Dreikönigslauf Sperrfechter Freizeitpark
 LOCATION:Oedheim\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/420604/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.sperrfech
+ ter-freizeit.de/veranstaltungen
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/420604/
+URL:https://www.sperrfechter-freizeit.de/veranstaltungen
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-ultratrail-am-nassen-dreieck-46-4km-horstel@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:UltraTrail am Nassen Dreieck – Ultramarathon 46\,4 km (4 Runden)
+LOCATION:Hörstel\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 46.4 km\nhttps://ultra-uwe-un
+ terwegs.de/veranstaltungen/uwes-laufangebote/
+TRANSP:TRANSPARENT
+URL:https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/
+END:VEVENT
+END:VCALENDAR

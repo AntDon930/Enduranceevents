@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-dreikonigs-benefizlauf-unterwurmbach-7-8km-gunzenhausen@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Dreikönigs-Benefizlauf Unterwurmbach – Mittlere Strecke ca. 7\,8 k
+ m
+LOCATION:Gunzenhausen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: 7.8 km\nhttps://ww
+ w.altmuehlseelauf.de/dreikoenigslauf
+TRANSP:TRANSPARENT
+URL:https://www.altmuehlseelauf.de/dreikoenigslauf
+END:VEVENT
+END:VCALENDAR

@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Silvesterlauf - Wiesbaden-Nordenstadt
 LOCATION:Wiesbaden\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/436433/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.laufexpert
+ en.de/event-list
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/436433/
+URL:https://www.laufexperten.de/event-list
 END:VEVENT
 END:VCALENDAR

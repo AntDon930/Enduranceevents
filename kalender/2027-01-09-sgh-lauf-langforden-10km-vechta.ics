@@ -10,9 +10,8 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:SGH-Lauf Langförden – 10 km Repker Runde in einer Runde
 LOCATION:Vechta\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.laufen-os
- .de/wettkaempfe/sgh-lauf-langfoerden-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://svbwl.de/sgh/
 TRANSP:TRANSPARENT
-URL:https://www.laufen-os.de/wettkaempfe/sgh-lauf-langfoerden-2027
+URL:https://svbwl.de/sgh/
 END:VEVENT
 END:VCALENDAR

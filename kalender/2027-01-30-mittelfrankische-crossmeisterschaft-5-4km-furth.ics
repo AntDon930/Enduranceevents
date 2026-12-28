@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-mittelfrankische-crossmeisterschaft-5-4km-furth@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Mittelfränkische Crossmeisterschaft – Männer/Senioren ca. 5\,4 km
+LOCATION:Fürth\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5.4 km\nhttps://tv-fuerth-186
+ 0.de/leichtathletik/news-leichtathletik/dm-cross-rang-6-fuer-fuerther-u20
+ -damen-1/
+TRANSP:TRANSPARENT
+URL:https://tv-fuerth-1860.de/leichtathletik/news-leichtathletik/dm-cross-
+ rang-6-fuer-fuerther-u20-damen-1/
+END:VEVENT
+END:VCALENDAR

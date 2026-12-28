@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-neujahrslauf-in-munchenbernsdorf-10-8km-munchenbernsdorf@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Neujahrslauf in Münchenbernsdorf – 10\,8 km Hauptlauf zur Hohen Re
+ uth
+LOCATION:Münchenbernsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.8 km\nhttps://www.sv-1924
+ .de/own_pages/view/22
+TRANSP:TRANSPARENT
+URL:https://www.sv-1924.de/own_pages/view/22
+END:VEVENT
+END:VCALENDAR

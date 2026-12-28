@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Startschuss Run 12h – 12 hr
 LOCATION:Jegenstorf\, Schweiz
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 h\nhttps://my.raceresult.
- com/427730/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 h\nhttps://startschuss.ru
+ n/3h_6h_12h
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/427730/
+URL:https://startschuss.run/3h_6h_12h
 END:VEVENT
 END:VCALENDAR

@@ -9,11 +9,11 @@ UID:2027-01-17-crosslauf-der-arnstorfer-lg-7km-arnstorf@antdon930.github.i
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Crosslauf der Arnstorfer LG
+SUMMARY:Crosslauf der Arnstorfer LG – Langstrecke 7 km
 LOCATION:Arnstorf\, Deutschland
 DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://info-arnstorfer
- -lg.jimdofree.com/crosslauf/
+ -lg.jimdofree.com/crosslauf-2026/
 TRANSP:TRANSPARENT
-URL:https://info-arnstorfer-lg.jimdofree.com/crosslauf/
+URL:https://info-arnstorfer-lg.jimdofree.com/crosslauf-2026/
 END:VEVENT
 END:VCALENDAR

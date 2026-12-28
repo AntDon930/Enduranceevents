@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-worthersee-extrem-trail-30km-klagenfurt-am-worthersee@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Wörthersee Extrem Trail
+LOCATION:Klagenfurt am Wörthersee\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 30 km\nhttps://www.woertherse
+ e-trail.at/trail-extrem
+TRANSP:TRANSPARENT
+URL:https://www.woerthersee-trail.at/trail-extrem
+END:VEVENT
+END:VCALENDAR

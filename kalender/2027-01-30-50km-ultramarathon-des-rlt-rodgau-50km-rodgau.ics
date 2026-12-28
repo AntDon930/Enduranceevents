@@ -9,11 +9,10 @@ UID:2027-01-30-50km-ultramarathon-des-rlt-rodgau-50km-rodgau@antdon930.git
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:50km Ultramarathon des RLT Rodgau (Termin vorläufig)
+SUMMARY:50km Ultramarathon des RLT Rodgau
 LOCATION:Rodgau\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
- aße\nLänge: 50 km\nhttps://ultra.rlt-rodgau.de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 50 km\nhttps://ultra.rlt-rod
+ gau.de/
 TRANSP:TRANSPARENT
 URL:https://ultra.rlt-rodgau.de/
 END:VEVENT

@@ -85,10 +85,10 @@
     "notiz": "triathlonlensahn.de: 30.07.-01.08.2027 (Start Freitag 12 Uhr, Siegerehrung Sonntag), Triple 11,4 / 540 / 126,6 km = 678 km; dazu der 6. Int. Double Ultra Triathlon 7,6 / 360 / 84,4 km = 452 km (Seitenabgleich 2026-09-21)."
   },
   "Indoor-Triathlon Aschersleben|2027-01-23": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
     "quelle": "https://triathlon-aschersleben.de/indoor/",
-    "notiz": "Seite nennt nur Datum (23./24.01.2027, Ballhaus) und 'Weitere Infos gibt es dann rechtzeitig hier' - Distanzen 2027 noch nicht veroeffentlicht."
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Ausschreibung 2027 (Stand 01.11.2026): Sa 23.01. Jedermann-Wettkampf 300 m / 4 km / 1,6 km = 5,9 km, So 24.01. Hauptwettkampf 3 × (300 m / 4 km / 1,6 km) = 17,7 km (als neue Strecke); Kinder-, Jugend- und Staffelwettkämpfe nicht aufgenommen. Quelle: https://triathlon-aschersleben.de/wp-content/uploads/2026/11/261101_indoor_2027_ausschreibung.pdf"
   },
   "Mt. Everest Treppenmarathon|2027-04-30": {
     "am": "2026-09-18",
@@ -487,10 +487,10 @@
     "notiz": "Drei Wettbewerbe (Marathon 5 Runden, 10 Meilen = 16,2 km, Hauptlauf 8,5 km), gespeichert war nur der Marathon. Zwei Strecken nachgetragen, offizielle Seite statt Portallink."
   },
   "Winterlaufserie Eckernförde|2027-01-10": {
-    "am": "2026-10-06",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
     "quelle": "http://www.winterlaufserieeckernfoerde.de/",
-    "notiz": "Serie an mehreren Terminen (bei uns als Spanne 10.01.–07.02.2027 mit 5/10/15/21,1 km). Die Seite leitet auf my.raceresult.com und zeigt nur die 3. Serie 2026 (11.01.–08.02.2026); die Termine 2027 sind nicht ausgeschrieben, je Termin lässt sich nichts zuordnen. Nach dem Datenlauf erneut prüfen. Vorher (18.09.2026, my.raceresult.com/401813, running.life, runme.de): Die vier Strecken (5, 10, 15, 21,1 km) sind plausibel, der ZEITRAUM nicht: Gespeichert ist 10.01.-07.02.2027 als EIN Event. Die 2. Auflage lief vom 12.01. bis 09.02.2025, es ist also eine Serie mit mehreren Terminen. running.life sagt ausdruecklich, die 2027er Termine seien eine Vorhersage aus dem Vorjahr und die Anmeldung noch nicht offen - der Veranstalter hat sie noch nicht veroeffentlicht. Ohne Ausschreibung nichts geaendert."
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 10 km läuft an allen drei Terminen (Serie A am 10.01., Serie C jedes Mal) – diese Zeile auf den 10.01.2027, 24.01. und 07.02. als neue Strecken. Quelle: https://my.raceresult.com/401813/info"
   },
   "TESTVERANSTALTUNG Neujahrslauf|2030-01-02": {
     "am": "2026-09-18",
@@ -2130,22 +2130,22 @@
     "notiz": "So 06.12.2026 (Athletic Perl); 'Der Veranstalter hat keine Wettbewerbe hinterlegt'."
   },
   "Bad Harzburger Silvesterlauf|2026-12-31": {
-    "am": "2026-09-19",
-    "ergebnis": "unklar",
-    "quelle": "mtk1886.de/Silvesterlauf",
-    "notiz": "'Do., 31. Dez. 2026' bestätigt; Distanzen nicht genannt."
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.mtk1886.de/node/656/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und 10.000 m (vier Runden durchs Gelände am Sportpark an der Rennbahn, keine Laufbahn) laut Ausschreibung; Kategorie wie bei der 5-km-Zeile Straße, Link auf die Seite der Ausgabe 2026. Quelle: https://www.mtk1886.de/node/656/"
   },
   "Silvesterlauf Fischbachtal|2026-12-31": {
-    "am": "2026-09-19",
-    "ergebnis": "unklar",
-    "quelle": "lauftreff-fischbachtal.de/veranstaltungen",
-    "notiz": "'Donnerstag, 31 Dezember 2026, 14:00' bestätigt; Distanz nicht genannt."
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.lauftreff-fischbachtal.de/veranstaltungen/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Der Silvesterlauf des Lauftreffs Fischbachtal ist laut Vereinsseite vereinsintern (Treffen bei Vereinsmitgliedern in Niedernhausen) – nicht öffentlich. Quelle: https://www.lauftreff-fischbachtal.de/events/silvesterlauf-2026/"
   },
   "Silvesterlauf Rund um die Steinbachtalsperre|2026-12-31": {
-    "am": "2026-09-19",
-    "ergebnis": "unklar",
-    "quelle": "lc-euskirchen.de",
-    "notiz": "'Silvesterlauf 2026' (39.) angekündigt, 'Anmeldung startet im Oktober'; Distanzen noch nicht veröffentlicht."
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.lc-euskirchen.de/seite/742722/aktueller-lauf.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 39. Silvesterlauf des LC Euskirchen an der Steinbachtalsperre: Hauptlauf 10,5 km (3 Runden) laut Teilnehmerliste der Anmeldung (cologne timing) und Ausschreibung (Bild auf lc-euskirchen.de, Termin 31.12.2026); der Kleine Silvesterlauf hat nur 3,5 km. Achtung: Die Zeile '39. VR-Bank Bonn Rhein-Sieg eG Silvesterlauf' (Euskirchen Kirchheim, 9,0 km) ist dieselbe Veranstaltung mit falscher Länge. Quelle: https://cologne-timing.com/teilnehmer/silvesterlauf-euskirchen-2"
   },
   "Meininger Silvesterlauf|2027-01-03": {
     "am": "2026-09-19",
@@ -2154,16 +2154,16 @@
     "notiz": "'Am 03.01.2027 fällt zum 54. Mal der Startschuss'; Strecken nur im Flyer (nicht abrufbar)."
   },
   "Schnelsener Moorlauf|2027-01-03": {
-    "am": "2026-09-19",
-    "ergebnis": "unklar",
-    "quelle": "schnelsener-moorlauf.aghamburgwest.de",
-    "notiz": "Seite antwortet 503."
+    "am": "2026-12-28",
+    "ergebnis": "abgesagt",
+    "quelle": "http://schnelsener-moorlauf.aghamburgwest.de/",
+    "notiz": "Korrekturliste des Nutzers: Ausgabe fällt aus, nächste Ausgabe sucht das Gedächtnis: Claude (Websuche 28.12.2026): Wie Nr. 109: laut Veranstalterseite „Kein Lauf 2027“, der Schnelsener Moorlauf pausiert. Quelle: https://schnelsener-moorlauf.beepworld.de/"
   },
   "Flemmingen Wintercross|2027-01-23": {
-    "am": "2026-09-19",
-    "ergebnis": "unklar",
-    "quelle": "lg-rudelsburg.de/flemmingen-wintercross",
-    "notiz": "'findet am 23.01.2027 statt' bestätigt; Distanzen nicht genannt."
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.lg-rudelsburg.de/flemmingen-wintercross/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Ausschreibung 2027: 23.01.2027, Winter Cross Original 15 km (Lauf) mit 300 hm und technischen Abschnitten – also Trail statt Straße. Quelle: https://www.lg-rudelsburg.de/flemmingen-wintercross/"
   },
   "Ultralauf Dresden|2027-02-26": {
     "am": "2026-09-19",
@@ -2236,9 +2236,10 @@
     "notiz": "Bergsprint über 333 m laut lav-tuebingen.com; echte Länge 0,3 km eingetragen, fällt über die 5-km-Mindestdistanz heraus."
   },
   "Silvesterlauf Amberg|2026-12-31": {
-    "am": "2026-09-19",
-    "ergebnis": "unklar",
-    "notiz": "Ort steht als Kallmünz (49.16/11.96), Kalender (runme, hdsports) nennen Start Marktplatz Amberg; die Veranstalterseite cis-amberg.de/silvesterlauf nennt am 19.09.2026 keinen Startort - 25 km Abstand, aus der Sandbox nicht zu entscheiden."
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://cis-amberg.de/silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Hauptlauf 7,5 km am 31.12.2026 mit Start/Ziel am Marktplatz Amberg laut Ausschreibung 2026 des CIS Amberg; Kallmünz ist nur der Sitz des Zeitnehmers. Quelle: https://cis-amberg.de/wp-content/uploads/2026/11/Flyer-mit-Auschreibung-2026.pdf"
   },
   "Hainberglauf|2026-11-28": {
     "am": "2026-11-25",
@@ -3219,10 +3220,10 @@
     "notiz": "16/33/45 km → 15,5/33,5/46,8 km mit Streckennamen; Datum 13.12.2026 bestätigt"
   },
   "31. Griesheimer REWE/Michael Weisbrod-Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://www.spiridon-silvesterlauf.de/",
-    "notiz": "10-km-Zeile (Frankfurt) bestätigt: Spiridon-Silvesterlauf 31.12.2026, Hauptlauf 10 km, Schülerläufe 2/4 km. Die 12,5-km-Zeile (Flörsheim-Weilbach, tg-weilbach.de) ist wahrscheinlich der Silvesterlauf der TG Weilbach, unter diesem Namen zusammengeführt – deren Seite nennt noch keine Angaben zu 2026. Entscheidung des Nutzers: Zeile ausschließen oder unter eigenem Namen nachtragen."
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.tg-weilbach.de/index.php?index=LASL",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Diese 12,5-km-Zeile ist der Silvesterlauf der TG Weilbach (31.12.2026, Hauptlauf 12,5 km) und steht schon als „Silvesterlauf - Flörsheim am Main“ mit 12,5 und 8,7 km (sichtbar) – Duplikat unter falschem Namen. Quelle: https://www.tg-weilbach.de/index.php?index=LASL"
   },
   "Bramfelder Winterlaufserie|2026-12-13": {
     "am": "2026-09-21",
@@ -3387,10 +3388,10 @@
     "notiz": "Seite beschreibt den 42. Lauf (31.12.2023: 3.000 / 5.000 / 10.300 m); 2026 wäre der 45. – unser „44.“ ist die Zählung 2025. Datum 31.12. steht fest, 10,4 km plausibel (10,3 km 2023)"
   },
   "48. Dübener Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "http://www.sv-bad-dueben.de",
-    "notiz": "Seite nennt keinen Silvesterlauf"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://sv-bad-dueben.de/veranstaltungsreader/leichtathletik-silvesterlauf-2",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und 10 km laut Veranstaltungsseite des SV Bad Düben (Obermühle); Link auf diese Seite, die 5-km-Strecke fehlte und ist als neue Strecke angehängt. Quelle: https://sv-bad-dueben.de/veranstaltungsreader/leichtathletik-silvesterlauf-2"
   },
   "Silvesterlauf Hannover|2026-12-31": {
     "am": "2026-09-21",
@@ -3417,28 +3418,28 @@
     "notiz": "06.01.2027, Reichenbach am Regen: 73 km / 43 km / 14 km"
   },
   "46. Oberlichtenauer Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
     "quelle": "https://www.sg-oberlichtenau.de/",
-    "notiz": "Startseite ohne Angaben zu 2026"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Eine 10-km-Strecke gibt es nicht – die Ausschreibung 2026 nennt nur 1,2 / 4,8 / 9,2 km; die lange Strecke steht als Nr. 35. Quelle: https://www.sg-oberlichtenau.de/files/sgo/Abteilung_Leichtathletik/Oberlichtenauer%20Silvesterlauf/Ausschreibungen_Silvesterlauf/Ausschreibung_Silvesterlauf_2026.pdf"
   },
   "50. Neuburger Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://www.tsv1862-neuburg.de/abteilungen/leichtathletik/ausschreibungen/",
-    "notiz": "Ausschreibungen bis „49. Neuburger Silvesterlauf 31.12.2025“ – die Zählung „50.“ für 2026 stimmt, Distanz 6 km nicht prüfbar"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.tsv1862-neuburg.de/2026/12/07/ausschreibung-zum-50-silvesterlauf-am-31-12-2026/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 50. Neuburger Silvesterlauf am 31.12.2026 mit 6,0 km Hauptlauf laut Ausschreibung 2026 des TSV 1862 Neuburg; Link auf den Ausschreibungsbeitrag 2026. Quelle: https://www.tsv1862-neuburg.de/2026/12/07/ausschreibung-zum-50-silvesterlauf-am-31-12-2026/"
   },
   "54. Kißlegger Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
     "quelle": "https://sg-kisslegg-de.jimdofree.com/silvesterlauf/",
-    "notiz": "Seite zeigt den 54. Lauf am 31.12.2025 – 2026 wäre der 55.; Zählung im Namen ist die von 2025"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 bestätigt (55. Ausgabe); Hauptlauf laut Flyer 2026 7 Runden ca. 7,3 km, nicht 7,7 km. Dieselbe Strecke steht sichtbar als „Kißlegger Silvesterlauf 7 km“ – die sollte ebenfalls 7,3 km tragen. Quelle: https://sg-kisslegg-de.jimdofree.com/app/download/15577963723/Flyer+Silvesterlauf_2026.pdf?t=1792845642"
   },
   "Häcker Silvesterlauf Rödinghausen|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
     "quelle": "https://www.cvjm-roedinghausen-silvesterlauf.de/",
-    "notiz": "Seite zeigt 31.12.2025; keine Distanzen"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Silvesterlauf am 31.12.2026 um 11 Uhr bestätigt; 11 km = zwei Waldrunden mit Anstiegen bis 12 % (Seite „Strecke“), daher Trail. Quelle: https://www.cvjm-roedinghausen-silvesterlauf.de/"
   },
   "Silvesterlauf des TSV Poggenhagen|2026-12-31": {
     "am": "2026-09-21",
@@ -3453,22 +3454,22 @@
     "notiz": "Falsch verortet: Pönitz in Sachsen statt Pönitz/Scharbeutz (Ostholstein), 369 km. Koordinaten per Override; 15 km = Duplikat der Zeile „Pönitzer Silvesterlauf“ (Scharbeutz). 7,5 km gegen 8 km: Seite nennt den genauen Wert nicht lesbar – offen."
   },
   "41. Burgwedeler Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "http://www.sv-burgwedel.de",
-    "notiz": "Seite führt nur die Läufe 2022/2023"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.sv-burgwedel.de/triathlon/burgwedeler-silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und 10 km laut Ausschreibung 2026 des SV Burgwedel; Link auf die Silvesterlauf-Seite des Vereins gesetzt (die 5,3 km stehen schon als „Burgwedeler-Silvesterlauf“ in der Liste). Quelle: https://www.sv-burgwedel.de/app/download/17085381024/Ausschreibung+41.+Burgwedeler+Silvesterlauf+2026.pdf?t=1793307830"
   },
   "40. Bönener Lauf - 10. Lauf am Förderturm|2027-01-10": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
     "quelle": "http://www.lauffreundeboenen.de",
-    "notiz": "Seite führt Läufe bis „9. Lauf | 2026“; 2027 noch nicht ausgeschrieben | 21.09.2026: als vorläufig markiert (datum_vorlaeufig)"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 10.01.2027 ist inzwischen bestätigt, aber die Zeile ist ein Duplikat: Der Lauf steht bei uns schon als „Bönener Lauf“ (10 km und 5 km, 10.01.2027, sichtbar). Ausschreibung auf raceresult, von lauffreundeboenen.de verlinkt. Quelle: https://my.raceresult.com/432095/home"
   },
   "35. Waldlauf auf den Hinsbecker Höhen|2027-01-16": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
     "quelle": "http://www.vfl-hinsbeck.de",
-    "notiz": "34. Waldlauf am 17.01.2026 belegt; 2027 noch nicht ausgeschrieben | 21.09.2026: als vorläufig markiert (datum_vorlaeufig)"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin Sa 16.01.2027 und 2. Hauptlauf 10 km laut Ausschreibung des VfL Hinsbeck. Hinweis: Die 7,5-km-Zeile derselben Veranstaltung ist die Walking-Strecke. Quelle: https://www.vfl-hinsbeck.de/services/files/waldlauf/Ausschreibung%20Internet.pdf"
   },
   "12. Weezer Crosslauf|2027-01-23": {
     "am": "2026-09-21",
@@ -3621,10 +3622,10 @@
     "notiz": "06.02.2027; 5 km Karnevalslauf und 10 km NEW-Lauf (DLV-vermessen)"
   },
   "42. Winterserie des LSV Porz 1. Lauf|2027-01-24": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
     "quelle": "http://www.helmuturbach.de/winterlaufserie.html",
-    "notiz": "Seite antwortet mit 503"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat mit falschem Datum: Der 1. Lauf der 42. Winterlaufserie ist laut helmuturbach.de am 17.01.2027 (danach 31.01. und 14.02.), nicht am 24.01.; die 10-km-Zeile „Winterserie des LSV Porz“ vom 17.01.2027 steht schon sichtbar in der Liste. Quelle: http://www.helmuturbach.de/winterlaufserie.html"
   },
   "42. Winterserie des LSV Porz 2. Lauf|2027-02-14": {
     "am": "2026-09-21",
@@ -3639,10 +3640,10 @@
     "notiz": "Seite antwortet mit 503"
   },
   "50km Ultramarathon des RLT Rodgau|2027-01-30": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
     "quelle": "https://ultra.rlt-rodgau.de/",
-    "notiz": "26. Ultramarathon am 31.01.2026 belegt; 2027 noch nicht ausgeschrieben (30.01.2027 ist der passende Samstag) | 21.09.2026: als vorläufig markiert (datum_vorlaeufig)"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 27. 50-km-Ultramarathon am Samstag 30.01.2027 jetzt in der Ausschreibung auf ultra.rlt-rodgau.de bestätigt. Quelle: https://ultra.rlt-rodgau.de/ausschreibung-ultramarathon-rlt-rodgau/"
   },
   "15. Winterlaufserie der Hildener AT|2027-01-31": {
     "am": "2026-09-21",
@@ -4473,10 +4474,10 @@
     "notiz": "Kalenderprognose, Seite nennt 2028 nicht | 21.09.2026: als vorläufig markiert (datum_vorlaeufig)"
   },
   "41. Silvesterlauf der LAV Hamburg-Nord|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://walddoerfer-sv.de/",
-    "notiz": "Anmeldeseite 2026 antwortet mit 404, Startseite des Walddörfer SV nennt den Silvesterlauf nicht"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://walddoerfer-sv.de/sportangebot/leichtathletik/berichte/41.volksdorfer-silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 bestätigt; 10,4 km = 4 Runden à 2,6 km; Link auf die Ausschreibungsseite des Walddörfer SV. Quelle: https://walddoerfer-sv.de/sportangebot/leichtathletik/berichte/41.volksdorfer-silvesterlauf/"
   },
   "Brückenlauf Düsseldorf|2027-05-16": {
     "am": "2026-09-21",
@@ -4509,10 +4510,10 @@
     "notiz": "Maurener „Lauf um den Eisbrunn“ So 25.10.2026 10 Uhr, Auftakt der Jedermannslaufserie; Distanz nicht genannt"
   },
   "41. MRRC Silvesterlauf München 2026|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://www.silvesterlauf-muenchen.de",
-    "notiz": "Seite aus der Sandbox nicht abrufbar (SSL-/Proxy-Fehler bzw. 503)"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.mrrc-muenchen.de/de/silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und 10 km bestätigt; silvesterlauf-muenchen.de hat ein falsches https-Zertifikat und leitet nur per http auf die MRRC-Seite weiter – Link auf mrrc-muenchen.de/de/silvesterlauf/ und Ort wie bei der 5-km-Zeile auf München (Start im Olympiapark). Quelle: https://www.datasport.de/anmeldeservice/silvesterlaufmuenchen2026"
   },
   "Brocken-Challenge|2027-02-13": {
     "am": "2026-09-21",
@@ -4545,10 +4546,10 @@
     "notiz": "Korrekturliste des Nutzers"
   },
   "Leimüller Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
     "quelle": "https://www.leimueller-silvesterlauf.at/",
-    "notiz": "Seite aus der Sandbox nicht abrufbar (SSL-/Proxy-Fehler bzw. 503)"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 20. Leimüller Silvesterlauf am 31.12.2026 um 13:30 Uhr, Laufbewerb ca. 5,4 km (2 Runden), laut Seite „Information“ auf leimueller-silvesterlauf.at. Quelle: https://www.leimueller-silvesterlauf.at/?page_id=349"
   },
   "25. Altstadtfestlauf in Lauf|2026-09-27": {
     "am": "2026-09-21",
@@ -4725,10 +4726,10 @@
     "notiz": "„5 km“ ist der Volkslauf mit 4,9 km (fällt heraus); 9,4 km und 03.10.2026 bestätigt"
   },
   "Spessart Silvester Trail|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
     "quelle": "https://www.crossdog.de/",
-    "notiz": "Seite (CaniTrail-Anbieter) nennt den Silvester Trail nicht"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der 'Spessart Silvester Trail' ist CROSSDOGs Silvestertrail am 31.12.2026 in Rothenbuch (nicht Laufach) – er steht schon sichtbar als 'CROSSDOGs Silvestertrail' (20/10/6 km, crossdog.de); dort ist die mittlere Strecke laut Eventseite ca. 11 km statt 10 km. Quelle: https://crossdog.de/event/crossdogs-silvester-trail/"
   },
   "Osnabrücker Gipfelsturm|2027-04-24": {
     "am": "2026-09-21",
@@ -5145,10 +5146,10 @@
     "notiz": "26.12.2026; 8.200 / 4.200 / 2.200 m"
   },
   "40. Silvesterlauf Sigmaringen|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
     "quelle": "https://www.sig-run.de/silvesterlauf-sigmaringen/",
-    "notiz": "40. Silvesterlauf 2026 genannt, Distanzen nicht im Text"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und 10 km (Stadtwerke-Run, zwei Runden) laut Zeitplan auf sig-run.de. Quelle: https://www.sig-run.de/silvesterlauf-sigmaringen/"
   },
   "51. Kieler Silvesterlauf|2026-12-31": {
     "am": "2026-09-21",
@@ -5169,10 +5170,10 @@
     "notiz": "Seite antwortet mit 503"
   },
   "Heininger Drei-Königs-Lauf|2027-01-06": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
     "quelle": "https://tsv-heiningen.de/leichtathletik/vor-dem-dkl-2027/",
-    "notiz": "Seite nennt nur die neue Kinderlauf-Strecke 2027; Datum und Hauptdistanzen nicht im Text"
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 20. Heininger Drei-Königs-Lauf am 06.01.2027 laut tsv-heiningen.de, Hauptlauf über 10,4 km laut Ausschreibungsseite. Quelle: https://tsv-heiningen.de/leichtathletik/vor-dem-dkl-2027/"
   },
   "Oelder Berg- und Crosslauf|2027-01-09": {
     "am": "2026-09-21",
@@ -6189,10 +6190,10 @@
     "notiz": "Anmeldeportal abgerufen (robots.txt beachtet): 10 → 10,1 km; 3,6 km unter der Grenze; Datum nicht im Text"
   },
   "OTB Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://laufen-os.de",
-    "notiz": "laufen-os.de ist die Portal-Startseite, nennt den OTB-Silvesterlauf 2026 nicht"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://otb.de/sportangebot/silvesterlauf",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 45. OTB-Silvesterlauf am 31.12.2026 (laufen-os.de), Hauptlauf 10 km um 12:20 Uhr; otb.de nennt den Lauf 2026 und die 10-km-Strecke. Quelle: https://www.laufen-os.de/wettkaempfe/45-otb-silvesterlauf-2026"
   },
   "Obertrubacher Crosslauf|2027-02-20": {
     "am": "2026-09-21",
@@ -6459,10 +6460,10 @@
     "notiz": "laufen.de-Detailseite (Wettbewerbsliste des DLV-Kalenders): 31.12.2026; 10 km"
   },
   "39. Silvesterlauf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://laufen.de/laufkalender/details/26V19000302060001",
-    "notiz": "Link ist die raceresult-Übersicht, ohne Angaben"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.sc-altenrheine.de/ausdauer/silvesterlauf",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 39. Silvesterlauf des SC Altenrheine am 31.12.2026 mit 10-km-Lauf (3 Runden) bestätigt; der alte Link war ein Kalendereintrag von 2023. Achtung: Die 5 km desselben Laufs stehen als „Silvesterlauf des SC Altenrheine“ – zwei Namen für eine Veranstaltung. Quelle: https://www.sc-altenrheine.de/ausdauer/silvesterlauf"
   },
   "42. Silvesterlauf 2026|2026-12-31": {
     "am": "2026-09-21",
@@ -6591,10 +6592,10 @@
     "notiz": "raceresult: 55. Forstwalder Silvesterlauf 2026, 31.12.2026; Distanz nicht lesbar"
   },
   "Crosslauf der Arnstorfer LG|2027-01-17": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "https://ladv.de/ausschreibung/detail/49079/12.-Crosslauf-der-Arnstorfer-LG-Arnstorf.htm",
-    "notiz": "ladv-Ausschreibung 12. Crosslauf ohne lesbare Angaben"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://info-arnstorfer-lg.jimdofree.com/crosslauf-2026/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 12. Crosslauf am So 17.01.2027 auf der Vereinsseite der Arnstorfer LG; Langstrecke ca. 7.000 m laut Anmeldeseite (sportprogramme); die bisher hinterlegte Unterseite /crosslauf/ ist tot (404), richtig ist /crosslauf-2026/ (Menüpunkt „Crosslauf 2027“). Quelle: https://info-arnstorfer-lg.jimdofree.com/crosslauf-2026/"
   },
   "Haster Volkslauf|2027-05-30": {
     "am": "2026-09-21",
@@ -6897,16 +6898,16 @@
     "notiz": "Korrekturliste des Nutzers: https://www.lsg-eschweiler.de/downloads/ausschreibung_region_waldlauf_26.pdf\n\nDas ist der Link zur Ausschreibung. Es gibt auch noch einen 5,25km Lauf."
   },
   "Silvesterlauf - Petershagen|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "tus-wasserstrasse.de",
-    "notiz": "drei Laufstrecken, eine Walkingstrecke, Kinderlauf - Längen nicht genannt"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://tus-wasserstrasse.de/sport/laufen",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 10 km am 31.12.2026 laut Startzeiten auf raceresult; die Vereinsseite tus-wasserstrasse.de nennt den 37. Silvesterlauf mit Datum (weitere Strecken: 4,6 km Lauf, 4,6 km Walking, 1,2 km Kinder). Quelle: https://my.raceresult.com/433237/info"
   },
   "Sylvesterlauf Pfalzdorf|2026-12-31": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "sylvesterlauf.de",
-    "notiz": "Meldeportal 2026 „öffnet in Kürze“, Strecken noch nicht veröffentlicht"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.sylvesterlauf.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 37. Sylvesterlauf Pfalzdorf am 31.12.2026: Hauptlauf 10 km (Start 15 Uhr) laut sylvesterlauf.de. Quelle: https://www.sylvesterlauf.de/"
   },
   "Wittenburger Mühlenlauf|2027-03-07": {
     "am": "2026-09-21",
@@ -7239,10 +7240,10 @@
     "notiz": "Korrekturliste des Nutzers"
   },
   "Dreikönigslauf Sperrfechter Freizeitpark|2027-01-06": {
-    "am": "2026-09-21",
-    "ergebnis": "unklar",
-    "quelle": "my.raceresult.com",
-    "notiz": "nur raceresult (dynamisch, nicht lesbar)"
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.sperrfechter-freizeit.de/veranstaltungen",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 06.01.2027 und 10 km (4 Runden, Start 13:30 Uhr) laut raceresult und Veranstaltungsseite des Sperrfechter Freizeitparks; Link auf die Veranstalterseite statt raceresult. Quelle: https://my.raceresult.com/420604/"
   },
   "Charity Challenge \"help-stairs-run\"|2027-03-21": {
     "am": "2026-09-21",
@@ -8983,5 +8984,731 @@
     "ergebnis": "unklar",
     "quelle": "https://www.wingsforlifeworldrun.com/en/locations/zweisimmen",
     "notiz": "Standortseite antwortet 404 und fehlt in der Standortliste (Sitemap) – dieser App-Run-Standort ist für den 09.05.2027 (noch) nicht angemeldet. Ausgeblendet, bis er wieder erscheint."
+  },
+  "Lechtal Rundfahrt|2026-12-29": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://aramuc.de/brevets/200-km-lechtal-rundfahrt-2026",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin Di 29.12.2026, 8:00 Uhr ab München (Roeckl Platz), 200 km laut Brevetseite des ARA München/Oberbayern; Brevet der Winterserie, ein Werktag ist hier richtig. Quelle: https://aramuc.de/brevets/200-km-lechtal-rundfahrt-2026"
+  },
+  "Speck weg Serie Brockenläufe|2026-12-29": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/414032/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 3. Lauf der Speck-weg-Serie am 29.12.2026 im Volkspark Prenzlauer Berg (Marathon und Halbmarathon) laut raceresult-Seite; eine eigene Veranstalterseite gibt es nicht (Websuche nur Kalenderportale), raceresult bleibt der Link. Privater Zähllauf (10 Euro, keine DLV-Veranstaltung). Quelle: https://my.raceresult.com/414032/"
+  },
+  "1. RH1000 Marathon|2026-12-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.juergen-weinrauch.de/rh1000-marathon/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin Mi 30.12.2026 (Teil der Weihnachtslaufserie 6 Marathons in 6 Tagen) bestätigt; echte Länge 42,5 km mit ca. 1.000 Hm (über 20 Hm/km = Trail), Link auf die Unterseite RH1000 MARATHON. Kostenloser 100MC-Lauf mit Selbstzeitnahme. Quelle: https://www.juergen-weinrauch.de/rh1000-marathon/"
+  },
+  "Inn-IsarRundfahrt|2026-12-30": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://aramuc.de/brevets/300-km-inn-isar-rundfahrt-2026",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin Mi 30.12.2026, 8:00 Uhr, 300 km laut Brevetseite des ARA München/Oberbayern (Start Neubiberg, Ziel München Roeckl Platz); Brevet der Winterserie. Quelle: https://aramuc.de/brevets/300-km-inn-isar-rundfahrt-2026"
+  },
+  "Silvesterlauf der Feuerwehren|2026-12-30": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.sas-online.net/eventportal_bs/852/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Nicht öffentlich: nur Feuerwehrangehörige und BOS-Mitglieder aus dem Landkreis Starnberg (Ausschreibung KFV Starnberg); Lauftag wäre der 31.12.2026. Quelle: https://www.kfv-starnberg.de/silvesterlauf-2026/"
+  },
+  "Speck weg Serie Brockenläufe|2026-12-30": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/414033/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 4. Lauf der Speck-weg-Serie am 30.12.2026 (Halbmarathon möglich) laut raceresult-Seite; keine eigene Veranstalterseite auffindbar, raceresult bleibt der Link. Quelle: https://my.raceresult.com/414033/"
+  },
+  "10. Silvesterlauf Klagenfurt 2026|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.trispoat-events.at/silvesterlauf-klagenfurt/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der Lauf steht schon als „Silvesterlauf Klagenfurt“ mit 5 und 10 km in Klagenfurt am Wörthersee (sichtbar). Diese Zeile lag zudem falsch in Loretto im Burgenland – „Loretto“ ist das Strandbad in Klagenfurt. Quelle: https://www.trispoat-events.at/silvesterlauf-klagenfurt/"
+  },
+  "Brigittes Nachtlauf in einen glücklichen \"Un...Ruhestand\"|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://laufen-im-vorharz.webnode.page/unsere-weine/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 16-Stundenlauf von 31.12.2026 16 Uhr bis 01.01.2027 8 Uhr auf einer 9,1-km-Waldrunde (Vöppstedter Forst), laut Ausschreibung auf laufen-im-vorharz.webnode.page (Organisator Marc Fischer) und DUV-Kalender („trail race“); keine offizielle DLV-Veranstaltung, privat organisiert. Quelle: https://laufen-im-vorharz.webnode.page/unsere-weine/"
+  },
+  "Emsauen Rheine Ultramarathon|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 belegt (Uwes Laufangebote und raceresult); Ultra sind 4 Runden à 11,4 km = 45,6 km statt 46 km; Wald- und Wiesenwege laut DUV. Quelle: https://my.raceresult.com/414235/"
+  },
+  "Forstwalder Silvesterlauf|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.djk-vfl-forstwald.de/events/show?id=4",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 55. Forstwalder Silvesterlauf am 31.12.2026, Top-Lauf ca. 8.100 m (Ausschreibung auf raceresult); Veranstalterseite ist die Eventseite des DJK VfL Forstwald. Daneben gibt es einen Genuss-Lauf über dieselben 8.100 m ohne Zielschluss (nicht als eigene Zeile, gleiche Distanz). Quelle: https://www.djk-vfl-forstwald.de/events/show?id=4"
+  },
+  "Frauenkopf Marathon Stuttgart|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.100-marathon-club.de/index.php/de/node/1157",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und vermessene 42,195 km laut Ausschreibung des 100 Marathon Club (Werktag ist Silvester); 7 Runden mit je ca. 114 hm über Wald-, Schotter- und Naturwege, daher Trail. Inoffizieller Zähl-Marathon (Zählordnung 100MC, keine Startgebühr). Quelle: https://www.100-marathon-club.de/index.php/de/node/1157"
+  },
+  "Gütersloher Silvesterlauf|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://postsportverein-guetersloh.de/blog/2026/11/16/silvesterlauf-2026/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 42. Gütersloher Silvesterlauf am 31.12.2026, 5 km um 13 Uhr (Anmeldung raceresult); Veranstalterseite ist der Beitrag des Post SV Gütersloh. Quelle: https://postsportverein-guetersloh.de/blog/2026/11/16/silvesterlauf-2026/"
+  },
+  "Marathon in Opladen|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.100-marathon-club.de/de/node/1392",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Das ist der 28. Balkantrassen-Marathon (Detlef Klatt): 31.12.2026 ab Bahnhof Opladen, 5 Runden = Marathon, Ausschreibung beim 100 Marathon Club; inoffizieller Zähl-Marathon ohne Startgebühr. Quelle: https://www.100-marathon-club.de/de/node/1392"
+  },
+  "OTB - Silvesterlauf|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://otb.de/sportangebot/silvesterlauf",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 45. OTB-Silvesterlauf am 31.12.2026 (laufen-os.de, ausgebucht), Kurzstrecke 5,6 km um 12:10 Uhr; Veranstalterseite otb.de nennt die Strecke. Quelle: https://www.laufen-os.de/wettkaempfe/45-otb-silvesterlauf-2026"
+  },
+  "Pischelsdorfer Rote Nasen Lauf|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.kulmx.at/rote-nasen-lauf-2026/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Lange Laufgruppe ca. 11 km laut „Rote Nasen Lauf 2026“ auf kulmx.at; Termin 31.12.2026. Quelle: https://www.kulmx.at/"
+  },
+  "Rund um Fehmarn Ultra|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/423242/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 2. Rund um Fehmarn Ultra am 31.12.2026, 71-km-Strecke um Fehmarn (raceresult einzige Seite); Asphalt, Trails und Sandstrand laut DUV, daher Trail. Quelle: https://my.raceresult.com/423242/"
+  },
+  "Silvester-Marathon am Auensee|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/439211/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026 und Marathon (32,195 km + 10 km im Silvesterlauf des LC Auensee) laut raceresult-Seite; der private Veranstalter Jens Körner hat keine eigene Seite (Kontaktseite ohne URL). Hinweis: 0 € Startgeld, GPS-Selbstzeitnahme, keine DLV-Veranstaltung – Kandidat für inoffiziell (Datenregel 26). Quelle: https://my.raceresult.com/439211/"
+  },
+  "Silvesterlauf - Neubrandenburg|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.sc-neubrandenburg.de/veranstaltung/17-neu-sw-silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 17. neu.sw Silvesterlauf am 31.12.2026 laut SC Neubrandenburg; die Laufstrecke ist 7,8 km (nicht 8 km) laut Anmeldung auf raceresult (dazu 2 km Kinder und 7,8 km Walking). Quelle: https://www.sc-neubrandenburg.de/veranstaltung/17-neu-sw-silvesterlauf/"
+  },
+  "Silvesterlauf - Radstadt|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://christoph-wenzel.at/news",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 3. Silvesterlauf Radstadt am 31.12.2026 über 5K Road Race laut raceresult; Veranstalter Christoph Wenzel (Health and Motion) führt den Lauf auf seiner Seite unter News. Reinerlös wird gespendet (Charity). Quelle: https://my.raceresult.com/410069/"
+  },
+  "Silvesterlauf - Wiesbaden-Nordenstadt|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.laufexperten.de/event-list",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): LEX Silvesterlauf Wiesbaden-Nordenstadt am 31.12.2026 über 5 km laut raceresult; Veranstalter LEX Laufexperten Wiesbaden führt ihn auf seiner Eventliste. Quelle: https://my.raceresult.com/436433/"
+  },
+  "Silvesterlauf des LC Auensee Leipzig|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://baer-service.de/veranstaltung/SAL/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der 36. Silvesterlauf des LC Auensee (31.12.2026, 10 km = 6 Runden à 1650 m) steht schon als sichtbare Zeile '36. Sparkassen Silvesterlauf am Auensee' (10 km, lc-auensee-leipzig.de); diese Zeile mit dem Baer-Service-Link kann weg. Quelle: https://baer-service.de/veranstaltung/SAL/"
+  },
+  "Silvesterlauf des TV 1887 Oberrodenbach|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://my.raceresult.com/409357/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat der sichtbaren Zeile 'Oberrodenbacher Silvesterlauf' (31.12.2026, eigene Seite turnverein-oberrodenbach.de) – dort steht der Hauptlauf aber mit 10 km; richtig ist 10,2 km ('10.200 Meter-Hauptlauf'), bitte dort korrigieren. Ebenso ist die sichtbare '5 km'-Zeile dort der 5.100-m-Jugend- und Einsteigerlauf (steht schon mit 5,1 km). Quelle: https://my.raceresult.com/409357/"
+  },
+  "Silvesterlauf des VfL Wingst|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/377802/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 12. Silvesterlauf des VfL Wingst am 31.12.2026: Strecke ca. 9,5 km (nicht 10 km) laut Ausschreibung auf raceresult; eine eigene Seite gibt es nicht (vflwingst.de nennt den Lauf nicht), der raceresult-Link bleibt. Quelle: https://my.raceresult.com/377802/"
+  },
+  "Silvesterlauf Eichgraben|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://eichgraben.gv.at/unsere-marktgemeinde/veranstaltungen-und-termine",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Silvesterlauf Eichgraben am Do 31.12.2026, Hauptlauf 5 km laut Anmeldung (sonst nur Kinderläufe, 2 km Walking, 3×1-km-Staffel); Veranstalter ist die Marktgemeinde, die den Lauf in ihrem Veranstaltungskalender führt (Kalender lädt per JavaScript). Quelle: https://my.raceresult.com/435334/registration"
+  },
+  "Silvesterlauf Gmünd|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://my.raceresult.com/433509/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Eine 7-km-Strecke gibt es nicht: Bewerbe sind Kinderlauf 1,3 km, Hobbylauf 2,6 km und Hauptlauf 6,5 km – Duplikat des Hauptlaufs (bleibende Zeile Nr. 77). Quelle: https://my.raceresult.com/433509/"
+  },
+  "Silvesterlauf Peuerbach|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://time2win.at/event/953",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der Volkslauf des Silvesterlaufs Peuerbach (31.12.2026) geht über 8×850 m = 6,8 km und steht schon als sichtbare Zeile „6.800 Meter Volkslauf mit Mannschaftswertung“ (silvesterlauf.at) in der Liste; eine 7-km-Strecke gibt es nicht. Quelle: https://time2win.at/event/953"
+  },
+  "Silvesterlauf Schliersee|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.medius-fitness.de/silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 31.12.2026, 13:30 Uhr laut medius-fitness.de/silvesterlauf/ (der alte Link war eine Testseite, die dorthin weiterleitet); eine Kilometerzahl nennt der Veranstalter nicht, nur 'Einmal um den Schliersee' (Kalender nennen 7,5–7,6 km) – Distanz bleibt leer. Quelle: https://www.medius-fitness.de/silvesterlauf/"
+  },
+  "Silvesterlauf Schwaibach|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://my.raceresult.com/428436/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 7 km des 27. Silvesterlaufs Schwaibach (31.12.2026) sind laut Ausschreibung auf schwaibach-lauf-mit.de kein Wettkampf, ohne Zeitnahme, Walking-Strecke – die Läufe 5 und 10 km stehen schon mit eigener Seite in der Liste. Quelle: https://schwaibach-lauf-mit.de/ausschreibung"
+  },
+  "Silvesterlauf Sögel|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.sigiltra.de/silvesterlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 39. Silvesterlauf Sögel am 31.12.2026 (raceresult), 10 km Lauf (Start 14 Uhr) laut sigiltra.de und raceresult; eigene Seite des SV Sigiltra Sögel: sigiltra.de/silvesterlauf/. Quelle: https://my.raceresult.com/437876/"
+  },
+  "St. Martiner Silvesterlauf|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.thiesz.com/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 10. St. Martiner Silvesterlauf am 31.12.2026: Hauptstrecke 5,6 km (2 Runden), nicht 6 km, laut eigener Seite thiesz.com (vom Raceteam des SV Markt St. Martin) und raceresult; die 3-km-Runde ist unter 5 km. Quelle: https://www.thiesz.com/"
+  },
+  "Urbacher Silvesterlauf|2026-12-31": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/439078/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 1. Urbacher Silvesterlauf am 31.12.2026, 11–16 Uhr (5 Stunden Runden um den Urbacher Weiher) laut raceresult-Seite der Veranstalterin; eine eigene Webseite gibt es nicht (Websuche ohne Treffer), der raceresult-Link bleibt. Quelle: https://my.raceresult.com/439078/"
+  },
+  "Swiss Marathonis Backyard Marathon|2027-01-03": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/431256/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Backyard Ultra ohne Distanz; Termin 03.01.2027 in Bad Zurzach (Start 07:00, ausverkauft) laut raceresult-Anmeldung. Veranstalter ist das Challenge-Portal marathonis.ch, das den Lauf selbst nicht nennt – raceresult bleibt der Link. Quelle: https://my.raceresult.com/431256/registration"
+  },
+  "11. Maurener Dreikönigslauf|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "http://www.lg-donau-ries.de/index.php/component/jevents/icalrepeat.detail/2027/01/06/271/-/11-maurener-dreikoenigslauf?Itemid=780",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 06.01.2027, 10 km Hauptlauf in Mauren (Harburg in Schwaben) laut LG Donau-Ries und raceresult; die Zeile lag mit ihren Koordinaten in Hamburg-Harburg. Quelle: http://www.lg-donau-ries.de/index.php/component/jevents/icalrepeat.detail/2027/01/06/271/-/11-maurener-dreikoenigslauf?Itemid=780"
+  },
+  "15. Dreikönigslauf Herbolzheim|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.gaenslauf.de",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der 15. Dreikönigslauf am 06.01.2027 ist der in Herbolzheim an der Jagst (74861 Neudenau-Herbolzheim, 5/10 km) – er steht schon als „Herbolzheimer Dreikönigslauf“ 10 km (Nr. 138, Paket 8); diese Zeile lag in Herbolzheim im Breisgau. Quelle: https://www.gaenslauf.de/gl-dreikoenigslauf.html"
+  },
+  "3KöniXcrosS St.Pölten|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.radsportunion.at",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Ein 5-Minuten-Rennen gibt es nicht: Der Zeitplan 2027 nennt Hauptrennen über 60 und 40 min, Nachwuchsrennen U13–U17 (30/20/15 min) und die KidsBikeTrophy – die 5 min sind ein Kinderrennen. Quelle: https://www.radsportunion.at/wp-content/Infoblatt_2027_v31.pdf"
+  },
+  "Degerlocher 3-Königslauf|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 44. Degerlocher Volkslauf über 10 km am Mittwoch, 06.01.2027 laut LAC Degerloch. Quelle: https://www.lac-degerloch.de/index.php/veranstaltungen/volkslauf-3-koenigslauf"
+  },
+  "Dreikönigs-Benefizlauf Unterwurmbach|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.altmuehlseelauf.de/dreikoenigslauf",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Eine 11,4-km-Strecke gibt es 2027 nicht – laut altmuehlseelauf.de nur 5,4 / 7,8 / 10,4 km (Nr. 120–122). Quelle: https://www.altmuehlseelauf.de/dreikoenigslauf"
+  },
+  "Dreikönigslauf - Aichach|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://lc-aichach.jimdoweb.com/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 42. Aichacher Dreikönigslauf am 06.01.2027 über ca. 8,2 km laut Ausschreibung des LC Aichach (dazu nur Kinderläufe über 400/1200 m). Quelle: https://lc-aichach.jimdoweb.com/"
+  },
+  "Dreikönigslauf - Dielheim|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://www.tv-dielheim.eu/index.php?id=264",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 53. Dreikönigslauf des TV Dielheim am Mittwoch, 06.01.2027 mit 10 km Volkslauf laut tv-dielheim.eu (dazu 3,4 km Jedermannlauf, unter 5 km). Quelle: https://www.tv-dielheim.eu/index.php?id=264"
+  },
+  "Dreikönigslauf des TuS Großweier|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.tus-grossweier.de/dreikoenigslauf/informationen.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 33. Dreikönigslauf am Mittwoch 06.01.2027, 10-km-Lauf für Einzelstarter laut tus-grossweier.de. Quelle: https://www.tus-grossweier.de/dreikoenigslauf/informationen.html"
+  },
+  "Dreikönigslauf Lauingen|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Halbmarathon am 06.01.2027 laut Ausschreibung des TV Lauingen (dort als „21 km = 4 Runden“ angegeben). Quelle: https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/"
+  },
+  "Dreikönigslauf Schwäbisch Hall|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://3koenigslauf.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 06.01.2027 und 10 km VR Bank Hauptlauf laut 3koenigslauf.de (Ausschreibung zum 41. Dreikönigslauf). Quelle: https://3koenigslauf.de/"
+  },
+  "Herbolzheimer Dreikönigslauf|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://www.gaenslauf.de/gl-dreikoenigslauf.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 15. Herbolzheimer Dreikönigslauf am Mittwoch 06.01.2027 auf gaenslauf.de, 10 km auf der Gänslaufstrecke; wertungsfreier DLV-Spendenlauf (Charity). Quelle: https://www.gaenslauf.de/gl-dreikoenigslauf.html"
+  },
+  "Riesenpfannkuchenlauf|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.riesenpfannkuchenlauf-sandau.de/anmeldung.htm",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 36. Riesenpfannkuchenlauf am 06.01.2027 laut Ausschreibung auf riesenpfannkuchenlauf-sandau.de; der Pokallauf ist 8,3 km lang (nicht 8 km), daneben nur kürzere Wander-/Walking-Strecken ohne Zeitnahme. Quelle: https://www.riesenpfannkuchenlauf-sandau.de/ausschreibung.htm"
+  },
+  "Schildorner Dreikönigslauf|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "http://www.lg-innviertel.at/dreikoenigslauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 60 km sind laut LG Innviertel nur für Radfahrer (Biker 60 km, eigene Anmeldung „Rad“), Termin 06.01.2027; Untergrund nicht angegeben, deshalb keine Kategorie. Quelle: https://www.lg-innviertel.at/wp-content/uploads/3Koenigslauf-2027-2.pdf"
+  },
+  "TV Lauingen|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.triathlon.tvl.de",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der TV Lauingen richtet am 06.01.2027 den 28. VR-Dreikönigslauf mit 5/10/21 km aus (4 Runden um den Auwaldsee); die 20,1-km-Zeile ohne Label ist der Halbmarathon, der als „Dreikönigslauf Lauingen | Halbmarathon“ (21,1 km) schon bei uns steht. Quelle: https://triathlon.tvl.de/dreikoenigslauf/ausschreibung-dkl/"
+  },
+  "Winterlaufserie München|2027-01-06": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://laufwinter.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 20 km laufen laut laufwinter.de erst am 13.02.2027 (Zeile dort vorhanden), am 06.01.2027 nur 15 und 5 km. Quelle: https://laufwinter.de/teilnehmerinfo"
+  },
+  "DM Cyclo Cross in Baiersbronn|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.cross-baiersbronn.de/cyclocross-dm-hobbyrennen/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Offen für alle ist nur das Hobbyrennen am So 10.01.2027 (30 min, ohne Lizenz, 21 €) laut cross-baiersbronn.de; die DM-Klassen (Masters/U23 Sa, Elite So, 40–60 min) brauchen eine Lizenz 2027 und sind deutsche Meisterschaft – nicht nachgetragen, bitte entscheiden. Quelle: https://www.cross-baiersbronn.de/cyclocross-dm-hobbyrennen/"
+  },
+  "Fun & Erlebnis Marathons|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/440125/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Laut Ausschreibung auf raceresult wahlweise 19 Runden = 50 km (mit Marathonwertung) am 09.01.2027. Quelle: https://my.raceresult.com/440125/info"
+  },
+  "Hickis 60th Lauf/Walk|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/436970/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Spenden-Rundenlauf am 09.01.2027 im Kurpark Bad Lauterberg, 14–16 Uhr (2 h), kostenlos, für alle – laut raceresult (keine eigene Seite). Quelle: https://my.raceresult.com/436970/registration"
+  },
+  "La Nocturne du Loup|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://nocturneduloup.ch/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): La Nocturne du Loup (Sa 09.01.2027) ist ein Skitourenrennen: Tourenski mit Fellen Pflicht, Lauf-/Wanderschuhe ausdrücklich nicht erlaubt (Règlement auf nocturneduloup.ch) – kein Lauf, gleiche Klasse wie Skilanglauf. Quelle: https://nocturneduloup.ch/reglement/"
+  },
+  "Ludwigshafener Neujahrslauf|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://runtix.com/sts/10021/3239",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 8. Neujahrslauf am 09.01.2027 in Ludwigshafen-Maudach, Neujahrslauf 6,2 km laut Ausschreibung; die Homepage neujahrslauf-ludwigshafen.de leitet auf runtix weiter, die Vereinsseite zeigt nur 2023 – runtix bleibt. Quelle: https://runtix.com/sts/10021/3239"
+  },
+  "Mistelbacher Crosslauf|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.weinviertlerlaufcup.at/events/wintercup-mistelbach-09-1-2027/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Wintercup/Crosslauf Mistelbach am Sa 09.01.2027, 14:30 Uhr, 5,4 km (LAC Harlekin) laut weinviertlerlaufcup.at; Start beim Waldgasthof Martinsklause im Totenhauer Wald bei Mistelbach (NÖ, ca. 48,57 N / 16,58 O) – Achtung: places.json führt „Mistelbach 2130“ mit falschen Koordinaten. Quelle: https://www.weinviertlerlaufcup.at/events/wintercup-mistelbach-09-1-2027/"
+  },
+  "Neujahrslauf in Münchenbernsdorf|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.sv-1924.de/own_pages/view/22",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Hauptlauf am So 10.01.2027 über 10,8 km (nicht 11 km) laut sv-1924.de und raceresult; Vereinsseite statt raceresult. Quelle: https://www.sv-1924.de/own_pages/view/22"
+  },
+  "Rodgauer Winterlaufserie|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://skgrodgau.de/abteilungen/laufen/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 46. Rodgauer Winterlaufserie der S.K.G Rodgau, Termin 09.01.2027 mit 5 und 10 km laut Ausschreibung auf skgrodgau.de – Link auf die Vereinsseite statt maxx-timing. Hinweis: Am 06.02.2027 fehlt bei uns die 10-km-Zeile. Quelle: https://skgrodgau.de/abteilungen/laufen/"
+  },
+  "SGH-Lauf Langförden|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://svbwl.de/sgh/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): SgH-Lauf am Sa 09.01.2027, 14 Uhr, Erdbeer Challenge 20 km (2 Runden) laut laufen-os; Veranstalter SV BW Langförden, dessen Seite svbwl.de/sgh/ den SgH-Lauf nennt (Erlös für Sportler gegen Hunger). Die 5-km-Strecke fehlte (neu). Quelle: https://www.laufen-os.de/wettkaempfe/sgh-lauf-langfoerden-2027"
+  },
+  "Startschuss Run 12h|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://startschuss.run/3h_6h_12h",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 09.01.2027 (12-h-Lauf) bestätigt; eigene Seite startschuss.run/3h_6h_12h statt raceresult. Quelle: https://startschuss.run/3h_6h_12h"
+  },
+  "Volkslauf Langförden 2027|2027-01-09": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.laufen-os.de/volksbanken-laufcup",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: „Volkslauf Langförden“ im Volksbanken-Laufcup ist der SGH-Lauf Langförden am 09.01.2027, der bei uns schon mit 10 und 20 km steht. Dort fehlt noch der 5-km-Lauf „Regenbogen Sprint“ (laut laufen-os.de) – bitte beim SGH-Lauf nachtragen. Quelle: https://www.laufen-os.de/volksbanken-laufcup"
+  },
+  "Cross San Martino CTC|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.endu.net/it/events/cross-sa-n-martino-ctc",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Programm-PDF (auf endu.net verlinkt): 4. Cross di San Martino am 10.01.2027 in Mendrisio, Distanzen je Kategorie – Männer Aktive 8,9 km, Masters M40–M60/U20M 5,9 km (nachgetragen), Frauen 4,4 km (unter 5 km). Quelle: https://egs-eventi.s3.eu-west-1.amazonaws.com/00000000/00100000/00102800/00102852/70912b1c4c369676194f3bc12efcaa387ebadb6a940dbd4c2059986865868cd0.pdf"
+  },
+  "Dolgesheimer Neujahrslauf|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://runtix.com/sts/10021/3246",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 10.01.2027 und 10 km laut Ausschreibung auf runtix (TV Dolgesheim); keine eigene Seite gefunden, runtix ist die Anmeldeseite. Quelle: https://runtix.com/sts/10021/3246"
+  },
+  "Fun & Erlebnis Marathons|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://my.raceresult.com/429444/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Wie Nr. 176: raceresult-Seite 429444 (10.01.2027) ist 404, running.life führt den Termin nicht mehr; Hottas bietet am 09.01. und 13.01.2027 eigene Marathons an (stehen bei uns). Quelle: https://my.raceresult.com/429444/"
+  },
+  "Oranienbaumer Silvesterlauf|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.svhellas09oranienbaum.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 45. Oranienbaumer Silvesterlauf am 10.01.2027 (Ankündigung auf svhellas09oranienbaum.de); laut Anmeldung 10 km und 5 km Lauf (5 km nachgetragen), dazu 2,5 km, Nordic Walking und Staffel. Quelle: https://www.svhellas09oranienbaum.de/"
+  },
+  "Tower-Run Hochhauslauf Berlin|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://tus-neukoelln.de/25-tower-run-2027/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 25. Tower-Run am So 10.01.2027 im Ideal-Hochhaus, Fritz-Erler-Allee 120, 12351 Berlin (Gropiusstadt) – nicht Schönefeld; Treppenlauf über 465 Stufen, ohne Distanz (Datenregel 6). Ausschreibung bei laufauswertung.com, Beitrag auf tus-neukoelln.de. Quelle: http://anmeldung.laufauswertung.com/Anmeldung/Documents/ausschr_towerrun_2027.pdf"
+  },
+  "UltraTrail am Nassen Dreieck|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 10.01.2027, Ultramarathon = 4 Runden, 46,4 km (raceresult, „Uwes Laufangebote“: 46,4); Link auf Uwes Laufangebote statt raceresult. Quelle: https://my.raceresult.com/437427/"
+  },
+  "Winterlaufserie Eckernförde|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "http://www.winterlaufserieeckernfoerde.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 15 km laufen nur am 2. Termin, 24.01.2027 (Serie A) – laut raceresult-Ausschreibung. Quelle: https://my.raceresult.com/401813/info"
+  },
+  "Winterlaufserie Eckernförde|2027-02-07": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "http://www.winterlaufserieeckernfoerde.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Halbmarathon nur am 3. Termin, 07.02.2027 (Serie A). Hinweis: Die Zeile „4. Eckernförder Winterlaufserie“ (baltic-fit.info) am 07.02. ist dieselbe Strecke; ihre 21,1-km-Zeile am 24.01. ist falsch (dort laufen 15 km). Quelle: https://my.raceresult.com/401813/info"
+  },
+  "Winterserie des Berliner Sport-Vereins 1892|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.bsv1892-leichtathletik.de/winterserie.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 10.01.2027 (5 km) bestätigt; Link auf die Winterserie-Seite des BSV 1892 statt LADV. Dieselbe Seite gilt für 17.01. (10 km) und 31.01. (HM). Quelle: https://www.bsv1892-leichtathletik.de/winterserie.html"
+  },
+  "Wörthersee Extrem Trail|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.woerthersee-trail.at/trail-extrem",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 10.01.2027 und 30 km (ca. 800 hm, Klagenfurt → Velden) auf woerthersee-trail.at/trail-extrem; Ort Klagenfurt statt „Innere Stadt“. Quelle: https://www.woerthersee-trail.at/trail-extrem"
+  },
+  "Österreichische Meisterschaft und Österreichische Staatsmeisterschaft Cyclocross Gut Aiderbichl|2027-01-10": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://lrv-salzburg.at/2026/12/20/cyclocross-aiderbichl-2027-staats-und-landesmeisterschaften/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 50-Min.-Rennen (Elite Frauen / U23 Frauen) am 10.01.2027 laut Zeitplan; Link auf den Beitrag. Quelle: https://lrv-salzburg.at/2026/12/20/cyclocross-aiderbichl-2027-staats-und-landesmeisterschaften/"
+  },
+  "Fun & Erlebnis Marathons|2027-01-13": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/440136/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Mi 13.01.2027, wahlweise 19 Runden = 50 km laut Ausschreibung auf raceresult (keine eigene Seite). Quelle: https://my.raceresult.com/440136/"
+  },
+  "Lothar Fricke-Winterlaufserie|2027-01-13": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.leichtathletik-quedlinburg.de/21-lothar-fricke-winterlaufserie-2026-2027/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Stundenlauf am Mi 13.01.2027 laut Ausschreibung; Link auf die Serienseite der TSG GutsMuths statt LADV. Fehlende Termine: 10.02. Halbstundenlauf, 03.03. Stundenlauf (neue Zeilen). Quelle: https://www.leichtathletik-quedlinburg.de/app/download/35246540/Winterlaufserie_2026_2027_Querformat_final_261007__261015_154027.pdf"
+  },
+  "Sportident Winter-Stundenlaufserie mit Musik|2027-01-13": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 1. Lauf am Mi 13.01.2027, Stundenlauf auf 490-m-Runde laut SPORTident-Meldeseite (Veranstalter Stadtverwaltung Arnstadt / SG Motor Arnstadt, keine eigene Seite gefunden). Halbstundenlauf fehlt bei uns (neue Zeilen für alle drei Termine). Quelle: https://timing.sportident.com/meldung/entries.php?wkid=20270113178292&sprache=de"
+  },
+  "57. Int. Lustenauer Crosslaufserie - 4. Lauf|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.tslustenau.at/crosslaufserie-2026/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 4. Lauf am 16.01.2027: Langdistanz 6 km laut Ausschreibung der Turnerschaft Lustenau (Kurzdistanz 3 km, unter 5 km). Die anderen Läufe: 02.01. 15 km, 30.01. 12 km, 13.02. 9 km. Quelle: https://www.tslustenau.at/wp-content/uploads/2026-10-25-57-CL-Ausschreibung.pdf"
+  },
+  "Alb-Gold Winterlaufcup|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.alb-gold.de/aktiv/alb-gold-winterlauf.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 1. Lauf des Winterlauf-Cups am 16.01.2027 in Reutlingen (Stadion Kreuzeiche), 10 km laut Ausschreibung 2027 auf alb-gold.de – die Zeile spannte die ganze Serie bis 06.03., Ende auf den 16.01. gesetzt. Quelle: https://www.alb-gold.de/fileadmin/sites/www/files/documents/Bilder/03_Aktiv/02_Winterlauf/2027_winterlauf_ausschreibung_02.pdf"
+  },
+  "Belalp Hexe|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.belalp.ch/de/belalp-hexe/vertical-race",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Belalp Hexe Vertical Race am 16.01.2027 bestätigt (belalp.ch): Bergauf-Rennen von Blatten (Festzelt) zur Chiematte, ca. 722 Höhenmeter, zu Fuss (Trailrunning), mit Tourenski oder Schneeschuhen – eine Länge in km nennt der Veranstalter nicht. Kategorie Trail statt Straße, Start Blatten, Link auf die Seite des Vertical Race. Quelle: https://www.belalp.ch/de/belalp-hexe"
+  },
+  "Cross-Lauf St. Michael (STLV- und KLV-CrossCup 2026/27 - 6. Lauf)|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://crosslaufcup.gknet.at",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat von Nr. 212: Der 6. Lauf des STLV-/KLV-Crosscups ist der HSV St. Michael Crosslauf in St. Michael in der Obersteiermark (16.01.2027) – diese Zeile liegt mit ihren Koordinaten fälschlich im Burgenland. Bleiben soll Nr. 212 (8 km, svstmichael.at). Quelle: https://my.raceresult.com/433366/"
+  },
+  "HSV St.Michael Crosslauf|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.svstmichael.at/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): HSV St. Michael Crosslauf am 16.01.2027 (6. Lauf Crosscup des STLV): Hauptlauf Männer/Frauen lang 8000 m laut Ausschreibung auf svstmichael.at (dort auch der Lauf genannt, statt raceresult). Die 4-km-Kurzstrecke und die Nachwuchsläufe liegen unter 5 km. Quelle: https://www.svstmichael.at/"
+  },
+  "Hufeisen#Aktiv - Jena|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/433493/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 16.01.2027 und 15-km-Langstrecke (ca. 15 km, 303 Hm, bergig) laut raceresult-Seite; keine eigene Webseite des Veranstalters gefunden. Quelle: https://my.raceresult.com/433493/"
+  },
+  "Pohlheimer Limes-Winterlaufserie|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://turnverein07.de/winterlaufserie/ausschreibung",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 2. Lauf der 50. Limes-Winterlaufserie am 16.01.2027 mit 5-km-Lauf (und 15 km, steht schon als eigene Zeile) laut Ausschreibung auf turnverein07.de – Link statt raceresult. Der 5-km-Lauf am 06.02.2027 (3. Lauf) fehlte und steht als neue Strecke unten. Quelle: https://turnverein07.de/winterlaufserie/ausschreibung"
+  },
+  "SOBVL|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/438845/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): SOBVL-Trainingslauf am 16.01.2027: Marathon = 6 Runden à 7,2 km = 43,2 km laut raceresult (keine eigene Seite, inoffiziell, „Wir veranstalten keinen Wettkampf“). Quelle: https://my.raceresult.com/438845/"
+  },
+  "Staustufenlauf|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.lg-main-spessart.de/veranstaltungen",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 35. Staustufenlauf am 16.01.2027, Hauptlauf 15 km laut Ausschreibung 2027 der LG Main-Spessart; Link auf deren Veranstaltungsseite statt SAS-Portal. Quelle: https://www.lg-main-spessart.de/app/download/13336363426/Ausschreibung+Staustufenlauf+2027n.pdf?t=1791572630"
+  },
+  "Straberger Cross Lauf|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://fc-straberg.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 29. Straberger Crosslauf am 16.01.2027: neuer Hauptlauf über etwa 5.750 m (Runde auf 1.150 m verkürzt) laut FC Straberg – Link auf fc-straberg.de statt raceresult. Hinweis: Die bisherige Langstrecke über 7.500 m ist laut FC Straberg gestrichen; die Zeile „29. Crosslauf in Dormagen-Straberg“ (7,5 km) gibt es also nicht mehr. Quelle: https://fc-straberg.de/index.php/neuigkeiten-1/230-straberger-cross-mitte-januar"
+  },
+  "Swiss Athletics Cross Cup Welschenrohr|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://my.raceresult.com/437736/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Die 8 km Männer & Frauen am 16.01.2027 stehen schon sichtbar als „Solothurner Crosscup Welschenrohr“ 8 km mit tvwelschenrohr.ch – diese raceresult-Zeile bitte löschen (bleibende Zeile ohne Nr., nicht in der Liste). Quelle: https://www.tvwelschenrohr.ch/media/acfupload/6b0d61b984894_SO_Cross_2027.pdf"
+  },
+  "Swiss Backyard Ultra Run Club|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/436768/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Erstes Treffen des Swiss Backyard Ultra Run Club am 16.01.2027 auf der Witiker-Backyard-Strecke (Im Hau, 8053 Witikon), Start 9 Uhr, bis zu 4 Runden nach Wahl – laut raceresult, eine eigene Seite gibt es nicht (Websuche). Eher ein offenes Club-Treffen als ein Rennen ohne Ende; Länge bleibt leer wie bei jedem Backyard. Quelle: https://my.raceresult.com/436768/"
+  },
+  "Waldlauf auf den Hinsbecker Höhen|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "http://www.vfl-hinsbeck.de",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 7,5 km beim Hinsbecker Waldlauf (16.01.2027) sind laut Ausschreibung nur Walking/Nordic Walking ohne Wertung – reine Walking-Strecke. Die Laufstrecken sind 5 km (Nr. 225) und 10 km (2. Hauptlauf, steht als „35. Waldlauf auf den Hinsbecker Höhen“). Quelle: https://www.vfl-hinsbeck.de/services/files/waldlauf/Ausschreibung%20Internet.pdf"
+  },
+  "Waldlauf der Energie SV|2027-01-16": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://athleticon.bsvhh.de/public/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin Sa 16.01.2027 und Mittelstrecke 7,03 km laut Ausschreibung des BSV Hamburg (Ausrichter BSG Energie SV, Gäste startberechtigt); eine eigene Seite der Veranstaltung gibt es nicht, die Ausschreibung liegt nur im BSV-Portal athleticon. Quelle: https://athleticon.bsvhh.de/public/ausschreibung/Leichtathletik/20270116-0%20Waldlauf%20der%20Energie%20SV%20-%20Kupferteich%202027.pdf"
+  },
+  "35. Ismaninger Winterlaufserie|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.sas-online.net/eventportal_bs/840/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der Halbmarathon der Ismaninger Winterlaufserie läuft am 21.02.2027 (laut winterlaufserie.net) und steht als eigene sichtbare Zeile am 21.02.2027 schon drin; am 17.01.2027 werden 17 km gelaufen. Quelle: https://winterlaufserie.net/"
+  },
+  "Bezirksmeisterschaft Crosslauf - Verden|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.lgkv.de/auser/verden.htm",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin So 17.01.2027 bestätigt; die Langstrecke der Männer und Senioren M30/35 ist laut Ausschreibung 8.800 m (8 Runden), nicht 9 km; Veranstalterseite lgkv.de (LG Kreis Verden). Quelle: https://ladv.de/ausschreibung/datei/559532.pdf?file=true"
+  },
+  "Lüneburger Heide Winter Trail|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/379965/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 10. Lüneburger Heide Winter Trail am 17.01.2027 über 52 km laut raceresult; Veranstalter ist Fun & Erlebnis Marathons (Christian Hottas), eine eigene Seite gibt es nicht (hottas.myblog.de nennt den Lauf nicht). Hinweis: FEM-Lauf, gehört wohl als inoffiziell markiert (Datenregel 26). Quelle: https://my.raceresult.com/379965/"
+  },
+  "Schnadegang Rund um Halver|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/431920/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 6. Schnadegang am 17.01.2027, 52 km mit ca. 1.300 Hm auf dem Wanderweg „Rund um Halver“ laut raceresult-Ausschreibung – Geländelauf (25 hm/km), also Trail statt Straße; privat organisiert (Stefan Niederhofer), keine eigene Seite, 15 € und DUV-Meldung. Quelle: https://my.raceresult.com/431920/info"
+  },
+  "Winterlauf durch den Georgengarten|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/435072/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 11. Winterlauf durch den Georgengarten am So 17.01.2027, Hauptlauf seit 2027 über 10 km laut raceresult-Ausschreibung (sg74.de nennt den Lauf nicht). Quelle: https://my.raceresult.com/435072/info"
+  },
+  "Winterserie des Berliner Sport-Vereins 1892|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.bsv1892-leichtathletik.de/winterserie.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 53. Winterserie des BSV 1892: 10 km am 17.01.2027 laut Vereinsseite bsv1892-leichtathletik.de/winterserie.html – die ersetzt den ladv-Link. Quelle: https://www.bsv1892-leichtathletik.de/winterserie.html"
+  },
+  "Winterserie des LSV Porz|2027-01-17": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "http://www.helmuturbach.de/winterlaufserie.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 42. Winterlaufserie hat drei Einzeltermine (17.01., 31.01., 14.02.2027); die 5 km laufen am 17.01. (auch an den anderen Tagen, dort stehen eigene Zeilen) – die Zeile gilt nur für den 17.01. Laut Ausschreibung auf helmuturbach.de: 17.01. 5/10 km, 31.01. 5/10/15 km, 14.02. 5/10/21,1 km. Quelle: http://www.helmuturbach.de/winterlaufserie.html"
+  },
+  "Winterserie des LSV Porz|2027-01-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "http://www.helmuturbach.de/winterlaufserie.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 15 km der Porzer Winterlaufserie laufen nur am 2. Termin, So 31.01.2027 (Ausschreibung helmuturbach.de); dort steht schon eine sichtbare 15-km-Zeile, mit der diese zusammenfällt. Quelle: http://www.helmuturbach.de/winterlaufserie.html"
+  },
+  "Winterserie des LSV Porz|2027-02-14": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "http://www.helmuturbach.de/winterlaufserie.html",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Der Halbmarathon der Porzer Winterlaufserie läuft am 3. Termin, So 14.02.2027 (Ausschreibung helmuturbach.de, 21,1 km am 14.02.). Hinweis: Die sichtbare Zeile „Winterserie des LSV Porz“ 21,1 km am 31.01.2027 ist falsch (31.01. = 5/10/15 km), und „42. Winterserie … 2. Lauf“ 21,1 km am 14.02. ist ein Duplikat dieser Zeile. Quelle: http://www.helmuturbach.de/winterlaufserie.html"
+  },
+  "Fun & Erlebnis Marathons|2027-01-20": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/440201/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin Mi 20.01.2027 belegt; laut Ausschreibung wahlweise 19 Runden = 50 km (Meldung über die Marathon-Anmeldung). Keine eigene Website, der raceresult-Link bleibt. Quelle: https://my.raceresult.com/440201/"
+  },
+  "1000 Lights Run|2027-01-21": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://1000lights.run/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 1000 Lights Run Murten am Do 21.01.2027 (Festival des Lumières), Erwachsene mindestens 5 km (zwei Runden à 2,5 km), ohne Zeitmessung – laut 1000lights.run. Quelle: https://1000lights.run/courses/morat/"
+  },
+  "Bike 224 Meilen|2027-01-21": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://24stundenburgenland.com/bike224meilen/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Bike 224 Meilen am Do 21.01.2027, drei Runden = 360 km, laut 24stundenburgenland.com (Tour 2027 und Bike-Seite). Quelle: https://24stundenburgenland.com/tour-2027/"
+  },
+  "Silent Light Run|2027-01-21": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.6weeks.ch/mehr/news-events/event-detail/silent-light-run/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Silent Light Run Luzern am Do 21.01.2027, 19:15 Uhr, 6 km Community Run laut 6weeks.ch (RunLucerne/SwissCityMarathon); bereits ausgebucht (300 Plätze). Quelle: https://www.6weeks.ch/mehr/news-events/event-detail/silent-light-run/"
+  },
+  "24 H Burgenland Extrem|2027-01-22": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://24stundenburgenland.com/tour-2027/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 360 km sind die Radstrecke der Bike 224 Meilen am Donnerstag 21.01.2027 (bleibt als Nr 250), kein Lauf am 22.01. Hinweis: Die Tour am 22.01.2027 hat 120/80/60/30 km; bei uns stehen die 120/80/60/30 km zusätzlich am 21.01.2027 mit Startseiten-Link – wohl Duplikate mit falschem Datum. Quelle: https://24stundenburgenland.com/tour-2027/"
+  },
+  "70. Winterwaldlauf|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://tusem-leichtathletik.de/winter-waldlauf/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Der Winterwaldlauf des TUSEM Essen ist am Sa 30.01.2027 (nicht 23.01.), Hauptlauf 9.600 m (5 große Waldrunden) laut Ausschreibung auf der neuen Vereinsseite; die Seite nennt ihn „69.“ Winterwaldlauf (bei uns „70.“). Quelle: https://tusem-leichtathletik.de/winter-waldlauf-anmeldung/"
+  },
+  "Ostschweizer Crossmeisterschaften|2027-01-23": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.ostschweiz-athletics.ch/crossmeisterschaften",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Ausschreibung 2027: Samstag 23.01.2027 in Bischofszell (Sporthalle Bruggwiesen), nicht Eschlikon; offen und lizenzfrei; Männer und U20 Männer ca. 5 km, Frauen ca. 3,6 km (unter 5 km, nicht nachgetragen), Rest Nachwuchs. Quelle: https://www.ostschweiz-athletics.ch/_files/ugd/3bfc45_83bc74f94bad4f2085cc1cab8d4dfbe9.pdf"
+  },
+  "Pfäffikersee Community Ultra Run|2027-01-23": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://my.raceresult.com/431892/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 23.01.2027 und Runden zu 8,7 km laut raceresult-Ausschreibung, diese Strecke 60,9 km, Treffpunkt in Wetzikon ZH. Kostenloser Community-Lauf (Kollekte, Selbstversorgung, Strecke nicht markiert) des Vereins laufsportal.ch; eine eigene Seite gibt es nicht – laufsportal.ch verlinkt selbst nur raceresult, der Link bleibt. Quelle: https://my.raceresult.com/431892/"
+  },
+  "Rhoihessecross|2027-01-23": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://mrsv.de/rhoihessecross/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 23.01.2027 laut mrsv.de (alle Rennen erstmals an einem Tag); Zeitplan: Hobby ca. 40 min, Lizenz Frauen/U19/Masters ca. 45 min, Elite Männer ca. 60 min (als neue Strecken). Nachwuchsrennen und Klapprad (40 min) nicht nachgetragen. Hinweis: Dazu gibt es einen Crosslauf (Laufen) über ca. 5 und 8 km (4/6 Runden, 60 min Zeitlimit) – gehört als eigene Laufzeile nachgetragen. Quelle: https://mrsv.de/events/rhoihessecross-2027/"
+  },
+  "ALOHA Winter Lauf Linz - 2. Lauf|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://winterlauf-linz.at",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der 2. Lauf am 24.01.2027 (5/10/15 km) steht schon als „Winterlauf Linz“ mit allen drei Strecken sichtbar in der Liste (alohasport.at). Quelle: https://alohasport.at/event/winterlauf-linz"
+  },
+  "Elbwasserwerk Kaltehofe Marathon|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/423983/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 24.01.2027 und Marathon (Pendelstück + 12 Runden = 42,2 km) laut raceresult-Ausschreibung; Fun & Erlebnis Marathons hat keine eigene Seite (Kontakt nennt nur einen alten Blog), raceresult bleibt. Quelle: https://my.raceresult.com/423983/"
+  },
+  "Emsauen Rheine Ultramarathon|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://my.raceresult.com/437490/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Eine 32-km-Strecke gibt es laut raceresult-Ausschreibung nicht (nur 45,6 km und 22,8 km, beide schon sichtbar in der Liste). Quelle: https://my.raceresult.com/437490/"
+  },
+  "Freinsheimer Volkslauf|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://runtix.com/sts/10021/3252",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Ausschreibung des 15. Freinsheimer Volkslaufs auf runtix: 24.01.2027, 10 km rund um den Oschelskopf, Ausrichter FV 1924 Freinsheim; die Vereinsseite fv-freinsheim.de nennt den Lauf nicht, deshalb bleibt die Anmeldeseite. Quelle: https://runtix.com/sts/10021/3252"
+  },
+  "SanBe Snow Run & Dog Trail|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.visit-moesano.ch/it/cosa-fare/trail-running/sanberun",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Laut Veranstalter (Ente Turistico Regionale del Moesano) am So 24.01.2027 in San Bernardino (Mesocco, nicht Rheinwald): SanbeSNOWrun 7 km, daneben ein Dog Trail über dieselben 7 km. Die zweite Zeile am 31.01.2027 ist damit ein Duplikat mit falschem Datum. Quelle: https://www.visit-moesano.ch/it/cosa-fare/trail-running/sanberun"
+  },
+  "Steiermärkische Sparkasse Winter Run Graz 2026/27 (2. Lauf)|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "entfernt",
+    "quelle": "https://www.graz-winterrun.at",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Duplikat: Der 2. Winter Run Graz am 24.01.2027 (5/10/15 km) steht schon als „Winter Run Serie Graz“ mit diesen Strecken sichtbar in der Liste. Hinweis: Die ausgeblendete 20-km-Zeile vom 24.01. gibt es nicht – 20 km nur am 28.02.2027. Quelle: https://www.graz-winterrun.at/"
+  },
+  "Weser-Ems-Cup Bad Essen|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://www.radsport-weser-ems.de/termine/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Endlauf des 27. Weser-Ems-Cups am 24.01.2027 in Bad Essen / Pr. Oldendorf laut Termin- und Cup-Seite des Radsportbezirks Weser-Ems (Veranstalter des Cups, Link bleibt wie bei den anderen Cup-Läufen); Renndauern je Klasse veröffentlicht die Ausschreibung nicht, nur Startzeiten. Quelle: https://www.radsport-weser-ems.de/termine/"
+  },
+  "Winter Run Serie Graz|2027-02-28": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.graz-winterrun.at/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Die 20 km gibt es nur beim 3. Winter Run am 28.02.2027 (24.01.2027: nur 5/10/15 km) laut graz-winterrun.at; die Zeile fällt damit mit der vorhandenen 20-km-Zeile vom 28.02. zusammen. Quelle: https://www.graz-winterrun.at/"
+  },
+  "Wintertrail Weißendorf|2027-01-24": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://weidatalcross.jimdofree.com/wintertrail/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Wintertrail Teufelsberg² am 24.01.2027 über ca. 7,5 km / 350 hm laut Veranstalterseite des WeidatalCross (auf raceresult als Event-Website verlinkt). Quelle: https://weidatalcross.jimdofree.com/wintertrail/"
+  },
+  "Fun & Erlebnis Marathons|2027-01-27": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://my.raceresult.com/440206/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Henry Scott Holland Marathon am Mittwoch 27.01.2027; wahlweise 19 Runden = 50 km laut Ausschreibung auf raceresult. Quelle: https://my.raceresult.com/440206/info"
+  },
+  "47. Neuhofner Geländecup - 2. Lauf|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://unionneuhofen.at/leichtathletik/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 2. Lauf am 30.01.2027, Hauptstrecke ca. 9,6 km (8 Runden) laut Ausschreibung der Sportunion Neuhofen/Krems; Geländelauf (Cross); die Zeile lag mit ihren Koordinaten bei Gmunden statt in Neuhofen an der Krems. Die 4,86-km-Strecke liegt unter 5 km. Quelle: https://unionneuhofen.at/leichtathletik/"
+  },
+  "57. Int. Lustenauer Crosslaufserie - 5. Lauf|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.tslustenau.at/crosslaufserie-2026/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 5. Lauf am 30.01.2027 mit Langdistanz 12 km (Kurzdistanz 2 km) laut Ausschreibung der Turnerschaft Lustenau. Quelle: https://www.tslustenau.at/wp-content/uploads/2026-10-25-57-CL-Ausschreibung.pdf"
+  },
+  "Crosslauf Cross- und Waldlaufserie|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://ladv.de/ausschreibung/detail/50144/1.-Crosslauf-Cross-und-Waldlaufserie-2027-Weddingstedt.htm",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 1. Crosslauf der Serie am 30.01.2027 in den Kreistannen, lange Strecke 8.400 m laut LADV-Ausschreibung (KLV Dithmarschen/MTV Heide, keine eigene Seite gefunden). Quelle: https://ladv.de/ausschreibung/detail/50144/1.-Crosslauf-Cross-und-Waldlaufserie-2027-Weddingstedt.htm"
+  },
+  "Kantonale VS CrossTournee - Monthey|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://t-r-t.ch/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Walliser Crossmeisterschaft am 30.01.2027 im Stade des Verney, Ausrichter T-R-T Athlétisme Monthey: Männer Elite/Veteranen 8 km, offene Kategorie und Frauen 5 km (laut Zeitplan des Vereins). Quelle: https://t-r-t.ch/"
+  },
+  "Mittelfränkische Crossmeisterschaft|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://tv-fuerth-1860.de/leichtathletik/news-leichtathletik/dm-cross-rang-6-fuer-fuerther-u20-damen-1/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Mittelfränkische Crossmeisterschaft zusammen mit dem offenen 1. LAC Quelle Fürth Stadion Cross am 30.01.2027 (auch ohne Verein); Männer ca. 5,4 km, Frauen ca. 3,1 km laut Ausschreibung; Crosslauf statt Straße. Quelle: https://ladv.de/ausschreibung/datei/562565.pdf?file=true"
+  },
+  "Mülibankerllauf|2027-01-30": {
+    "am": "2026-12-28",
+    "ergebnis": "quelle_ok",
+    "quelle": "https://time2win.at/event/1161",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): 41. Mülibankerllauf am 30.01.2027, Berglauf 7,4 km / 500 hm laut time2win (Veranstalter Traunsee Trailrunning Club, keine eigene Seite gefunden). Quelle: https://time2win.at/event/1161"
+  },
+  "TRIndoor - Das Winterbattle|2027-01-31": {
+    "am": "2026-12-28",
+    "ergebnis": "korrigiert",
+    "quelle": "https://www.trindoor.de/",
+    "notiz": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): TRIndoor ist ein Indoor-Triathlon am Sonntag 31.01.2027 (Samstag nur Spinning-Event); offen ab Jugend A ist nur der Super-Sprint 400 m / 10 km / 2,4 km, der Rest sind Kinder-, Staffel- und Jugend-Wettbewerbe. Dieselbe Veranstaltung steht als Zeile 311 (31.01.) in Paket 17 – nach der Korrektur fallen beide zusammen. Quelle: https://www.trindoor.de/"
   }
 }

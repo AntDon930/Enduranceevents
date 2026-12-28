@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Rodgauer Winterlaufserie
 LOCATION:Rodgau\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://api.maxx-timin
- g.de/showevents/45
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://skgrodgau.de/
+ abteilungen/laufen/
 TRANSP:TRANSPARENT
-URL:http://api.maxx-timing.de/showevents/45
+URL:https://skgrodgau.de/abteilungen/laufen/
 END:VEVENT
 END:VCALENDAR

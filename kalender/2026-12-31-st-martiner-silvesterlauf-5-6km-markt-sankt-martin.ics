@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-st-martiner-silvesterlauf-5-6km-markt-sankt-martin@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:St. Martiner Silvesterlauf – Allgemeine Klasse 5\,6 km (2 Runden)
+LOCATION:Markt Sankt Martin\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.6 km\nhttps://www.thiesz.c
+ om/
+TRANSP:TRANSPARENT
+URL:https://www.thiesz.com/
+END:VEVENT
+END:VCALENDAR
