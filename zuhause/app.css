@@ -65,6 +65,8 @@ p + .knoepfe { margin-top: 14px; }
 .nav { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: flex; padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--stein-linie); }
 .nav a { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 7px 2px 5px; border-radius: var(--rund); font-size: .75rem; font-weight: 600; color: var(--grau); text-decoration: none; }
 @media (max-width: 370px) { .nav a { font-size: .6875rem; letter-spacing: -.02em; } }
+/* Sieben Punkte auf dem Handy: kleiner beschriftet, auf sehr schmalen Geräten seitlich verschiebbar */
+@media (max-width: 599px) { .nav:has(a:nth-child(7)) { overflow-x: auto; scrollbar-width: none; } .nav a:first-child:nth-last-child(7), .nav a:first-child:nth-last-child(7) ~ a { flex: 1 0 52px; padding: 7px 0 5px; font-size: .625rem; letter-spacing: -.01em; } }
 .nav a svg { width: 24px; height: 24px; }
 .nav a[aria-current] { color: var(--blau); background: var(--stein-hell); }
 .punkt { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D3262A; color: #fff; font-size: .75rem; font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -136,10 +138,42 @@ button.ziel { border: 0; background: none; font: inherit; text-align: left; curs
 .notfall .jetzt { flex: none; padding: 9px 14px; border-radius: 8px; background: #fff; color: var(--rot-text); font-weight: 650; }
 .notfall:hover .jetzt { background: var(--rot-hell); }
 @media (max-width: 520px) { .notfall { flex-wrap: wrap; } .notfall .jetzt { width: 100%; text-align: center; } }
-.akut { margin-bottom: 30px; padding: 4px 16px; border: 2px solid var(--rot); border-radius: 14px; }
-.akut section { margin-bottom: 0; }
-.akut h2 { color: var(--rot-text); }
-.akut .liste li:last-child .zeile, .akut .liste li:last-child { border-bottom: 0; }
+.notfaelle { margin-bottom: 18px; }
+.notfaelle summary { list-style: none; cursor: pointer; margin-bottom: 0; }
+.notfaelle summary::-webkit-details-marker { display: none; }
+.notfaelle .liste { padding: 0 16px; border: 2px solid #D3262A; border-top: 0; border-radius: 0 0 var(--rund) var(--rund); }
+.notfaelle[open] summary { border-radius: var(--rund) var(--rund) 0 0; }
+.notfaelle .liste > li:last-child { border-bottom: 0; }
+span.abhaken.rot-text svg { color: var(--rot-text); }
+.stand { flex: none; text-align: right; }
+.stand small { margin-top: 4px; }
+
+/* Dashboard */
+.kennzahlen { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 34px; }
+.kennzahl { display: block; padding: 16px; border: 1.5px solid var(--stein); border-radius: 14px; background: var(--stein-hell); text-decoration: none; }
+.kennzahl:hover { border-color: var(--blau); }
+.kennzahl b { display: block; font-size: 1.75rem; font-weight: 650; line-height: 1.15; }
+.kennzahl span { display: block; font-weight: 600; }
+.kennzahl small { display: block; margin-top: 4px; font-size: .875rem; color: var(--grau); }
+.balken { padding-top: 14px; }
+.balken a { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 1.5rem; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; }
+.balken b { text-align: right; font-variant-numeric: tabular-nums; }
+.balken i { display: block; height: 16px; border-radius: 0 4px 4px 0; background: var(--stein); }
+.balken .spur { border-left: 1.5px solid var(--blau); }
+.balken a:hover i, .saeulen a:hover i { background: var(--blau); }
+.saeulen { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: end; min-height: 190px; padding-top: 14px; }
+.saeulen a { display: block; text-align: center; text-decoration: none; }
+.saeulen b { display: block; margin-bottom: 4px; font-size: .875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.saeulen i { display: block; width: 24px; margin: 0 auto; border-radius: 4px 4px 0 0; background: var(--stein); }
+.saeulen span { display: block; padding-top: 6px; border-top: 1.5px solid var(--blau); font-size: .875rem; color: var(--grau); }
+.tafel table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.tafel th, .tafel td { padding: 12px 0 12px 10px; border-bottom: 1px solid var(--stein-linie); text-align: right; font-weight: 400; }
+.tafel th:first-child { padding-left: 0; text-align: left; }
+.tafel thead th { font-size: .8125rem; line-height: 1.25; font-weight: 600; color: var(--grau); vertical-align: bottom; }
+.tafel tbody a { display: block; font-weight: 600; text-decoration: none; }
+.tafel tbody a:hover { text-decoration: underline; }
+@media (max-width: 600px) { .nur-breit { display: none; } }
+@media (max-width: 370px) { .kennzahl { padding: 12px; } .kennzahl b { font-size: 1.5rem; } .tafel { font-size: .875rem; } .tafel th, .tafel td { padding-left: 6px; } .tafel thead th { font-size: .75rem; } .balken a { grid-template-columns: 8.5rem minmax(0, 1fr) 1.25rem; font-size: .9375rem; } }
 .notruf { margin: 0 0 18px; padding: 14px 16px; border-radius: var(--rund); background: var(--rot-hell); }
 .rot-text { color: var(--rot-text) !important; font-weight: 600; }
 .spalten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 44px; }
@@ -279,7 +313,7 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   .kacheln { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .kacheln.viele { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   dialog { margin: auto; border-radius: 18px; }
-  .summen { grid-template-columns: repeat(4, 1fr); }
+  .summen, .kennzahlen { grid-template-columns: repeat(4, 1fr); }
 }
 @media (min-width: 900px) {
   .tuer { grid-template-rows: minmax(100vh, auto); grid-template-rows: minmax(100dvh, auto); grid-template-columns: 1.1fr 1fr; }

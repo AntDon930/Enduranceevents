@@ -155,8 +155,35 @@
   const vertrag = (gebuehr) => [['Laufzeit', '3 Jahre, danach jährlich kündbar'], ['Vergütung', gebuehr + ' je Wohnung und Monat'], ['Aufgaben', 'Meldungen, Handwerker, Hausreinigung, Winterdienst, Termine und Abrechnung'],
     ['Freigabe', 'Bis 250 € beauftragt die Verwaltung selbst, darüber gibt der Vermieter frei'], ['Freigabeweg', 'Über die App oder in Textform, zum Beispiel per E-Mail'], ['Notfälle', 'Die Verwaltung darf sofort beauftragen und informiert danach']];
 
+  /* Weitere Rechnungen für die Vorführung: [Haus, Wohnung, Meldung, Firma, Leistung, Positionen netto, vor wie vielen Tagen, bezahlt, ohne Umsatzsteuer] */
+  const RECHNUNGEN = [
+    ['l', null, null, 'Elektro Lang', 'Klingelanlage repariert', [['Klingelplatte ersetzt', 145], ['Arbeitszeit, 2 Stunden', 124], ['Anfahrt', 35]], 12, false],
+    ['l', null, null, 'Schlosserei Adler', 'Türschließer eingestellt', [['Türschließer geprüft und eingestellt', 78], ['Anfahrt', 35]], 41, true],
+    ['l', null, null, 'Stadtwerke', 'Strom für Treppenhaus und Keller', [['Grundpreis für 3 Monate', 36], ['Verbrauch, 520 kWh', 156]], 62, true],
+    ['l', null, null, 'Gebäudeversicherung', 'Jahresbeitrag', [['Wohngebäudeversicherung für 12 Monate', 1480]], 78, true, true],
+    ['l', null, null, 'Gärtnerei Linde', 'Pflege der Grünanlage', [['Rasen gemäht, 4 Termine', 220], ['Hecke geschnitten', 160], ['Grünschnitt entsorgt', 45]], 128, true],
+    ['l', null, null, 'Sanitär Moser', 'Wasserfilter gewechselt', [['Filter mit Material', 92], ['Arbeitszeit, 1 Stunde', 68], ['Anfahrt', 35]], 156, true],
+    ['a', null, null, 'Gärtnerei Linde', 'Hecke geschnitten', [['Hecke geschnitten', 185], ['Grünschnitt entsorgt', 40]], 48, true],
+    ['a', null, null, 'Stadtwerke', 'Strom für Treppenhaus und Garage', [['Grundpreis für 3 Monate', 36], ['Verbrauch, 410 kWh', 123]], 61, true],
+    ['a', null, null, 'Dachdeckerei Sommer', 'Ziegel nach Sturm ersetzt', [['12 Ziegel mit Material', 186], ['Arbeitszeit, 3 Stunden', 204], ['Hubsteiger', 150]], 92, true],
+    ['a', null, null, 'Elektro Lang', 'Kellerlicht erneuert', [['6 Leuchten mit Material', 246], ['Arbeitszeit, 3 Stunden', 186]], 140, true],
+    ['k', null, null, 'Schreinerei Vogt', 'Fahrradraum, neue Regale', [['Regale mit Material', 260], ['Arbeitszeit, 4 Stunden', 232]], 29, false],
+    ['k', null, null, 'Stadtwerke', 'Strom für Treppenhaus', [['Grundpreis für 3 Monate', 36], ['Verbrauch, 340 kWh', 102]], 60, true],
+    ['k', null, null, 'Sanitär Moser', 'Verstopftes Rohr im Keller gereinigt', [['Rohr gereinigt', 210], ['Untersuchung mit Kamera', 120], ['Anfahrt', 35]], 97, true],
+    ['k', null, null, 'Dachdeckerei Sommer', 'Dachrinne gereinigt', [['Rinnen und Fallrohre gereinigt', 240], ['Anfahrt', 45]], 150, true]
+  ];
+  const rund = (n) => Math.round(n * 100) / 100;
+  /* Aufstellung einer Beispielrechnung: Positionen und Netto, dazu 19 % Umsatzsteuer, wenn sie anfällt. */
+  function aufstellung(r) {
+    const netto = r.frei ? r.betrag : rund(r.betrag / 1.19), i = r.text.indexOf(', ');
+    return { firma: i < 0 ? r.text : r.text.slice(0, i), leistung: i < 0 ? '' : r.text.slice(i + 2), nr: 'RE-' + r.datum.slice(0, 4) + '-' + String(100 + +r.id.replace(/\D/g, '')), positionen: r.positionen || [[i < 0 ? r.text : r.text.slice(i + 2).replace(/^./, (c) => c.toUpperCase()), netto]], netto: netto, steuer: rund(r.betrag - netto) };
+  }
+  const zahlbarBis = (r) => plusTage(r.datum, 14);
+
   function beispieldaten() {
     const S = rohdaten(), nr = ((n) => (x) => x + 'w' + (n += 1))(0);
+    S.rechnungen.forEach((r) => { r.beispiel = true; });
+    RECHNUNGEN.forEach((x, n) => { const datum = tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); });
     leistungenFestlegen(S, 'a', { duplex: '12', tor: '12', dach: '12' }, tag(0), nr, { tor: tag(-240), dach: tag(-100) });
     leistungenFestlegen(S, 'l', { heizung: '12', loescher: '24', rwa: '12' }, tag(0), nr, { loescher: tag(-300), rwa: tag(-150) });
     return S;
@@ -381,6 +408,6 @@
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 
-  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
+  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);
