@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Warmbronner Waldmeisterlauf – 10 km Waldmeisterlauf
 LOCATION:Leonberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/435997/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.waldmeist
+ erlauf.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/435997/
+URL:https://www.waldmeisterlauf.de/
 END:VEVENT
 END:VCALENDAR

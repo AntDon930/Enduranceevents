@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-17-havelhammer-2027-55-4km-havelberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:17. HavelHammer 2027 – Olympische Distanz 55\,4 km (1\,44 km Schwi
+ mmen / 44 km Rad / 10 km Laufen)
+LOCATION:Havelberg\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 55.4 km\nhttps://havelber
+ gtriathlon.de/Havelhammer/Ausschreibung/
+TRANSP:TRANSPARENT
+URL:https://havelbergtriathlon.de/Havelhammer/Ausschreibung/
+END:VEVENT
+END:VCALENDAR

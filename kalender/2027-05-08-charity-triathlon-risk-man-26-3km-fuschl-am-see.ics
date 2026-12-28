@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-charity-triathlon-risk-man-26-3km-fuschl-am-see@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Charity-Triathlon Risk Man – 26\,3 km (0\,3 km Schwimmen / 21 km R
+ ad / 5 km Laufen)
+LOCATION:Fuschl am See\, Österreich
+DESCRIPTION:Sportart: Triathlon / Straße · Charity\nLänge: 26.3 km\nhttps:
+ //www.windschattenev.de/
+TRANSP:TRANSPARENT
+URL:https://www.windschattenev.de/
+END:VEVENT
+END:VCALENDAR

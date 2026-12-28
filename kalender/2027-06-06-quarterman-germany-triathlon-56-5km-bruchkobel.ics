@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-quarterman-germany-triathlon-56-5km-bruchkobel@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Quarterman Germany Triathlon – Quarterdistanz 56\,5 km (0\,95 km S
+ chwimmen / 45 km Rad / 10\,5 km Laufen)
+LOCATION:Bruchköbel\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 56.5 km\nhttp://www.quart
+ erman-germany.de/
+TRANSP:TRANSPARENT
+URL:http://www.quarterman-germany.de/
+END:VEVENT
+END:VCALENDAR

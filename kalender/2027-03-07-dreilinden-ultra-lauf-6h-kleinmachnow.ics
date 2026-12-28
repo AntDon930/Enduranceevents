@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Dreilinden Ultra-Lauf – 6-Stunden-Ultra
 LOCATION:Kleinmachnow\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 h\nhttps://myracepartner.c
- om/veranstaltung/?event-id=637699
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 h\nhttps://www.dreilinden-
+ ultralauf.com/
 TRANSP:TRANSPARENT
-URL:https://myracepartner.com/veranstaltung/?event-id=637699
+URL:https://www.dreilinden-ultralauf.com/
 END:VEVENT
 END:VCALENDAR

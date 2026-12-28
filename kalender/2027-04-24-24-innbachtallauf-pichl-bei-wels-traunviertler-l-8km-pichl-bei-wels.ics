@@ -11,9 +11,10 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:24. Innbachtallauf Pichl bei Wels (Traunviertler Laufcup)
 LOCATION:Pichl bei Wels\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://time2win.at/ev
- ent/1119
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://www.traunviert
+ ler-laufcup.at/laufe/innbachtallauf-pichl-bei-wels/
 TRANSP:TRANSPARENT
-URL:https://time2win.at/event/1119
+URL:https://www.traunviertler-laufcup.at/laufe/innbachtallauf-pichl-bei-we
+ ls/
 END:VEVENT
 END:VCALENDAR

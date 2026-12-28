@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:34. 5 + 10 Kilometer Stadtlauf Wiesloch
 LOCATION:Wiesloch\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://runtix.com/sts
- /10021/3256
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.tsg-wieslo
+ ch.org/stadtlauf/
 TRANSP:TRANSPARENT
-URL:https://runtix.com/sts/10021/3256
+URL:https://www.tsg-wiesloch.org/stadtlauf/
 END:VEVENT
 END:VCALENDAR

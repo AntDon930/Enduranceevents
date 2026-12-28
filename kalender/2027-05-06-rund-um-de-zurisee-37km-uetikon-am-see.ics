@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Rund um de Zürisee – RTF 37 km
 LOCATION:Uetikon am See\, Schweiz
-DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 37 km\nhttps://www.rundumde
- zuerisee.ch/
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 37 km\nhttps://rundumdezuer
+ isee.ch/
 TRANSP:TRANSPARENT
-URL:https://www.rundumdezuerisee.ch/
+URL:https://rundumdezuerisee.ch/
 END:VEVENT
 END:VCALENDAR

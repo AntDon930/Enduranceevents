@@ -8,11 +8,10 @@ UID:2027-04-25-oberelbe-marathon-21-1km-dresden@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:Oberelbe-Marathon – Halbmarathon (Termin vorläufig)
+SUMMARY:Oberelbe-Marathon – Halbmarathon
 LOCATION:Dresden\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
- aße\nLänge: 21.1 km\nhttps://www.oberelbe-marathon.de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.oberelb
+ e-marathon.de/
 TRANSP:TRANSPARENT
 URL:https://www.oberelbe-marathon.de/
 END:VEVENT

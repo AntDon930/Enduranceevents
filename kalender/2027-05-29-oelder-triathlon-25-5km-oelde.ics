@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-oelder-triathlon-25-5km-oelde@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Oelder Triathlon – Volksdistanz 25\,5 km (0\,5 km Schwimmen / 20 k
+ m Rad / 5 km Laufen)
+LOCATION:Oelde\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.5 km\nhttps://www.lv-o
+ elde.de/de/triathlon/volkstriathlon/
+TRANSP:TRANSPARENT
+URL:https://www.lv-oelde.de/de/triathlon/volkstriathlon/
+END:VEVENT
+END:VCALENDAR

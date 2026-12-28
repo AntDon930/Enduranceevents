@@ -8,12 +8,11 @@ UID:2027-05-15-endmoranenlauf-5km-lohne-oldenburg@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:Endmoränenlauf
+SUMMARY:Endmoränenlauf – Jedermannlauf 5 km
 LOCATION:Lohne (Oldenburg)\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.laufen-os.
- de/wettkaempfe/2-endmoraenenlauf-kroge-ehrendorf-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.svkroge-eh
+ rendorf.de/endmoraenelauf
 TRANSP:TRANSPARENT
-URL:https://www.laufen-os.de/wettkaempfe/2-endmoraenenlauf-kroge-ehrendorf
- -2027
+URL:https://www.svkroge-ehrendorf.de/endmoraenelauf
 END:VEVENT
 END:VCALENDAR

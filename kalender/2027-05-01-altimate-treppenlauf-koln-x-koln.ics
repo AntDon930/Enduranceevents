@@ -10,9 +10,8 @@ DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ALTIMATE Treppenlauf Köln
 LOCATION:Köln\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://atleta.cc/e/mup5hH
- ejWvOg
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://altimate.run/koeln
 TRANSP:TRANSPARENT
-URL:https://atleta.cc/e/mup5hHejWvOg
+URL:https://altimate.run/koeln
 END:VEVENT
 END:VCALENDAR

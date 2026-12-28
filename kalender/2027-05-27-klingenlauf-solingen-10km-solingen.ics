@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Klingenlauf Solingen
 LOCATION:Solingen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.klingenlau
- f.de
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.klingenla
+ uf.de
 TRANSP:TRANSPARENT
-URL:http://www.klingenlauf.de
+URL:https://www.klingenlauf.de
 END:VEVENT
 END:VCALENDAR

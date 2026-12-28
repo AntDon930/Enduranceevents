@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Luise Lauf Paretz – 10 km Lauf / Walking
 LOCATION:Ketzin\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://anmeldung.lau
- fauswertung.com/Anmeldung/index.php?VID=24150678F1
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://veranstaltung
+ sservice-ketzin.com/events/luise-lauf/
 TRANSP:TRANSPARENT
-URL:https://anmeldung.laufauswertung.com/Anmeldung/index.php?VID=24150678F
- 1
+URL:https://veranstaltungsservice-ketzin.com/events/luise-lauf/
 END:VEVENT
 END:VCALENDAR

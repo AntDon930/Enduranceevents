@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Volkslauf um den Altwarmbüchener See – 7\,2 km Lauf in 2 Runden
 LOCATION:Isernhagen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.2 km\nhttps://portal.run-t
- iming.de/1079/registration
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.2 km\nhttps://sc-altwarmbu
+ echen.de/volkslauf/
 TRANSP:TRANSPARENT
-URL:https://portal.run-timing.de/1079/registration
+URL:https://sc-altwarmbuechen.de/volkslauf/
 END:VEVENT
 END:VCALENDAR

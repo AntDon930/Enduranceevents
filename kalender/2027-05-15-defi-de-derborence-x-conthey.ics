@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Défi de Derborence
 LOCATION:Conthey\, Schweiz
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.vs-timing.ch/d
- e-CH/Home/Event/268?fromResult=False
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.defidederboren
+ ce.ch/
 TRANSP:TRANSPARENT
-URL:https://www.vs-timing.ch/de-CH/Home/Event/268?fromResult=False
+URL:https://www.defidederborence.ch/
 END:VEVENT
 END:VCALENDAR

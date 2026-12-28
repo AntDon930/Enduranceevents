@@ -9,13 +9,10 @@ UID:2027-06-06-bike-challenge-mittelholstein-53km-nortorf@antdon930.github
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
-SUMMARY:Bike Challenge Mittelholstein – Radmarathon 53 km (Termin vorläufi
- g)
+SUMMARY:Bike Challenge Mittelholstein – Minifondo 53 km
 LOCATION:Nortorf\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
- raße\nLänge: 53 km\nhttps://www.nortorf.bike/veranstaltungen/bike-challen
- ge/
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 53 km\nhttps://www.nortorf.
+ bike/veranstaltungen/bike-challenge/
 TRANSP:TRANSPARENT
 URL:https://www.nortorf.bike/veranstaltungen/bike-challenge/
 END:VEVENT

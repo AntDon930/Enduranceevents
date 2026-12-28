@@ -9,13 +9,11 @@ UID:2027-05-30-2-nordharzer-xcm-hahnenklee-kidsrace-24km-hahnenklee@antdon
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:2. Nordharzer XCM Hahnenklee + Kidsrace – MTB-Marathon 24 km (Term
- in vorläufig)
+SUMMARY:2. Nordharzer XCM Hahnenklee + Kidsrace – MTB-Marathon 24 km
 LOCATION:Hahnenklee\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Mo
- untainbike\nLänge: 24 km\nhttps://www.hahnenklee.de/
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 24 km\nhttps://www.ha
+ hnenklee.de/veranstaltungen/harzerbikedays
 TRANSP:TRANSPARENT
-URL:https://www.hahnenklee.de/
+URL:https://www.hahnenklee.de/veranstaltungen/harzerbikedays
 END:VEVENT
 END:VCALENDAR

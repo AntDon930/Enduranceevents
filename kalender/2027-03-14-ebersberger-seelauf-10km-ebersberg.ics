@@ -8,10 +8,10 @@ UID:2027-03-14-ebersberger-seelauf-10km-ebersberg@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Ebersberger Seelauf
+SUMMARY:Ebersberger Seelauf – 10 km Lauf
 LOCATION:Ebersberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.ebersberg
- er-seelauf.de/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10 km\nhttps://www.ebersberge
+ r-seelauf.de/
 TRANSP:TRANSPARENT
 URL:https://www.ebersberger-seelauf.de/
 END:VEVENT

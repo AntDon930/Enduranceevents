@@ -9,11 +9,11 @@ UID:2027-03-14-bad-windsheimer-weinturmlauf-21-1km-bad-windsheim@antdon930
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Bad Windsheimer Weinturmlauf
+SUMMARY:Bad Windsheimer Weinturmlauf – Halbmarathon
 LOCATION:Bad Windsheim\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttp://www.weinturm
- lauf.org
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://weinturmlau
+ f.org/
 TRANSP:TRANSPARENT
-URL:http://www.weinturmlauf.org
+URL:https://weinturmlauf.org/
 END:VEVENT
 END:VCALENDAR

@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Firmenlauf Potsdam
 LOCATION:Potsdam\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.davengo.co
- m/event/overview/ikk-gesund-plus-firmenlauf-potsdam-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.firmenlauf
+ -potsdam.de/
 TRANSP:TRANSPARENT
-URL:https://www.davengo.com/event/overview/ikk-gesund-plus-firmenlauf-pots
- dam-2027
+URL:https://www.firmenlauf-potsdam.de/
 END:VEVENT
 END:VCALENDAR

@@ -11,8 +11,8 @@ DTEND;VALUE=DATE:20270404
 SUMMARY:Berliner Osterlauf – Achtel-Marathon
 LOCATION:Krumme Lanke\, Deutschland
 DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.6 km\nhttps://www.berliner
- -osterlauf.com/startseite/
+ -osterlauf.com/
 TRANSP:TRANSPARENT
-URL:https://www.berliner-osterlauf.com/startseite/
+URL:https://www.berliner-osterlauf.com/
 END:VEVENT
 END:VCALENDAR

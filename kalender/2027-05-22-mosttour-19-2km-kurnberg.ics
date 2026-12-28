@@ -8,11 +8,11 @@ UID:2027-05-22-mosttour-19-2km-kurnberg@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:Mosttour – Marathon
+SUMMARY:Mosttour – MTB-Marathon Light 19\,2 km
 LOCATION:Kürnberg\, Österreich
 DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 19.2 km\nhttps://www.
- sv-kuernberg.at
+ mosttour.at/
 TRANSP:TRANSPARENT
-URL:https://www.sv-kuernberg.at
+URL:https://www.mosttour.at/
 END:VEVENT
 END:VCALENDAR

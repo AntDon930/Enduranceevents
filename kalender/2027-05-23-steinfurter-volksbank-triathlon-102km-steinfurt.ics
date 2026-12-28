@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-steinfurter-volksbank-triathlon-102km-steinfurt@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Steinfurter Volksbank Triathlon – Mitteldistanz 102 km (2 km Schwi
+ mmen / 80 km Rad / 20 km Laufen)
+LOCATION:Steinfurt\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 102 km\nhttps://triteam-s
+ teinfurt.de/triathlon/
+TRANSP:TRANSPARENT
+URL:https://triteam-steinfurt.de/triathlon/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-lowentriathlon-westerwald-25km-freilingen@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Löwentriathlon Westerwald – Sprint 25 km (0\,5 km Schwimmen / 19\,
+ 5 km Rad / 5 km Laufen)
+LOCATION:Freilingen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25 km\nhttp://www.loewent
+ riathlon.de
+TRANSP:TRANSPARENT
+URL:http://www.loewentriathlon.de
+END:VEVENT
+END:VCALENDAR

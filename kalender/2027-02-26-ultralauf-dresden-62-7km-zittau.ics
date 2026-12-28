@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26-ultralauf-dresden-62-7km-zittau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ultralauf Dresden – Etappe 1 Zittau – Schönbach
+LOCATION:Zittau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 62.7 km\nhttps://ultralauf-d
+ resden.de/
+TRANSP:TRANSPARENT
+URL:https://ultralauf-dresden.de/
+END:VEVENT
+END:VCALENDAR

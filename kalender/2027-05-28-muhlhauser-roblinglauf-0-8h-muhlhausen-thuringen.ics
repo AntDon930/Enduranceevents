@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-28-muhlhauser-roblinglauf-0-8h-muhlhausen-thuringen@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Mühlhäuser Röblinglauf – Einzelstarterlauf 45 min
+LOCATION:Mühlhausen/Thüringen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 45 min\nhttps://www.xn--rbli
+ nglauf-ecb.de/
+TRANSP:TRANSPARENT
+URL:https://www.xn--rblinglauf-ecb.de/
+END:VEVENT
+END:VCALENDAR

@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Laufclub Vitus - Sonnenlauf
 LOCATION:Sankt Veit an der Glan\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/433445/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lcvitus.co
+ m/sonnenlauf
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433445/
+URL:https://www.lcvitus.com/sonnenlauf
 END:VEVENT
 END:VCALENDAR

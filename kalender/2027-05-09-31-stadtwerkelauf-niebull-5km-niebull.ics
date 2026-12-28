@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:31. Stadtwerkelauf Niebüll – Kleiner Stadtlauf 5 km
 LOCATION:Niebüll\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/424863/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttp://www.niebueller-
+ stadtlauf.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/424863/
+URL:http://www.niebueller-stadtlauf.de
 END:VEVENT
 END:VCALENDAR

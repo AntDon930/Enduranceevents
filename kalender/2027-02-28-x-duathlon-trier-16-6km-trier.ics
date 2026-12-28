@@ -8,11 +8,12 @@ UID:2027-02-28-x-duathlon-trier-16-6km-trier@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:X-Duathlon Trier
+SUMMARY:X-Duathlon Trier – Volks-X-Duathlon 16\,6 km (2\,5 km Laufen / 11\
+ ,6 km MTB / 2\,5 km Laufen)
 LOCATION:Trier\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 16.6 km\nhttps://events
- .endure-cycling.com/events/x-duathlon-trier-2027/
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 16.6 km\nhttps://www.tr
+ iposttrier.de/x-duathlon
 TRANSP:TRANSPARENT
-URL:https://events.endure-cycling.com/events/x-duathlon-trier-2027/
+URL:https://www.triposttrier.de/x-duathlon
 END:VEVENT
 END:VCALENDAR

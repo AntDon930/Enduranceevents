@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-gottinger-fruhjahrs-volkslauf-10-8km-gottingen@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Göttinger Frühjahrs-Volkslauf – 10\,8 km (2 Runden)
+LOCATION:Göttingen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.8 km\nhttps://www.goettin
+ ger-sparkassen-volkslauf.de/
+TRANSP:TRANSPARENT
+URL:https://www.goettinger-sparkassen-volkslauf.de/
+END:VEVENT
+END:VCALENDAR

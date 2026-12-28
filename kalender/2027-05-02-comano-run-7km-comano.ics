@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Comano Run – Gare adulti (m)\, 7 km
 LOCATION:Comano\, Schweiz
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttps://my.raceresult.
- com/439898/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttps://www.comanorun.
+ ch/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/439898/
+URL:https://www.comanorun.ch/
 END:VEVENT
 END:VCALENDAR

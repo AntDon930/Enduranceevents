@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-sudenburg-lauf-der-lauf-mit-dem-lacheln-11-4km-magdeburg@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Sudenburg-Lauf - Der Lauf Mit Dem Lächeln – 11\,4 km Volkslauf
+LOCATION:Magdeburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 11.4 km\nhttps://sudenburgla
+ uf.de/
+TRANSP:TRANSPARENT
+URL:https://sudenburglauf.de/
+END:VEVENT
+END:VCALENDAR

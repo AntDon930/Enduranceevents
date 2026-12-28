@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-25-no-mittelpunktlauf-7km-kapelln-an-der-perschling@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:25. NÖ Mittelpunktlauf – NÖ Mittelpunktlauf 7\,03 km (Termin vorlä
+ ufig)
+LOCATION:Kapelln an der Perschling\, Österreich
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
+ aße\nLänge: 7 km\nhttps://ulckapelln.at/
+TRANSP:TRANSPARENT
+URL:https://ulckapelln.at/
+END:VEVENT
+END:VCALENDAR

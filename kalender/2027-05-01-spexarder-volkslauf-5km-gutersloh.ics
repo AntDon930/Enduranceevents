@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Spexarder Volkslauf – 5 km Lauf und Walking \, Startgeld ü18
 LOCATION:Gütersloh\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/434657/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.svspexard.
+ de/de/spexarder-volkslauf/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434657/
+URL:https://www.svspexard.de/de/spexarder-volkslauf/
 END:VEVENT
 END:VCALENDAR

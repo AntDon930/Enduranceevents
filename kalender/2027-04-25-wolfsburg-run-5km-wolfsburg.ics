@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Wolfsburg Run – 5 km Lauf ab 10 Jahren\, Jahrgang 2017 und älter
 LOCATION:Wolfsburg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/421651/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.vfl-run.de
+ /wolfsburg-run/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/421651/
+URL:https://www.vfl-run.de/wolfsburg-run/
 END:VEVENT
 END:VCALENDAR

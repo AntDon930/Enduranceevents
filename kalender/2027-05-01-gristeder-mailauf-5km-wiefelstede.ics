@@ -8,12 +8,11 @@ UID:2027-05-01-gristeder-mailauf-5km-wiefelstede@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:Gristeder Mailauf – 5 km Lauf\, Jg. 2018 und älter\; 10\,00 EUR / 
- 15\,00 EUR
+SUMMARY:Gristeder Mailauf – 5 km Lauf
 LOCATION:Wiefelstede\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://portal.run-tim
- ing.de/1039/registration
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ssv-gristede.d
+ e/images/ssv/vlauf/Ausschreibung_2027.pdf
 TRANSP:TRANSPARENT
-URL:https://portal.run-timing.de/1039/registration
+URL:https://ssv-gristede.de/images/ssv/vlauf/Ausschreibung_2027.pdf
 END:VEVENT
 END:VCALENDAR

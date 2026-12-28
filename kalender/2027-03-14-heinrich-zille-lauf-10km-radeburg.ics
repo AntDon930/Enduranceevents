@@ -8,11 +8,10 @@ UID:2027-03-14-heinrich-zille-lauf-10km-radeburg@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Heinrich-Zille-Lauf – 10 km Lauf für Jugendliche und Erwachsene
+SUMMARY:Heinrich-Zille-Lauf – 10 km Lauf
 LOCATION:Radeburg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.zillelauf
- .de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://zillelauf.de/
 TRANSP:TRANSPARENT
-URL:https://www.zillelauf.de/
+URL:https://zillelauf.de/
 END:VEVENT
 END:VCALENDAR

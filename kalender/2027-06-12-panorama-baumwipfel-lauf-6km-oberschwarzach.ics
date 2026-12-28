@@ -9,12 +9,10 @@ UID:2027-06-12-panorama-baumwipfel-lauf-6km-oberschwarzach@antdon930.githu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:Panorama-Baumwipfel-Lauf – 6 km Hörnlein-Genusslauf (Termin vorläu
- fig)
+SUMMARY:Panorama-Baumwipfel-Lauf – 6 km Hörnlein-Genusslauf
 LOCATION:Oberschwarzach\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
- aße\nLänge: 6 km\nhttps://panorama-baumwipfel-lauf.de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://panorama-baumw
+ ipfel-lauf.de/
 TRANSP:TRANSPARENT
 URL:https://panorama-baumwipfel-lauf.de/
 END:VEVENT

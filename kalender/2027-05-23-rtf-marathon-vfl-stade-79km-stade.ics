@@ -8,12 +8,11 @@ UID:2027-05-23-rtf-marathon-vfl-stade-79km-stade@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:RTF & Marathon VfL-Stade – Radmarathon 79 km (Termin vorläufig)
+SUMMARY:RTF & Marathon VfL-Stade – Radmarathon 79 km
 LOCATION:Stade\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
- raße\nLänge: 79 km\nhttps://www.vfl-stade.de/abteilungen/radsport/
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 79 km\nhttps://radsport.unt
+ erelbe.net/termine/rtf-marathon-2027/
 TRANSP:TRANSPARENT
-URL:https://www.vfl-stade.de/abteilungen/radsport/
+URL:https://radsport.unterelbe.net/termine/rtf-marathon-2027/
 END:VEVENT
 END:VCALENDAR

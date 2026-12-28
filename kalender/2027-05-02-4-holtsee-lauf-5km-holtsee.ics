@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:4. Holtsee Lauf – 5 km Kurzstrecke\, ab Jahrgang 2017
 LOCATION:Holtsee\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.davengo.co
- m/event/overview/4-holtsee-lauf-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://svholtsee.de/h
+ oltsee-lauf/ausschreibung-ansprechpartner/
 TRANSP:TRANSPARENT
-URL:https://www.davengo.com/event/overview/4-holtsee-lauf-2027
+URL:https://svholtsee.de/holtsee-lauf/ausschreibung-ansprechpartner/
 END:VEVENT
 END:VCALENDAR

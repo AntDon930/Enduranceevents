@@ -7,7 +7,7 @@ BEGIN:VEVENT
 UID:2027-05-18-seelaufserie-davos-8km-davos@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270519
 SUMMARY:Seelaufserie Davos
 LOCATION:Davos\, Schweiz
 DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://www.trackclub.

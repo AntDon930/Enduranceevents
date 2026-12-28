@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Pfingstrennen am Bärwalder See
 LOCATION:Boxberg/Oberlausitz\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://baer-service.
- de/veranstaltung/PBS/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://sportfreunde-
+ baerwalder-see.de/start/pfingstrennen-2021/
 TRANSP:TRANSPARENT
-URL:https://baer-service.de/veranstaltung/PBS/
+URL:https://sportfreunde-baerwalder-see.de/start/pfingstrennen-2021/
 END:VEVENT
 END:VCALENDAR

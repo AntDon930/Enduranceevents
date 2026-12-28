@@ -9,11 +9,11 @@ UID:2027-03-14-schlossparklauf-bad-muskau-5km-bad-muskau@antdon930.github.
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Schlossparklauf Bad Muskau
+SUMMARY:Schlossparklauf Bad Muskau – 5 km Hauptstrecke
 LOCATION:Bad Muskau\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://baer-service.d
- e/veranstaltung/SBM/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://laufbewegung-w
+ sw.de/schlossparklauf/
 TRANSP:TRANSPARENT
-URL:https://baer-service.de/veranstaltung/SBM/
+URL:https://laufbewegung-wsw.de/schlossparklauf/
 END:VEVENT
 END:VCALENDAR

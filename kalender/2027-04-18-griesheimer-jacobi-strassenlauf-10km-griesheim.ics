@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Griesheimer Jacobi-Straßenlauf
 LOCATION:Griesheim\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/439933/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.tusgriesh
+ eim.de/de/vereinssport/sportarten/leichtathletik/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/439933/
+URL:https://www.tusgriesheim.de/de/vereinssport/sportarten/leichtathletik/
 END:VEVENT
 END:VCALENDAR

@@ -10,10 +10,9 @@ DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Emder Matjeslauf
 LOCATION:Emden\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ladv.de/aussch
- reibung/detail/49799/35.-Emder-Matjeslauf-Emden.htm
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://emder-lg.de/la
+ ufen/matjeslauf/informationen
 TRANSP:TRANSPARENT
-URL:https://ladv.de/ausschreibung/detail/49799/35.-Emder-Matjeslauf-Emden.
- htm
+URL:https://emder-lg.de/laufen/matjeslauf/informationen
 END:VEVENT
 END:VCALENDAR

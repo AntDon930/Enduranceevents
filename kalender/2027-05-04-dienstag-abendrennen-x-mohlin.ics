@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Dienstag Abendrennen – Jedermannrennen
 LOCATION:Möhlin\, Schweiz
-DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttp://www.cyclingbeider
- basel.ch/
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttps://www.cyclingbeide
+ rbasel.ch/c-race/Dia-rennen
 TRANSP:TRANSPARENT
-URL:http://www.cyclingbeiderbasel.ch/
+URL:https://www.cyclingbeiderbasel.ch/c-race/Dia-rennen
 END:VEVENT
 END:VCALENDAR

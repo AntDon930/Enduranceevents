@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Ultramarathon auf Teutomarsch-Route
 LOCATION:Lengerich\, Deutschland
-DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 47 km\nhttps://my.raceresult
- .com/431549/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 47 km\nhttps://ultra-uwe-unte
+ rwegs.de/veranstaltungen/uwes-laufangebote/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/431549/
+URL:https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/
 END:VEVENT
 END:VCALENDAR

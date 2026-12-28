@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-27-seestadt-triathlon-vienna-24-8km-wien@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Seestadt Triathlon Vienna – Sprintdistanz 24\,8 km (0\,75 km Schwi
+ mmen / 19 km Rad / 5 km Laufen)
+LOCATION:Wien\, Österreich
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 24.8 km\nhttps://seestadt
+ -triathlon.at/
+TRANSP:TRANSPARENT
+URL:https://seestadt-triathlon.at/
+END:VEVENT
+END:VCALENDAR

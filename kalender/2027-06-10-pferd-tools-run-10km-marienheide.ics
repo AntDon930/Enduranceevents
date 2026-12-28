@@ -8,12 +8,11 @@ UID:2027-06-10-pferd-tools-run-10km-marienheide@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-SUMMARY:PFERD Tools Run – Hauptlauf ca. 10 Kilometer\, Teilnahmegebühr 12 
- Euro.
+SUMMARY:PFERD Tools Run – Hauptlauf 10 km
 LOCATION:Marienheide\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.pferd-wer
- kzeuge-lauf.de
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://pferd-tools-r
+ un.de/
 TRANSP:TRANSPARENT
-URL:https://www.pferd-werkzeuge-lauf.de
+URL:https://pferd-tools-run.de/
 END:VEVENT
 END:VCALENDAR

@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Herrieder Stadtlauf
 LOCATION:Herrieden\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/429051/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://herrieder-aqu
+ athleten.de/Stadtlauf/Wettkampfinformationen
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/429051/
+URL:https://herrieder-aquathleten.de/Stadtlauf/Wettkampfinformationen
 END:VEVENT
 END:VCALENDAR

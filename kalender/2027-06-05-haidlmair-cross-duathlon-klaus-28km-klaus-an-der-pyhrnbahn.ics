@@ -9,11 +9,12 @@ UID:2027-06-05-haidlmair-cross-duathlon-klaus-28km-klaus-an-der-pyhrnbahn@
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-SUMMARY:Haidlmair Cross Duathlon Klaus
+SUMMARY:Haidlmair Cross Duathlon Klaus (Termin vorläufig)
 LOCATION:Klaus an der Pyhrnbahn\, Österreich
-DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 28 km\nhttps://events.e
- ndure-cycling.com/events/crossduathlon-steyrling-2027/
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Triathlon / 
+ Duathlon\nLänge: 28 km\nhttps://triathlon-klaus.at/
 TRANSP:TRANSPARENT
-URL:https://events.endure-cycling.com/events/crossduathlon-steyrling-2027/
+URL:https://triathlon-klaus.at/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-12-stunden-remstalwanderung-2027-44-5km-urbach@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:12-Stunden-Remstalwanderung 2027
+LOCATION:Urbach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 44.5 km\nhttps://remstal.de/
+ events/12-stunden-wanderung/faq-zur-12-stunden-remstalwanderung
+TRANSP:TRANSPARENT
+URL:https://remstal.de/events/12-stunden-wanderung/faq-zur-12-stunden-rems
+ talwanderung
+END:VEVENT
+END:VCALENDAR

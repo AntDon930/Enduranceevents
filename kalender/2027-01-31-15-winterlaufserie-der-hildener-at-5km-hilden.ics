@@ -9,11 +9,11 @@ UID:2027-01-31-15-winterlaufserie-der-hildener-at-5km-hilden@antdon930.git
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:15. Winterlaufserie der Hildener AT
+SUMMARY:15. Winterlaufserie der Hildener AT – 5er Serie 5 km
 LOCATION:Hilden\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttp://www.hildener-at
- .de
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.hildenspor
+ t.de/de/startseite-winterlaufserie/
 TRANSP:TRANSPARENT
-URL:http://www.hildener-at.de
+URL:https://www.hildensport.de/de/startseite-winterlaufserie/
 END:VEVENT
 END:VCALENDAR

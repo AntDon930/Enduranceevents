@@ -10,9 +10,10 @@ DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:La Montée à Jean
 LOCATION:Martigny-Combe\, Schweiz
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.vs-timing.ch/d
- e-CH/Home/Event/262?fromResult=False
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.pellissierspor
+ t.ch/event-details/grand-prix-pellissier-ete-adultes-kids-2
 TRANSP:TRANSPARENT
-URL:https://www.vs-timing.ch/de-CH/Home/Event/262?fromResult=False
+URL:https://www.pellissiersport.ch/event-details/grand-prix-pellissier-ete
+ -adultes-kids-2
 END:VEVENT
 END:VCALENDAR

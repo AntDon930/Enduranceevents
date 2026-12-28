@@ -8,11 +8,10 @@ UID:2027-06-13-myeifelride-213km-mayen@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
-SUMMARY:MyEifelRide – Radmarathon 213 km (Termin vorläufig)
+SUMMARY:MyEifelRide – Radmarathon 213 km
 LOCATION:Mayen\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
- raße\nLänge: 213 km\nhttps://www.myeifelride.de/
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 213 km\nhttps://www.myeifel
+ ride.de/
 TRANSP:TRANSPARENT
 URL:https://www.myeifelride.de/
 END:VEVENT

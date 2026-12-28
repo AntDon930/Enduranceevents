@@ -8,13 +8,11 @@ UID:2027-03-13-ruhrtallauf-5km-frondenberg-ruhr@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Ruhrtallauf – 5 km Straßenlauf (Termin vorläufig)
+SUMMARY:Ruhrtallauf
 LOCATION:Fröndenberg/Ruhr\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
- aße\nLänge: 5 km\nhttps://vfl-froendenberg.de/ausschreibung-48-ruhrtallau
- f/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://vfl-froendenbe
+ rg.de/event/51-ruhrtallauf-mit-firmenlauf/
 TRANSP:TRANSPARENT
-URL:https://vfl-froendenberg.de/ausschreibung-48-ruhrtallauf/
+URL:https://vfl-froendenberg.de/event/51-ruhrtallauf-mit-firmenlauf/
 END:VEVENT
 END:VCALENDAR

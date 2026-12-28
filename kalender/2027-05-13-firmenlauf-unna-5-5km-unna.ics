@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-13-firmenlauf-unna-5-5km-unna@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Firmenlauf Unna
+LOCATION:Unna\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.5 km\nhttps://aok-firmenla
+ uf-unna.de/
+TRANSP:TRANSPARENT
+URL:https://aok-firmenlauf-unna.de/
+END:VEVENT
+END:VCALENDAR

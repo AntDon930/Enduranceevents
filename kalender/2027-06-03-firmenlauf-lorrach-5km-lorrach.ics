@@ -8,11 +8,10 @@ UID:2027-06-03-firmenlauf-lorrach-5km-lorrach@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
-SUMMARY:Firmenlauf Lörrach (Termin vorläufig)
+SUMMARY:Firmenlauf Lörrach
 LOCATION:Lörrach\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
- aße\nLänge: 5 km\nhttps://www.dhbf.de/better-move/firmenlauf/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.dhbf.de/be
+ tter-move/firmenlauf/
 TRANSP:TRANSPARENT
 URL:https://www.dhbf.de/better-move/firmenlauf/
 END:VEVENT

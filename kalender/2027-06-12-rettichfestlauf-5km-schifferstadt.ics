@@ -10,9 +10,10 @@ DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Rettichfestlauf – 5 Kilometer Lauf
 LOCATION:Schifferstadt\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://runtix.com/sts
- /10021/3236
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lc-schiffe
+ rstadt.de/rettichfestlauf/ausschreibung-rettichfestlauf/
 TRANSP:TRANSPARENT
-URL:https://runtix.com/sts/10021/3236
+URL:https://www.lc-schifferstadt.de/rettichfestlauf/ausschreibung-rettichf
+ estlauf/
 END:VEVENT
 END:VCALENDAR

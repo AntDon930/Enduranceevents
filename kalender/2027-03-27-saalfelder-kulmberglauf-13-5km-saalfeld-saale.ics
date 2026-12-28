@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-saalfelder-kulmberglauf-13-5km-saalfeld-saale@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Saalfelder Kulmberglauf – Hauptlauf
+LOCATION:Saalfeld/Saale\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 13.5 km\nhttps://www.saalfeld
+ er-lv.de/kulmberglauf
+TRANSP:TRANSPARENT
+URL:https://www.saalfelder-lv.de/kulmberglauf
+END:VEVENT
+END:VCALENDAR

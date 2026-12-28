@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Wienläuft Laufopening
 LOCATION:Wien\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/439406/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.wienlaeuf
+ t.at/de/newsshow-wienlaeuft-laufopening-2027
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/439406/
+URL:https://www.wienlaeuft.at/de/newsshow-wienlaeuft-laufopening-2027
 END:VEVENT
 END:VCALENDAR

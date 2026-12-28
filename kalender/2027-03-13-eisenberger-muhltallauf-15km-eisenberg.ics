@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Eisenberger Mühltallauf
 LOCATION:Eisenberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 15 km\nhttps://my.raceresult
- .com/434667/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 15 km\nhttps://www.muehltall
+ auf.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434667/
+URL:https://www.muehltallauf.de/
 END:VEVENT
 END:VCALENDAR

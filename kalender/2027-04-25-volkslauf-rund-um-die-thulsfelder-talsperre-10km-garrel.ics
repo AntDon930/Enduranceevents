@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Volkslauf "Rund um die Thülsfelder Talsperre"
 LOCATION:Garrel\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/439734/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://talsperrenvol
+ kslauf.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/439734/
+URL:https://talsperrenvolkslauf.de/
 END:VEVENT
 END:VCALENDAR

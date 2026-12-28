@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Dietersdorfer Wald- und Wiesenlauf
 LOCATION:Bad Loipersdorf\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 14 km\nhttps://my.raceresult
- .com/434132/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 14 km\nhttp://brunnenlauf.co
+ m
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434132/
+URL:http://brunnenlauf.com
 END:VEVENT
 END:VCALENDAR

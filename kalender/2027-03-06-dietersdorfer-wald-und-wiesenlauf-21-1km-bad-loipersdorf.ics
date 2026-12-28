@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Dietersdorfer Wald- und Wiesenlauf – Halbmarathon
 LOCATION:Bad Loipersdorf\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://my.raceresu
- lt.com/434132/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttp://brunnenlauf.
+ com
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434132/
+URL:http://brunnenlauf.com
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-05-45-rhein-volkslauf-maximiliansau-10km-worth-am-rhein@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:45. RHEIN-VOLKSLAUF Maximiliansau
+LOCATION:Wörth am Rhein\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.vlg-maxim
+ iliansau.de/rhein-volkslauf/
+TRANSP:TRANSPARENT
+URL:https://www.vlg-maximiliansau.de/rhein-volkslauf/
+END:VEVENT
+END:VCALENDAR

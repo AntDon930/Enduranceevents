@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-57-ebbser-koasa-marsch-8km-ebbs@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:57. Ebbser KOASA-Marsch
+LOCATION:Ebbs\, Österreich
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 8 km\nhttp://www.koasamarsch
+ .at
+TRANSP:TRANSPARENT
+URL:http://www.koasamarsch.at
+END:VEVENT
+END:VCALENDAR

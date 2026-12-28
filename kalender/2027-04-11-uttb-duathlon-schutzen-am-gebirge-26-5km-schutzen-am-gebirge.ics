@@ -9,11 +9,12 @@ UID:2027-04-11-uttb-duathlon-schutzen-am-gebirge-26-5km-schutzen-am-gebirg
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:UTTB Duathlon Schützen am Gebirge
+SUMMARY:UTTB Duathlon Schützen am Gebirge – Sprint 26\,5 km (5 km Laufen /
+  19 km Rad / 2\,5 km Laufen)
 LOCATION:Schützen am Gebirge\, Österreich
-DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 26.5 km\nhttps://www.tr
- iathlon-austria.at/de/service-termine
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 26.5 km\nhttps://uttb.a
+ t/duathlon/
 TRANSP:TRANSPARENT
-URL:https://www.triathlon-austria.at/de/service-termine
+URL:https://uttb.at/duathlon/
 END:VEVENT
 END:VCALENDAR

@@ -8,11 +8,10 @@ UID:2027-04-25-oberelbe-marathon-5km-dresden@antdon930.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:Oberelbe-Marathon – 5 km Lauf (Termin vorläufig)
+SUMMARY:Oberelbe-Marathon – 5 km Lauf
 LOCATION:Dresden\, Deutschland
-DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
- aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Laufen / Str
- aße\nLänge: 5 km\nhttps://www.oberelbe-marathon.de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.oberelbe-m
+ arathon.de/
 TRANSP:TRANSPARENT
 URL:https://www.oberelbe-marathon.de/
 END:VEVENT

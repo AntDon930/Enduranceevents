@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-gross-mimmelager-windmuhlenlauf-6-5km-badbergen@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Groß Mimmelager Windmühlenlauf – Jedermannlauf 6\,5 km
+LOCATION:Badbergen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6.5 km\nhttps://www.mimmelag
+ e.de/laufen/
+TRANSP:TRANSPARENT
+URL:https://www.mimmelage.de/laufen/
+END:VEVENT
+END:VCALENDAR

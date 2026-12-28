@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-05-7-stadt-amstetten-night-run-moststrassen-laufcup-6km-amstet
+ ten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:7. Stadt Amstetten Night Run (Moststraßen Laufcup) – Hauptlauf 6 k
+ m (4 × 1\,5 km)
+LOCATION:Amstetten\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.night-run.
+ at/
+TRANSP:TRANSPARENT
+URL:https://www.night-run.at/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-johanniterlauf-leuggern-10-6km-leuggern@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Johanniterlauf Leuggern – Panoramalauf 10\,6 km
+LOCATION:Leuggern\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.6 km\nhttps://johanniterl
+ auf.ch/
+TRANSP:TRANSPARENT
+URL:https://johanniterlauf.ch/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-rebound-germany-2027-160-9km-bockenheim-weinstrasse@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Rebound Germany 2027 – 100 Meilen (160\,9 km)
+LOCATION:Bockenheim / Weinstrasse\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 160.9 km\nhttps://www.nibel
+ ungen-gravel.de/reboundgermany
+TRANSP:TRANSPARENT
+URL:https://www.nibelungen-gravel.de/reboundgermany
+END:VEVENT
+END:VCALENDAR

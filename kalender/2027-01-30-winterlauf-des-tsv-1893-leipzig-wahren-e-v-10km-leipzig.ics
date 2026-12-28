@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Winterlauf des TSV 1893 Leipzig-Wahren e.V.
 LOCATION:Leipzig\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://baer-service.
- de/veranstaltung/WLL/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://tsv-1893-leip
+ zig-wahren.de/laufen/
 TRANSP:TRANSPARENT
-URL:https://baer-service.de/veranstaltung/WLL/
+URL:https://tsv-1893-leipzig-wahren.de/laufen/
 END:VEVENT
 END:VCALENDAR

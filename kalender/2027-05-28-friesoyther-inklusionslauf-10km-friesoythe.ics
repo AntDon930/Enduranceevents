@@ -11,11 +11,9 @@ DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Friesoyther Inklusionslauf – 10 km Lauf
 LOCATION:Friesoythe\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.laufmanag
- er.net/Anmeldung/Onlineportal20.php?Type=Ausschreibung&Stat=Ja&ID=Veranst
- altung/Jahr2027/Friesoythe/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://bbs-friesoyth
+ e.de/ags-projekte/inklusionslauf/
 TRANSP:TRANSPARENT
-URL:https://www.laufmanager.net/Anmeldung/Onlineportal20.php?Type=Ausschre
- ibung&Stat=Ja&ID=Veranstaltung/Jahr2027/Friesoythe/
+URL:https://bbs-friesoythe.de/ags-projekte/inklusionslauf/
 END:VEVENT
 END:VCALENDAR

@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Citylauf Geldern
 LOCATION:Geldern\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/440528/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://citylauf-gelde
+ rn.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/440528/
+URL:https://citylauf-geldern.de/
 END:VEVENT
 END:VCALENDAR

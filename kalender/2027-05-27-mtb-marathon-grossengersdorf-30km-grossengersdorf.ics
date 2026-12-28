@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:MTB-Marathon Großengersdorf – MTB-Marathon 30 km
 LOCATION:Großengersdorf\, Österreich
-DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 30 km\nhttps://www.tr
- i-team-musketiere.at/
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 30 km\nhttp://tri-tea
+ m-musketiere.at/
 TRANSP:TRANSPARENT
-URL:https://www.tri-team-musketiere.at/
+URL:http://tri-team-musketiere.at/
 END:VEVENT
 END:VCALENDAR
