@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-34', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-35', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -611,7 +611,7 @@
   /* Balken und Säulen in einer Farbe; der Wert steht immer daneben, die Länge zeigt nur das Verhältnis. */
   const balken = (paare, ziel) => { const max = Math.max(1, ...paare.map((x) => x[1])); return '<ul class="balken">' + paare.map((x) => '<li><a href="' + ziel + '"><span>' + esc(x[0]) + '</span><span class="spur"><i style="width:' + (x[1] / max * 100).toFixed(1) + '%"></i></span><b>' + x[1] + '</b></a></li>').join('') + '</ul>'; };
   /* Antippen wählt genau diese Art oder dieses Jahr aus. */
-  const betragsBalken = (paare, filter) => { const max = Math.max(1, ...paare.map((x) => x[1])); return '<ul class="balken betraege">' + paare.map((x) => '<li><button type="button" data-a="rechnungen-filtern" data-id="' + esc(filter + '/' + x[0]) + '"><span>' + esc(x[0]) + '</span><span class="spur"><i style="width:' + (x[1] / max * 100).toFixed(1) + '%"></i></span><b>' + esc(euro(x[1])) + '</b></button></li>').join('') + '</ul>'; };
+  const betragsBalken = (paare, filter, jahr) => { const max = Math.max(1, ...paare.map((x) => x[1])); return '<ul class="balken betraege">' + paare.map((x) => '<li><button type="button" data-a="rechnungen-filtern" data-id="' + esc(filter + '/' + x[0]) + '"' + (jahr ? ' data-jahr="' + esc(jahr) + '"' : '') + '><span>' + esc(x[0]) + '</span><span class="spur"><i style="width:' + (x[1] / max * 100).toFixed(1) + '%"></i></span><b>' + esc(euro(x[1])) + '</b></button></li>').join('') + (jahr ? '<li class="gesamt"><span>Gesamt</span><b>' + esc(euro(Math.round(paare.reduce((n, x) => n + x[1], 0) * 100) / 100)) + '</b></li>' : '') + '</ul>'; };
   function saeulen(paare, ziel) {
     const max = Math.max(1, ...paare.map((x) => x[1]));
     return '<ul class="saeulen">' + paare.map((x) => { const info = x[2] + ': ' + euro(x[1]) + ', ' + anzahlRechnungen(x[3]); return '<li><a href="' + ziel + '" title="' + esc(info) + '" aria-label="' + esc(info) + '"><b>' + esc(Math.round(x[1]).toLocaleString('de-DE')) + '</b><i style="height:' + (x[1] / max * 120).toFixed(1) + 'px"></i><span>' + esc(x[0]) + '</span></a></li>'; }).join('') + '</ul>';
@@ -728,13 +728,14 @@
     rechnungen(hId) {
       if (ich.rolle !== 'vermieter' || (hId && !meineHaeuser().some((h) => h.id === hId))) return SEITEN.fehlt();
       const a = rechnungsAuswahl(hId), wahl = (k, name, opt, wert) => '<label><span>' + name + '</span><select class="filter" data-filter="' + k + '">' + opt.map((o) => '<option value="' + esc(o[0]) + '"' + (o[0] === wert ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select></label>';
-      const nachArt = summeJe(a.rs, rechnungsArt).sort((x, y) => y[1] - x[1]), nachJahr = summeJe(a.rs, D.jahrVon).sort((x, y) => (x[0] < y[0] ? 1 : -1));
+      /* Nach Art gilt immer ein Jahr: das gewählte, sonst das laufende. Alle Jahre zusammen sagen nichts über die Kosten. */
+      const artJahr = a.jahr || a.jahre.find((j) => j <= heute().slice(0, 4)) || heute().slice(0, 4), nachArt = summeJe(a.rs.filter((r) => D.jahrVon(r) === artJahr), rechnungsArt).sort((x, y) => y[1] - x[1]), nachJahr = summeJe(a.rs, D.jahrVon).sort((x, y) => (x[0] < y[0] ? 1 : -1));
       const offen1 = a.rs.filter((r) => !r.bezahlt && !anteilig(r)), hausKosten = a.rs.filter(anteilig), hs = meineHaeuser().filter((h) => a.rs.some((r) => r.haus === h.id));
       return seite('Rechnungen', 'Alle Kosten der Immobilien auf einen Blick', knopf('rechnung', 'Eigene Kosten eintragen', { i: I.plus, id: hId || '' }) + (a.rs.length ? knopf('rechnungen-laden', 'Liste herunterladen', { id: hId || '', k: 'knopf zwei' }) : '')) +
         '<div class="auswahl">' + wahl('r-haus', 'Haus', [['', 'Alle Häuser']].concat(meineHaeuser().map((h) => [h.id, hausName(h)])), a.haus) + wahl('r-wohnung', 'Gehört zu', [['', 'Alles'], ['haus', 'Ganzes Haus, mein Anteil'], ['eigen', 'Selbst eingetragen']].concat(a.ws.map((id) => { const w = finde(S.wohnungen, id), p = mieterVon(id); return [id, (p ? p.name : 'Zurzeit frei') + ', ' + (a.haus ? '' : hausName(hausVon(w.haus)) + ', ') + w.lage]; })), a.wohnung) + wahl('r-jahr', 'Jahr', [['', 'Alle Jahre']].concat(a.jahre.map((j) => [j, j])), a.jahr) + wahl('r-art', 'Art', [['', 'Alle Arten']].concat(RECHNUNGSARTEN.filter((x) => a.alle.some((r) => rechnungsArt(r) === x)).map((x) => [x, x])), a.art) +
         wahl('r-sort', 'Sortieren', [['haus', 'Nach Haus'], ['neu', 'Neueste zuerst'], ['alt', 'Älteste zuerst']], a.sort) + '</div>' +
         '<div class="summen"><div><b>' + esc(euro(summeVon(a.rs))) + '</b><span>' + anzahlRechnungen(a.rs.length) + '</span></div><div><b>' + esc(euro(summeVon(hausKosten))) + '</b><span>davon Anteil an Hauskosten</span></div><div><b>' + esc(euro(summeVon(a.rs.filter((r) => r.eigen)))) + '</b><span>davon selbst eingetragen</span></div><div><b>' + esc(euro(summeVon(offen1))) + '</b><span>noch offen</span></div></div>' +
-        (nachArt.length > 1 || nachJahr.length > 1 ? '<div class="spalten">' + (nachArt.length > 1 ? abschnitt('Nach Art', betragsBalken(nachArt, 'r-art')) : '') + (nachJahr.length > 1 ? abschnitt('Nach Jahr', betragsBalken(nachJahr, 'r-jahr')) : '') + '</div>' : '') +
+        (nachArt.length || nachJahr.length > 1 ? '<div class="spalten">' + (nachArt.length ? abschnitt('Nach Art ' + artJahr, betragsBalken(nachArt, 'r-art', artJahr)) : '') + (nachJahr.length > 1 ? abschnitt('Nach Jahr', betragsBalken(nachJahr, 'r-jahr')) : '') + '</div>' : '') +
         (a.sort === 'haus' && hs.length ? hs.slice().sort((x, y) => hausName(x).localeCompare(hausName(y), 'de')).map((h) => { const rs = a.rs.filter((r) => r.haus === h.id); return abschnitt(hausName(h), '<div class="wege"><a class="kontaktweg" href="#/kosten/' + esc(h.id) + (a.jahr ? '/' + a.jahr : '') + '">' + I.abrechnung + 'Hauskosten je Jahr</a></div>' + liste(rs.map((r) => rechnungZeile(r)), ''), '<span class="spalte">' + esc(euro(summeVon(rs))) + '</span>'); }).join('')
           : '<section>' + liste(a.rs.map((r) => rechnungZeile(r, true)), 'Keine Rechnungen in dieser Auswahl.') + '</section>');
     },
@@ -1803,7 +1804,7 @@
       const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
     },
     /* Eine Tabelle für Excel oder den Steuerberater: genau die Zeilen, die gerade zu sehen sind. */
-    'rechnungen-filtern'(kennung) { const i = kennung.indexOf('/'), k = kennung.slice(0, i); statusFilter[k] = kennung.slice(i + 1); zeichne(); app.querySelector('[data-filter="' + k + '"]').focus({ preventScroll: true }); },
+    'rechnungen-filtern'(kennung, el) { if (el && el.dataset.jahr) statusFilter['r-jahr'] = el.dataset.jahr; const i = kennung.indexOf('/'), k = kennung.slice(0, i); statusFilter[k] = kennung.slice(i + 1); zeichne(); app.querySelector('[data-filter="' + k + '"]').focus({ preventScroll: true }); },
     'rechnungen-laden'(hId) {
       if (ich.rolle !== 'vermieter') return;
       const a = rechnungsAuswahl(hId), zelle = (x) => '"' + String(x).replace(/^[=+\-@\t]/, "'$&").replace(/"/g, '""') + '"', zahl = (b) => b.toFixed(2).replace('.', ',');

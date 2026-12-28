@@ -289,9 +289,9 @@
     mieter('fendt', 'Omar Fendt', 'l4', '1983-01-25', '2019-03-01', 1290, 255, 'familie');
     mieter('lohse', 'Greta Lohse', 'l5', '1957-07-03', '2009-11-01', 870, 230, 'frau');
     mieter('novak', 'Petr Novak', 'l8', '1996-01-30', '2024-08-01', 1420, 260, 'paar');
-    mieter('lang', 'Christine Lang', 'a1', '1959-09-08', '2012-04-01', 760, 185, 'frau');
+    mieter('langc', 'Christine Lang', 'a1', '1959-09-08', '2012-04-01', 760, 185, 'frau');
     mieter('yilmaz', 'Deniz Yilmaz', 'a3', '1984-11-02', '2019-10-01', 890, 190, 'familie');
-    mieter('sommer', 'Ruth Sommer', 'a4', '1972-05-19', '2018-06-01', 1120, 230, 'paar');
+    mieter('sommerr', 'Ruth Sommer', 'a4', '1972-05-19', '2018-06-01', 1120, 230, 'paar');
     mieter('grau', 'Felix Grau', 'k1', '1990-08-27', '2021-12-01', 1010, 210, 'mann');
     mieter('winter', 'Ella Winter', 'k2', '1986-04-06', '2017-05-01', 1090, 225, 'familie');
     mieter('ostler', 'Bernd Ostler', 'k4', '1964-12-12', '2011-08-01', 940, 225, '');

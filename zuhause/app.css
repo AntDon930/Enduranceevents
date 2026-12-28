@@ -232,6 +232,7 @@ span.abhaken.rot-text svg { color: var(--rot-text); }
 .balken .spur { border-left: 1.5px solid var(--blau); }
 .balken a:hover i, .saeulen a:hover i { background: var(--blau); }
 .balken button { display: grid; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; text-align: left; cursor: pointer; grid-template-columns: 9.5rem minmax(0, 1fr) 6rem; }
+.balken .gesamt { display: flex; justify-content: space-between; align-items: center; min-height: 44px; margin-top: 4px; border-top: 1.5px solid var(--blau); font-weight: 650; }
 .balken button:hover i { background: var(--blau); }
 .saeulen { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: end; min-height: 190px; padding-top: 14px; }
 .saeulen a { display: block; text-align: center; text-decoration: none; }

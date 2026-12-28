@@ -22,6 +22,7 @@ const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m 
 const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);
 
 /* Verweise der Beispieldaten */
+Object.keys(S).filter((k) => Array.isArray(S[k])).forEach((k) => assert.strictEqual(new Set(S[k].map((x) => x.id)).size, S[k].length, 'Kennung doppelt in ' + k));
 S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); assert.strictEqual(p(w.vermieter).rolle, 'vermieter'); });
 [...S.meldungen, ...S.protokoll, ...S.dokumente].forEach((x) => { if (x.wohnung) assert.strictEqual(S.wohnungen.find((w) => w.id === x.wohnung).haus, x.haus, x.id); });
 
