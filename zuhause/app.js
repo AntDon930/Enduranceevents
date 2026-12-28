@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const D = window.ZuhauseDaten, R = window.ZuhauseRechte;
-  const SPEICHER = 'zuhause-demo-22', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
+  const SPEICHER = 'zuhause-demo-23', WER = 'zuhause-wer-1', ANSICHT = 'zuhause-ansicht-1';
   const app = document.getElementById('app'), blatt = document.getElementById('blatt'), hinweisEl = document.getElementById('hinweis');
 
   /* ---------- Zustand ---------- */
@@ -266,7 +266,7 @@
   const zahltName = (k) => (ZAHLT.find((z) => z[0] === k) || ZAHLT[0])[1];
   const zahltFeld = (m, label) => ({ n: 'zahlt', typ: 'wahl', label: label, opt: ZAHLT.filter((z) => m.wohnung || z[0] !== 'vermieter'), wert: m.zahlt || (m.wohnung ? 'vermieter' : 'gemeinschaft') });
   const ungelesen = (m) => (m.neuFuer || []).includes(ich.id);
-  const marke = (m) => { if (ungelesen(m)) return nurInfo(m) ? '<span class="status">Neu</span>' : '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); return '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; };
+  const marke = (m) => { if (ungelesen(m)) return nurInfo(m) ? NEU : '<span class="status rot">Neue Nachricht</span>'; const s = statusVon(m); return '<span class="status ' + s[1] + '">' + esc(s[0]) + '</span>'; };
   /* Steht fest, wann jemand kommt, lesen es alle, die die Meldung sehen. */
   const zeitVon = (m) => { const t = offen(m) && !m.fertig && besuchZu(m); return t ? 'Termin ' + wann(t.start) : wann(m.zeit); };
   /* Firmen ohne Zugang können nichts melden, dann nimmt die Hausverwaltung die Arbeit ab. */
@@ -298,10 +298,13 @@
   const neuFuerMich = (t) => ['mieter', 'vermieter'].includes(ich.rolle) && !!t.angelegt && !(S.gesehen[ich.id] || []).includes(t.id);
   function terminZeile(t, mitHaus) {
     const d = alsDatum(t.start);
-    return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start)) + '</small></div>' + (neuFuerMich(t) ? '<span class="status">Neu</span>' : '') + I.weiter + '</button>';
+    return '<button type="button" class="zeile" data-a="termin" data-id="' + esc(t.id) + '"><span class="tag-blatt" aria-hidden="true"><small>' + esc(d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', '')) + '</small>' + d.getDate() + '</span><div><b>' + esc(t.titel) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.start)) + '</small></div>' + (neuFuerMich(t) ? NEU : '') + I.weiter + '</button>';
   }
   const terminListe = (hId, rechts) => abschnitt('Termine', liste(termine(hId).slice(0, hId ? 20 : 8).map((t) => terminZeile(t, !hId)), 'Keine Termine geplant.'), rechts);
-  const dokumentZeile = (d, mitOrt) => '<button type="button" class="zeile" data-a="dokument" data-id="' + esc(d.id) + '">' + I.dokument + '<div><b>' + esc(d.titel) + '</b><small>' + esc((mitOrt ? ortVon(d) + ' · ' : '') + (R.hausDokument(d) && !d.titel.startsWith(d.art) ? d.art + ' · ' : '') + datum(d.datum) + (d.von === ich.id ? ' · von mir' : '')) + '</small></div>' + '</button>';
+  /* Der Mieter sieht an einem frisch abgelegten Dokument „Neu“, bis er es geöffnet hat. Aushänge fürs Haus von vor dem Einzug zählen nicht. */
+  const neuesDokument = (d) => ich.rolle === 'mieter' && !!d.neu && !d.meldung && d.von !== ich.id && !(R.hausDokument(d) && ich.seit > d.datum) && !(S.gesehen[ich.id] || []).includes(d.id);
+  const NEU = '<span class="status neu">Neu</span>';
+  const dokumentZeile = (d, mitOrt) => '<button type="button" class="zeile" data-a="dokument" data-id="' + esc(d.id) + '">' + I.dokument + '<div><b>' + esc(d.titel) + '</b><small>' + esc((mitOrt ? ortVon(d) + ' · ' : '') + (R.hausDokument(d) && !d.titel.startsWith(d.art) ? d.art + ' · ' : '') + datum(d.datum) + (d.von === ich.id ? ' · von mir' : '')) + '</small></div>' + (neuesDokument(d) ? NEU : '') + '</button>';
   function todoZeile(t, mitHaus) {
     const spaet = t.faellig < heute(), l = leistungVon(t);
     return '<div class="zeile">' + (l && l.termin ? '<span class="abhaken">' + I.kalender + '</span>' : '<button type="button" class="abhaken" data-a="todo-fertig" data-id="' + esc(t.id) + '" aria-label="' + esc(t.text) + ' erledigt"><span>' + I.haken + '</span></button>') + (R.verwalten(ich) ? '<a class="ziel" href="#/todo/' + esc(t.id) + '">' : '<div>') + '<b>' + esc(t.text) + '</b><small>' + (mitHaus ? esc(hausName(hausVon(t.haus))) + ' · ' : '') + '<span class="' + (spaet ? 'rot-text' : '') + '">' + esc((spaet ? 'Überfällig seit ' : '') + wann(t.faellig)) + '</span> · ' + esc(rhythmusText(t.rhythmus)) + (t.foto ? ' · mit Foto' : '') + (R.verwalten(ich) && t.fuer === 'hausmeister' && hausVon(t.haus).hausmeister ? ' · Hausmeister' : '') + '</small>' + (R.verwalten(ich) ? '</a>' + I.weiter : '</div>') + '</div>';
@@ -446,7 +449,7 @@
     if (sort === 'haus') rs.sort((a, b) => hausName(hausVon(a.haus)).localeCompare(hausName(hausVon(b.haus)), 'de') || (a.datum < b.datum ? 1 : -1));
     return { alle: alle, jahre: jahre, haus: haus, jahr: jahr, sort: sort, rs: rs };
   }
-  const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const n = ordnerInhalt(o[0], wId).length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
+  const kacheln = (wId) => '<ul class="kacheln">' + ORDNER.map((o) => { const ds = ordnerInhalt(o[0], wId), n = ds.length; return '<li><a href="#/dokumente/' + o[0] + (wId ? '/' + esc(wId) : '') + '"><span class="kachel">' + o[2] + (ds.some(neuesDokument) ? NEU : '') + '</span><b>' + o[1] + '</b><small>' + (n === 1 ? '1 Dokument' : n + ' Dokumente') + '</small></a></li>'; }).join('') + '</ul>';
   /* In der Übersicht eine Zeile; entschieden wird erst auf der Seite der Meldung, bei allen Angaben. */
   const freigabeZeile = (m) => '<a class="wartet" href="#/meldung/' + esc(m.id) + '"><b>Freigabe nötig</b><span>' + esc(m.titel) + '</span><b class="preis">' + esc(euro(m.kosten)) + '</b>' + I.weiter + '</a>';
   const freigabeFrage = (m) => '<p>Die Hausverwaltung bittet um Freigabe von <b>' + esc(euro(m.kosten)) + '</b>' + (m.firma ? ' für ' + esc(m.firma) : '') + '.</p><div class="knoepfe">' + knopf('freigeben', 'Freigeben', { id: m.id }) + knopf('ablehnen', 'Nicht einverstanden', { id: m.id, k: 'knopf zwei' }) + '</div>';
@@ -458,7 +461,7 @@
       if (ich.rolle === 'mieter') {
         const w = finde(S.wohnungen, ich.wohnung);
         if (!w) return seite('Hallo ' + vorname, 'Dieser Zugang gehört zu keiner Wohnung mehr.');
-        const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id || betrifft(m)), neueDokumente = hausDokumente(w.haus).filter((d) => d.datum >= D.tag(-30));
+        const h = hausVon(w.haus), meine = meldungen().filter((m) => m.von === ich.id || m.mieter === ich.id || betrifft(m)), neueDokumente = dokumente((d) => neuesDokument(d) || (R.hausDokument(d) && d.haus === w.haus && d.datum >= D.tag(-30)));
         return seiteHaus(h, 'Hallo ' + vorname, h.strasse + ' ' + h.nr + ', ' + w.lage) +
           '<div class="spalten"><div class="melden">' + meldungsListe('Meine Meldungen', meine, 'Noch nichts gemeldet.') + knopf('melden', 'Schaden melden', { k: 'knopf zwei' }) + '</div>' +
           '<div>' + (termine().length ? terminListe(w.haus) : '') + (R.haus(S, ich, w.haus) ? hausprotokoll(w.haus, 5, meine) : '') + (neueDokumente.length ? abschnitt('Aktuelle Dokumente', liste(neueDokumente.map((d) => dokumentZeile(d)), '')) : '') + '</div></div>';
@@ -784,11 +787,11 @@
       const name = Object.prototype.hasOwnProperty.call(SEITEN, teile[0]) ? teile[0] : 'fehlt', punkte = NAV[ich.rolle];
       const erlaubt = punkte.some((p) => p[0] === name) || (name === 'dokumente' ? teile[2] : GEHOERT[name]);
       const post = meldungen().filter((m) => (ungelesen(m) && !nurInfo(m)) || (offen(m) && m.rueckfrage && m.rueckfrage.an === ich.id));
-      const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : ich.rolle === 'mieter' ? post.length : R.arbeitet(ich) ? todos((t) => t.faellig < heute()).length + meldungen().filter((m) => offen(m) && !m.fertig).length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => dran(m) || ungelesen(m)).length : post.length, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 };
+      const zahl = { start: ich.rolle === 'vermieter' ? freigaben().length : ich.rolle === 'mieter' ? post.length : R.arbeitet(ich) ? todos((t) => t.faellig < heute()).length + meldungen().filter((m) => offen(m) && !m.fertig).length : 0, meldungen: R.verwalten(ich) ? S.meldungen.filter((m) => dran(m) || ungelesen(m)).length : post.length, todos: R.verwalten(ich) ? todos((t) => t.faellig < heute()).length : 0 }, neue = dokumente(neuesDokument).length;
       const offeneSeite = name === 'meldung' && finde(S.meldungen, teile[1]);
       const aktiv = (ich.rolle === 'mieter' || R.arbeitet(ich)) && name === 'meldung' ? 'start' : offeneSeite && nurInfo(offeneSeite) ? 'haeuser' : name === 'dokumente' && !teile[2] ? name : GEHOERT[name] || name;
       app.innerHTML = '<div class="rahmen"><header class="kopf"><a class="marke" href="#/start">' + MARKE + 'Zuhause</a><button type="button" class="wer" data-a="konto">' + I.wechsel + '<span>' + esc(ich.name) + '<small>' + rolleVon(ich) + '</small></span></button></header><div class="seite"><nav class="nav" aria-label="Hauptmenü">' +
-        punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : '') + '</a>').join('') +
+        punkte.map((p) => '<a href="#/' + p[0] + '"' + (aktiv === p[0] ? ' aria-current="page"' : '') + '>' + p[2] + '<span>' + p[1] + '</span>' + (zahl[p[0]] ? '<span class="punkt" aria-label="' + zahl[p[0]] + ' offen">' + zahl[p[0]] + '</span>' : p[0] === 'dokumente' && neue ? '<span class="punkt still" aria-label="' + neue + ' neu">' + neue + '</span>' : '') + '</a>').join('') +
         '</nav></div><main>' + (erlaubt ? SEITEN[name](teile[1], teile[2]) : SEITEN.fehlt()) + '</main></div>';
       if (offeneSeite && ungelesen(offeneSeite)) { offeneSeite.neuFuer = offeneSeite.neuFuer.filter((p) => p !== ich.id); schreib(SPEICHER, JSON.stringify(S)); }
       const h1 = app.querySelector('h1');
@@ -1314,7 +1317,7 @@
         if (abrechnung && !(Number.isInteger(jahr) && jahr >= 1990 && jahr <= 2100)) return 'Bitte das Jahr prüfen.';
         const datei = await dateiInhalt(f.datei);
         const w = finde(S.wohnungen, m ? ich.wohnung : f.ort.split('/')[1]);
-        aendern(() => S.dokumente.push({ id: neueId('d'), haus: w.haus, wohnung: w.id, mieter: m ? ich.id : mieterVon(w.id).id, titel: f.titel || f.art + (abrechnung ? ' ' + jahr : ''), art: f.art, jahr: abrechnung ? jahr : undefined, datum: heute(), von: ich.id, datei: datei.name, inhalt: datei.inhalt }), m ? 'Hochgeladen' : 'Hochgeladen. Der Mieter sieht es unter Dokumente.');
+        aendern(() => S.dokumente.push({ id: neueId('d'), haus: w.haus, wohnung: w.id, mieter: m ? ich.id : mieterVon(w.id).id, titel: f.titel || f.art + (abrechnung ? ' ' + jahr : ''), art: f.art, jahr: abrechnung ? jahr : undefined, datum: heute(), von: ich.id, neu: true, datei: datei.name, inhalt: datei.inhalt }), m ? 'Hochgeladen' : 'Hochgeladen. Der Mieter sieht es unter Dokumente.');
       }, (form) => { if (!m) ortNeu(form); form.querySelector('[data-feld=jahr]').hidden = form.elements.art.value !== 'Jahresabrechnung'; });
     },
     'haus-dokument'(hId) {
@@ -1326,7 +1329,7 @@
         { n: 'fuer', typ: 'wahl', label: 'Wer sieht es?', opt: [['alle', 'Alle im Haus, auch die Mieter'], ['vermieter', 'Nur Vermieter und Verwaltung']] }, { n: 'datei', typ: 'datei', label: 'Datei', pflicht: true, hilfe: DATEIHILFE }], 'Hochladen', async (f) => {
         const datei = await dateiInhalt(f.datei);
         const thema = f.art === 'Angebot' || f.art === 'Empfehlung' ? themen.find((t) => t.toLowerCase() === f.thema.toLowerCase()) || f.thema : undefined;
-        aendern(() => S.dokumente.push({ id: neueId('d'), haus: hId, thema: thema, titel: f.titel || datei.name.replace(/\.[^.]+$/, ''), art: f.art, fuer: f.fuer, datum: heute(), von: ich.id, datei: datei.name, inhalt: datei.inhalt }), f.fuer === 'alle' ? 'Hochgeladen. Alle im Haus sehen es.' : 'Hochgeladen');
+        aendern(() => S.dokumente.push({ id: neueId('d'), haus: hId, thema: thema, titel: f.titel || datei.name.replace(/\.[^.]+$/, ''), art: f.art, fuer: f.fuer, datum: heute(), von: ich.id, neu: true, datei: datei.name, inhalt: datei.inhalt }), f.fuer === 'alle' ? 'Hochgeladen. Alle im Haus sehen es.' : 'Hochgeladen');
       }, (form) => {
         const art = form.elements.art.value, massnahme = art === 'Angebot' || art === 'Empfehlung';
         form.querySelector('[data-feld=thema]').hidden = !massnahme;
@@ -1391,6 +1394,7 @@
     },
     dokument(id) {
       const d = finde(S.dokumente, id); if (!d || !R.dokument(S, ich, d)) return;
+      if (neuesDokument(d)) aendern(() => { S.gesehen[ich.id] = (S.gesehen[ich.id] || []).concat(d.id); });
       const von = finde(S.personen, d.von);
       let datei = '<p class="leise">Beispiel ohne Datei. Selbst hochgeladene Dokumente lassen sich hier öffnen.</p>';
       if (d.auszug) datei = '<h3 class="kalender-titel">Das Wichtigste</h3>' + angaben(d.auszug) + '<p class="klein leise">Muster für die Vorführung, kein echter Vertrag.</p>';

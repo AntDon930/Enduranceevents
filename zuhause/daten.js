@@ -257,7 +257,7 @@
         { id: 'd23', haus: 'a', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-01-01', von: 'brandt', auszug: vertrag('30 €') },
         { id: 'd24', haus: 'k', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-04-01', von: 'brandt', auszug: vertrag('28 €') },
         { id: 'd21', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Protokoll Heizungsbau Klein', art: 'Protokoll', datum: tag(-2), von: 'brandt' },
-        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt' },
+        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt', neu: true },
         { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd18', haus: 'l', thema: 'Dach erneuern', titel: 'Vergleich der Angebote mit Empfehlung', art: 'Empfehlung', fuer: 'vermieter', datum: tag(-6), von: 'brandt' },
         { id: 'd19', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Dachdeckerei Nord', art: 'Angebot', fuer: 'vermieter', datum: tag(-12), von: 'brandt' },
