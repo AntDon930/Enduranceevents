@@ -125,13 +125,6 @@
       return x.seite('Eigentümer', x.hausName(h) + ', ' + je.length + (je.length === 1 ? ' Eigentümer' : ' Eigentümer, ') + (je.length === 1 ? '' : ws.length + ' Einheiten'), x.werkzeuge('seite-pdf', '')) + je.filter((id) => v || id === x.ich.id).map((id) => { const p = finde(x.S.personen, id), eigene = ws.filter((w) => w.vermieter === id); return x.abschnitt(p ? p.name : 'Ohne Namen', tafel(['Einheit', 'Miteigentumsanteil', 'Wohnfläche'], eigene.map((w) => [w.lage, z(w.mea || 0) + '/' + z(nenner), w.qm ? z(w.qm) + ' m²' : '']).concat([summe(['Zusammen', z(eigene.reduce((n, w) => n + (w.mea || 0), 0)) + '/' + z(nenner), ''])])) + (v && p ? '<div class="wege">' + x.anrufen(p) + x.mailen(p) + '</div>' : '')); }).join('');
     }
 
-    /* Auf der Übersicht des Hauses: je eigene Wohnung das Wichtigste, mit einem Tipp geht es weiter. */
-    function blick(h) {
-      if (!R.weg(x.S, x.ich, h.id)) return '';
-      const ws = meine(W.einheiten(x.S, h.id).map((w) => ({ wohnung: w.id, vermieter: w.vermieter }))), hg = W.hausgeld(x.S, h.id, dieses(), x.heute()), rl = W.ruecklageJe(x.S, h.id); if (!hg && !rl) return '';
-      return x.abschnitt('Meine Wohnungen', tafel(['Wohnung', 'Hausgeld im Monat', 'Offen', 'Anteil Rücklage'], ws.map((z) => { const g = (hg || []).find((y) => y.wohnung === z.wohnung), i = rl ? rl.einheiten.findIndex((y) => y.id === z.wohnung) : -1; return mitName([wohnung(z.wohnung).lage, g ? geld(g.monat) : '–', { html: g ? g.offen > 0 ? '<b class="rot-text">' + geld(g.offen) + '</b>' : '0,00' : '–' }, i < 0 ? '–' : geld(rl.anteile[i])], dazu(z.wohnung)); }), true) + '<p class="textwege"><a class="textknopf" href="' + link(h.id, 'hausgeld') + '">Hausgeld</a><a class="textknopf" href="' + link(h.id, 'ruecklage') + '">Rücklage</a></p>', EURO);
-    }
-
     const SEITEN = { plan: plan, hausgeld: hausgeld, ruecklage: ruecklage, abrechnung: abrechnung, versammlung: versammlung, eigentuemer: eigentuemer };
 
     /* ---------- PDF ---------- */
@@ -295,6 +288,6 @@
       'beschluss-vermerk'(id) { const b0 = finde(x.S.beschluesse, id); if (!b0 || !darf(b0.haus)) return; x.formular('Vermerk zu Nr. ' + b0.nr, [{ n: 'vermerk', label: 'Vermerk', wert: b0.vermerk, hilfe: 'Zum Beispiel: angefochten am …, aufgehoben am …' }], 'Speichern', (f) => { const b = finde(x.S.beschluesse, id); if (!b) return x.VERALTET; x.aendern(() => { b.vermerk = f.vermerk || undefined; }, 'Gespeichert'); }); }
     };
 
-    return { reiter: reiter, leiste: leiste, gewaehlt: gewaehlt, blick: blick, seitenPdf: seitenPdf, seite: (hId, r, jahr) => { const h = finde(x.S.haeuser, hId); return h && R.weg(x.S, x.ich, hId) && SEITEN[r] ? SEITEN[r](h, jahr) : null; }, aktionen: A };
+    return { reiter: reiter, leiste: leiste, gewaehlt: gewaehlt, seitenPdf: seitenPdf, seite: (hId, r, jahr) => { const h = finde(x.S.haeuser, hId); return h && R.weg(x.S, x.ich, hId) && SEITEN[r] ? SEITEN[r](h, jahr) : null; }, aktionen: A };
   };
 })();
