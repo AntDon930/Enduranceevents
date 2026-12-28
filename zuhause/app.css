@@ -41,7 +41,12 @@ p + .knoepfe { margin-top: 14px; }
 .tuer { min-height: 100vh; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
 .tuer-bild { background: var(--blau); padding: 24px 24px 0; display: flex; flex-direction: column; align-items: center; gap: 18px; overflow: hidden; }
 .tuer-bild .fassade { width: min(100%, 330px); }
-.tuer-bild .fassade svg { max-height: 34vh; width: 100%; }
+.tuer-marke { width: 100%; max-width: 520px; color: #fff; }
+.tuer-name { display: flex; align-items: center; gap: 12px; font-size: 1.375rem; font-weight: 650; }
+.tuer-name svg { width: 38px; height: 38px; flex: none; }
+.tuer-slogan { margin-top: 12px; font-size: clamp(1.75rem, 4.2vw, 3.25rem); font-weight: 650; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.tuer-unter { margin-top: 10px; color: #C9DDEB; font-size: 1.0625rem; }
+.tuer-bild .fassade svg { max-height: 22vh; width: 100%; }
 .tuer-wahl { padding: 28px 24px calc(28px + env(safe-area-inset-bottom)); width: 100%; max-width: 480px; margin: 0 auto; }
 .tuer-wahl > p { margin: 8px 0 20px; }
 .rollen { display: grid; gap: 10px; }
@@ -330,9 +335,13 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 }
 @media (min-width: 900px) {
   .tuer { grid-template-rows: minmax(100vh, auto); grid-template-rows: minmax(100dvh, auto); grid-template-columns: 1.1fr 1fr; }
-  .tuer-bild { justify-content: flex-end; padding: 48px 48px 0; }
+  .tuer-bild { justify-content: space-between; gap: 32px; padding: 48px 48px 0; }
+  .tuer-name { font-size: 1.75rem; }
+  .tuer-name svg { width: 52px; height: 52px; }
+  .tuer-slogan { margin-top: 28px; }
+  .tuer-unter { margin-top: 16px; font-size: 1.1875rem; }
   .tuer-bild .fassade { width: min(100%, 520px); }
-  .tuer-bild .fassade svg { max-height: 78vh; }
+  .tuer-bild .fassade svg { max-height: 50vh; }
   .tuer-wahl { align-self: center; padding: 48px; max-width: 560px; }
   .rahmen { display: grid; grid-template-columns: 236px minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: 100vh; }
   .kopf { grid-column: 1; grid-row: 1; position: static; flex-direction: column; align-items: stretch; gap: 14px; padding: 22px 16px 18px; }
