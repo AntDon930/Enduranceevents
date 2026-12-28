@@ -14,6 +14,7 @@ const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|app\.js
   '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
 if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
 const html = fs.readFileSync(seite, 'utf8');
+assert(/address=no/.test(html) && /nointentdetection/.test(html), 'Adresserkennung der Browser muss aus sein');
 assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
 assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 4);
 
