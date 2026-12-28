@@ -155,7 +155,7 @@
   const vertrag = (gebuehr) => [['Laufzeit', '3 Jahre, danach jährlich kündbar'], ['Vergütung', gebuehr + ' je Wohnung und Monat'], ['Aufgaben', 'Meldungen, Handwerker, Hausreinigung, Winterdienst, Termine und Abrechnung'],
     ['Freigabe', 'Bis 250 € beauftragt die Verwaltung selbst, darüber gibt der Vermieter frei'], ['Freigabeweg', 'Über die App oder in Textform, zum Beispiel per E-Mail'], ['Notfälle', 'Die Verwaltung darf sofort beauftragen und informiert danach']];
 
-  /* Weitere Rechnungen für die Vorführung: [Haus, Wohnung, Meldung, Firma, Leistung, Positionen netto, vor wie vielen Tagen, bezahlt, ohne Umsatzsteuer, Art, vom Vermieter selbst eingetragen] */
+  /* Weitere Rechnungen für die Vorführung: [Haus, Wohnung, Meldung, Firma, Leistung, Positionen netto, vor wie vielen Tagen oder Datum, bezahlt, ohne Umsatzsteuer, Art, vom Vermieter selbst eingetragen] */
   const RECHNUNGEN = [
     ['l', null, null, 'Elektro Lang', 'Klingelanlage repariert', [['Klingelplatte ersetzt', 145], ['Arbeitszeit, 2 Stunden', 124], ['Anfahrt', 35]], 12, false],
     ['l', null, null, 'Schlosserei Adler', 'Türschließer eingestellt', [['Türschließer geprüft und eingestellt', 78], ['Anfahrt', 35]], 41, true],
@@ -176,7 +176,9 @@
     ['a', 'a2', null, 'Küchenstudio Brand', 'Backofen ersetzt', [['Backofen', 489], ['Einbau', 85]], 225, true, false, 'Einrichtung'],
     ['l', 'l3', null, 'Stadtkasse', 'Grundsteuer für ein Quartal', [['Grundsteuer', 82]], 44, true, true, 'Steuern, Gebühren', 'seidl'],
     ['a', 'a2', null, 'Stadtkasse', 'Grundsteuer für ein Quartal', [['Grundsteuer', 74]], 44, true, true, 'Steuern, Gebühren', 'seidl'],
-    ['l', 'l6', null, 'Beispielversicherung', 'Haftpflicht für Vermieter', [['Jahresbeitrag', 96]], 110, true, true, 'Versicherung', 'seidl']
+    ['l', 'l6', null, 'Beispielversicherung', 'Haftpflicht für Vermieter', [['Jahresbeitrag', 96]], 110, true, true, 'Versicherung', 'seidl'],
+    ['a', 'a2', null, 'Finanzamt', 'Grunderwerbsteuer', [['Grunderwerbsteuer', 7350]], '2019-11-18', true, true, 'Kauf der Immobilie', 'seidl'],
+    ['a', 'a2', null, 'Notariat', 'Kaufvertrag und Grundbuch', [['Beurkundung und Grundbuch', 1680]], '2019-09-30', true, false, 'Kauf der Immobilie', 'seidl']
   ];
   const rund = (n) => Math.round(n * 100) / 100;
   /* Aufstellung einer Beispielrechnung: Positionen und Netto, dazu 19 % Umsatzsteuer, wenn sie anfällt. */
@@ -198,7 +200,7 @@
   function beispieldaten() {
     const S = rohdaten(), nr = ((n) => (x) => x + 'w' + (n += 1))(0);
     S.rechnungen.forEach((r) => { r.beispiel = true; });
-    RECHNUNGEN.forEach((x, n) => { const datum = tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10], text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); });
+    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6] : tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10], text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); });
     leistungenFestlegen(S, 'a', { duplex: '12', tor: '12', dach: '12' }, tag(0), nr, { tor: tag(-240), dach: tag(-100) });
     leistungenFestlegen(S, 'l', { heizung: '12', loescher: '24', rwa: '12' }, tag(0), nr, { loescher: tag(-300), rwa: tag(-150) });
     return S;

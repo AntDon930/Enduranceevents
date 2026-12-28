@@ -218,6 +218,8 @@ assert(D.kalenderLinks(termin('2027-01-18T18:30'), 'Saal').google.includes('date
   assert(!ids(S.rechnungen, R.rechnung, 'falk').some((x) => ['r1', 'r5', 'r6'].includes(x)) && ids(S.rechnungen, R.rechnung, 'falk').includes('r4'));
   assert(!R.rechnung(S, p('seidl'), { haus: 'l', zahlt: 'versicherung' }));
   ['hartmann', 'huber', 'klein', 'reuter'].forEach((w) => assert(!ids(S.rechnungen, R.rechnung, w).length, w)); }
+/* Eigene Kosten des Vermieters gehören nie zur Gemeinschaft, werden also auch nicht verteilt. */
+assert(S.rechnungen.filter((x) => x.eigen).every((x) => !R.gemeinschaft(x)) && !R.gemeinschaft({ haus: 'l', eigen: 'seidl' }));
 /* Miteigentumsanteile: je Haus 1000, und die Teile einer Rechnung ergeben auf den Cent den ganzen Betrag. */
 S.haeuser.forEach((h) => assert.strictEqual(S.wohnungen.filter((w) => w.haus === h.id).reduce((n, w) => n + (w.mea || 0), 0), 1000, h.id));
 { const X = { haeuser: [{ id: 'x' }], wohnungen: [['a', 333], ['b', 333], ['c', 334]].map((w) => ({ haus: 'x', vermieter: w[0], mea: w[1] })) };
