@@ -98,6 +98,9 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .haushalt svg { display: block; width: 40px; height: 28px; }
 .zeile > div, .zeile > .ziel { flex: 1; min-width: 0; }
 .zeile > .ziel { padding: 6px 0; color: inherit; text-decoration: none; }
+button.ziel { border: 0; background: none; font: inherit; text-align: left; cursor: pointer; }
+.kontakt > .ziel { color: inherit; text-decoration: none; }
+.kontakt > .ziel:hover b { text-decoration: underline; }
 .zeile > .ziel:hover b { text-decoration: underline; text-decoration-color: var(--stein); text-underline-offset: 3px; }
 .zeile b { display: block; font-weight: 600; overflow-wrap: anywhere; }
 .zeile small { display: block; font-size: .875rem; color: var(--grau); }
@@ -206,6 +209,7 @@ section > .kacheln { padding-top: 18px; margin-bottom: 0; }
 .angaben dt { color: var(--grau); }
 .angaben dd { font-weight: 550; overflow-wrap: anywhere; }
 .angaben .summe dt, .angaben .summe dd { color: var(--blau); font-weight: 700; }
+.abschnitt + .beschreibung { padding-top: 12px; }
 .beschreibung { max-width: 65ch; font-size: 1.0625rem; white-space: pre-line; overflow-wrap: anywhere; }
 .verlauf li { position: relative; padding: 14px 0 4px 26px; }
 .verlauf li::before { content: ''; position: absolute; left: 3px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--stein); }

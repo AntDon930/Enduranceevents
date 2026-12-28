@@ -99,10 +99,44 @@
         if (letzter) { t.faellig = naechstesOrganisieren(letzter, t.rhythmus.alle); if (t.faellig < heute) t.faellig = heute; }
       }
       S.todos = S.todos.filter((x) => x !== da);
-      if (t) S.todos.push(Object.assign({ id: da ? da.id : neueId('t') }, t));
+      if (t) S.todos.push(Object.assign({ id: da ? da.id : neueId('t'), info: da ? da.info : undefined }, t));
     });
     h.leistungen = neu; h.zuletzt = war;
   }
+  /* Kurz erklärt, für jeden Eintrag zu diesem Thema: Muster, was passiert, was vor dem Abhaken feststehen sollte. */
+  const ERKLAERT = [
+    [/treppenhaus.*(reinig|geputzt)/i, 'Treppen, Flure, Geländer und der Eingangsbereich werden gekehrt und feucht gewischt.', 'Sind alle Stockwerke und der Eingang gemacht?'],
+    [/dampfstrahl/i, 'Der Boden vor und im Eingang wird mit heißem Dampf gereinigt, damit festsitzender Schmutz weggeht.', 'Ist der Boden trocken und das Foto gemacht?'],
+    [/mülltonnen/i, 'Die Tonnen werden zur Abholung an die Straße gestellt und danach zurückgebracht.', 'Stehen alle Tonnen draußen, die heute abgeholt werden?'],
+    [/gestreut|streuen/i, 'Der Gehweg vor dem Haus und der Zugang zur Tür werden bei Glätte gestreut.', 'Sind Gehweg und Zugang sicher begehbar?'],
+    [/streudienst|winterdienst/i, 'Eine Firma oder der Hausmeister wird für den Winter fest beauftragt, bei Schnee und Glätte zu räumen und zu streuen.', 'Liegt die Zusage der Firma vor?'],
+    [/schornsteinfeger/i, 'Der Schornsteinfeger prüft Abgaswege und Thermen und reinigt sie, wenn nötig. Dafür muss er in die Wohnungen mit Therme.', 'War er in allen Wohnungen mit Therme und liegt die Bescheinigung vor?'],
+    [/wasserzähler/i, 'Der Messdienst liest in jeder Wohnung den Stand der Wasserzähler ab. Die Werte braucht die Jahresabrechnung.', 'War der Messdienst in allen Wohnungen und liegen alle Zählerstände vor?'],
+    [/heizkosten/i, 'Der Messdienst liest an jedem Heizkörper den Verbrauch ab. Die Werte braucht die Heizkostenabrechnung.', 'War der Messdienst in allen Wohnungen und liegen alle Werte vor?'],
+    [/rauchmelder/i, 'Jeder Rauchmelder wird angesehen und mit einem Probealarm getestet. Leere Batterien oder defekte Geräte werden ersetzt.', 'Wurden die Melder in allen Wohnungen geprüft und liegt das Protokoll vor?'],
+    [/duplex/i, 'Eine Fachfirma prüft Hydraulik, Plattformen und Sicherungen der Duplex-Parker, schmiert die Teile und macht eine Probefahrt.', 'Liegt das Wartungsprotokoll vor und sind Mängel notiert?'],
+    [/garagentor/i, 'Geprüft wird, ob das Tor bei einem Hindernis stoppt und ob Antrieb, Federn und Notentriegelung funktionieren.', 'Liegt das Prüfprotokoll vor?'],
+    [/tiefgaragenlüftung/i, 'Lüfter und CO-Sensoren werden gereinigt und getestet, damit sich keine Abgase in der Tiefgarage sammeln.', 'Liegt das Wartungsprotokoll vor?'],
+    [/tiefgarage durch/i, 'Ein Sachverständiger prüft die Technik der Tiefgarage, zum Beispiel Lüftung und Brandschutz.', 'Liegt der Prüfbericht vor und sind Mängel notiert?'],
+    [/wartung der heizung/i, 'Der Heizungsbauer reinigt den Kessel, prüft Druck und Abgaswerte und tauscht verschlissene Teile.', 'Liegt das Wartungsprotokoll vor?'],
+    [/prüfung des aufzugs/i, 'Eine Prüfstelle kontrolliert, ob der Aufzug sicher fährt, bremst und der Notruf funktioniert.', 'Liegt der Prüfbericht vor und hängt die neue Plakette?'],
+    [/wartung des aufzugs/i, 'Die Aufzugsfirma schmiert und stellt den Aufzug ein und testet den Notruf.', 'Ist der Aufzug wieder in Betrieb und liegt der Nachweis vor?'],
+    [/hebeanlage/i, 'Pumpe und Rückstauklappe werden gereinigt und getestet, damit bei Starkregen kein Abwasser in den Keller drückt.', 'Liegt das Wartungsprotokoll vor?'],
+    [/wasserfilter|enthärt/i, 'Der Filter der Trinkwasserleitung wird gespült oder gewechselt.', 'Ist das Datum am Filter eingetragen?'],
+    [/legionellen/i, 'Ein Labor nimmt Proben des warmen Wassers, auch in einzelnen Wohnungen, und untersucht sie auf Legionellen.', 'Liegt der Laborbericht vor?'],
+    [/tausch der wasser/i, 'Die Zähler werden vor Ablauf der Eichfrist gegen neue getauscht. Alte und neue Zählerstände werden notiert.', 'Sind alle Wohnungen erledigt und die Zählerstände notiert?'],
+    [/elektrik/i, 'Ein Elektriker prüft Leitungen, Sicherungen und Beleuchtung in Treppenhaus, Keller und Außenbereich.', 'Liegt das Prüfprotokoll vor?'],
+    [/blitzschutz/i, 'Ableitungen und Erdung des Blitzschutzes werden angesehen und durchgemessen.', 'Liegt das Prüfprotokoll vor?'],
+    [/feuerstättenschau/i, 'Der bevollmächtigte Schornsteinfeger sieht sich alle Feuerstätten und Abgaswege im Haus an.', 'Liegt der Feuerstättenbescheid vor?'],
+    [/feuerlöscher/i, 'Jeder Feuerlöscher wird auf Druck und Zustand geprüft und bekommt eine neue Plakette.', 'Haben alle Feuerlöscher eine neue Plakette?'],
+    [/rauchabzug|brandschutztür/i, 'Rauchabzug und Brandschutztüren werden ausgelöst und getestet: Öffnen und schließen sie von selbst?', 'Liegt das Wartungsprotokoll vor?'],
+    [/dachrinne reinig|dachrinne gereinigt/i, 'Laub und Schmutz werden aus Rinnen und Fallrohren entfernt, damit das Regenwasser abläuft.', 'Sind alle Rinnen und Fallrohre frei?'],
+    [/kontrolle von dach/i, 'Der Dachdecker sucht nach losen oder kaputten Ziegeln und undichten Stellen und reinigt die Dachrinnen.', 'Liegen Fotos oder ein kurzer Bericht vor?'],
+    [/spielplatz/i, 'Geräte und Boden des Spielplatzes werden auf Schäden und lose Teile geprüft.', 'Liegt der Prüfbericht vor?'],
+    [/kontrolle der bäume/i, 'Die Bäume werden auf morsche Äste und festen Stand angesehen.', 'Liegt das Ergebnis schriftlich vor?'],
+    [/eigentümerversammlung/i, 'Die Eigentümer besprechen, was im Haus ansteht, und stimmen darüber ab.', ''],
+    [/bewegungsmelder/i, 'Das Licht geht künftig von selbst an, wenn jemand kommt, und danach wieder aus.', 'Schaltet das Licht zuverlässig an und aus?']
+  ];
   /* Ein vereinbarter Termin erledigt das Organisieren bis zum nächsten Mal. */
   function terminVereinbart(S, termin) {
     const l = LEISTUNGEN.find((x) => x.termin && x.name === termin.titel), t = l && S.todos.find((x) => x.haus === termin.haus && x.leistung === l.k);
@@ -342,6 +376,6 @@
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 
-  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
+  const D = { pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, kalenderLinks: kalenderLinks };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

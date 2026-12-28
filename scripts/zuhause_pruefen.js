@@ -120,6 +120,12 @@ assert(!ids(S.meldungen, R.meldung, 'weiss').length && !S.haeuser.some((h) => R.
 assert.strictEqual(ids(S.meldungen, R.meldung, 'brandt').length, S.meldungen.length);
 assert.strictEqual(ids(S.dokumente, R.dokument, 'brandt').length, S.dokumente.length);
 
+/* Jede Leistung ist erklärt, sonst müsste jemand etwas abhaken, das er nicht kennt. Kein Muster greift doppelt. */
+{ const texte = D.LEISTUNGEN.map((l) => (D.ERKLAERT.find((e) => e[0].test(l.name)) || [])[1]);
+  D.LEISTUNGEN.forEach((l, i) => assert(texte[i], 'ohne Erklärung: ' + l.name));
+  assert.strictEqual(new Set(texte).size, texte.length, 'zwei Leistungen mit derselben Erklärung');
+  [...S.todos, ...S.termine].forEach((x) => assert(D.ERKLAERT.some((e) => e[0].test(x.text && !x.titel ? x.text : x.titel)), x.id)); }
+
 /* Freigabegrenze */
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 251, false), 'freigabe');
 assert.strictEqual(R.naechsterStatus(S, m('m2'), 250, false), 'beauftragt');

@@ -302,7 +302,7 @@
   const inWohnung = (p) => !!(p.wohnung || p.wohnungen);
   function protokollZeile(p, mitOrt) {
     const n = p.fotos.length, text = zeichen(p.text) + '<div><b>' + esc(p.text) + '</b><small>' + esc((mitOrt || inWohnung(p) ? ortVon(p) + ' · ' : '') + wann(p.zeit)) + '</small></div>';
-    return n ? '<button type="button" class="zeile" data-a="eintrag-zeigen" data-id="' + esc(p.id) + '">' + text + '<span class="mit-foto">' + I.foto + (n === 1 ? '1 Foto' : n + ' Fotos') + '</span></button>' : '<div class="zeile">' + text + '</div>';
+    return '<button type="button" class="zeile" data-a="eintrag-zeigen" data-id="' + esc(p.id) + '">' + text + (n ? '<span class="mit-foto">' + I.foto + (n === 1 ? '1 Foto' : n + ' Fotos') + '</span>' : '') + I.weiter + '</button>';
   }
   const termine = (hId) => S.termine.filter((t) => R.termin(S, ich, t) && (!hId || t.haus === hId) && D.terminEnde(t) >= jetzt()).sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
   /* Mieter und Vermieter sehen an einem frisch eingetragenen Termin „Neu“, bis sie ihn geöffnet haben. */
@@ -318,7 +318,7 @@
   const dokumentZeile = (d, mitOrt) => '<button type="button" class="zeile" data-a="dokument" data-id="' + esc(d.id) + '">' + I.dokument + '<div><b>' + esc(d.titel) + '</b><small>' + esc((mitOrt ? ortVon(d) + ' · ' : '') + (R.hausDokument(d) && !d.titel.startsWith(d.art) ? d.art + ' · ' : '') + datum(d.datum) + (d.von === ich.id ? ' · von mir' : '')) + '</small></div>' + (neuesDokument(d) ? NEU : '') + '</button>';
   function todoZeile(t, mitHaus) {
     const spaet = t.faellig < heute(), l = leistungVon(t);
-    return '<div class="zeile">' + (l && l.termin ? '<span class="abhaken">' + I.kalender + '</span>' : '<button type="button" class="abhaken" data-a="todo-fertig" data-id="' + esc(t.id) + '" aria-label="' + esc(t.text) + ' erledigt"><span>' + I.haken + '</span></button>') + (R.verwalten(ich) ? '<a class="ziel" href="#/todo/' + esc(t.id) + '">' : '<div>') + '<b>' + esc(t.text) + '</b><small>' + (mitHaus ? esc(hausName(hausVon(t.haus))) + ' · ' : '') + '<span class="' + (spaet ? 'rot-text' : '') + '">' + esc((spaet ? 'Überfällig seit ' : '') + wann(t.faellig)) + '</span> · ' + esc(rhythmusText(t.rhythmus)) + (t.foto ? ' · mit Foto' : '') + (R.verwalten(ich) && t.fuer === 'hausmeister' && hausVon(t.haus).hausmeister ? ' · Hausmeister' : '') + '</small>' + (R.verwalten(ich) ? '</a>' + I.weiter : '</div>') + '</div>';
+    return '<div class="zeile">' + (l && l.termin ? '<span class="abhaken">' + I.kalender + '</span>' : '<button type="button" class="abhaken" data-a="todo-fertig" data-id="' + esc(t.id) + '" aria-label="' + esc(t.text) + ' erledigt"><span>' + I.haken + '</span></button>') + (R.verwalten(ich) ? '<a class="ziel" href="#/todo/' + esc(t.id) + '">' : '<button type="button" class="ziel" data-a="arbeit-zeigen" data-id="' + esc(t.id) + '">') + '<b>' + esc(t.text) + '</b><small>' + (mitHaus ? esc(hausName(hausVon(t.haus))) + ' · ' : '') + '<span class="' + (spaet ? 'rot-text' : '') + '">' + esc((spaet ? 'Überfällig seit ' : '') + wann(t.faellig)) + '</span> · ' + esc(rhythmusText(t.rhythmus)) + (t.foto ? ' · mit Foto' : '') + (R.verwalten(ich) && t.fuer === 'hausmeister' && hausVon(t.haus).hausmeister ? ' · Hausmeister' : '') + '</small>' + (R.verwalten(ich) ? '</a>' : '</button>') + I.weiter + '</div>';
   }
   /* Was das ganze Haus betrifft und von anderen kommt, ist Sache der Hausverwaltung.
    * Vermieter und Mieter erfahren davon, aber leise und ohne Status, der nach Handeln aussieht. */
@@ -343,7 +343,7 @@
   function kontakteFuer(was, tun, zuletzt) {
     const b = berufeFuer(was), da = (p) => zuletzt && zuletzt.find((x) => x.handwerker === p.id), rang = (p) => (b.includes(p.beruf) ? b.indexOf(p.beruf) : 99) * 4 + (da(p) === (zuletzt || [])[0] && da(p) ? 0 : da(p) ? 1 : (p.haeuser || []).includes(was.haus) ? 2 : 3);
     const alle = S.personen.filter((p) => p.rolle === 'handwerker').sort((x, y) => rang(x) - rang(y) || firmaVon(x).localeCompare(firmaVon(y), 'de'));
-    const zeile = (p) => '<div class="kontakt"><div><b>' + esc(firmaVon(p)) + '</b><small>' + esc([rolleVon(p), p.firma && p.name !== p.firma ? p.name : ''].filter(Boolean).join(' · ')) + '</small></div><div class="wege">' + anrufen(p) + mailen(p) + tun(p) + '</div></div>';
+    const zeile = (p) => '<div class="kontakt"><a class="ziel" href="#/personal/' + esc(p.id) + '"><b>' + esc(firmaVon(p)) + '</b><small>' + esc([rolleVon(p), p.firma && p.name !== p.firma ? p.name : ''].filter(Boolean).join(' · ')) + '</small></a><div class="wege">' + anrufen(p) + mailen(p) + tun(p) + '</div></div>';
     const passt = alle.filter((p) => b.includes(p.beruf) || da(p)), rest = alle.filter((p) => !passt.includes(p));
     return abschnitt('Handwerker', (passt.length ? liste(passt.map(zeile), '') : '<p class="leer">Kein passender Kontakt gefunden.</p>') + (rest.length ? '<details class="weitere"><summary>Alle anderen Handwerker</summary>' + liste(rest.map(zeile), '') + '</details>' : ''), plus('handwerker', 'Anlegen'));
   }
@@ -352,6 +352,12 @@
   function zeitraum(t) {
     const z = t.zeitraum || { von: D.plusTage(t.faellig, D.VORLAUF - 14), bis: D.plusTage(t.faellig, D.VORLAUF + 14) };
     return z.bis <= heute() ? null : { von: z.von < heute() ? heute() : z.von, bis: z.bis };
+  }
+  /* Was genau passiert: was die Hausverwaltung selbst dazu geschrieben hat, sonst die allgemeine Erklärung. */
+  function erklaerung(x) {
+    const titel = x.titel || x.text || '', dazu = S.todos.find((t) => t.haus === x.haus && t.info && (t.id === x.id || t.id === x.todo || terminTitel(t) === titel));
+    const e = D.ERKLAERT.find((z) => z[0].test(titel)) || [];
+    return { was: x.info || (dazu && dazu.info) || e[1] || '', pruefen: e[2] || '' };
   }
   const terminTitel = (t) => { const l = leistungVon(t); return l && l.termin ? l.name : t.text; };
 
@@ -367,12 +373,12 @@
   }
   /* Regelmäßige Arbeiten der nächsten zwei Wochen, zum Beispiel die Treppenhausreinigung. */
   const geplant = (hId) => S.todos.filter((t) => (leistungVon(t) || {}).hausmeister && (hId ? t.haus === hId : R.haus(S, ich, t.haus)) && t.faellig >= heute() && t.faellig <= D.tag(14)).sort((a, b) => (a.faellig < b.faellig ? -1 : 1));
-  const geplantZeile = (t, mitHaus) => '<div class="zeile">' + zeichen(t.text) + '<div><b>' + esc(t.text) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.faellig)) + '</small></div></div>';
+  const geplantZeile = (t, mitHaus) => '<button type="button" class="zeile" data-a="arbeit-zeigen" data-id="' + esc(t.id) + '">' + zeichen(t.text) + '<div><b>' + esc(t.text) + '</b><small>' + esc((mitHaus ? hausName(hausVon(t.haus)) + ' · ' : '') + wann(t.faellig)) + '</small></div>' + I.weiter + '</button>';
   /* Arbeiten außerhalb der Wohnungen: gut zu wissen, aber für Mieter und Vermieter kein Termin. */
   const infoTermine = (hId) => S.termine.filter((t) => t.fuer === 'info' && !t.meldung && (hId ? t.haus === hId : R.haus(S, ich, t.haus)) && D.terminEnde(t) >= jetzt()).sort((a, b) => (a.start < b.start ? -1 : 1));
   function hausprotokoll(hId, n, ohne) {
     const im = (x) => !inWohnung(x) && (!hId || x.haus === hId);
-    return protokollAbschnitt('Hausprotokoll', meldungen().filter((m) => im(m) && offen(m) && !(ohne || []).includes(m)).map((m) => (nurInfo(m) ? infoZeile(m) : meldungZeile(m))).concat(infoTermine(hId).map((t) => geplantZeile({ haus: t.haus, text: t.titel, faellig: t.start }, !hId)), geplant(hId).map((t) => geplantZeile(t, !hId))), protokoll(im).slice(0, n).map((p) => protokollZeile(p, !hId)));
+    return protokollAbschnitt('Hausprotokoll', meldungen().filter((m) => im(m) && offen(m) && !(ohne || []).includes(m)).map((m) => (nurInfo(m) ? infoZeile(m) : meldungZeile(m))).concat(infoTermine(hId).map((t) => geplantZeile({ id: t.id, haus: t.haus, text: t.titel, faellig: t.start }, !hId)), geplant(hId).map((t) => geplantZeile(t, !hId))), protokoll(im).slice(0, n).map((p) => protokollZeile(p, !hId)));
   }
   const imHaus = (hId, n) => termineIn('Termine', hId, n, (t) => !t.wohnung, 'Keine Termine geplant.') + hausprotokoll(hId, n);
   /* Die Arbeit des Hausmeisters: für alle seine Häuser oder für eines. */
@@ -479,7 +485,7 @@
       }
       if (ich.rolle === 'handwerker') {
         const ms = meldungen();
-        return seite(firmaVon(ich), 'Aufträge der Hausverwaltung') + '<div class="spalten"><div>' + meldungsListe('Aufträge', ms.filter(offen), 'Zurzeit kein Auftrag.') + '</div><div>' + terminListe('') + meldungsListe('Geschlossen', ms.filter((m) => !offen(m)), 'Noch nichts geschlossen.') + '</div></div>';
+        return seite(firmaVon(ich), 'Aufträge der Hausverwaltung') + '<div class="spalten"><div>' + meldungsListe('Aufträge', ms.filter(offen), 'Zurzeit kein Auftrag.') + '</div><div>' + vergangeneBesuche() + terminListe('') + meldungsListe('Geschlossen', ms.filter((m) => !offen(m)), 'Noch nichts geschlossen.') + '</div></div>';
       }
       if (ich.rolle === 'hausmeister') return seite('Hallo ' + vorname, alsDatum(heute()).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }), knopf('taetigkeit', 'Tätigkeit eintragen', { i: I.plus })) + arbeit('');
       if (ich.rolle === 'vermieter') {
@@ -549,14 +555,15 @@
       const frueher = S.termine.filter((x) => x.haus === t.haus && x.titel === titel && D.terminEnde(x) < jetzt()).sort(neuesteZuerst('start'));
       const eintraege = protokoll((p) => p.haus === t.haus && (p.todo ? p.todo === t.id : p.text.startsWith(t.text)));
       const firma = (x) => { const p = finde(S.personen, x.handwerker); return p ? firmaVon(p) : 'Firma nicht eingetragen'; };
-      const letzte = l && (h.zuletzt || {})[l.k], zuletzt = frueher.map((x) => [x.start, firma(x)]).concat(letzte && !frueher.some((x) => x.start.startsWith(letzte)) ? [[letzte, 'Firma nicht eingetragen']] : []).concat(eintraege.map((p) => [p.zeit, (finde(S.personen, p.wer) || { name: '' }).name])).sort((a, b) => (a[0] < b[0] ? 1 : -1)).slice(0, 5);
-      const termin = (p, k) => knopf('termin-eintragen', p ? 'Termin' : 'Termin vereinbaren', { id: t.id + (p ? '/' + p.id : ''), k: k });
+      const letzte = l && (h.zuletzt || {})[l.k], zuletzt = frueher.map((x) => [x.start, firma(x), 'termin', x.id]).concat(letzte && !frueher.some((x) => x.start.startsWith(letzte)) ? [[letzte, 'Firma nicht eingetragen']] : []).concat(eintraege.map((p) => [p.zeit, (finde(S.personen, p.wer) || { name: '' }).name, 'eintrag-zeigen', p.id])).sort((a, b) => (a[0] < b[0] ? 1 : -1)).slice(0, 5);
+      const erklaert = erklaerung(t), termin = (p, k) => knopf('termin-eintragen', p ? 'Termin' : 'Termin vereinbaren', { id: t.id + (p ? '/' + p.id : ''), k: k });
       return zurueck('#/todos', 'To-dos') + seite(t.text, hausName(h) + ', ' + h.ort) + '<section>' +
         (besuch ? S.termine.filter((x) => x.haus === t.haus && x.titel === titel && !x.erledigt && D.terminEnde(x) < jetzt()).map((x) => '<p>Der Besuch am ' + esc(datum(x.start)) + ' ist vorbei.</p><div class="knoepfe">' + knopf('besuch-erledigt', 'Bestätigen', { id: x.id }) + '</div>').join('') : '') +
         (geplanter ? '<p class="beruhigt">' + I.haken + '<span>Termin vereinbart: ' + esc(wann(geplanter.start) + (geplanter.handwerker ? ', ' + firma(geplanter) : '')) + '</span></p>' : '') +
         '<div class="knoepfe">' + (besuch ? (geplanter ? '' : termin()) : knopf('todo-fertig', 'Erledigt', { id: t.id }) + (hm || geplanter ? '' : termin(null, 'knopf zwei'))) + (l ? '' : knopf('todo-weg', 'Löschen', { id: t.id, k: 'knopf zwei' })) + '</div></section><div class="spalten"><div>' +
+        abschnitt(besuch ? 'Was passiert?' : 'Was ist zu tun?', erklaert.was ? '<p class="beschreibung">' + esc(erklaert.was) + '</p>' + (erklaert.pruefen ? '<p class="leise">' + esc('Vor dem Abhaken: ' + erklaert.pruefen) + '</p>' : '') : '<p class="leer">Noch nicht beschrieben.</p>', knopf('todo-info', erklaert.was ? 'Ändern' : 'Beschreiben', { id: t.id, k: 'textknopf' })) +
         abschnitt('Überblick', angaben([besuch && !geplanter ? ['Zeitraum', z ? datum(z.von) + ' bis ' + datum(z.bis) : 'So bald wie möglich'] : null, [besuch ? (geplanter ? 'Wieder organisieren' : 'Organisieren bis') : 'Fällig', wann(t.faellig)], ['Wie oft', rhythmusText(t.rhythmus)], ['Wohneinheiten', String(wohnungen(h.id).length)], hm ? ['Macht', hm.name + ', Hausmeister'] : null, t.foto ? ['Nachweis', 'Mit Foto'] : null]) + (hm ? '<div class="wege">' + anrufen(hm) + mailen(hm) + '</div>' : ''), besuch && !geplanter ? knopf('zeitraum', 'Zeitraum ändern', { id: t.id, k: 'textknopf' }) : '') +
-        abschnitt(hm ? 'Zuletzt erledigt' : 'Zuletzt da', liste(zuletzt.map((x) => '<div class="zeile"><div><b>' + esc(x[1]) + '</b><small>' + esc(datum(x[0])) + '</small></div></div>'), 'Noch nichts eingetragen.')) + '</div>' +
+        abschnitt(hm ? 'Zuletzt erledigt' : 'Zuletzt da', liste(zuletzt.map((x) => { const text = '<div><b>' + esc(x[1]) + '</b><small>' + esc(datum(x[0])) + '</small></div>'; return x[2] ? '<button type="button" class="zeile" data-a="' + x[2] + '" data-id="' + esc(x[3]) + '">' + text + I.weiter + '</button>' : '<div class="zeile">' + text + '</div>'; }), 'Noch nichts eingetragen.')) + '</div>' +
         (hm ? '' : '<div>' + kontakteFuer({ titel: t.text, haus: t.haus, beruf: l && l.beruf }, (p) => (geplanter ? '' : termin(p, 'kontaktweg')), frueher) + '</div>') + '</div>';
     },
     /* Für die Steuer: alle Rechnungen an einem Ort, nach Haus, Jahr und Datum. */
@@ -674,10 +681,12 @@
     },
     fehlt: () => seite('Hier gibt es nichts zu sehen', 'Die Seite existiert nicht oder gehört zu einem anderen Zugang.') + '<a class="knopf" href="#/start">Zur Startseite</a>'
   };
+  /* Einen Besuch trägt ein, wer davon weiß: die Firma mit Zugang selbst, sobald sie im Haus ist, sonst die Hausverwaltung. Mieter müssen nie etwas bestätigen. */
+  const besuchOffen = (t) => ['mieter', 'info'].includes(t.fuer) && !t.meldung && !t.erledigt && (R.verwalten(ich) ? D.terminEnde(t) < jetzt() : t.handwerker === ich.id && ich.rolle === 'handwerker' && t.start <= jetzt());
   /* Besuche, die vorbei sind: Erst wenn die Hausverwaltung sie bestätigt, stehen sie im Wohnungsprotokoll der Vermieter. */
   function vergangeneBesuche(hId) {
-    const ts = S.termine.filter((t) => ['mieter', 'info'].includes(t.fuer) && !t.meldung && !t.erledigt && (!hId || t.haus === hId) && D.terminEnde(t) < jetzt()).sort(neuesteZuerst('start'));
-    return ts.length ? abschnitt('Besuch bestätigen', liste(ts.map((t) => '<div class="zeile">' + zeichen(t.titel) + '<div><b>' + esc(t.titel) + '</b><small>' + esc(hausName(hausVon(t.haus)) + ' · ' + wann(t.start)) + '</small></div>' + knopf('besuch-erledigt', 'Bestätigen', { id: t.id, k: 'textknopf' }) + '</div>'), '')) : '';
+    const ts = S.termine.filter((t) => besuchOffen(t) && (!hId || t.haus === hId)).sort(neuesteZuerst('start'));
+    return ts.length ? abschnitt(R.verwalten(ich) ? 'Besuch bestätigen' : 'Besuch eintragen', liste(ts.map((t) => '<div class="zeile">' + zeichen(t.titel) + '<button type="button" class="ziel" data-a="termin" data-id="' + esc(t.id) + '"><b>' + esc(t.titel) + '</b><small>' + esc(hausName(hausVon(t.haus)) + ' · ' + wann(t.start)) + '</small></button>' + knopf('besuch-erledigt', R.verwalten(ich) ? 'Bestätigen' : 'Erledigt', { id: t.id, k: 'textknopf' }) + '</div>'), '')) : '';
   }
   /* Überfälliges steht für sich, damit es nicht zwischen den Aufgaben von heute untergeht. */
   function faelligeTodos(rechts) {
@@ -1286,7 +1295,7 @@
     todo(hId) {
       if (!darfVerwalten()) return;
       formular('To-do anlegen', [
-        { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'text', label: 'Was ist zu tun?', pflicht: true, hilfe: 'Zum Beispiel: Eingang dampfstrahlen' },
+        { n: 'haus', typ: 'wahl', label: 'Haus', opt: S.haeuser.map((h) => [h.id, hausName(h)]), wert: hId || '', pflicht: true }, { n: 'text', label: 'Was ist zu tun?', pflicht: true, hilfe: 'Zum Beispiel: Eingang dampfstrahlen' }, { n: 'info', typ: 'lang', label: 'Beschreibung', hilfe: 'Freiwillig: Was genau ist zu tun?' },
         { n: 'r', typ: 'wahl', label: 'Wie oft?', opt: [['0', 'Einmalig'], ['w', 'Jede Woche'], ['1', 'Jeden Monat'], ['3', 'Jedes Quartal'], ['6', 'Jedes halbe Jahr'], ['12', 'Jedes Jahr']] },
         { n: 'tage', typ: 'tage', label: 'An welchen Tagen?', versteckt: true }, { n: 'start', typ: 'date', label: 'Ab wann?', wert: heute(), pflicht: true }, { n: 'fuer', typ: 'wahl', label: 'Wer macht es?', opt: [['verwaltung', 'Hausverwaltung'], ['hausmeister', 'Hausmeister']] }, { n: 'foto', typ: 'haken', label: 'Foto als Nachweis nötig' }], 'Anlegen', (f) => {
         if (f.fuer === 'hausmeister' && !hausVon(f.haus).hausmeister) return 'Dieses Haus hat noch keinen Hausmeister. Er lässt sich beim Haus unter Leistungen eintragen.';
@@ -1296,7 +1305,7 @@
           r = { art: 'woche', tage: f.tage };
           const d = alsDatum(f.start); d.setDate(d.getDate() - 1); faellig = D.naechster(r, D.iso(d));
         } else if (f.r !== '0') r = { art: 'monat', alle: +f.r, seit: f.start };
-        aendern(() => S.todos.push({ id: neueId('t'), haus: f.haus, text: f.text, fuer: f.fuer, rhythmus: r, faellig: faellig, foto: f.foto }), 'To-do angelegt, fällig: ' + wann(faellig));
+        aendern(() => S.todos.push({ id: neueId('t'), haus: f.haus, text: f.text, info: f.info || undefined, fuer: f.fuer, rhythmus: r, faellig: faellig, foto: f.foto }), 'To-do angelegt, fällig: ' + wann(faellig));
       }, (form) => { form.querySelector('[data-feld=tage]').hidden = form.elements.r.value !== 'w'; });
     },
     'todo-fertig'(id) {
@@ -1306,12 +1315,19 @@
         S.protokoll.push({ id: neueId('p'), haus: t.haus, zeit: jetzt(), todo: t.id, text: t.text + ': erledigt', wer: ich.id, fotos: bilder });
         if (t.rhythmus) t.faellig = D.naechster(t.rhythmus, t.faellig > heute() ? t.faellig : heute()); else S.todos = S.todos.filter((x) => x !== t);
       }, 'Erledigt und im Hausprotokoll vermerkt', !t.rhythmus && location.hash === '#/todo/' + t.id && '#/todos');
-      if (!t.foto) { fertig([]); return; }
+      if (!t.foto) { if (blatt.open) blatt.close(); fertig([]); return; }
       formular(t.text, [Object.assign({}, FOTOFELD, { hilfe: 'Ein Foto als Nachweis ist nötig' }), BEISPIEL], 'Erledigt', async (f) => {
         const bilder = await beleg(f, true, 'bsp:eingang');
         t = finde(S.todos, id);
         if (!t || t.faellig !== faellig) return VERALTET;
         fertig(bilder);
+      });
+    },
+    'todo-info'(id) {
+      const t0 = finde(S.todos, id); if (!t0 || !darfVerwalten()) return;
+      formular(t0.text, [{ n: 'info', typ: 'lang', label: 'Was genau ist zu tun?', wert: erklaerung(t0).was, hilfe: 'Das sehen auch der Hausmeister und alle im Haus, die den Eintrag öffnen.' }], 'Speichern', (f) => {
+        const t = finde(S.todos, id); if (!t) return VERALTET;
+        aendern(() => { if (f.info) t.info = f.info; else delete t.info; }, 'Gespeichert');
       });
     },
     'todo-weg'(id) { if (darfVerwalten()) aendern(() => { S.todos = S.todos.filter((t) => t.id !== id); }, 'To-do gelöscht', location.hash === '#/todo/' + id && '#/todos'); },
@@ -1449,18 +1465,33 @@
       const datei = d && R.dokument(S, ich, d) ? knopf('dokument', 'Datei ansehen', { id: d.id }) : r.inhalt ? (/^data:image/.test(r.inhalt) ? '<div class="gross">' + bild(r.inhalt) + '</div>' : knopf('oeffnen', 'PDF öffnen', { id: r.id })) : '<p class="leise">' + (r.datei ? esc(r.datei) + ' ist größer als 1 MB. Die Vorführung merkt sich nur den Namen.' : 'Zu dieser Rechnung ist keine Datei abgelegt.') + '</p>';
       oeffne('Rechnung', angaben([['Wofür', r.text], ['Gehört zu', ortVon(r)], ['Datum', datum(r.datum)], ['Betrag', euro(r.betrag)], ['Zahlt', zahltName(r.zahlt || (r.wohnung ? 'vermieter' : 'gemeinschaft'))], ['Status', r.bezahlt ? 'Bezahlt' + (r.bezahltAm ? ' am ' + datum(r.bezahltAm) : '') : 'Offen']]) + datei + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
     },
+    /* Geplante Arbeiten ansehen: Mieter und Vermieter zur Information, der Hausmeister kann sie hier abhaken. */
+    'arbeit-zeigen'(id) {
+      const t = todos((x) => x.id === id)[0] || geplant().find((x) => x.id === id), info = !t && infoTermine().find((x) => x.id === id), x = t || info; if (!x) return;
+      const e = erklaerung(x), meins = t && R.todo(S, ich, t), firma = info && finde(S.personen, info.handwerker);
+      oeffne(t ? t.text : info.titel, (e.was ? '<p class="beschreibung">' + esc(e.was) + '</p>' : '') + (info && info.text ? '<p class="beschreibung">' + esc(info.text) + '</p>' : '') +
+        angaben([['Wann', wann(t ? t.faellig : info.start)], ['Wo', info && info.ort ? info.ort : hausName(hausVon(x.haus))], t ? ['Wie oft', rhythmusText(t.rhythmus)] : null, ['Wer', t ? (t.fuer === 'hausmeister' && hausVon(t.haus).hausmeister ? 'Hausmeister' : 'Hausverwaltung') : firma ? firmaVon(firma) : 'Fachfirma'], meins && t.foto ? ['Nachweis', 'Mit Foto'] : null]) +
+        (meins ? (e.pruefen ? '<p class="leise">' + esc('Vor dem Abhaken: ' + e.pruefen) + '</p>' : '') + '<div class="knoepfe">' + knopf('todo-fertig', 'Erledigt', { id: t.id }) + '</div>' : '<p class="leise">Nur zur Information, es ist nichts zu tun.</p>'));
+    },
     'eintrag-zeigen'(id) {
       const p = finde(S.protokoll, id); if (!p || !R.protokoll(S, ich, p)) return;
-      oeffne(p.text, '<p class="leise">' + esc(ortVon(p) + ' · ' + wann(p.zeit)) + '</p>' + p.fotos.map((f) => '<div class="gross">' + bild(f) + '</div>').join(''));
+      const firma = finde(S.personen, p.handwerker), wer = finde(S.personen, p.wer), e = erklaerung(p), m = p.meldung && finde(S.meldungen, p.meldung);
+      oeffne(p.text, (e.was ? '<p class="beschreibung">' + esc(e.was) + '</p>' : '') + angaben([['Wann', wann(p.zeit)], ['Wo', ortVon(p)], ['Wer', firma ? firmaVon(firma) : !wer ? 'Nicht eingetragen' : R.verwalten(ich) ? wer.name : rolleVon(wer)], firma && wer && R.verwalten(ich) ? ['Eingetragen von', wer.id === firma.id ? 'Der Firma selbst' : wer.name] : null, p.wohnungen && R.verwalten(ich) ? ['Wohnungen', p.wohnungen.map((w) => (finde(S.wohnungen, w) || {}).lage).filter(Boolean).join(', ')] : null]) +
+        p.fotos.map((f) => '<div class="gross">' + bild(f) + '</div>').join('') + (m && R.meldung(S, ich, m) && location.hash !== '#/meldung/' + m.id ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : ''));
     },
     termin(id) {
       const t = finde(S.termine, id); if (!t || !R.termin(S, ich, t)) return;
       if (neuFuerMich(t)) aendern(() => { S.gesehen[ich.id] = (S.gesehen[ich.id] || []).concat(t.id); });
       const ort = t.ort || hausName(hausVon(t.haus)) + ', ' + hausVon(t.haus).ort, l = D.kalenderLinks(t, ort);
-      oeffne(t.titel, angaben([['Wann', wann(t.start).replace(' Uhr', '') + ' bis ' + D.terminEnde(t).slice(11) + ' Uhr'], ['Haus', hausName(hausVon(t.haus))], ['Ort', ort], R.verwalten(ich) ? ['Sichtbar für', { alle: 'Alle im Haus', mieter: 'Nur Mieter', vermieter: 'Nur Vermieter', info: 'Alle im Haus, nur zur Information' }[t.fuer]] : null]) + (t.text ? '<p class="beschreibung">' + esc(t.text) + '</p>' : '') +
-        (istVersammlung(t) ? '<h3 class="kalender-titel">Nicht dabei?</h3>' + knopf('vollmacht', 'Vollmacht herunterladen', { id: t.id, k: 'knopf zwei' }) : '') +
+      const v = R.verwalten(ich), e = erklaerung(t), firma = finde(S.personen, t.handwerker), m = t.meldung && finde(S.meldungen, t.meldung), vorbei = D.terminEnde(t) < jetzt(), offenerBesuch = besuchOffen(t);
+      oeffne(t.titel, (e.was ? '<p class="beschreibung">' + esc(e.was) + '</p>' : '') + (t.text ? '<p class="beschreibung">' + esc(t.text) + '</p>' : '') +
+        angaben([['Wann', wann(t.start).replace(' Uhr', '') + ' bis ' + D.terminEnde(t).slice(11) + ' Uhr'], ['Haus', hausName(hausVon(t.haus))], ['Ort', ort], firma || (v && !istVersammlung(t)) ? [vorbei ? 'Firma' : 'Wer kommt', firma ? firmaVon(firma) : 'Nicht eingetragen'] : null, v && t.fuer === 'mieter' && !t.wohnung && !m ? ['Betrifft', wohnungen(t.haus).length + ' Wohnungen'] : null, v ? ['Sichtbar für', { alle: 'Alle im Haus', mieter: 'Nur Mieter', vermieter: 'Nur Vermieter', info: 'Alle im Haus, nur zur Information' }[t.fuer]] : null, v && !m && (vorbei || t.erledigt) ? ['Stand', t.erledigt ? 'Bestätigt' : offenerBesuch ? 'Vorbei, noch nicht bestätigt' : 'Vorbei'] : null]) +
+        (v && firma ? '<div class="wege">' + anrufen(firma) + mailen(firma) + '</div>' : '') + (m && R.meldung(S, ich, m) ? '<a class="textknopf" href="#/meldung/' + esc(m.id) + '">Zur Meldung</a>' : '') +
+        (offenerBesuch && !v ? '<div class="knoepfe">' + knopf('besuch-erledigt', 'Erledigt', { id: t.id }) + '</div>' : offenerBesuch ? '<p class="leise">' + esc('Vor dem Bestätigen: ' + (e.pruefen || 'War die Firma da und ist alles erledigt?') + (firma ? (firma.ohneApp ? ' Die Firma nutzt die App nicht, also kurz nachfragen.' : ' Die Firma kann den Besuch auch selbst eintragen.') : '')) + '</p><div class="knoepfe">' + knopf('besuch-erledigt', 'Bestätigen', { id: t.id }) + knopf('besuch-ausgefallen', 'Hat nicht stattgefunden', { id: t.id, k: 'knopf zwei' }) + '</div>' : '') +
+        (ich.rolle === 'mieter' && t.fuer === 'mieter' && !vorbei ? '<p class="leise">Nach dem Besuch ist nichts einzutragen. Das macht die Firma oder die Hausverwaltung.</p>' : '') +
+        (vorbei ? '' : (istVersammlung(t) ? '<h3 class="kalender-titel">Nicht dabei?</h3>' + knopf('vollmacht', 'Vollmacht herunterladen', { id: t.id, k: 'knopf zwei' }) : '') +
         '<h3 class="kalender-titel">In den Kalender eintragen</h3><div class="knoepfe"><a class="knopf zwei" href="' + esc(l.google) + '" target="_blank" rel="noopener noreferrer">Google</a><a class="knopf zwei" href="' + esc(l.outlook) + '" target="_blank" rel="noopener noreferrer">Outlook</a>' + knopf('ics', 'Apple und andere', { id: t.id, k: 'knopf zwei' }) + '</div>' +
-        '<p class="klein leise">„Apple und andere“ lädt eine Kalenderdatei. Auf iPhone und iPad danach unter Downloads antippen.</p>' + (R.verwalten(ich) ? knopf('termin-weg', 'Termin löschen', { id: t.id, k: 'textknopf' }) : ''));
+        '<p class="klein leise">„Apple und andere“ lädt eine Kalenderdatei. Auf iPhone und iPad danach unter Downloads antippen.</p>' + (v ? knopf('termin-weg', 'Termin löschen', { id: t.id, k: 'textknopf' }) : '')));
     },
     /* Alles ist ausgefüllt; offen bleiben nur Weisungen und Unterschrift. Was leer bleibt, ist im PDF eine leere Zeile. */
     vollmacht(id) {
@@ -1547,16 +1578,26 @@
     },
     /* Ein Eintrag für alle Wohnungen, in denen es geklappt hat. Für die übrigen entsteht ein To-do. */
     'besuch-erledigt'(id) {
-      const t0 = finde(S.termine, id); if (!t0 || !darfVerwalten() || t0.erledigt) return;
+      const t0 = finde(S.termine, id); if (!t0 || !(darfVerwalten() || besuchOffen(t0)) || t0.erledigt) return;
       const ws = t0.fuer === 'info' ? [] : wohnungen(t0.haus); /* Arbeiten am Haus betreffen keine einzelne Wohnung */
-      formular(t0.titel, [{ n: 'text', typ: 'lang', label: 'Bemerkung', hilfe: ws.length ? 'Freiwillig. Bitte abwählen, wo niemand zu Hause war.' : 'Freiwillig' }].concat(ws.map((w) => ({ n: 'w-' + w.id, typ: 'haken', label: klingel(w), wert: true }))), 'Bestätigen', (f) => {
+      formular(t0.titel, [{ n: 'text', typ: 'lang', label: 'Bemerkung', hilfe: ws.length ? 'Freiwillig. Bitte abwählen, wo niemand zu Hause war.' : 'Freiwillig' }].concat(ws.map((w) => ({ n: 'w-' + w.id, typ: 'haken', label: klingel(w), wert: true }))), R.verwalten(ich) ? 'Bestätigen' : 'Eintragen', (f) => {
         const t = finde(S.termine, id), ja = ws.filter((w) => f['w-' + w.id]), nein = ws.filter((w) => !f['w-' + w.id]); if (!t || t.erledigt) return VERALTET;
         aendern(() => {
           t.erledigt = true;
           if (ja.length || !ws.length) S.protokoll.push({ id: neueId('p'), haus: t.haus, wohnungen: ws.length ? ja.map((w) => w.id) : undefined, handwerker: t.handwerker, zeit: t.start, text: (t.titel === 'Schornsteinfeger' ? 'Schornsteinfeger war da' : t.titel + ' erledigt') + (f.text ? ': ' + f.text : ''), wer: ich.id, fotos: [] });
           if (nein.length) S.todos.push({ id: neueId('t'), haus: t.haus, text: t.titel + ': neuer Termin für ' + nein.map((w) => w.lage).join(', '), rhythmus: null, faellig: D.tag(7), foto: false });
-        }, nein.length ? 'Eingetragen. Für die übrigen Wohnungen gibt es ein To-do.' : ws.length ? 'Im Wohnungsprotokoll eingetragen' : 'Im Hausprotokoll eingetragen');
+        }, !R.verwalten(ich) ? 'Eingetragen. Die Hausverwaltung sieht es sofort.' : nein.length ? 'Eingetragen. Für die übrigen Wohnungen gibt es ein To-do.' : ws.length ? 'Im Wohnungsprotokoll eingetragen' : 'Im Hausprotokoll eingetragen');
       });
+    },
+    /* Niemand war da: Der Besuch steht nicht im Protokoll, dafür muss wieder ein Termin her. */
+    'besuch-ausgefallen'(id) {
+      const t = finde(S.termine, id); if (!t || !darfVerwalten() || t.erledigt) return;
+      blatt.close();
+      aendern(() => {
+        S.termine = S.termine.filter((x) => x !== t);
+        const da = S.todos.find((x) => x.haus === t.haus && (leistungVon(x) || {}).termin && terminTitel(x) === t.titel);
+        if (da) da.faellig = heute(); else S.todos.push({ id: neueId('t'), haus: t.haus, text: t.titel + ': neuer Termin', info: erklaerung(t).was || undefined, rhythmus: null, faellig: heute(), foto: false });
+      }, 'Eingetragen. Der neue Termin steht bei den To-dos.');
     },
     'termin-neu'(hId, el, art, vor) {
       if (!darfVerwalten()) return;
