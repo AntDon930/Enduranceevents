@@ -124,6 +124,19 @@ a.zeile:hover b, button.zeile:hover b { text-decoration: underline; text-decorat
 .status.neu { background: var(--blau); color: #fff; }
 .status.rot { background: var(--rot-hell); color: var(--rot-text); }
 .status.fertig { background: none; color: var(--grau); padding-right: 0; }
+.notfall { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; padding: 12px 16px; border-radius: var(--rund); background: #D3262A; color: #fff; text-decoration: none; }
+.notfall svg { width: 28px; flex: none; }
+.notfall > span:not(.jetzt) { flex: 1; min-width: 0; }
+.notfall b, .notfall small { display: block; overflow-wrap: anywhere; }
+.notfall small { font-size: .875rem; }
+.notfall .jetzt { flex: none; padding: 9px 14px; border-radius: 8px; background: #fff; color: var(--rot-text); font-weight: 650; }
+.notfall:hover .jetzt { background: var(--rot-hell); }
+@media (max-width: 520px) { .notfall { flex-wrap: wrap; } .notfall .jetzt { width: 100%; text-align: center; } }
+.akut { margin-bottom: 30px; padding: 4px 16px; border: 2px solid var(--rot); border-radius: 14px; }
+.akut section { margin-bottom: 0; }
+.akut h2 { color: var(--rot-text); }
+.akut .liste li:last-child .zeile, .akut .liste li:last-child { border-bottom: 0; }
+.notruf { margin: 0 0 18px; padding: 14px 16px; border-radius: var(--rund); background: var(--rot-hell); }
 .rot-text { color: var(--rot-text) !important; font-weight: 600; }
 .spalten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 44px; }
 .melden { margin-bottom: 36px; }
