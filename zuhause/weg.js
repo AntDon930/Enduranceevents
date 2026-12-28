@@ -1,0 +1,172 @@
+/* Zuhause - Rechenwerk für Wohnungseigentümergemeinschaften, ohne Oberfläche,
+ * damit scripts/zuhause_pruefen.js es testen kann.
+ *
+ * Gerechnet wird ausschließlich in ganzen Cent. Grundsätze der Jahresabrechnung (§ 28 WEG):
+ *  - Es zählen die Zahlungen des Kalenderjahres, nicht das Datum auf der Rechnung.
+ *  - Heizkosten werden nach der Abrechnung des Messdienstes verteilt. Weicht deren Summe von den Zahlungen ab,
+ *    steht der Unterschied als eigene Zeile in der Gesamtabrechnung.
+ *  - Nachzahlung oder Guthaben ist der Anteil an den Kosten minus die beschlossenen Vorschüsse (nicht minus die
+ *    gezahlten). Was jemand schuldig geblieben ist, ist ein Rückstand aus dem Wirtschaftsplan und steht getrennt.
+ *  - Beiträge zur Erhaltungsrücklage sind keine Kosten; was aus ihr bezahlt wird, belastet niemanden noch einmal.
+ *
+ * Kein Ersatz für eine fachliche Prüfung vor dem ersten echten Einsatz. */
+(function (G) {
+  'use strict';
+  const D = typeof require !== 'undefined' && typeof module !== 'undefined' ? require('./daten.js') : G.ZuhauseDaten;
+  const cent = (x) => Math.round((x || 0) * 100), summe = (l, f) => l.reduce((n, x) => n + (f ? f(x) : x), 0);
+  const finde = (l, id) => l.find((x) => x.id === id);
+
+  /* Alle Einheiten mit Miteigentumsanteil, in der Reihenfolge der Teilungserklärung. */
+  const einheiten = (S, h) => S.wohnungen.filter((w) => w.haus === h && (w.mea || w.art !== 'garage'));
+  const teil = (k) => (k === 'mea' ? (w) => cent(w.mea) : k === 'einheit' ? (w) => (w.art === 'garage' ? 0 : 1) : (w) => (w.art === 'garage' ? 0 : cent(w.qm)));
+  const nenner = (S, hId) => cent((finde(S.haeuser, hId) || {}).nenner || 1000);
+
+  /* Verteilt einen Betrag so, dass die Teile auf den Cent den ganzen Betrag ergeben: abrunden, der Rest geht der Reihe
+   * nach an die größten Bruchteile. Gibt null zurück, wenn es nichts zu verteilen gibt. */
+  function verteile(betrag, gewichte) {
+    const alle = summe(gewichte); if (!alle) return null;
+    const vz = betrag < 0 ? -1 : 1, b = Math.abs(betrag);
+    const z = gewichte.map((g, i) => ({ i: i, ganz: Math.floor(b * g / alle), rest: (b * g) % alle }));
+    let uebrig = b - summe(z, (x) => x.ganz);
+    z.slice().sort((x, y) => y.rest - x.rest || x.i - y.i).forEach((x) => { if (uebrig > 0) { x.ganz += 1; uebrig -= 1; } });
+    return z.map((x) => vz * x.ganz);
+  }
+
+  const vomHaus = (S, h) => S.rechnungen.filter((r) => r.haus === h && !r.wohnung && !r.eigen && !r.heizkosten && (r.zahlt || 'gemeinschaft') === 'gemeinschaft');
+  const bezahltIm = (S, h, jahr) => vomHaus(S, h).filter((r) => r.bezahlt && r.bezahltAm && r.bezahltAm.slice(0, 4) === jahr).sort((a, b) => (a.bezahltAm < b.bezahltAm ? -1 : 1));
+  const planVon = (S, h, jahr) => (S.plaene || []).find((p) => p.haus === h && p.jahr === jahr);
+  const stand = (S, h, konto, tag) => { const x = (S.kontostaende || []).find((k) => k.haus === h && k.konto === konto && k.datum === tag); return x ? cent(x.betrag) : null; };
+
+  /* Wirtschaftsplan: was jede Wohnung im Monat zahlt, getrennt nach Kosten und Rücklage. Der Monatsbetrag wird auf ganze
+   * Cent aufgerundet, damit zwölf Raten den Bedarf sicher decken. Heizung wird im Plan nach Wohnfläche geschätzt. */
+  function vorschuesse(S, plan) {
+    const ws = einheiten(S, plan.haus), je = ws.map(() => 0);
+    plan.positionen.forEach((p) => {
+      let k = D.standardSchluessel(S, plan.haus, p.art); if (k === 'heizung') k = 'flaeche';
+      (verteile(cent(p.betrag), ws.map(teil(k))) || []).forEach((b, i) => { je[i] += b; });
+    });
+    const rl = verteile(cent(plan.ruecklage), ws.map(teil('mea'))) || ws.map(() => 0);
+    return ws.map((w, i) => { const k = Math.ceil(je[i] / 12), r = Math.ceil(rl[i] / 12); return { wohnung: w.id, vermieter: w.vermieter, kosten: k, ruecklage: r, monat: k + r, jahr: 12 * (k + r) }; });
+  }
+
+  /* Hausgeld einer Wohnung: Soll bis zum Stichtag, Eingänge und was offen ist. */
+  function hausgeld(S, h, jahr, bis) {
+    const plan = planVon(S, h, jahr); if (!plan) return null;
+    const monate = bis.slice(0, 4) > jahr ? 12 : bis.slice(0, 4) < jahr ? 0 : +bis.slice(5, 7);
+    return vorschuesse(S, plan).map((v) => {
+      const da = (S.zahlungen || []).filter((z) => z.wohnung === v.wohnung && z.jahr === jahr && z.datum <= bis), gezahlt = summe(da, (z) => cent(z.betrag));
+      return Object.assign({ monate: monate, soll: monate * v.monat, gezahlt: gezahlt, offen: monate * v.monat - gezahlt, zahlungen: da }, v);
+    });
+  }
+
+  /* Die ganze Jahresabrechnung aus den vorhandenen Daten. */
+  function rechne(S, h, jahr) {
+    const ws = einheiten(S, h), rs = bezahltIm(S, h, jahr), plan = planVon(S, h, jahr), vs = plan ? vorschuesse(S, plan) : null;
+    const laufend = rs.filter((r) => !r.ausRuecklage), entnommen = rs.filter((r) => r.ausRuecklage), gruppen = [];
+    laufend.forEach((r) => {
+      const art = D.artVon(r), k = D.schluesselVon(S, r); let g = gruppen.find((x) => x.art === art && x.schluessel === k);
+      if (!g) { g = { art: art, schluessel: k, betrag: 0, rechnungen: [] }; gruppen.push(g); }
+      g.betrag += cent(r.betrag); g.rechnungen.push(r.id);
+    });
+    gruppen.sort((a, b) => D.ARTEN.indexOf(a.art) - D.ARTEN.indexOf(b.art));
+    const hz = D.heizAbrechnung(S, h, jahr);
+    gruppen.forEach((g) => {
+      g.gezahlt = g.betrag;
+      if (g.schluessel === 'heizung' && hz) { g.je = ws.map((w) => cent(hz.einzeln[w.id])); g.betrag = cent(hz.betrag); g.abgrenzung = g.betrag - g.gezahlt; g.teile = null; }
+      else { const f = g.schluessel === 'heizung' ? 'flaeche' : g.schluessel; if (g.schluessel === 'heizung') g.vorlaeufig = true; g.teile = ws.map(teil(f)); g.je = verteile(g.betrag, g.teile) || ws.map(() => 0); g.gesamtteile = summe(g.teile); }
+    });
+    const bew = (S.ruecklage || []).filter((x) => x.haus === h && x.datum.slice(0, 4) === jahr).sort((a, b) => (a.datum < b.datum ? -1 : 1)), rArt = (a) => summe(bew.filter((x) => x.art === a), (x) => cent(x.betrag));
+    const eingaenge = (S.zahlungen || []).filter((z) => z.haus === h && z.datum.slice(0, 4) === jahr), vor = String(+jahr - 1) + '-12-31';
+    const giro = { anfang: stand(S, h, 'giro', vor), hausgeld: summe(eingaenge, (z) => cent(z.betrag)), entnahme: rArt('entnahme'), ausgaben: summe(rs, (r) => cent(r.betrag)), zufuehrung: rArt('zufuehrung') };
+    giro.ende = giro.anfang == null ? null : giro.anfang + giro.hausgeld + giro.entnahme - giro.ausgaben - giro.zufuehrung;
+    const rl = { anfang: stand(S, h, 'ruecklage', vor), zufuehrung: giro.zufuehrung, zinsen: rArt('zinsen'), entnahme: giro.entnahme, bewegungen: bew.map((x) => x.id) };
+    rl.ende = rl.anfang == null ? null : rl.anfang + rl.zufuehrung + rl.zinsen - rl.entnahme;
+    const einzeln = ws.map((w, i) => {
+      const kosten = summe(gruppen, (g) => g.je[i]), v = vs && vs.find((x) => x.wohnung === w.id), soll = v ? 12 * v.kosten : 0, sollR = v ? 12 * v.ruecklage : 0;
+      const gezahlt = summe((S.zahlungen || []).filter((z) => z.wohnung === w.id && z.jahr === jahr), (z) => cent(z.betrag));
+      return { wohnung: w.id, vermieter: w.vermieter, lage: w.lage, mea: w.mea, qm: w.qm, je: gruppen.map((g) => g.je[i]), kosten: kosten, sollKosten: soll, sollRuecklage: sollR, ergebnis: kosten - soll, gezahlt: gezahlt, rueckstand: soll + sollR - gezahlt, ruecklage: null };
+    });
+    if (rl.ende != null) (verteile(rl.ende, ws.map(teil('mea'))) || []).forEach((b, i) => { einzeln[i].ruecklage = b; });
+    return { haus: h, jahr: jahr, gruppen: gruppen, kosten: summe(gruppen, (g) => g.betrag), abgrenzung: summe(gruppen, (g) => g.abgrenzung || 0), rechnungen: rs.map((r) => ({ id: r.id, text: r.text, art: D.artVon(r), datum: r.datum, bezahltAm: r.bezahltAm, betrag: cent(r.betrag), ausRuecklage: !!r.ausRuecklage })), entnommen: summe(entnommen, (r) => cent(r.betrag)), giro: giro, ruecklage: rl, einzeln: einzeln, plan: !!plan };
+  }
+
+  /* Zweite Rechnung auf einem anderen Weg: Rechnung für Rechnung, mit exakten Brüchen statt Runden. Sie nutzt nichts von
+   * rechne() und darf je Wohnung und Kostenart höchstens um den Cent abweichen, der beim Runden entsteht. */
+  function gegenrechnung(S, h, jahr, a) {
+    const B = (n) => BigInt(n), fehler = [], ws = S.wohnungen.filter((w) => w.haus === h && (w.mea || w.art !== 'garage')), hz = S.rechnungen.find((r) => r.haus === h && r.heizkosten === jahr);
+    let alles = B(0); const exakt = {};
+    for (const r of S.rechnungen) {
+      if (r.haus !== h || r.wohnung || r.eigen || r.heizkosten || (r.zahlt && r.zahlt !== 'gemeinschaft') || !r.bezahlt || String(r.bezahltAm).slice(0, 4) !== jahr) continue;
+      const c = B(Math.round(r.betrag * 100)); alles += c; if (r.ausRuecklage) continue;
+      const k = D.schluesselVon(S, r), art = D.artVon(r); if (k === 'heizung' && hz) continue;
+      const g = (w) => B(k === 'mea' ? Math.round((w.mea || 0) * 100) : w.art === 'garage' ? 0 : k === 'einheit' ? 1 : Math.round(w.qm * 100)); let n = B(0); for (const w of ws) n += g(w);
+      for (const w of ws) { const s = w.id + '|' + art + '|' + k, x = exakt[s] || (exakt[s] = { z: B(0), n: n }); x.z += c * g(w); }
+    }
+    if (Number(alles) !== a.giro.ausgaben) fehler.push('Summe der Ausgaben');
+    a.einzeln.forEach((e) => a.gruppen.forEach((g, i) => {
+      if (g.schluessel === 'heizung' && hz) { if (Math.round((hz.einzeln[e.wohnung] || 0) * 100) !== e.je[i]) fehler.push(e.lage + ', ' + g.art); return; }
+      const x = exakt[e.wohnung + '|' + g.art + '|' + g.schluessel]; if (!x) { fehler.push(e.lage + ', ' + g.art); return; }
+      const ab = B(e.je[i]) * x.n - x.z; if (ab >= x.n || ab <= -x.n) fehler.push(e.lage + ', ' + g.art);
+    }));
+    return fehler;
+  }
+
+  /* Kontrollen vor der Prüfung. ok: false hält die Abrechnung an, hinweis: true ist nur zum Ansehen. */
+  function kontrollen(S, h, jahr, a) {
+    const ws = einheiten(S, h), n = summe(ws, (w) => cent(w.mea)), k = [], pruefe = (ok, text, warum) => k.push({ ok: !!ok, text: text, warum: ok ? '' : warum });
+    pruefe(n === nenner(S, h), 'Miteigentumsanteile ergeben zusammen ' + nenner(S, h) / 100, 'Zusammen sind es ' + n / 100 + '. Bitte mit der Teilungserklärung abgleichen.');
+    pruefe(ws.every((w) => w.art === 'garage' || w.qm > 0), 'Wohnfläche für jede Wohnung eingetragen', 'Es fehlt mindestens eine Wohnfläche.');
+    pruefe(a.rechnungen.length, 'Bezahlte Rechnungen vorhanden', 'Für ' + jahr + ' ist noch keine Rechnung als bezahlt eingetragen.');
+    pruefe(a.gruppen.every((g) => summe(g.je) === g.betrag), 'Jede Kostenart ist auf den Cent ganz verteilt', 'Nicht ganz verteilt: ' + a.gruppen.filter((g) => summe(g.je) !== g.betrag).map((g) => g.art).join(', '));
+    pruefe(summe(a.einzeln, (e) => e.kosten) === a.kosten, 'Alle Einzelabrechnungen ergeben zusammen die Gesamtkosten', 'Die Summen weichen ab.');
+    pruefe(a.kosten - a.abgrenzung + a.entnommen === a.giro.ausgaben, 'Jede bezahlte Rechnung ist genau einmal enthalten', 'Kosten und bezahlte Rechnungen weichen ab.');
+    pruefe(!a.gruppen.some((g) => g.vorlaeufig), 'Heizkostenabrechnung liegt vor', 'Die Heizkostenabrechnung ' + jahr + ' vom Messdienst fehlt noch.');
+    pruefe(a.plan, 'Wirtschaftsplan ' + jahr + ' liegt vor', 'Ohne ihn stehen die Vorschüsse nicht fest.');
+    pruefe(a.giro.anfang != null && a.ruecklage.anfang != null, 'Kontostände zum 31.12.' + (+jahr - 1) + ' eingetragen', 'Sie stehen auf den Kontoauszügen und werden für die Entwicklung der Konten gebraucht.');
+    pruefe(a.entnommen === a.ruecklage.entnahme, 'Entnahmen aus der Rücklage passen zu den Rechnungen', 'Entnommen und mit Rechnungen belegt sind verschiedene Beträge.');
+    const g2 = gegenrechnung(S, h, jahr, a); pruefe(!g2.length, 'Zweite Rechnung auf anderem Weg kommt zum selben Ergebnis', 'Abweichung bei: ' + g2.slice(0, 4).join('; '));
+    const rs = vomHaus(S, h), offen = rs.filter((r) => r.datum.slice(0, 4) === jahr && !(r.bezahlt && r.bezahltAm && r.bezahltAm.slice(0, 4) <= jahr)), hin = (text) => k.push({ ok: true, hinweis: true, text: text });
+    if (offen.length) hin((offen.length === 1 ? 'Eine Rechnung' : offen.length + ' Rechnungen') + ' aus ' + jahr + ' zählt erst im Jahr der Zahlung: ' + offen.slice(0, 3).map((r) => r.text).join('; '));
+    const gesehen = {}; bezahltIm(S, h, jahr).forEach((r) => { const s = r.text.split(',')[0] + cent(r.betrag) + r.datum; if (gesehen[s]) hin('Sieht doppelt aus: ' + r.text + ' vom ' + r.datum.split('-').reverse().join('.')); gesehen[s] = 1; });
+    if (a.abgrenzung) hin('Heizkosten: Abgerechnet und gezahlt unterscheiden sich. Der Unterschied steht als eigene Zeile in der Gesamtabrechnung.');
+    if (a.einzeln.some((e) => e.rueckstand > 0)) hin('Es gibt Rückstände beim Hausgeld. Sie stehen getrennt von Nachzahlung und Guthaben.');
+    return k;
+  }
+
+  /* Was der zweite Mensch vom Kontoauszug und aus den Belegen abliest, ohne vorher die Zahlen der App zu sehen. */
+  const HANDZAHLEN = [['giroAnfang', 'Hausgeldkonto am 31.12. des Vorjahres', (a) => a.giro.anfang], ['giroEnde', 'Hausgeldkonto am 31.12.', (a) => a.giro.ende], ['rlAnfang', 'Rücklagenkonto am 31.12. des Vorjahres', (a) => a.ruecklage.anfang], ['rlEnde', 'Rücklagenkonto am 31.12.', (a) => a.ruecklage.ende],
+    ['eingaenge', 'Summe aller Hausgeld-Eingänge', (a) => a.giro.hausgeld], ['ausgaben', 'Summe aller bezahlten Rechnungen', (a) => a.giro.ausgaben], ['anzahl', 'Anzahl der bezahlten Rechnungen', (a) => a.rechnungen.length]];
+  const vergleiche = (a, werte) => HANDZAHLEN.map((x) => { const soll = x[2](a), ist = x[0] === 'anzahl' ? werte[x[0]] : cent(werte[x[0]]); return { k: x[0], text: x[1], app: soll, hand: ist, ok: soll === ist }; });
+  /* Hat sich seit dem Einreichen etwas an den Daten geändert, passt der gespeicherte Stand nicht mehr. */
+  const gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const aktuelle = (S, h, jahr) => (S.abrechnungen || []).filter((x) => x.haus === h && x.jahr === jahr).sort((x, y) => y.version - x.version)[0];
+  const freigegebene = (S, h, jahr) => (S.abrechnungen || []).filter((x) => x.haus === h && x.jahr === jahr && x.status === 'freigegeben').sort((x, y) => y.version - x.version)[0];
+
+  /* Beispieldaten für Lindenhof 4: Pläne, Hausgeld, Rücklage und Kontostände für das Vorjahr und das laufende Jahr. */
+  const ohneWeg = D.beispieldaten;
+  D.beispieldaten = () => {
+    const S = ohneWeg(), heute = D.tag(0), jahr = heute.slice(0, 4), vj = String(+jahr - 1);
+    S.haeuser.forEach((h) => { h.weg = h.id !== 'k'; });
+    const pos = (l) => l.map((x) => ({ art: x[0], betrag: x[1] }));
+    S.plaene = [{ id: 'pl1', haus: 'l', jahr: vj, ruecklage: 4800, beschlossenAm: String(+vj - 1) + '-11-20', positionen: pos([[D.HEIZUNG, 5400], ['Hausreinigung', 2700], ['Garten und Winterdienst', 1700], ['Strom', 850], ['Versicherung', 1450], ['Verwaltung', 3200], ['Steuern, Gebühren', 1850], ['Reparatur', 1500]]) },
+      { id: 'pl2', haus: 'l', jahr: jahr, ruecklage: 5400, beschlossenAm: vj + '-11-19', positionen: pos([[D.HEIZUNG, 5600], ['Hausreinigung', 2800], ['Garten und Winterdienst', 1750], ['Strom', 900], ['Versicherung', 1500], ['Verwaltung', 3200], ['Steuern, Gebühren', 1900], ['Reparatur', 1600]]) }];
+    S.zahlungen = []; S.ruecklage = []; let n = 0;
+    S.plaene.forEach((p) => { const vs = vorschuesse(S, p), r = summe(vs, (v) => 3 * v.ruecklage) / 100;
+      for (let m = 1; m <= 12; m += 1) { const mm = String(m).padStart(2, '0'), tag = p.jahr + '-' + mm + '-03'; if (tag > heute) break;
+        vs.forEach((v) => { if ((p.jahr === vj && v.wohnung === 'l8' && m === 12) || (p.jahr === jahr && v.wohnung === 'l5' && tag.slice(0, 7) >= D.tag(-40).slice(0, 7))) return; S.zahlungen.push({ id: 'z' + (n += 1), haus: 'l', wohnung: v.wohnung, jahr: p.jahr, datum: tag, betrag: v.monat / 100 }); });
+        if (m % 3 === 0 && p.jahr + '-' + mm + '-20' <= heute) S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: p.jahr + '-' + mm + '-20', art: 'zufuehrung', betrag: r, text: 'für ein Quartal' }); } });
+    const dach = S.rechnungen.find((x) => x.ausRuecklage); S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: dach.bezahltAm, art: 'entnahme', betrag: dach.betrag, text: 'Dach über dem Eingang' }, { id: 'b' + (n += 1), haus: 'l', datum: vj + '-12-30', art: 'zinsen', betrag: 212.36, text: '' });
+    S.kontostaende = [{ id: 'k1', haus: 'l', konto: 'giro', datum: String(+vj - 1) + '-12-31', betrag: 4210.55 }, { id: 'k2', haus: 'l', konto: 'ruecklage', datum: String(+vj - 1) + '-12-31', betrag: 38500 }];
+    S.abrechnungen = [];
+    S.beschluesse = [{ id: 'bs1', haus: 'l', nr: 1, datum: String(+vj - 1) + '-11-20', ort: 'Gasthof Lindenwirt', text: 'Der Wirtschaftsplan ' + vj + ' mit den Vorschüssen je Wohnung wird beschlossen.', ergebnis: 'Angenommen', stimmen: '1.000 von 1.000 Anteilen dafür' }, { id: 'bs2', haus: 'l', nr: 2, datum: String(+vj - 1) + '-11-20', ort: 'Gasthof Lindenwirt', text: 'Das Flachdach über dem Eingang wird erneuert. Bezahlt wird es aus der Erhaltungsrücklage, höchstens 4.000 €.', ergebnis: 'Angenommen', stimmen: '746 von 1.000 Anteilen dafür' },
+      { id: 'bs3', haus: 'l', nr: 3, datum: vj + '-11-19', ort: 'Gasthof Lindenwirt', text: 'Der Wirtschaftsplan ' + jahr + ' mit den Vorschüssen je Wohnung wird beschlossen.', ergebnis: 'Angenommen', stimmen: '1.000 von 1.000 Anteilen dafür' }];
+    /* Damit sich die Prüfung vorführen lässt: der Kontoauszug, von dem die zweite Person abliest. Er entsteht aus den einzelnen Buchungen. */
+    const e = (x) => (x / 100).toLocaleString('de-DE', { minimumFractionDigits: 2 }) + ' €', ein = summe(S.zahlungen.filter((z) => z.datum.slice(0, 4) === vj), (z) => cent(z.betrag)), rs = S.rechnungen.filter((x) => x.haus === 'l' && !x.wohnung && !x.eigen && !x.heizkosten && x.bezahltAm && x.bezahltAm.slice(0, 4) === vj), aus = summe(rs, (x) => cent(x.betrag)), bew = (a) => summe(S.ruecklage.filter((x) => x.art === a && x.datum.slice(0, 4) === vj), (x) => cent(x.betrag));
+    S.dokumente.push({ id: 'ka1', haus: 'l', titel: 'Kontoauszüge und Belege ' + vj, art: 'Kontoauszug', fuer: 'verwaltung', datum: jahr + '-01-05', von: 'brandt', auszug: [['Hausgeldkonto 31.12.' + (+vj - 1), e(421055)], ['Hausgeldkonto 31.12.' + vj, e(421055 + ein + bew('entnahme') - aus - bew('zufuehrung'))], ['Rücklagenkonto 31.12.' + (+vj - 1), e(3850000)], ['Rücklagenkonto 31.12.' + vj, e(3850000 + bew('zufuehrung') + bew('zinsen') - bew('entnahme'))], ['Hausgeld-Eingänge', e(ein)], ['Bezahlte Rechnungen', rs.length + ' Belege, zusammen ' + e(aus)]] },
+      { id: 'te1', haus: 'l', titel: 'Teilungserklärung', art: 'Teilungserklärung', fuer: 'vermieter', datum: '1998-04-02', von: 'brandt' }, { id: 'te2', haus: 'a', titel: 'Teilungserklärung', art: 'Teilungserklärung', fuer: 'vermieter', datum: '2003-09-17', von: 'brandt' });
+    return S;
+  };
+
+  const W = { cent: cent, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
+  if (typeof module !== 'undefined') module.exports = W; else G.ZuhauseWeg = W;
+})(typeof window !== 'undefined' ? window : globalThis);

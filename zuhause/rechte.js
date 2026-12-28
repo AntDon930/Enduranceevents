@@ -55,7 +55,7 @@
     hausDokument: (d) => !d.wohnung && !d.meldung && !d.ordner,
     /* Ordner, die die Hausverwaltung für einen Vermieter anlegt, auch mit Bewerbungen: nur für genau diesen Vermieter. */
     ordner: (S, ich, o) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && !!o && o.vermieter === ich.id),
-    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (d.ordner ? R.ordner(S, ich, finde(S.ordner, d.ordner)) : R.hausDokument(d) ? haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
+    dokument: (S, ich, d) => ich.rolle === 'verwaltung' || (d.ordner ? R.ordner(S, ich, finde(S.ordner, d.ordner)) : R.hausDokument(d) ? d.fuer !== 'verwaltung' && haus(S, ich, d.haus) && (ich.rolle === 'vermieter' || (d.fuer === 'alle' && d.art !== 'Verwaltervertrag')) : (ich.rolle === 'mieter' ? d.mieter === ich.id : d.von === ich.id || meine(S, ich, d.wohnung))),
     /* fuer: 'vermieter' (Eigentümerversammlung), 'mieter' (jemand muss zu Hause sein, zum Beispiel für den Schornsteinfeger)
      * 'alle' oder 'info': Arbeiten außerhalb der Wohnungen. Niemand im Haus muss dafür etwas tun, also ist es für Mieter und
      * Vermieter kein Termin; sie lesen es im Hausprotokoll. Vermieter lesen den Besuch eines Schornsteinfegers erst danach im Wohnungsprotokoll. */
@@ -71,6 +71,13 @@
     rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && (R.gemeinschaft(r) ? haus(S, ich, r.haus) : !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)))),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
+    /* WEG: Den Eigentümern gehört das alles gemeinsam, also sehen sie Pläne, Rücklage und Beschlüsse. Die Jahresabrechnung erst nach der
+     * Freigabe durch eine zweite Person, Zahlungen anderer Eigentümer nie. */
+    weg: (S, ich, hId) => (finde(S.haeuser, hId) || {}).weg === true && (ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && haus(S, ich, hId))),
+    abrechnung: (S, ich, a) => ich.rolle === 'verwaltung' || (R.weg(S, ich, a.haus) && ['freigegeben', 'ersetzt'].includes(a.status)),
+    zahlung: (S, ich, z) => ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && meine(S, ich, z.wohnung)),
+    /* Vier Augen: Wer eingereicht hat, prüft nicht selbst. */
+    pruefen: (S, ich, a) => ich.rolle === 'verwaltung' && a.status === 'pruefung' && a.erstellt.wer !== ich.id,
     verwalten: (ich) => ich.rolle === 'verwaltung',
     freigeben: (S, ich, m) => m.status === 'freigabe' && ich.rolle === 'vermieter' && !!m.wohnung && meine(S, ich, m.wohnung),
     /* Ist beim Haus nichts vereinbart, gilt der allgemeine Wert. */

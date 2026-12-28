@@ -182,8 +182,20 @@
     ['a', 'a2', null, 'Notariat', 'Kaufvertrag und Grundbuch', [['Beurkundung und Grundbuch', 1680]], '2019-09-30', true, false, 'Kauf der Immobilie', 'seidl'],
     ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 1. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 20.500 kWh', 2050]], 'VJ-07-08', true],
     ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 2. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 18.900 kWh', 1890]], 'VJ-12-20', true],
-    ['l', null, null, 'Messdienst Kern', 'Heizkosten erfasst und abgerechnet', [['Ablesung und Abrechnung, 8 Wohnungen', 260]], 'VJ-12-28', true],
-    ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 1. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 21.400 kWh', 2140]], 172, true]
+    ['l', null, null, 'Messdienst Kern', 'Heizkosten erfasst und abgerechnet', [['Ablesung und Abrechnung, 8 Wohnungen', 260]], 'VJ-12-10', true],
+    ['l', null, null, 'Stadtwerke', 'Gas für die Heizung, 1. Halbjahr', [['Grundpreis für 6 Monate', 90], ['Gas, 21.400 kWh', 2140]], 172, true],
+    /* Ein vollständiges Vorjahr für die Jahresabrechnung der WEG */
+    ['l', null, null, 'Gebäudeversicherung', 'Jahresbeitrag', [['Wohngebäudeversicherung für 12 Monate', 1420]], 'VJ-01-14', true, true],
+    ['l', null, null, 'Sauber & Co', 'Hausreinigung, 1. Halbjahr', [['Treppenhaus, 26 Wochen', 1170]], 'VJ-06-30', true],
+    ['l', null, null, 'Sauber & Co', 'Hausreinigung, 2. Halbjahr', [['Treppenhaus, 26 Wochen', 1170]], 'VJ-12-15', true],
+    ['l', null, null, 'Stadtwerke', 'Strom für Treppenhaus und Keller', [['Grundpreis für 12 Monate', 144], ['Verbrauch, 2.050 kWh', 615]], 'VJ-11-18', true],
+    ['l', null, null, 'Gärtnerei Linde', 'Pflege der Grünanlage', [['Rasen und Hecke, ganze Saison', 780]], 'VJ-10-22', true],
+    ['l', null, null, 'Winterdienst Nord', 'Winterdienst, Pauschale', [['Räumen und Streuen, eine Saison', 640]], 'VJ-03-20', true],
+    ['l', null, null, 'Hausverwaltung Beispiel GmbH', 'Verwaltergebühr für das Jahr', [['8 Wohnungen, 12 Monate zu 28 €', 2688]], 'VJ-12-02', true],
+    ['l', null, null, 'Schlosserei Adler', 'Haustür, neues Schloss', [['Schließzylinder mit Material', 186], ['Arbeitszeit, 2 Stunden', 136], ['Anfahrt', 35]], 'VJ-05-08', true],
+    ['l', null, null, 'Sanitär Moser', 'Pumpe im Heizungskeller ersetzt', [['Pumpe mit Material', 420], ['Arbeitszeit, 3 Stunden', 204], ['Anfahrt', 35]], 'VJ-09-16', true, false, 'Reparatur'],
+    ['l', null, null, 'Stadtkasse', 'Müllabfuhr und Straßenreinigung', [['Gebühren für 12 Monate', 1846.4]], 'VJ-02-12', true, true, 'Steuern, Gebühren'],
+    ['l', null, null, 'Dachdeckerei Sommer', 'Flachdach über dem Eingang erneuert', [['Material', 1480], ['Arbeitszeit, 18 Stunden', 1224], ['Gerüst', 390]], 'VJ-08-04', true, false, 'Reparatur', null, { ausRuecklage: true }]
   ];
   const rund = (n) => Math.round(n * 100) / 100;
   /* Aufstellung einer Beispielrechnung: Positionen und Netto, dazu 19 % Umsatzsteuer, wenn sie anfällt. */
@@ -193,10 +205,10 @@
   }
   /* Kostenarten und wie sie auf die Wohnungen verteilt werden. Je Haus und je Rechnung lässt sich der Schlüssel ändern. */
   const HEIZUNG = 'Heizung und Wasser';
-  const ARTEN = ['Reparatur', 'Wartung', HEIZUNG, 'Versicherung', 'Steuern, Gebühren', 'Einrichtung', 'Kauf der Immobilie', 'Sonstiges'];
-  const artVon = (r) => r.art || (/heizkosten|fernwärme|heizöl|\bgas\b/i.test(r.text) ? HEIZUNG : /wartung|prüf|ablesung|filter/i.test(r.text) ? 'Wartung' : /versicherung/i.test(r.text) ? 'Versicherung' : 'Reparatur');
+  const ARTEN = ['Reparatur', 'Wartung', HEIZUNG, 'Hausreinigung', 'Garten und Winterdienst', 'Strom', 'Versicherung', 'Verwaltung', 'Steuern, Gebühren', 'Einrichtung', 'Kauf der Immobilie', 'Sonstiges'];
+  const artVon = (r) => r.art || (/heizkosten|fernwärme|heizöl|\bgas\b/i.test(r.text) ? HEIZUNG : /wartung|prüf|ablesung|filter/i.test(r.text) ? 'Wartung' : /versicherung/i.test(r.text) ? 'Versicherung' : /\bstrom\b/i.test(r.text) ? 'Strom' : /hausreinigung|reinigungsmittel/i.test(r.text) ? 'Hausreinigung' : /grünanlage|gartenpflege|hecke|winterdienst/i.test(r.text) ? 'Garten und Winterdienst' : /verwaltergebühr|hausverwaltung/i.test(r.text) ? 'Verwaltung' : 'Reparatur');
   const SCHLUESSEL = { mea: 'Miteigentumsanteil', flaeche: 'Wohnfläche', einheit: 'Gleich je Wohnung', heizung: 'Heizkostenabrechnung' };
-  const standardSchluessel = (S, hausId, art) => ((S.haeuser.find((h) => h.id === hausId) || {}).schluessel || {})[art] || (art === HEIZUNG ? 'heizung' : 'mea');
+  const standardSchluessel = (S, hausId, art) => ((S.haeuser.find((h) => h.id === hausId) || {}).schluessel || {})[art] || (art === HEIZUNG ? 'heizung' : art === 'Verwaltung' ? 'einheit' : 'mea');
   const schluesselVon = (S, r) => r.schluessel || standardSchluessel(S, r.haus, artVon(r));
   const jahrVon = (r) => r.heizkosten || r.datum.slice(0, 4);
   const heizAbrechnung = (S, hausId, jahr) => S.rechnungen.find((r) => r.haus === hausId && r.heizkosten === String(jahr));
@@ -207,6 +219,7 @@
   function jeWohnung(S, r) {
     const h = S.haeuser.find((x) => x.id === r.haus), ws = S.wohnungen.filter((w) => w.haus === r.haus), wohnen = ws.filter((w) => w.art !== 'garage');
     if (r.heizkosten) return { schluessel: 'heizung', summe: r.betrag, zeilen: wohnen.filter((w) => r.einzeln[w.id]).map((w) => ({ wohnung: w.id, vermieter: w.vermieter, teil: r.einzeln[w.id], betrag: r.einzeln[w.id] })) };
+    if (r.ausRuecklage) return { schluessel: 'mea', enthalten: true, ausRuecklage: true, summe: 0, zeilen: [] }; /* belastet niemanden noch einmal */
     let k = schluesselVon(S, r), vorlaeufig = false;
     if (k === 'heizung') { if (heizAbrechnung(S, r.haus, jahrVon(r))) return { schluessel: k, enthalten: true, summe: 0, zeilen: [] }; vorlaeufig = true; }
     const teil = k === 'mea' ? (w) => w.mea || 0 : k === 'einheit' ? (w) => (w.art === 'garage' ? 0 : 1) : (w) => (w.art === 'garage' ? 0 : w.qm || 0);
@@ -226,7 +239,7 @@
   function beispieldaten() {
     const S = rohdaten(), nr = ((n) => (x) => x + 'w' + (n += 1))(0);
     S.rechnungen.forEach((r) => { r.beispiel = true; });
-    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6].replace('VJ', new Date().getFullYear() - 1) : tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10], text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); });
+    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6].replace('VJ', new Date().getFullYear() - 1) : tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10] || undefined, text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); if (x[11]) Object.assign(S.rechnungen[S.rechnungen.length - 1], x[11]); });
     /* Heizkostenabrechnung des Vorjahres vom Messdienst: zusammen genau die drei Rechnungen dieses Jahres */
     { const vj = String(new Date().getFullYear() - 1), im = tag(-1) < (+vj + 1) + '-02-20' ? tag(-1) : (+vj + 1) + '-02-20', je = [602.1, 748.3, 571.45, 705.2, 588.9, 812.65, 498.35, 685.25];
       S.rechnungen.push({ id: 'h1', haus: 'l', heizkosten: vj, art: HEIZUNG, text: 'Heizkostenabrechnung ' + vj, einzeln: Object.fromEntries(je.map((b, i) => ['l' + (i + 1), b])), betrag: rund(je.reduce((a, b) => a + b, 0)), datum: im, bezahlt: true, beispiel: true }); }
@@ -260,6 +273,7 @@
       { id: 'berg', name: 'Anke Berg', firma: 'Parktechnik Berg', rolle: 'handwerker', beruf: 'Garagentechnik', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'berg@example.org', tel: '089 99998 198' },
       { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'sommer@example.org', tel: '089 99998 196' },
       { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
+      { id: 'richter', name: 'Jonas Richter', rolle: 'verwaltung', mail: 'richter@example.org', tel: '089 99998 101', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112', anschrift: 'Musterallee 7, 20000 Hamburg' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119', anschrift: 'Musterstraße 21, 80000 München' }
     ];
@@ -412,7 +426,7 @@
         { id: 'e4', haus: 'l', handwerker: 'weiss', angelegt: zeit(-1, '16:30'), titel: 'Schornsteinfeger', start: werktag(18, '08:00'), minuten: 120, ort: 'In allen Wohnungen mit Therme', text: 'Bitte den Zugang zur Therme frei machen. Wer nicht da ist, gibt den Schlüssel beim Nachbarn oder bei der Hausverwaltung ab.', fuer: 'mieter' },
         { id: 'e5', haus: 'l', titel: 'Prüfung der Feuerlöscher', start: werktag(5, '10:00'), minuten: 60, ort: '', text: 'Im Treppenhaus und im Keller.', fuer: 'info' },
         { id: 'e3', haus: 'a', titel: 'Eigentümerversammlung', start: zeit(38, '19:00'), minuten: 120, ort: 'Online, der Link kommt mit der Einladung', text: '', fuer: 'vermieter' },
-        { id: 'e21', haus: 'l', wohnung: 'l6', besichtigung: true, interessent: 'Mara Sander', tel: '0171 39200 88', angelegt: zeit(-1, '11:20'), titel: 'Wohnungsbesichtigung', start: werktag(7, '17:00'), minuten: 30, ort: '', text: '', fuer: 'mieter' },
+        { id: 'e21', haus: 'l', wohnung: 'l6', besichtigung: true, interessent: 'Mara Sander', tel: '0171 39200 88', angelegt: zeit(-1, '11:20'), titel: 'Besichtigung der Wohnung', start: werktag(7, '17:00'), minuten: 30, ort: '', text: '', fuer: 'mieter' },
         /* Frühere Besuche: Daran sieht die Hausverwaltung, wer zuletzt da war. */
         ...[['e10', 'k', 'weiss', 'Schornsteinfeger', -323], ['e11', 'k', 'brandl', 'Schornsteinfeger', -688], ['e12', 'l', 'weiss', 'Schornsteinfeger', -347], ['e13', 'a', 'weiss', 'Schornsteinfeger', -293],
           ['e14', 'l', 'kern', 'Prüfung der Rauchmelder', -311], ['e15', 'a', 'kern', 'Prüfung der Rauchmelder', -18], ['e16', 'l', 'kern', 'Ablesung der Heizkostenverteiler', -356], ['e17', 'a', 'sommer', 'Dachrinne reinigen lassen', -367], ['e19', 'a', 'berg', 'Wartung der Duplex-Parker', -290], ['e20', 'l', 'klein', 'Wartung der Heizung', -200]]
@@ -460,15 +474,19 @@
     if (c.charCodeAt(0) > 255 || c.length > 1) { const roh = c.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); return roh.length === 1 && roh.charCodeAt(0) < 128 ? roh : '?'; }
     return c < ' ' ? ' ' : c;
   }).join('').replace(/[\\()]/g, '\\$&');
+  /* inhalt: die Elemente einer Seite oder eine Liste von Seiten. */
   function pdf(titel, inhalt) {
-    const z = inhalt.map((e) => (e.linie ? '0.6 w ' + e.linie[0] + ' ' + e.linie[1] + ' m ' + e.linie[2] + ' ' + e.linie[1] + ' l S' : 'BT /F' + (e.fett ? 2 : 1) + ' ' + e.g + ' Tf ' + e.x + ' ' + e.y + ' Td (' + pdfText(e.t) + ') Tj ET')).join('\n');
+    const seiten = Array.isArray(inhalt[0]) ? inhalt : [inhalt], erste = 6; /* 1 Katalog, 2 Seiten, 3 und 4 Schriften, 5 Titel, dann je Seite Blatt und Inhalt */
     const schrift = (n) => '<< /Type /Font /Subtype /Type1 /BaseFont /' + n + ' /Encoding /WinAnsiEncoding >>';
-    const teile = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>', '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>',
-      schrift('Helvetica'), schrift('Helvetica-Bold'), '<< /Length ' + z.length + ' >>\nstream\n' + z + '\nendstream', '<< /Title (' + pdfText(titel) + ') >>'];
+    const teile = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [' + seiten.map((_, i) => erste + 2 * i + ' 0 R').join(' ') + '] /Count ' + seiten.length + ' >>', schrift('Helvetica'), schrift('Helvetica-Bold'), '<< /Title (' + pdfText(titel) + ') >>'];
+    seiten.forEach((s, i) => {
+      const z = s.map((e) => (e.linie ? '0.6 w ' + e.linie[0] + ' ' + e.linie[1] + ' m ' + e.linie[2] + ' ' + e.linie[1] + ' l S' : 'BT /F' + (e.fett ? 2 : 1) + ' ' + e.g + ' Tf ' + e.x + ' ' + e.y + ' Td (' + pdfText(e.t) + ') Tj ET')).join('\n');
+      teile.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ' + (erste + 2 * i + 1) + ' 0 R >>', '<< /Length ' + z.length + ' >>\nstream\n' + z + '\nendstream');
+    });
     let aus = '%PDF-1.4\n'; const stellen = [];
     teile.forEach((t, i) => { stellen.push(aus.length); aus += (i + 1) + ' 0 obj\n' + t + '\nendobj\n'; });
     const ende = aus.length;
-    aus += 'xref\n0 ' + (teile.length + 1) + '\n0000000000 65535 f \n' + stellen.map((s) => String(s).padStart(10, '0') + ' 00000 n \n').join('') + 'trailer\n<< /Size ' + (teile.length + 1) + ' /Root 1 0 R /Info 7 0 R >>\nstartxref\n' + ende + '\n%%EOF\n';
+    aus += 'xref\n0 ' + (teile.length + 1) + '\n0000000000 65535 f \n' + stellen.map((s) => String(s).padStart(10, '0') + ' 00000 n \n').join('') + 'trailer\n<< /Size ' + (teile.length + 1) + ' /Root 1 0 R /Info 5 0 R >>\nstartxref\n' + ende + '\n%%EOF\n';
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 

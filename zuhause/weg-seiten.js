@@ -1,0 +1,256 @@
+/* Zuhause - die Seiten einer Wohnungseigentümergemeinschaft: Wirtschaftsplan, Hausgeld, Rücklage, Jahresabrechnung,
+ * Versammlung und Eigentümer. Gerechnet wird in weg.js, hier wird nur gezeigt und eingetragen.
+ * `x` sind die Bausteine aus app.js; x.S und x.ich sind immer der aktuelle Stand. */
+(function () {
+  'use strict';
+  const W = window.ZuhauseWeg, R = window.ZuhauseRechte, D = window.ZuhauseDaten;
+  window.ZuhauseWegSeiten = function (x) {
+    const esc = x.esc, finde = x.finde, geld = (c) => (c / 100).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }), euro = (c) => geld(c) + ' €';
+    const REITER = [['', 'Übersicht'], ['plan', 'Wirtschaftsplan'], ['hausgeld', 'Hausgeld'], ['ruecklage', 'Rücklage'], ['abrechnung', 'Jahresabrechnung'], ['versammlung', 'Versammlung'], ['eigentuemer', 'Eigentümer']];
+    const link = (h, r) => (r ? '#/weg/' + esc(h) + '/' + r : '#/haus/' + esc(h));
+    const verwaltet = () => R.verwalten(x.ich), darf = (h) => verwaltet() && R.weg(x.S, x.ich, h);
+    const wohnung = (id) => finde(x.S.wohnungen, id) || { lage: '' }, person = (id) => (finde(x.S.personen, id) || { name: '' }).name;
+    const vorjahr = () => String(+x.heute().slice(0, 4) - 1), dieses = () => x.heute().slice(0, 4);
+    const tafel = (kopf, zeilen, breit) => '<div class="tafel' + (breit ? ' breit' : '') + '"><table><thead><tr>' + kopf.map((k) => '<th scope="col">' + esc(k) + '</th>').join('') + '</tr></thead><tbody>' + zeilen.map((z) => '<tr' + (z.summe ? ' class="summe"' : '') + '><th scope="row">' + esc(z[0]) + (z.klein ? '<small>' + esc(z.klein) + '</small>' : '') + '</th>' + z.slice(1).map((c) => '<td>' + (c && c.html ? c.html : esc(c)) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+    const summe = (z) => Object.assign(z, { summe: true }), mitName = (z, klein) => Object.assign(z, { klein: klein });
+    /* Die Verwaltung liest, wem die Wohnung gehört, der Eigentümer, wer darin wohnt. */
+    const dazu = (w) => (verwaltet() ? person(wohnung(w).vermieter) : (x.mieterVon(w) || { name: 'Zurzeit frei' }).name);
+    const meine = (zeilen) => zeilen.filter((z) => verwaltet() || z.vermieter === x.ich.id);
+    const jahre = (h, r, jahr, alle) => '<nav class="jahre" aria-label="Jahr">' + alle.map((j) => '<a href="' + link(h, r) + '/' + j + '"' + (j === jahr ? ' aria-current="page"' : '') + '>' + j + '</a>').join('') + '</nav>';
+    const schluessel = (k) => D.SCHLUESSEL[k];
+
+    /* ---------- Reiter ---------- */
+    const reiter = (h, jetzt, klasse) => '<div class="' + klasse + '" role="navigation" aria-label="Bereiche der WEG">' + REITER.map((r) => '<a href="' + link(h, r[0]) + '"' + (r[0] === jetzt ? ' aria-current="page"' : '') + '>' + r[1] + '</a>').join('') + '</div>';
+
+    /* ---------- Wirtschaftsplan ---------- */
+    const planTabelle = (h, p) => tafel(['Kostenart', 'Verteilt nach', 'Euro im Jahr'], p.positionen.map((q) => [q.art, D.standardSchluessel(x.S, h, q.art) === 'heizung' ? 'Wohnfläche, geschätzt' : schluessel(D.standardSchluessel(x.S, h, q.art)), geld(W.cent(q.betrag))]).concat([['Erhaltungsrücklage', schluessel('mea'), geld(W.cent(p.ruecklage))], summe(['Zusammen', '', geld(p.positionen.reduce((n, q) => n + W.cent(q.betrag), 0) + W.cent(p.ruecklage))])]));
+    function plan(h, jahr0) {
+      const v = verwaltet(), ps = x.S.plaene.filter((p) => p.haus === h.id && (v || p.beschlossenAm)), naechstes = String(+dieses() + 1), alle = [...new Set(ps.map((p) => p.jahr).concat(v ? [naechstes, dieses()] : []))].sort().reverse();
+      const jahr = alle.includes(jahr0) ? jahr0 : ps.some((p) => p.jahr === dieses()) ? dieses() : alle[0] || dieses(), p = ps.find((q) => q.jahr === jahr);
+      const kopf = x.seite('Wirtschaftsplan ' + jahr, x.hausName(h) + (p ? p.beschlossenAm ? ', beschlossen am ' + x.datum(p.beschlossenAm) : ', noch nicht beschlossen' : ''), (p ? x.knopf('plan-pdf', v ? 'PDF für alle Eigentümer' : 'PDF herunterladen', { id: p.id, k: 'knopf' }) : '') + (v ? p ? p.beschlossenAm ? '' : x.knopf('plan', 'Ändern', { id: h.id + '/' + jahr, k: 'knopf zwei' }) + x.knopf('plan-beschluss', 'Beschluss eintragen', { id: p.id, k: 'knopf zwei' }) : x.knopf('plan', 'Plan erstellen', { i: x.I.plus, id: h.id + '/' + jahr }) : '')) + (alle.length > 1 ? jahre(h.id, 'plan', jahr, alle) : '');
+      if (!p) return kopf + '<p class="leer">Für ' + jahr + ' gibt es noch keinen Plan.' + (v ? ' Die App schlägt die Kosten des letzten abgerechneten Jahres vor.' : '') + '</p>';
+      const vs = meine(W.vorschuesse(x.S, p));
+      return kopf + x.abschnitt('Geplante Kosten', planTabelle(h.id, p)) +
+        x.abschnitt(v ? 'Hausgeld je Wohnung in Euro' : 'Mein Hausgeld in Euro', tafel(['Wohnung', 'Kosten im Monat', 'Rücklage im Monat', 'Hausgeld im Monat', 'Im Jahr'], vs.map((z) => mitName([wohnung(z.wohnung).lage, geld(z.kosten), geld(z.ruecklage), { html: '<b>' + geld(z.monat) + '</b>' }, geld(z.jahr)], dazu(z.wohnung))).concat(vs.length > 1 ? [summe(['Zusammen'].concat(['kosten', 'ruecklage', 'monat', 'jahr'].map((k) => geld(vs.reduce((n, z) => n + z[k], 0)))))] : []), true)) +
+        (v && p.beschlossenAm ? '<p>' + x.knopf('plan-oeffnen', 'Beschluss zurücknehmen und ändern', { id: p.id, k: 'textknopf' }) + '</p>' : '');
+    }
+
+    /* ---------- Hausgeld ---------- */
+    function hausgeld(h, jahr0) {
+      const v = verwaltet(), alle = [...new Set(x.S.plaene.filter((p) => p.haus === h.id && p.beschlossenAm).map((p) => p.jahr))].filter((j) => j <= dieses()).sort().reverse(), jahr = alle.includes(jahr0) ? jahr0 : alle[0];
+      if (!jahr) return x.seite('Hausgeld', x.hausName(h)) + '<p class="leer">Dafür braucht es zuerst einen beschlossenen Wirtschaftsplan.</p>' + (v ? '<a class="knopf" href="' + link(h.id, 'plan') + '">Zum Wirtschaftsplan</a>' : '');
+      const zs = meine(W.hausgeld(x.S, h.id, jahr, x.heute())), offen = zs.reduce((n, z) => n + z.offen, 0), zahlungen = x.S.zahlungen.filter((z) => z.haus === h.id && z.jahr === jahr && R.zahlung(x.S, x.ich, z)).sort((a, b) => (a.datum < b.datum ? 1 : -1));
+      return x.seite('Hausgeld ' + jahr, x.hausName(h) + (jahr === dieses() ? ', Stand heute' : ''), v ? x.knopf('monat-verbuchen', 'Monat verbuchen', { i: x.I.plus, id: h.id + '/' + jahr }) + x.knopf('zahlung', 'Einzelne Zahlung', { id: h.id + '/' + jahr, k: 'knopf zwei' }) : '') + (alle.length > 1 ? jahre(h.id, 'hausgeld', jahr, alle) : '') +
+        '<div class="summen"><div><b>' + euro(zs.reduce((n, z) => n + z.soll, 0)) + '</b><span>fällig</span></div><div><b>' + euro(zs.reduce((n, z) => n + z.gezahlt, 0)) + '</b><span>bezahlt</span></div><div><b' + (offen > 0 ? ' class="rot-text"' : '') + '>' + euro(Math.max(0, offen)) + '</b><span>offen</span></div></div>' +
+        x.abschnitt(v ? 'Je Wohnung in Euro' : 'Meine Wohnungen in Euro', tafel(['Wohnung', 'Im Monat', 'Fällig', 'Bezahlt', 'Offen'], zs.map((z) => mitName([wohnung(z.wohnung).lage, geld(z.monat), geld(z.soll), geld(z.gezahlt), { html: z.offen > 0 ? '<b class="rot-text">' + geld(z.offen) + '</b>' : z.offen < 0 ? 'Guthaben ' + geld(-z.offen) : '0,00' }], dazu(z.wohnung))), true)) +
+        '<section><details class="weitere"><summary>Alle Zahlungen (' + zahlungen.length + ')</summary>' + x.liste(zahlungen.map((z) => { const t = '<div><b>' + esc(wohnung(z.wohnung).lage) + '</b><small>' + esc(x.datum(z.datum) + (z.text ? ' · ' + z.text : '')) + '</small></div><span>' + euro(W.cent(z.betrag)) + '</span>'; return v ? '<div class="zeile">' + t + x.knopf('zahlung-weg', 'Entfernen', { id: z.id, k: 'textknopf' }) + '</div>' : '<div class="zeile">' + t + '</div>'; }), 'Noch keine.') + '</details></section>';
+    }
+
+    /* ---------- Rücklage ---------- */
+    const RARTEN = { zufuehrung: 'Beitrag', entnahme: 'Entnahme', zinsen: 'Zinsen' };
+    function ruecklage(h) {
+      const v = verwaltet(), start = x.S.kontostaende.filter((k) => k.haus === h.id && k.konto === 'ruecklage').sort((a, b) => (a.datum < b.datum ? -1 : 1))[0];
+      if (!start) return x.seite('Erhaltungsrücklage', x.hausName(h)) + '<p class="leer">Es fehlt noch der Kontostand, mit dem es losgeht.</p>' + (v ? x.knopf('kontostand', 'Kontostand eintragen', { i: x.I.plus, id: h.id }) : '');
+      const bs = x.S.ruecklage.filter((b) => b.haus === h.id && b.datum > start.datum).sort((a, b) => (a.datum < b.datum ? -1 : 1)); let s = W.cent(start.betrag);
+      const zeilen = [[x.datum(start.datum), 'Anfangsstand', '', geld(s)]].concat(bs.map((b) => { const c = (b.art === 'entnahme' ? -1 : 1) * W.cent(b.betrag); s += c; return [x.datum(b.datum), RARTEN[b.art] + (b.text ? ': ' + b.text : ''), (c > 0 ? '+' : '−') + geld(Math.abs(c)), geld(s)]; })).reverse();
+      const vs = meine(W.einheiten(x.S, h.id).map((w) => ({ wohnung: w.id, vermieter: w.vermieter }))), teile = W.verteile(s, W.einheiten(x.S, h.id).map((w) => W.cent(w.mea))) || [], anteil = W.einheiten(x.S, h.id).reduce((n, w, i) => n + (vs.some((z) => z.wohnung === w.id) ? teile[i] : 0), 0);
+      return x.seite('Erhaltungsrücklage', x.hausName(h), v ? x.knopf('ruecklage-neu', 'Bewegung eintragen', { i: x.I.plus, id: h.id }) + x.knopf('kontostand', 'Kontostand', { id: h.id, k: 'knopf zwei' }) : '') +
+        '<div class="summen"><div><b>' + euro(s) + '</b><span>auf dem Rücklagenkonto</span></div>' + (v ? '' : '<div><b>' + euro(anteil) + '</b><span>davon rechnerisch mein Anteil</span></div>') + '</div>' + x.abschnitt('Bewegungen in Euro', tafel(['Datum', 'Was', 'Betrag', 'Stand danach'], zeilen, true));
+    }
+
+    /* ---------- Jahresabrechnung ---------- */
+    const ergebnis = (c) => (c > 0 ? 'Nachzahlung ' : c < 0 ? 'Guthaben ' : 'Ausgeglichen ') + (c ? euro(Math.abs(c)) : '');
+    const zahlenTeil = (a) => { const v = verwaltet(), es = meine(a.einzeln), gKopf = a.gruppen.map((g) => g.art);
+      return x.abschnitt(v ? 'Ergebnis je Wohnung in Euro' : 'Ergebnis meiner Wohnungen in Euro', tafel(['Wohnung', 'Anteil an den Kosten', 'Vorschüsse laut Plan', 'Ergebnis'].concat(v ? ['Rückstand Hausgeld'] : []), es.map((e) => mitName([wohnung(e.wohnung).lage || e.lage, geld(e.kosten), geld(e.sollKosten), { html: '<b>' + esc(ergebnis(e.ergebnis)) + '</b>' }].concat(v ? [{ html: e.rueckstand > 0 ? '<b class="rot-text">' + geld(e.rueckstand) + '</b>' : geld(e.rueckstand) }] : []), dazu(e.wohnung))), true) + (v ? '' : es.filter((e) => e.rueckstand > 0).map((e) => '<p class="rot-text">Dazu ist Hausgeld offen, ' + esc(e.lage) + ': ' + euro(e.rueckstand) + '</p>').join(''))) +
+        x.abschnitt('Kosten der Gemeinschaft in Euro', tafel(['Kostenart', 'Verteilt nach', 'Ganzes Haus'].concat(v ? [] : es.map((e) => e.lage)), a.gruppen.map((g, i) => [g.art, schluessel(g.schluessel) + (g.vorlaeufig ? ', vorläufig' : ''), geld(g.betrag)].concat(v ? [] : es.map((e) => geld(e.je[i])))).concat([summe(['Zusammen', '', geld(a.kosten)].concat(v ? [] : es.map((e) => geld(e.kosten))))]), !v)) +
+        (v ? '<section><details class="weitere"><summary>Verteilung auf jede Wohnung</summary>' + tafel(['Wohnung'].concat(gKopf, 'Zusammen'), es.map((e) => [e.lage].concat(e.je.map(geld), geld(e.kosten))).concat([summe(['Zusammen'].concat(a.gruppen.map((g) => geld(g.betrag)), geld(a.kosten)))]), true) + '</details></section>' : '') +
+        '<div class="spalten">' + x.abschnitt('Hausgeldkonto in Euro', tafel(['Bewegung', 'Betrag'], [['Stand am 31.12.' + (+a.jahr - 1), a.giro.anfang == null ? 'fehlt' : geld(a.giro.anfang)], ['Hausgeld eingegangen', '+' + geld(a.giro.hausgeld)], ['Aus der Rücklage entnommen', '+' + geld(a.giro.entnahme)], ['Rechnungen bezahlt', '−' + geld(a.giro.ausgaben)], ['In die Rücklage überwiesen', '−' + geld(a.giro.zufuehrung)], summe(['Stand am 31.12.' + a.jahr, a.giro.ende == null ? 'offen' : geld(a.giro.ende)])])) +
+        x.abschnitt('Rücklagenkonto in Euro', tafel(['Bewegung', 'Betrag'], [['Stand am 31.12.' + (+a.jahr - 1), a.ruecklage.anfang == null ? 'fehlt' : geld(a.ruecklage.anfang)], ['Beiträge der Eigentümer', '+' + geld(a.ruecklage.zufuehrung)], ['Zinsen', '+' + geld(a.ruecklage.zinsen)], ['Entnommen', '−' + geld(a.ruecklage.entnahme)], summe(['Stand am 31.12.' + a.jahr, a.ruecklage.ende == null ? 'offen' : geld(a.ruecklage.ende)])])) + '</div>' +
+        '<section><details class="weitere"><summary>Alle bezahlten Rechnungen (' + a.rechnungen.length + ')</summary>' + tafel(['Rechnung', 'Kostenart', 'Bezahlt am', 'Euro'], a.rechnungen.map((r) => [r.text, r.art + (r.ausRuecklage ? ', aus der Rücklage' : ''), x.datum(r.bezahltAm), geld(r.betrag)]).concat([summe(['Zusammen', '', '', geld(a.giro.ausgaben)])]), true) + '</details></section>'; };
+    const kontrollListe = (k) => '<ul class="kontrollen">' + k.filter((q) => !q.ok).concat(k.filter((q) => q.hinweis), k.filter((q) => q.ok && !q.hinweis)).map((q) => '<li class="' + (q.ok ? q.hinweis ? 'hinweis' : 'gut' : 'falsch') + '">' + (q.ok ? q.hinweis ? '<span aria-hidden="true">i</span>' : x.I.haken : '<span aria-hidden="true">!</span>') + '<div><b>' + esc(q.text) + '</b>' + (q.warum ? '<small>' + esc(q.warum) + '</small>' : '') + '</div></li>').join('') + '</ul>';
+    const verlauf = (z) => x.abschnitt('Verlauf', '<ul class="verlauf">' + z.verlauf.slice().reverse().map((e) => '<li><b>' + esc(e.text) + '</b><small>' + esc(x.wann(e.am) + ' · ' + person(e.wer)) + '</small></li>').join('') + '</ul>');
+    const vergleichTafel = (z) => tafel(['Vom Kontoauszug und aus den Belegen', 'Von Hand', 'App', ''], W.vergleiche(z.werte, z.hand).map((q) => { const f = q.k === 'anzahl' ? String : geld; return [q.text, f(q.hand), f(q.app), { html: q.ok ? '<span class="gut-text">' + 'Stimmt</span>' : '<b class="rot-text">Weicht ab</b>' }]; }), true);
+
+    function abrechnung(h, jahr0) {
+      const v = verwaltet(), da = x.S.abrechnungen.filter((a) => a.haus === h.id && R.abrechnung(x.S, x.ich, a)), alle = [...new Set((v ? x.S.plaene.filter((p) => p.haus === h.id && p.jahr < dieses()).map((p) => p.jahr).concat(vorjahr()) : []).concat(da.map((a) => a.jahr)))].sort().reverse(), jahr = alle.includes(jahr0) ? jahr0 : alle[0];
+      const titel = (unter, rechts) => x.seite('Jahresabrechnung' + (jahr ? ' ' + jahr : ''), x.hausName(h) + (unter ? ', ' + unter : ''), rechts) + (alle.length > 1 ? jahre(h.id, 'abrechnung', jahr, alle) : '');
+      if (!v) {
+        const f = jahr && W.freigegebene(x.S, h.id, jahr); if (!f) return titel('') + '<p class="leer">Es liegt noch keine freigegebene Abrechnung vor.</p>';
+        return titel('freigegeben am ' + x.datum(f.freigegeben.am), x.knopf('abrechnung-pdf', 'PDF herunterladen', { id: f.id })) + (f.version > 1 ? '<p class="leise">' + f.version + '. Fassung. Geändert wurde: ' + esc(f.grund) + '</p>' : '') + zahlenTeil(f.werte) + '<p class="klein leise">Erstellt von ' + esc(person(f.erstellt.wer)) + ', unabhängig geprüft und freigegeben von ' + esc(person(f.freigegeben.wer)) + '.</p>';
+      }
+      const jetzt = W.rechne(x.S, h.id, jahr), z = W.aktuelle(x.S, h.id, jahr), k = W.kontrollen(x.S, h.id, jahr, jetzt), fehler = k.filter((q) => !q.ok).length, id = h.id + '/' + jahr;
+      const kBlock = x.abschnitt('Automatische Kontrollen', '<p class="leise">' + (fehler ? (fehler === 1 ? 'Eine Kontrolle schlägt' : fehler + ' Kontrollen schlagen') + ' an. Erst danach geht es weiter.' : k.filter((q) => !q.hinweis).length + ' Kontrollen, alle in Ordnung.') + '</p>' + kontrollListe(k)), eingaben = '<p class="textwege">' + x.knopf('kontostand', 'Kontostände', { id: h.id, k: 'textknopf' }) + '<a class="textknopf" href="#/geld">Rechnungen</a>' + x.knopf('heizkosten', 'Heizkostenabrechnung', { id: id, k: 'textknopf' }) + '</p>';
+      if (!z || ['entwurf', 'zurueck'].includes(z.status)) return titel(z && z.version > 1 ? 'Korrektur, ' + z.version + '. Fassung' : 'Entwurf', x.knopf('einreichen', 'Zur Prüfung geben', { id: id }) + x.knopf('abrechnung-pdf', 'Entwurf als PDF', { id: id, k: 'knopf zwei' })) +
+        (z && z.status === 'zurueck' ? '<div class="kasten still"><b>Zurückgegeben von ' + esc(person(z.pruefer)) + '</b><span>' + esc(z.warum) + '</span></div>' : '') + (z && z.grund ? '<p class="leise">Grund der Korrektur: ' + esc(z.grund) + '</p>' : '') + kBlock + eingaben + zahlenTeil(jetzt) + (z ? verlauf(z) : '');
+      const geaendert = !W.gleich(z.werte, jetzt);
+      if (z.status === 'pruefung') {
+        const ich = R.pruefen(x.S, x.ich, z), gut = z.hand && W.vergleiche(z.werte, z.hand).every((q) => q.ok);
+        const anders = geaendert ? '<div class="kasten"><b>Die Daten haben sich geändert</b><span>Seit dem Einreichen wurde etwas geändert. Bitte zurückgeben und neu einreichen.</span></div>' : '';
+        if (!ich) return titel('wartet auf Prüfung', x.knopf('zurueckziehen', 'Zurückziehen', { id: z.id, k: 'knopf zwei' })) + anders + '<div class="kasten still"><b>Jetzt prüft eine zweite Person</b><span>Eingereicht von ' + esc(person(z.erstellt.wer)) + '. Freigeben kann nur jemand anderes aus der Hausverwaltung.</span></div>' + (z.hand ? x.abschnitt('Eingaben der prüfenden Person', vergleichTafel(z)) : '') + zahlenTeil(z.werte) + verlauf(z);
+        /* Erst selbst ablesen, dann sehen, was die App gerechnet hat. Sonst schreibt man nur ab. */
+        if (!z.hand) return titel('bitte prüfen', x.knopf('handzahlen', 'Zahlen eintragen', { id: z.id }) + x.knopf('zurueckgeben', 'Zurückgeben', { id: z.id, k: 'knopf zwei' })) + anders + '<div class="spalten">' + x.abschnitt('So geht die Prüfung', '<ol class="punkte"><li>Kontoauszüge und Belege zur Hand nehmen.</li><li>Sieben Zahlen von dort eintragen. Die Zahlen der App bleiben so lange verborgen.</li><li>Die App vergleicht auf den Cent. Nur wenn alles passt, lässt sich die Abrechnung freigeben.</li></ol>') + x.abschnitt('Belege', x.liste(x.belege(h.id, jahr), 'Kontoauszüge liegen noch nicht in der App.')) + '</div>' + verlauf(z);
+        return titel(gut ? 'geprüft, bereit zur Freigabe' : 'Zahlen weichen ab', (gut && !geaendert ? x.knopf('freigabe-weg', 'Freigeben', { id: z.id }) : x.knopf('handzahlen', 'Zahlen ändern', { id: z.id })) + x.knopf('zurueckgeben', 'Zurückgeben', { id: z.id, k: 'knopf zwei' })) + anders + x.abschnitt('Vergleich auf den Cent', vergleichTafel(z)) + zahlenTeil(z.werte) + verlauf(z);
+      }
+      return titel('freigegeben am ' + x.datum(z.freigegeben.am), x.knopf('abrechnung-pdf', 'PDF für alle Eigentümer', { id: z.id }) + x.knopf('korrektur', 'Korrigieren', { id: z.id, k: 'knopf zwei' })) + (geaendert ? '<div class="kasten"><b>Seit der Freigabe wurde etwas geändert</b><span>Die freigegebene Fassung bleibt, wie sie ist. Soll die Änderung gelten, bitte korrigieren.</span></div>' : '') +
+        '<p class="beruhigt">' + x.I.haken + '<span>Erstellt von ' + esc(person(z.erstellt.wer)) + ', geprüft und freigegeben von ' + esc(person(z.freigegeben.wer)) + (z.version > 1 ? '. ' + z.version + '. Fassung: ' + esc(z.grund) : '') + '</span></p>' + x.abschnitt('PDF je Eigentümer', x.liste([...new Set(z.werte.einzeln.map((e) => e.vermieter))].map((w) => '<button type="button" class="zeile" data-a="abrechnung-pdf" data-id="' + esc(z.id + '/' + w) + '">' + x.I.dokument + '<div><b>' + esc(person(w)) + '</b><small>' + esc(z.werte.einzeln.filter((e) => e.vermieter === w).map((e) => e.lage).join(', ')) + '</small></div></button>'), '')) + zahlenTeil(z.werte) + verlauf(z);
+    }
+
+    /* ---------- Versammlung und Eigentümer ---------- */
+    function versammlung(h) {
+      const v = verwaltet(), bs = x.S.beschluesse.filter((b) => b.haus === h.id).sort((a, b) => b.nr - a.nr);
+      return x.seite('Versammlung und Beschlüsse', x.hausName(h), v ? x.knopf('beschluss', 'Beschluss eintragen', { i: x.I.plus, id: h.id }) : '') + '<div class="spalten"><div>' + x.versammlungen(h.id) + '</div><div>' + x.abschnitt('Dokumente', x.liste(x.versammlungsDokumente(h.id), 'Noch keine.')) + '</div></div>' +
+        x.abschnitt('Beschluss-Sammlung', x.liste(bs.map((b) => '<div class="beschluss"><b>Nr. ' + b.nr + ' · ' + esc(x.datum(b.datum)) + '</b><p>' + esc(b.text) + '</p><small>' + esc([b.ergebnis, b.stimmen, b.ort, b.vermerk].filter(Boolean).join(' · ')) + '</small>' + (v ? x.knopf('beschluss-vermerk', b.vermerk ? 'Vermerk ändern' : 'Vermerk', { id: b.id, k: 'textknopf' }) : '') + '</div>'), 'Noch keine Beschlüsse.'));
+    }
+    function eigentuemer(h) {
+      const v = verwaltet(), ws = W.einheiten(x.S, h.id), je = [...new Set(ws.map((w) => w.vermieter))], nenner = h.nenner || 1000, z = (n) => n.toLocaleString('de-DE', { maximumFractionDigits: 2 });
+      return x.seite('Eigentümer', x.hausName(h) + ', ' + je.length + (je.length === 1 ? ' Eigentümer' : ' Eigentümer, ') + (je.length === 1 ? '' : ws.length + ' Einheiten')) + je.filter((id) => v || id === x.ich.id).map((id) => { const p = finde(x.S.personen, id), eigene = ws.filter((w) => w.vermieter === id); return x.abschnitt(p ? p.name : 'Ohne Namen', tafel(['Einheit', 'Miteigentumsanteil', 'Wohnfläche'], eigene.map((w) => [w.lage, z(w.mea || 0) + '/' + z(nenner), w.qm ? z(w.qm) + ' m²' : '']).concat([summe(['Zusammen', z(eigene.reduce((n, w) => n + (w.mea || 0), 0)) + '/' + z(nenner), ''])])) + (v && p ? '<div class="wege">' + x.anrufen(p) + x.mailen(p) + '</div>' : '')); }).join('');
+    }
+
+    const SEITEN = { plan: plan, hausgeld: hausgeld, ruecklage: ruecklage, abrechnung: abrechnung, versammlung: versammlung, eigentuemer: eigentuemer };
+
+    /* ---------- PDF ---------- */
+    /* Ein kleiner Satz: Absätze und Tabellen mit rechtsbündigen Zahlen, Seitenumbruch und Seitenzahl. */
+    const stift = document.createElement('canvas').getContext('2d'), breite = (t, g, fett) => { stift.font = (fett ? 'bold ' : '') + g + 'px Helvetica, Arial, sans-serif'; return stift.measureText(t).width; };
+    function satz() {
+      const seiten = [[]], L = 56, RAND = 539; let y = 786; const r = (n) => Math.round(n * 10) / 10, blatt = () => seiten[seiten.length - 1], neu = () => { seiten.push([]); y = 786; }, platz = (n) => { if (y - n < 64) neu(); };
+      const umbrich = (t, g, fett, weit) => { const aus = []; let z = ''; String(t).split(' ').forEach((w) => { const n = z ? z + ' ' + w : w; if (z && breite(n, g, fett) > weit) { aus.push(z); z = w; } else z = n; }); return aus.concat(z); };
+      const text = (t, o) => { o = Object.assign({ g: 10, ab: 6 }, o); y -= o.ab; umbrich(t, o.g, o.fett, RAND - L).forEach((z) => { platz(o.g * 1.35); y -= o.g * 1.35; blatt().push({ t: z, x: L, y: r(y), g: o.g, fett: o.fett }); }); };
+      /* spalten: rechte Kante je Zahlenspalte; die erste Spalte ist Text und bricht um. */
+      const tabelle = (kopf, zeilen, kanten, g) => { g = g || 9; const eins = (kopf.length > 1 && kanten[0].links ? kanten[0].links : Math.min(...kanten.map((k, i) => (k.links ? k.links : k - 72)))) - L - 8;
+        const reihe = (z, fett, linie) => { const zs = umbrich(z[0], g, fett, eins); platz(zs.length * g * 1.3 + 8); y -= 4; const oben = y; zs.forEach((q) => { y -= g * 1.3; blatt().push({ t: q, x: L, y: r(y), g: g, fett: fett }); }); z.slice(1).forEach((q, i) => { const k = kanten[i]; blatt().push({ t: q, x: r(k.links ? k.links : k - breite(q, g, fett)), y: r(oben - g * 1.3), g: g, fett: fett }); }); y -= 3; if (linie) blatt().push({ linie: [L, r(y - 1), RAND] }); };
+        /* Reicht der Platz nicht, beginnt die Tabelle auf einer neuen Seite oder wiederholt dort ihren Kopf. */
+        const hoch = g * 1.3 + 7; y -= 6; platz(hoch * 2); reihe(kopf, true, true); zeilen.forEach((z) => { const n = seiten.length; platz(hoch + 4); if (seiten.length > n) reihe(kopf, true, true); reihe(z, z.summe, false); }); y -= 2; };
+      return { text: text, tabelle: tabelle, neu: neu, block: (n) => { if (y - n < 64) neu(); }, luft: (n) => { y -= n; }, fertig: (titel, fuss) => { seiten.forEach((s, i) => { s.push({ t: fuss, x: L, y: 36, g: 8 }, { t: 'Seite ' + (i + 1) + ' von ' + seiten.length, x: r(RAND - breite('Seite ' + (i + 1) + ' von ' + seiten.length, 8)), y: 36, g: 8 }); }); return D.pdf(titel, seiten); } };
+    }
+    const FUSS = 'Muster aus einer Vorführung, alle Angaben sind erfunden.';
+    const absender = () => { const v = x.S.personen.find((p) => p.rolle === 'verwaltung') || {}; return [v.firma || v.name, v.anschrift, v.tel, v.mail].filter(Boolean).join(' · '); };
+    const anschrift = (s, id) => { const p = finde(x.S.personen, id) || { name: '' }; s.text(absender(), { g: 8, ab: 0 }); s.luft(24); s.text(p.name, { g: 11 }); (p.anschrift || '').split(', ').filter(Boolean).forEach((t) => s.text(t, { g: 11, ab: 0 })); s.luft(26); };
+
+    function abrechnungPdf(a, wer, kopf) {
+      const s = satz(), h = finde(x.S.haeuser, a.haus), ort = D.adresse(h), pr = (n) => n.toLocaleString('de-DE', { maximumFractionDigits: 2 });
+      wer.forEach((id, nr) => {
+        if (nr) s.neu(); const es = a.einzeln.filter((e) => e.vermieter === id); anschrift(s, id);
+        s.text('Jahresabrechnung ' + a.jahr + (kopf.entwurf ? ' - Entwurf, nicht geprüft' : ''), { g: 17, fett: true, ab: 0 }); s.text('Wohnungseigentümergemeinschaft ' + ort + '. Zeitraum 01.01. bis 31.12.' + a.jahr + (kopf.version > 1 ? '. ' + kopf.version + '. Fassung, geändert: ' + kopf.grund : ''), { ab: 3 });
+        s.text('Ihr Ergebnis', { g: 12, fett: true, ab: 16 }); s.tabelle(['Wohnung', 'Anteil an den Kosten', 'Vorschüsse laut Plan', 'Ergebnis'], es.map((e) => [e.lage, euro(e.kosten), euro(e.sollKosten), ergebnis(e.ergebnis)]).concat(es.length > 1 ? [summe(['Zusammen', euro(es.reduce((n, e) => n + e.kosten, 0)), euro(es.reduce((n, e) => n + e.sollKosten, 0)), ergebnis(es.reduce((n, e) => n + e.ergebnis, 0))])] : []), [290, 400, 539]);
+        s.text('Eine Nachzahlung wird fällig und ein Guthaben ausgezahlt, sobald die Eigentümer darüber beschlossen haben.', { g: 9 });
+        es.filter((e) => e.rueckstand > 0).forEach((e) => s.text('Unabhängig davon ist für ' + a.jahr + ' noch Hausgeld offen, ' + e.lage + ': ' + euro(e.rueckstand) + '.', { g: 9, fett: true }));
+        es.forEach((e) => { s.block((a.gruppen.length + 2) * 19 + 50); s.text('Einzelabrechnung ' + e.lage + ', Miteigentumsanteil ' + pr(e.mea || 0) + '/' + pr(h.nenner || 1000) + (e.qm ? ', ' + pr(e.qm) + ' m²' : ''), { g: 12, fett: true, ab: 18 });
+          s.tabelle(['Kostenart', 'Verteilt nach', 'Ihr Teil', 'Ganzes Haus', 'Ihr Anteil'], a.gruppen.map((g, i) => { const w = a.einzeln.indexOf(e), t = g.teile && g.teile[w], ganz = g.gesamtteile, f = g.schluessel === 'einheit' ? 1 : 100; return [g.art, schluessel(g.schluessel), g.teile ? pr(t / f) + ' von ' + pr(ganz / f) : 'laut Messdienst', euro(g.betrag), euro(e.je[i])]; }).concat([summe(['Zusammen', '', '', euro(a.kosten), euro(e.kosten)])]), [{ links: 205 }, { links: 312 }, 470, 539]); });
+      });
+      s.neu(); s.text('Gesamtabrechnung ' + a.jahr + ', ' + ort, { g: 14, fett: true, ab: 0 });
+      s.text('Hausgeldkonto', { g: 11, fett: true, ab: 14 }); s.tabelle(['Bewegung', 'Betrag'], [['Stand am 31.12.' + (+a.jahr - 1), euro(a.giro.anfang || 0)], ['Hausgeld eingegangen', '+ ' + euro(a.giro.hausgeld)], ['Aus der Rücklage entnommen', '+ ' + euro(a.giro.entnahme)], ['Rechnungen bezahlt', '- ' + euro(a.giro.ausgaben)], ['In die Rücklage überwiesen', '- ' + euro(a.giro.zufuehrung)], summe(['Stand am 31.12.' + a.jahr, euro(a.giro.ende || 0)])], [539]);
+      s.text('Erhaltungsrücklage', { g: 11, fett: true, ab: 14 }); s.tabelle(['Bewegung', 'Betrag'], [['Stand am 31.12.' + (+a.jahr - 1), euro(a.ruecklage.anfang || 0)], ['Beiträge der Eigentümer', '+ ' + euro(a.ruecklage.zufuehrung)], ['Zinsen', '+ ' + euro(a.ruecklage.zinsen)], ['Entnommen', '- ' + euro(a.ruecklage.entnahme)], summe(['Stand am 31.12.' + a.jahr, euro(a.ruecklage.ende || 0)])], [539]);
+      if (a.abgrenzung) s.text('Heizkosten: Abgerechnet wurden ' + euro(a.gruppen.find((g) => g.abgrenzung).betrag) + ', im Jahr gezahlt ' + euro(a.gruppen.find((g) => g.abgrenzung).gezahlt) + '. Der Unterschied von ' + euro(a.abgrenzung) + ' betrifft Zahlungen in anderen Jahren.', { g: 9 });
+      const rueck = a.einzeln.reduce((n, e) => n + Math.max(0, e.rueckstand), 0);
+      s.text('Vermögen der Gemeinschaft am 31.12.' + a.jahr, { g: 11, fett: true, ab: 14 }); s.tabelle(['Was', 'Betrag'], [['Hausgeldkonto', euro(a.giro.ende || 0)], ['Rücklagenkonto', euro(a.ruecklage.ende || 0)], ['Offenes Hausgeld aus ' + a.jahr, euro(rueck)]], [539]);
+      s.text('Bezahlte Rechnungen', { g: 11, fett: true, ab: 14 }); s.tabelle(['Rechnung', 'Kostenart', 'Bezahlt am', 'Betrag'], a.rechnungen.map((q) => [q.text, q.art + (q.ausRuecklage ? ' (Rücklage)' : ''), x.datum(q.bezahltAm), euro(q.betrag)]).concat([summe(['Zusammen, ' + a.rechnungen.length + ' Rechnungen', '', '', euro(a.giro.ausgaben)])]), [{ links: 300 }, 460, 539], 8.5);
+      s.text(kopf.entwurf ? 'Entwurf. Noch nicht von einer zweiten Person geprüft.' : 'Erstellt von ' + person(kopf.erstellt.wer) + ' am ' + x.datum(kopf.erstellt.am) + ', geprüft und freigegeben von ' + person(kopf.freigegeben.wer) + ' am ' + x.datum(kopf.freigegeben.am) + '.', { g: 9, ab: 16 });
+      return s.fertig('Jahresabrechnung ' + a.jahr, FUSS);
+    }
+    function planPdf(p, wer) {
+      const s = satz(), h = finde(x.S.haeuser, p.haus), vs = W.vorschuesse(x.S, p);
+      wer.forEach((id, nr) => { if (nr) s.neu(); const es = vs.filter((v) => v.vermieter === id); anschrift(s, id);
+        s.text('Wirtschaftsplan ' + p.jahr + (p.beschlossenAm ? '' : ' - Entwurf'), { g: 17, fett: true, ab: 0 }); s.text('Wohnungseigentümergemeinschaft ' + D.adresse(h) + (p.beschlossenAm ? ', beschlossen am ' + x.datum(p.beschlossenAm) : ''), { ab: 3 });
+        s.text('Ihr Hausgeld', { g: 12, fett: true, ab: 16 }); s.tabelle(['Wohnung', 'Kosten im Monat', 'Rücklage im Monat', 'Hausgeld im Monat'], es.map((e) => [wohnung(e.wohnung).lage, euro(e.kosten), euro(e.ruecklage), euro(e.monat)]).concat(es.length > 1 ? [summe(['Zusammen', euro(es.reduce((n, e) => n + e.kosten, 0)), euro(es.reduce((n, e) => n + e.ruecklage, 0)), euro(es.reduce((n, e) => n + e.monat, 0))])] : []), [290, 415, 539]);
+        s.text('Geplante Kosten der Gemeinschaft im Jahr', { g: 12, fett: true, ab: 18 }); s.tabelle(['Kostenart', 'Verteilt nach', 'Betrag'], p.positionen.map((q) => [q.art, D.standardSchluessel(x.S, p.haus, q.art) === 'heizung' ? 'Wohnfläche, geschätzt' : schluessel(D.standardSchluessel(x.S, p.haus, q.art)), euro(W.cent(q.betrag))]).concat([['Erhaltungsrücklage', schluessel('mea'), euro(W.cent(p.ruecklage))], summe(['Zusammen', '', euro(p.positionen.reduce((n, q) => n + W.cent(q.betrag), 0) + W.cent(p.ruecklage))])]), [{ links: 260 }, 539]);
+        s.text('Die Monatsbeträge sind auf ganze Cent aufgerundet.', { g: 9 }); });
+      return s.fertig('Wirtschaftsplan ' + p.jahr, FUSS);
+    }
+
+    /* ---------- Aktionen ---------- */
+    const notiz = (z, text) => z.verlauf.push({ am: x.jetzt(), wer: x.ich.id, text: text });
+    const todoWeg = (id) => { x.S.todos = x.S.todos.filter((t) => t.abrechnung !== id); };
+    const datei = (h, was, jahr, wer) => was + '-' + jahr + '-' + x.dateiname(x.hausName(h)) + (wer ? '-' + x.dateiname(person(wer)) : '') + '.pdf';
+    const JAHR = /^20\d\d$/, betragFehlt = (n) => n == null || n < 0;
+    const A = {
+      plan(kennung) {
+        const [hId, jahr] = kennung.split('/'), h = finde(x.S.haeuser, hId); if (!h || !darf(hId) || !JAHR.test(jahr)) return;
+        const p0 = W.planVon(x.S, hId, jahr); if (p0 && p0.beschlossenAm) return;
+        const arten = D.ARTEN.filter((a) => a !== 'Kauf der Immobilie'), alt = p0 ? null : ['1', '2'].map((n) => W.rechne(x.S, hId, String(+jahr - n))).find((a) => a.gruppen.length), letzter = W.planVon(x.S, hId, String(+jahr - 1));
+        const wert = (a) => { if (p0) return (p0.positionen.find((q) => q.art === a) || {}).betrag || ''; const c = alt ? alt.gruppen.filter((g) => g.art === a).reduce((n, g) => n + g.betrag, 0) : 0; return c ? Math.ceil(c / 5000) * 50 : ''; };
+        x.formular('Wirtschaftsplan ' + jahr, (alt ? [{ n: 'info', typ: 'html', html: '<p class="leise">Vorgeschlagen sind die Kosten aus ' + alt.jahr + ', auf 50 € aufgerundet.</p>' }] : []).concat(arten.map((a, i) => ({ n: 'a' + i, typ: 'geld', label: a, wert: wert(a) })), [{ n: 'rl', typ: 'geld', label: 'Beitrag zur Erhaltungsrücklage', wert: p0 ? p0.ruecklage : letzter ? letzter.ruecklage : '', pflicht: true }]), 'Speichern', (f) => {
+          const p = W.planVon(x.S, hId, jahr); if (p && p.beschlossenAm) return x.VERALTET;
+          const pos = arten.map((a, i) => ({ art: a, betrag: f['a' + i] })).filter((q) => q.betrag > 0); if (!pos.length) return 'Bitte mindestens eine Kostenart eintragen.';
+          x.aendern(() => { if (p) { p.positionen = pos; p.ruecklage = f.rl; } else x.S.plaene.push({ id: x.neueId('pl'), haus: hId, jahr: jahr, positionen: pos, ruecklage: f.rl }); }, 'Plan gespeichert', '#/weg/' + hId + '/plan/' + jahr);
+        });
+      },
+      'plan-beschluss'(id) {
+        const p0 = finde(x.S.plaene, id); if (!p0 || !darf(p0.haus)) return;
+        x.formular('Beschluss zum Wirtschaftsplan ' + p0.jahr, [{ n: 'am', typ: 'date', label: 'Beschlossen am', wert: x.heute(), pflicht: true, hilfe: 'Danach steht der Plan fest, und die Eigentümer sehen ihn.' }], 'Eintragen', (f) => { const p = finde(x.S.plaene, id); if (!p) return x.VERALTET; if (f.am > x.heute()) return 'Das Datum liegt in der Zukunft.'; x.aendern(() => { p.beschlossenAm = f.am; }, 'Beschlossen. Die Eigentümer sehen den Plan.'); });
+      },
+      'plan-oeffnen'(id) { const p = finde(x.S.plaene, id); if (!p || !darf(p.haus)) return; x.aendern(() => { delete p.beschlossenAm; }, 'Der Plan lässt sich wieder ändern. Bis zum neuen Beschluss sehen ihn die Eigentümer nicht.'); },
+      'plan-pdf'(id) { const p = finde(x.S.plaene, id); if (!p || !R.weg(x.S, x.ich, p.haus) || !(verwaltet() || p.beschlossenAm)) return; const h = finde(x.S.haeuser, p.haus); x.alsDatei(planPdf(p, verwaltet() ? [...new Set(W.einheiten(x.S, p.haus).map((w) => w.vermieter))] : [x.ich.id]), datei(h, 'Wirtschaftsplan', p.jahr, verwaltet() ? '' : x.ich.id)); },
+      zahlung(kennung) {
+        const [hId, jahr] = kennung.split('/'); if (!darf(hId) || !W.planVon(x.S, hId, jahr)) return; const vs = W.hausgeld(x.S, hId, jahr, x.heute());
+        x.formular('Zahlung eintragen', [{ n: 'w', typ: 'wahl', label: 'Wohnung', opt: vs.map((v) => [v.wohnung, wohnung(v.wohnung).lage + ', ' + person(v.vermieter) + (v.offen > 0 ? ', offen ' + euro(v.offen) : '')]), wert: (vs.find((v) => v.offen > 0) || vs[0]).wohnung }, { n: 'betrag', typ: 'geld', label: 'Betrag in Euro', pflicht: true, wert: (vs.find((v) => v.offen > 0) || { monat: vs[0].monat }).monat / 100 }, { n: 'datum', typ: 'date', label: 'Eingegangen am', wert: x.heute(), pflicht: true }, { n: 'text', label: 'Vermerk' }], 'Eintragen', (f) => {
+          if (!f.betrag) return 'Bitte einen Betrag eintragen.'; if (f.datum > x.heute()) return 'Das Datum liegt in der Zukunft.';
+          x.aendern(() => x.S.zahlungen.push({ id: x.neueId('z'), haus: hId, wohnung: f.w, jahr: jahr, datum: f.datum, betrag: f.betrag, text: f.text || undefined }), 'Zahlung eingetragen');
+        });
+      },
+      /* Ohne Bankanbindung: einmal im Monat den Kontoauszug daneben legen und abhaken, wer bezahlt hat. */
+      'monat-verbuchen'(kennung) {
+        const [hId, jahr] = kennung.split('/'); if (!darf(hId) || !W.planVon(x.S, hId, jahr)) return; const vs = W.hausgeld(x.S, hId, jahr, x.heute()), fehlt = vs.filter((v) => v.offen >= v.monat);
+        if (!fehlt.length) { x.hinweis('Bis heute ist alles bezahlt.'); return; }
+        x.formular('Monat verbuchen', [{ n: 'info', typ: 'html', html: '<p class="leise">Bitte abhaken, wer laut Kontoauszug bezahlt hat. Gezeigt wird, wem noch mindestens ein Monat fehlt.</p>' }, { n: 'datum', typ: 'date', label: 'Eingegangen am', wert: x.heute(), pflicht: true }].concat(fehlt.map((v) => ({ n: 'w-' + v.wohnung, typ: 'haken', label: wohnung(v.wohnung).lage + ', ' + person(v.vermieter) + ', ' + euro(v.monat) }))), 'Eintragen', (f) => {
+          const da = fehlt.filter((v) => f['w-' + v.wohnung]); if (!da.length) return 'Bitte mindestens eine Wohnung abhaken.'; if (f.datum > x.heute()) return 'Das Datum liegt in der Zukunft.';
+          x.aendern(() => da.forEach((v) => x.S.zahlungen.push({ id: x.neueId('z'), haus: hId, wohnung: v.wohnung, jahr: jahr, datum: f.datum, betrag: v.monat / 100 })), da.length === 1 ? 'Eine Zahlung eingetragen' : da.length + ' Zahlungen eingetragen');
+        });
+      },
+      'zahlung-weg'(id) { const z = finde(x.S.zahlungen, id); if (!z || !darf(z.haus)) return; x.aendern(() => { x.S.zahlungen = x.S.zahlungen.filter((q) => q !== z); }, 'Zahlung entfernt'); },
+      'ruecklage-neu'(hId) {
+        if (!darf(hId)) return;
+        x.formular('Bewegung auf dem Rücklagenkonto', [{ n: 'art', typ: 'wahl', label: 'Art', opt: [['zufuehrung', 'Beitrag vom Hausgeldkonto'], ['entnahme', 'Entnahme auf das Hausgeldkonto'], ['zinsen', 'Zinsen']] }, { n: 'betrag', typ: 'geld', label: 'Betrag in Euro', pflicht: true }, { n: 'datum', typ: 'date', label: 'Datum', wert: x.heute(), pflicht: true }, { n: 'text', label: 'Wofür?', hilfe: 'Zum Beispiel: Dach über dem Eingang' }], 'Eintragen', (f) => { if (!f.betrag) return 'Bitte einen Betrag eintragen.'; if (f.datum > x.heute()) return 'Das Datum liegt in der Zukunft.'; x.aendern(() => x.S.ruecklage.push({ id: x.neueId('b'), haus: hId, datum: f.datum, art: f.art, betrag: f.betrag, text: f.text }), 'Eingetragen'); });
+      },
+      kontostand(hId) {
+        if (!darf(hId)) return; const da = (k, j) => (x.S.kontostaende.find((q) => q.haus === hId && q.konto === k && q.datum === j + '-12-31') || {}).betrag, j0 = String(+vorjahr() - 1);
+        x.formular('Kontostände am Jahresende', [{ n: 'jahr', typ: 'wahl', label: 'Stand am 31.12.', opt: [j0, vorjahr()].map((j) => [j, j]), wert: j0 }, { n: 'giro', typ: 'geld', label: 'Hausgeldkonto in Euro', wert: da('giro', j0), pflicht: true }, { n: 'rl', typ: 'geld', label: 'Rücklagenkonto in Euro', wert: da('ruecklage', j0), pflicht: true, hilfe: 'So, wie es auf dem Kontoauszug steht.' }], 'Speichern', (f) => {
+          x.aendern(() => { [['giro', f.giro], ['ruecklage', f.rl]].forEach((q) => { x.S.kontostaende = x.S.kontostaende.filter((k) => !(k.haus === hId && k.konto === q[0] && k.datum === f.jahr + '-12-31')); x.S.kontostaende.push({ id: x.neueId('k'), haus: hId, konto: q[0], datum: f.jahr + '-12-31', betrag: q[1] }); }); }, 'Gespeichert');
+        }, (form) => { const e = form.elements; if (form.dataset.jahr && form.dataset.jahr !== e.jahr.value) [['giro', 'giro'], ['rl', 'ruecklage']].forEach((q) => { const b = da(q[1], e.jahr.value); e[q[0]].value = b == null ? '' : String(b).replace('.', ','); }); form.dataset.jahr = e.jahr.value; });
+      },
+      einreichen(kennung) {
+        const [hId, jahr] = kennung.split('/'); if (!darf(hId)) return; const a = W.rechne(x.S, hId, jahr), f = W.kontrollen(x.S, hId, jahr, a).filter((q) => !q.ok), z = W.aktuelle(x.S, hId, jahr);
+        if (z && !['entwurf', 'zurueck'].includes(z.status)) return;
+        if (f.length) { x.hinweis('Noch nicht möglich: ' + f[0].text + '. ' + f[0].warum); return; }
+        x.aendern(() => { let n = z; if (!n) { n = { id: x.neueId('ab'), haus: hId, jahr: jahr, version: 1, verlauf: [] }; x.S.abrechnungen.push(n); } n.status = 'pruefung'; n.werte = a; n.erstellt = { wer: x.ich.id, am: x.heute() }; delete n.hand; delete n.warum; delete n.pruefer; notiz(n, 'Zur Prüfung gegeben'); todoWeg(n.id);
+          x.S.todos.push({ id: x.neueId('t'), haus: hId, abrechnung: n.id, text: 'Jahresabrechnung ' + jahr + ' prüfen', info: 'Eingereicht von ' + x.ich.name + '. Prüfen kann nur eine zweite Person: Häuser, ' + x.hausName(finde(x.S.haeuser, hId)) + ', Jahresabrechnung.', rhythmus: null, faellig: x.heute(), foto: false }); }, 'Eingereicht. Jetzt prüft eine zweite Person.');
+      },
+      zurueckziehen(id) { const z = finde(x.S.abrechnungen, id); if (!z || z.status !== 'pruefung' || z.erstellt.wer !== x.ich.id) return; x.aendern(() => { z.status = 'entwurf'; delete z.hand; notiz(z, 'Zurückgezogen'); todoWeg(id); }, 'Zurückgezogen'); },
+      handzahlen(id) {
+        const z0 = finde(x.S.abrechnungen, id); if (!z0 || !R.pruefen(x.S, x.ich, z0)) return; const b = z0.hand || {};
+        x.formular('Vom Kontoauszug und aus den Belegen', W.HANDZAHLEN.map((q) => ({ n: q[0], typ: q[0] === 'anzahl' ? 'number' : 'geld', label: q[1] + (q[0] === 'anzahl' ? '' : ' in Euro'), wert: b[q[0]], pflicht: true })), 'Vergleichen', (f) => {
+          const z = finde(x.S.abrechnungen, id); if (!z || !R.pruefen(x.S, x.ich, z)) return x.VERALTET; const hand = Object.fromEntries(W.HANDZAHLEN.map((q) => [q[0], q[0] === 'anzahl' ? Math.round(+f.anzahl) : f[q[0]]])); if (Object.values(hand).some(betragFehlt)) return 'Bitte alle Zahlen eintragen.';
+          const falsch = W.vergleiche(z.werte, hand).filter((q) => !q.ok).length; x.aendern(() => { z.hand = hand; notiz(z, falsch ? 'Zahlen eingetragen, ' + falsch + (falsch === 1 ? ' weicht ab' : ' weichen ab') : 'Zahlen eingetragen, alle stimmen'); }, falsch ? 'Es gibt Abweichungen' : 'Alles stimmt auf den Cent');
+        });
+      },
+      zurueckgeben(id) {
+        const z0 = finde(x.S.abrechnungen, id); if (!z0 || !R.pruefen(x.S, x.ich, z0)) return;
+        x.formular('Zurückgeben an ' + person(z0.erstellt.wer), [{ n: 'warum', typ: 'lang', label: 'Was stimmt nicht?', pflicht: true }], 'Zurückgeben', (f) => { const z = finde(x.S.abrechnungen, id); if (!z || !R.pruefen(x.S, x.ich, z)) return x.VERALTET; x.aendern(() => { z.status = 'zurueck'; z.warum = f.warum; z.pruefer = x.ich.id; notiz(z, 'Zurückgegeben: ' + f.warum); todoWeg(id); x.S.todos.push({ id: x.neueId('t'), haus: z.haus, abrechnung: id, text: 'Jahresabrechnung ' + z.jahr + ' überarbeiten', info: 'Zurückgegeben von ' + x.ich.name + ': ' + f.warum, rhythmus: null, faellig: x.heute(), foto: false }); }, 'Zurückgegeben'); });
+      },
+      'freigabe-weg'(id) {
+        const z0 = finde(x.S.abrechnungen, id); if (!z0 || !R.pruefen(x.S, x.ich, z0)) return;
+        x.formular('Jahresabrechnung ' + z0.jahr + ' freigeben', [{ n: 'info', typ: 'html', html: '<p>Danach sehen alle Eigentümer die Abrechnung, und diese Fassung lässt sich nicht mehr ändern.</p>' }, { n: 'gesehen', typ: 'haken', label: 'Ich habe die Einzelabrechnungen durchgesehen' }], 'Freigeben', (f) => {
+          const z = finde(x.S.abrechnungen, id); if (!f.gesehen) return 'Bitte zuerst bestätigen.';
+          if (!z || !R.pruefen(x.S, x.ich, z) || !z.hand || !W.vergleiche(z.werte, z.hand).every((q) => q.ok) || !W.gleich(z.werte, W.rechne(x.S, z.haus, z.jahr)) || W.kontrollen(x.S, z.haus, z.jahr, z.werte).some((q) => !q.ok)) return x.VERALTET;
+          x.aendern(() => { x.S.abrechnungen.forEach((q) => { if (q.haus === z.haus && q.jahr === z.jahr && q.status === 'freigegeben') q.status = 'ersetzt'; }); z.status = 'freigegeben'; z.freigegeben = { wer: x.ich.id, am: x.heute() }; notiz(z, 'Geprüft und freigegeben'); todoWeg(id); }, 'Freigegeben. Die Eigentümer sehen die Abrechnung jetzt.');
+        });
+      },
+      korrektur(id) {
+        const z0 = finde(x.S.abrechnungen, id); if (!z0 || !darf(z0.haus) || z0.status !== 'freigegeben') return;
+        x.formular('Freigegebene Abrechnung korrigieren', [{ n: 'grund', typ: 'lang', label: 'Was wird korrigiert und warum?', pflicht: true, hilfe: 'Die Eigentümer lesen das. Die bisherige Fassung bleibt gültig, bis die neue geprüft und freigegeben ist.' }], 'Neue Fassung beginnen', (f) => { const z = finde(x.S.abrechnungen, id); if (!z || W.aktuelle(x.S, z.haus, z.jahr) !== z) return x.VERALTET; x.aendern(() => { const n = { id: x.neueId('ab'), haus: z.haus, jahr: z.jahr, version: z.version + 1, status: 'entwurf', grund: f.grund, verlauf: z.verlauf.slice() }; notiz(n, 'Korrektur begonnen: ' + f.grund); x.S.abrechnungen.push(n); }, 'Neue Fassung begonnen'); });
+      },
+      /* Kennung: Fassung, Fassung/Eigentümer oder Haus/Jahr für den Entwurf. */
+      'abrechnung-pdf'(kennung) {
+        const [id, wer] = kennung.split('/'), z = finde(x.S.abrechnungen, id);
+        if (z) { if (!R.abrechnung(x.S, x.ich, z) || !z.freigegeben) return; const h = finde(x.S.haeuser, z.haus), alle = [...new Set(z.werte.einzeln.map((e) => e.vermieter))], einer = verwaltet() ? wer : x.ich.id; if (einer && !alle.includes(einer)) return; x.alsDatei(abrechnungPdf(z.werte, einer ? [einer] : alle, z), datei(h, 'Jahresabrechnung', z.jahr, einer)); return; }
+        const h = finde(x.S.haeuser, id); if (!h || !darf(id) || !JAHR.test(wer)) return; const a = W.rechne(x.S, id, wer); x.alsDatei(abrechnungPdf(a, [...new Set(a.einzeln.map((e) => e.vermieter))], { entwurf: true }), datei(h, 'Entwurf-Jahresabrechnung', wer));
+      },
+      beschluss(hId) {
+        if (!darf(hId)) return;
+        x.formular('Beschluss eintragen', [{ n: 'datum', typ: 'date', label: 'Datum der Versammlung', wert: x.heute(), pflicht: true }, { n: 'ort', label: 'Ort', pflicht: true }, { n: 'text', typ: 'lang', label: 'Wortlaut des Beschlusses', pflicht: true, hilfe: 'So, wie er verkündet wurde.' }, { n: 'ergebnis', typ: 'wahl', label: 'Ergebnis', opt: ['Angenommen', 'Abgelehnt'].map((a) => [a, a]) }, { n: 'stimmen', label: 'Stimmen', hilfe: 'Zum Beispiel: 746 von 1.000 Anteilen dafür' }], 'Eintragen', (f) => { x.aendern(() => x.S.beschluesse.push({ id: x.neueId('bs'), haus: hId, nr: Math.max(0, ...x.S.beschluesse.filter((b) => b.haus === hId).map((b) => b.nr)) + 1, datum: f.datum, ort: f.ort, text: f.text, ergebnis: f.ergebnis, stimmen: f.stimmen, eingetragen: x.heute() }), 'In die Beschluss-Sammlung aufgenommen'); });
+      },
+      'beschluss-vermerk'(id) { const b0 = finde(x.S.beschluesse, id); if (!b0 || !darf(b0.haus)) return; x.formular('Vermerk zu Nr. ' + b0.nr, [{ n: 'vermerk', label: 'Vermerk', wert: b0.vermerk, hilfe: 'Zum Beispiel: angefochten am …, aufgehoben am …' }], 'Speichern', (f) => { const b = finde(x.S.beschluesse, id); if (!b) return x.VERALTET; x.aendern(() => { b.vermerk = f.vermerk || undefined; }, 'Gespeichert'); }); }
+    };
+
+    return { reiter: reiter, seite: (hId, r, jahr) => { const h = finde(x.S.haeuser, hId); return h && R.weg(x.S, x.ich, hId) && SEITEN[r] ? SEITEN[r](h, jahr) : null; }, aktionen: A };
+  };
+})();

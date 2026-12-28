@@ -7,16 +7,16 @@
 'use strict';
 const fs = require('fs'), path = require('path'), assert = require('assert'), crypto = require('crypto');
 const ORT = path.join(__dirname, '..', 'zuhause');
-const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js'));
+const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js')), W = require(path.join(ORT, 'weg.js'));
 
 const seite = path.join(ORT, 'index.html');
-const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
+const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
   '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
 if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
 const html = fs.readFileSync(seite, 'utf8');
 assert(/address=no/.test(html) && /nointentdetection/.test(html), 'Adresserkennung der Browser muss aus sein');
 assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
-assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 4);
+assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 6);
 
 const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m = (id) => S.meldungen.find((x) => x.id === id);
 const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);
@@ -59,7 +59,7 @@ assert(!R.person(S, p('seidl'), p('winter')) && R.person(S, p('seidl'), p('berge
   alte.forEach((d) => { assert(R.dokument(S, p('seidl'), d) && R.dokument(S, p('brandt'), d)); S.personen.filter((x) => x.rolle === 'mieter' && x.id !== f.mieter).forEach((x) => assert(!R.dokument(S, x, d), x.id)); }); }
 
 /* Ordner mit Bewerbungen: nur der eine Vermieter und die Verwaltung */
-S.personen.forEach((x) => { const darf = ['brandt', 'seidl'].includes(x.id); assert.strictEqual(!!R.ordner(S, x, S.ordner[0]), darf, x.id); S.dokumente.filter((d) => d.ordner).forEach((d) => assert.strictEqual(!!R.dokument(S, x, d), darf, x.id + d.id)); });
+S.personen.forEach((x) => { const darf = ['brandt', 'richter', 'seidl'].includes(x.id); assert.strictEqual(!!R.ordner(S, x, S.ordner[0]), darf, x.id); S.dokumente.filter((d) => d.ordner).forEach((d) => assert.strictEqual(!!R.dokument(S, x, d), darf, x.id + d.id)); });
 S.dokumente.filter((d) => d.bewerber).forEach((d) => assert(S.ordner.find((o) => o.id === d.ordner).bewerber.some((b) => b.id === d.bewerber)));
 assert(!R.dokument(S, p('seidl'), { id: 'x', haus: 'l', ordner: 'weg' }));
 
@@ -243,7 +243,7 @@ S.haeuser.forEach((h) => assert.strictEqual(S.wohnungen.filter((w) => w.haus ===
   X.rechnungen.push(ab); assert(D.jeWohnung(X, gas).enthalten && !D.jeWohnung(X, gas).zeilen.length); assert.deepStrictEqual(D.verteilung(X, ab).zeilen.map((z) => z.betrag), [101, 80, 20]); assert.strictEqual(D.jahrVon(ab), '2026');
   X.haeuser[0].schluessel = { Reparatur: 'einheit' }; assert.strictEqual(D.schluesselVon(X, { haus: 'x', text: 'Dach', datum: '2026-01-01' }), 'einheit'); }
 /* Beispiel: Die Heizkostenabrechnung ergibt genau die Rechnungen des Jahres. */
-{ const h = S.rechnungen.find((r) => r.heizkosten), teile = S.rechnungen.filter((r) => D.jeWohnung(S, Object.assign({ einzeln: {} }, r)).enthalten && R.gemeinschaft(r)); assert.strictEqual(Math.round(teile.reduce((n, r) => n + r.betrag, 0) * 100), Math.round(h.betrag * 100)); assert.strictEqual(teile.length, 3); }
+{ const h = S.rechnungen.find((r) => r.heizkosten), teile = S.rechnungen.filter((r) => !r.ausRuecklage && D.jeWohnung(S, Object.assign({ einzeln: {} }, r)).enthalten && R.gemeinschaft(r)); assert.strictEqual(Math.round(teile.reduce((n, r) => n + r.betrag, 0) * 100), Math.round(h.betrag * 100)); assert.strictEqual(teile.length, 3); }
 /* Selbst Eingetragenes sieht nur der Vermieter, auch die Hausverwaltung nicht. */
 assert(S.rechnungen.some((x) => x.eigen) && S.rechnungen.filter((x) => x.eigen).every((x) => S.personen.every((w) => R.rechnung(S, w, x) === (w.id === x.eigen))));
 /* PDF: Die Verweistabelle muss auf den Anfang jedes Objekts zeigen, Umlaute und Klammern müssen stimmen. */
@@ -264,4 +264,31 @@ assert(S.rechnungen.some((x) => x.eigen) && S.rechnungen.filter((x) => x.eigen).
   const f = (k) => (X.todos.find((t) => t.leistung === k) || {}).faellig;
   assert.strictEqual(f('duplex'), '2027-04-20'); assert.strictEqual(f('loescher'), '2027-01-08'); assert.strictEqual(f('treppe'), '2026-12-28'); assert.strictEqual(X.todos.length, 3);
   D.leistungenFestlegen(X, 'n', { duplex: '0' }, '2026-12-25', nid); assert(!f('duplex') && f('loescher') && f('treppe')); }
+/* ---------- WEG ---------- */
+{ const vj = String(new Date().getFullYear() - 1), a = W.rechne(S, 'l', vj), k = W.kontrollen(S, 'l', vj, a);
+  assert.deepStrictEqual(k.filter((x) => !x.ok), []); assert(a.einzeln.length === 8 && a.gruppen.length >= 7);
+  /* Der Kontoauszug der Vorführung entsteht getrennt aus den Buchungen und muss zur Rechnung passen. */
+  const ka = S.dokumente.find((d) => d.id === 'ka1').auszug.map((x) => +x[1].replace(/^.*zusammen /, '').replace(/[^\d,]/g, '').replace(',', '.'));
+  const hand = { giroAnfang: ka[0], giroEnde: ka[1], rlAnfang: ka[2], rlEnde: ka[3], eingaenge: ka[4], ausgaben: ka[5], anzahl: a.rechnungen.length };
+  assert(W.vergleiche(a, hand).every((x) => x.ok), JSON.stringify(W.vergleiche(a, hand))); assert(W.vergleiche(a, Object.assign({}, hand, { giroEnde: hand.giroEnde + .01 })).filter((x) => !x.ok).length === 1);
+  /* Jeder erdachte Fehler muss auffallen. */
+  const kopie = () => JSON.parse(JSON.stringify(S)), schlecht = (tu, wort) => { const X = kopie(); tu(X); const b = W.rechne(X, 'l', vj), f = W.kontrollen(X, 'l', vj, b).filter((x) => !x.ok).map((x) => x.text + x.warum).join('|'); assert(f.includes(wort), wort + ': ' + f); };
+  schlecht((X) => { X.wohnungen.find((w) => w.id === 'l1').mea = 114; }, 'Miteigentumsanteile'); schlecht((X) => { X.rechnungen = X.rechnungen.filter((r) => !r.heizkosten); }, 'Heizkostenabrechnung'); schlecht((X) => { X.plaene = []; }, 'Wirtschaftsplan'); schlecht((X) => { X.kontostaende.pop(); }, 'Kontostände'); schlecht((X) => { X.ruecklage = X.ruecklage.filter((x) => x.art !== 'entnahme'); }, 'Entnahmen'); schlecht((X) => { X.wohnungen.find((w) => w.id === 'l2').qm = 0; }, 'Wohnfläche');
+  schlecht((X) => { X.rechnungen.find((r) => r.heizkosten).einzeln.l1 += .01; }, 'auf den Cent');
+  { const b = JSON.parse(JSON.stringify(a)); b.einzeln[0].je[1] += 100; b.einzeln[1].je[1] -= 100; assert(W.gegenrechnung(S, 'l', vj, b).length === 2, 'Gegenrechnung findet Verschiebung'); }
+  /* Von Hand nachgerechnet: Versicherung 1.420 € mal 115/1000 = 163,30 €, Verwaltung 3.198,72 € durch 8 = 399,84 €. */
+  const g = (art) => a.gruppen.findIndex((x) => x.art === art); assert.strictEqual(a.einzeln[0].je[g('Versicherung')], 16330); assert.strictEqual(a.einzeln[0].je[g('Verwaltung')], 39984);
+  assert.strictEqual(a.einzeln.reduce((n, e) => n + e.ergebnis, 0), a.kosten - a.einzeln.reduce((n, e) => n + e.sollKosten, 0)); assert(a.einzeln[7].rueckstand > 0 && a.einzeln.slice(0, 7).every((e) => e.rueckstand === 0));
+  /* Verteilen: immer genau der ganze Betrag, auch bei krummen Anteilen, und nie mehr als ein Cent daneben. */
+  let z = 7; const zufall = (n) => { z = (z * 16807) % 2147483647; return z % n; };
+  for (let i = 0; i < 3000; i += 1) { const gw = Array.from({ length: 1 + zufall(30) }, () => zufall(20000)), b = zufall(9000000) - 1000000, v = W.verteile(b, gw), n = gw.reduce((x, y) => x + y, 0); if (!n) { assert.strictEqual(v, null); continue; } assert.strictEqual(v.reduce((x, y) => x + y, 0), b); v.forEach((x, j) => assert(Math.abs(x - b * gw[j] / n) < 1.0001)); }
+  /* Zufällige Häuser: Alle Kontrollen und die Gegenrechnung müssen auch dort aufgehen. */
+  for (let i = 0; i < 60; i += 1) { const m = 2 + zufall(20), mea = Array.from({ length: m }, () => 1 + zufall(200)), X = { haeuser: [{ id: 'x', weg: true, nenner: mea.reduce((p1, p2) => p1 + p2, 0), schluessel: { Strom: 'einheit', Reparatur: 'flaeche' } }], wohnungen: mea.map((q, j) => ({ id: 'x' + j, haus: 'x', lage: 'W' + j, mea: q, qm: 20 + zufall(9000) / 100, vermieter: 'v' })), plaene: [{ haus: 'x', jahr: '2025', ruecklage: zufall(9999), positionen: [{ art: 'Strom', betrag: zufall(99999) / 100 }] }], zahlungen: [], ruecklage: [], kontostaende: ['giro', 'ruecklage'].map((q) => ({ haus: 'x', konto: q, datum: '2024-12-31', betrag: 5 })) };
+    X.rechnungen = Array.from({ length: 1 + zufall(40) }, (_, j) => ({ id: 'r' + j, haus: 'x', text: 'F' + j, art: ['Strom', 'Reparatur', 'Versicherung', 'Verwaltung'][zufall(4)], betrag: (1 + zufall(500000)) / 100, datum: '2025-03-01', bezahlt: true, bezahltAm: '2025-04-01' })).concat({ id: 'h', haus: 'x', heizkosten: '2025', betrag: 0, einzeln: {}, datum: '2026-01-01' });
+    assert.deepStrictEqual(W.kontrollen(X, 'x', '2025', W.rechne(X, 'x', '2025')).filter((q) => !q.ok), []); }
+  /* Rechte: Vermieter erst nach der Freigabe, Mieter nie, niemand prüft die eigene Abrechnung. */
+  const ab = { haus: 'l', status: 'pruefung', erstellt: { wer: 'brandt' } }; assert(!R.abrechnung(S, p('seidl'), ab) && R.abrechnung(S, p('seidl'), Object.assign({}, ab, { status: 'freigegeben' })) && !R.abrechnung(S, p('hartmann'), Object.assign({}, ab, { status: 'freigegeben' })));
+  assert(!R.pruefen(S, p('brandt'), ab) && R.pruefen(S, p('richter'), ab) && !R.pruefen(S, p('seidl'), ab)); assert(!R.weg(S, p('falk'), 'k') && R.weg(S, p('falk'), 'l') && !R.weg(S, p('hartmann'), 'l') && !R.weg(S, p('huber'), 'l'));
+  assert(!R.dokument(S, p('seidl'), S.dokumente.find((d) => d.id === 'ka1')) && R.dokument(S, p('seidl'), S.dokumente.find((d) => d.id === 'te1')) && !R.dokument(S, p('hartmann'), S.dokumente.find((d) => d.id === 'te1')));
+  S.zahlungen.forEach((q) => assert.strictEqual(R.zahlung(S, p('seidl'), q), ['l3', 'l6'].includes(q.wohnung))); }
 console.log('zuhause: alle Prüfungen bestanden');
