@@ -191,7 +191,7 @@
     ['l', null, null, 'Stadtwerke', 'Strom für Treppenhaus und Keller', [['Grundpreis für 12 Monate', 144], ['Verbrauch, 2.050 kWh', 615]], 'VJ-11-18', true],
     ['l', null, null, 'Gärtnerei Linde', 'Pflege der Grünanlage', [['Rasen und Hecke, ganze Saison', 780]], 'VJ-10-22', true],
     ['l', null, null, 'Winterdienst Nord', 'Winterdienst, Pauschale', [['Räumen und Streuen, eine Saison', 640]], 'VJ-03-20', true],
-    ['l', null, null, 'Hausverwaltung Beispiel GmbH', 'Verwaltergebühr für das Jahr', [['8 Wohnungen, 12 Monate zu 28 €', 2688]], 'VJ-12-02', true],
+    ['l', null, null, 'A&C Hausverwaltung', 'Verwaltergebühr für das Jahr', [['8 Wohnungen, 12 Monate zu 28 €', 2688]], 'VJ-12-02', true],
     ['l', null, null, 'Schlosserei Adler', 'Haustür, neues Schloss', [['Schließzylinder mit Material', 186], ['Arbeitszeit, 2 Stunden', 136], ['Anfahrt', 35]], 'VJ-05-08', true],
     ['l', null, null, 'Sanitär Moser', 'Pumpe im Heizungskeller ersetzt', [['Pumpe mit Material', 420], ['Arbeitszeit, 3 Stunden', 204], ['Anfahrt', 35]], 'VJ-09-16', true, false, 'Reparatur'],
     ['l', null, null, 'Stadtkasse', 'Müllabfuhr und Straßenreinigung', [['Gebühren für 12 Monate', 1846.4]], 'VJ-02-12', true, true, 'Steuern, Gebühren'],
@@ -272,8 +272,8 @@
       { id: 'kern', name: 'Nina Kern', firma: 'Messdienst Kern', rolle: 'handwerker', beruf: 'Messdienst', art: 'sub', haeuser: ['l', 'a'], mail: 'kern@example.org', tel: '089 99998 194' },
       { id: 'berg', name: 'Anke Berg', firma: 'Parktechnik Berg', rolle: 'handwerker', beruf: 'Garagentechnik', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'berg@example.org', tel: '089 99998 198' },
       { id: 'sommer', name: 'Jan Sommer', firma: 'Dachdeckerei Sommer', rolle: 'handwerker', beruf: 'Dachdecker', art: 'sub', haeuser: ['a'], ohneApp: true, mail: 'sommer@example.org', tel: '089 99998 196' },
-      { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
-      { id: 'richter', name: 'Jonas Richter', rolle: 'verwaltung', mail: 'richter@example.org', tel: '089 99998 101', firma: 'Hausverwaltung Beispiel GmbH', anschrift: 'Beispielweg 10, 80000 München' },
+      { id: 'brandt', name: 'Lena Brandt', rolle: 'verwaltung', mail: 'verwaltung@example.org', tel: '089 99998 100', firma: 'A&C Hausverwaltung', anschrift: 'Beispielweg 10, 80000 München' },
+      { id: 'richter', name: 'Jonas Richter', rolle: 'verwaltung', mail: 'richter@example.org', tel: '089 99998 101', firma: 'A&C Hausverwaltung', anschrift: 'Beispielweg 10, 80000 München' },
       { id: 'seidl', name: 'Martin Seidl', rolle: 'vermieter', mail: 'martin.seidl@example.org', tel: '040 66969 112', anschrift: 'Musterallee 7, 20000 Hamburg' },
       { id: 'falk', name: 'Ingrid Falk', rolle: 'vermieter', mail: 'ingrid.falk@example.org', tel: '089 99998 119', anschrift: 'Musterstraße 21, 80000 München' }
     ];
@@ -490,8 +490,8 @@
     return Uint8Array.from(aus, (c) => c.charCodeAt(0));
   }
 
-  /* Platzhalter, bis der Name der Hausverwaltung feststeht. */
-  const FIRMA = { name: 'Zuhause', slogan: 'Hausverwaltung, neu gedacht.', unter: 'Einfacher für Mieter, transparenter für Eigentümer.' };
+  /* Alles, was sich für eine andere Verwaltung austauschen lässt; dazu das Zeichen (MARKE in app.js) und die drei Farben oben in app.css. */
+  const FIRMA = { name: 'A&C Hausverwaltung', app: 'Zuhause', slogan: 'Hausverwaltung, neu gedacht.', unter: 'Einfacher für Mieter, transparenter für Eigentümer.' };
   const D = { FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

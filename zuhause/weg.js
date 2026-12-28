@@ -146,7 +146,8 @@
   const ohneWeg = D.beispieldaten;
   D.beispieldaten = () => {
     const S = ohneWeg(), heute = D.tag(0), jahr = heute.slice(0, 4), vj = String(+jahr - 1);
-    S.haeuser.forEach((h) => { h.weg = h.id !== 'k'; });
+    S.haeuser.forEach((h) => { h.weg = h.id !== 'k'; h.uebernommen = vj + '-01-02'; });
+    S.personen.forEach((p) => { if (p.ohneApp || p.id === 'yilmaz') return; p.eingeladen = vj + '-01-10'; if (p.id !== 'novak') p.aktiv = vj + '-01-12'; });
     const pos = (l) => l.map((x) => ({ art: x[0], betrag: x[1] }));
     S.plaene = [{ id: 'pl1', haus: 'l', jahr: vj, ruecklage: 4800, beschlossenAm: String(+vj - 1) + '-11-20', positionen: pos([[D.HEIZUNG, 5400], ['Hausreinigung', 2700], ['Garten und Winterdienst', 1700], ['Strom', 850], ['Versicherung', 1450], ['Verwaltung', 3200], ['Steuern, Gebühren', 1850], ['Reparatur', 1500]]) },
       { id: 'pl2', haus: 'l', jahr: jahr, ruecklage: 5400, beschlossenAm: vj + '-11-19', positionen: pos([[D.HEIZUNG, 5600], ['Hausreinigung', 2800], ['Garten und Winterdienst', 1750], ['Strom', 900], ['Versicherung', 1500], ['Verwaltung', 3200], ['Steuern, Gebühren', 1900], ['Reparatur', 1600]]) }];

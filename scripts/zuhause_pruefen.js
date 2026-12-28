@@ -10,13 +10,13 @@ const ORT = path.join(__dirname, '..', 'zuhause');
 const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js')), W = require(path.join(ORT, 'weg.js'));
 
 const seite = path.join(ORT, 'index.html');
-const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
+const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|uebernahme\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
   '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
 if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
 const html = fs.readFileSync(seite, 'utf8');
 assert(/address=no/.test(html) && /nointentdetection/.test(html), 'Adresserkennung der Browser muss aus sein');
 assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
-assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 6);
+assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 7);
 
 const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m = (id) => S.meldungen.find((x) => x.id === id);
 const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);

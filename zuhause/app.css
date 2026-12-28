@@ -50,6 +50,8 @@ p + .knoepfe { margin-top: 14px; }
 .tuer-name { color: #fff; text-decoration: none; }
 .empfang { min-height: 100vh; min-height: 100dvh; display: grid; grid-template: auto 1fr auto / minmax(0, 1fr); gap: 28px; padding: 20px 24px 0; background: var(--blau); color: #fff; overflow: hidden; }
 .empfang header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.empfang .tuer-name { min-width: 0; font-size: clamp(1rem, 4.6vw, 1.375rem); line-height: 1.15; }
+.empfang .knopf { flex: none; }
 .empfang main { align-self: center; width: auto; max-width: none; margin: 0; padding: 0; }
 .empfang .tuer-slogan { margin: 0; color: #fff; font-size: clamp(2rem, 6vw, 5rem); }
 .empfang .fassade { justify-self: center; width: min(100%, 360px); }
@@ -102,6 +104,34 @@ p + .knoepfe { margin-top: 14px; }
 .kontrollen b { font-weight: 550; }
 .kontrollen small { display: block; font-size: .875rem; color: var(--grau); }
 .gut-text { font-weight: 600; }
+/* Haus übernehmen */
+a.kasten { text-decoration: none; }
+a.kasten:hover { background: var(--stein-hell); }
+.fortschritt { height: 10px; margin-bottom: 24px; border-radius: 5px; background: var(--stein-hell); overflow: hidden; }
+.fortschritt i { display: block; height: 100%; background: var(--stein); }
+.schritte { list-style: none; margin: 0; padding: 0; }
+.schritte > li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--stein-linie); }
+.marke-schritt { display: grid; place-items: center; width: 30px; height: 30px; border: 2px solid var(--stein); border-radius: 50%; }
+.marke-schritt svg { width: 18px; }
+.schritte .gut .marke-schritt { background: var(--stein); color: var(--blau); }
+.schritt-kopf { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0 16px; }
+.schritt-kopf h2 { font-size: 1.0625rem; }
+.schritt-kopf p { color: var(--grau); }
+.schritt-kopf .textknopf { min-height: 32px; }
+.schritt summary { min-height: 40px; display: flex; align-items: center; color: var(--grau); font-size: .9375rem; cursor: pointer; }
+
+.schritt-liste { margin-top: 6px; }
+.zeile.umbruch { flex-wrap: wrap; }
+.zeile.umbruch > div { flex: 1 1 240px; }
+.kurzfeld { max-width: 260px; margin-bottom: 20px; }
+.eingabetafel { overflow-x: auto; margin-bottom: 18px; }
+.eingabetafel table { width: 100%; border-collapse: collapse; }
+.eingabetafel th { padding: 0 8px 6px 0; text-align: left; font-size: .8125rem; font-weight: 600; color: var(--grau); }
+.eingabetafel td { padding: 4px 8px 4px 0; }
+.eingabetafel td:last-child { padding-right: 0; }
+.eingabetafel input, .eingabetafel select { width: 100%; min-width: 130px; min-height: 44px; padding: 8px 10px; border: 1.5px solid var(--stein); border-radius: var(--rund); background: #fff; font: inherit; }
+.eingabetafel .kurz { min-width: 76px; width: 96px; }
+.mailbild { margin: 14px 0; border: 1px solid var(--stein-linie); border-radius: 12px; overflow: hidden; }
 .beschluss { padding: 14px 0; }
 .beschluss p { margin: 4px 0; }
 .beschluss small { display: block; font-size: .875rem; color: var(--grau); }
@@ -367,7 +397,7 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 @media (min-width: 900px) {
   .tuer { grid-template-rows: minmax(100vh, auto); grid-template-rows: minmax(100dvh, auto); grid-template-columns: 1.1fr 1fr; }
   .tuer-bild { justify-content: space-between; gap: 32px; padding: 48px 48px 0; }
-  .tuer-name { font-size: 1.75rem; }
+  .tuer-name, .empfang .tuer-name { font-size: 1.75rem; }
   .tuer-name svg { width: 52px; height: 52px; }
   .tuer-slogan { margin-top: 28px; }
   .tuer-unter { margin-top: 16px; font-size: 1.1875rem; }
