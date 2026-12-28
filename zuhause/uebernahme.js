@@ -92,15 +92,15 @@
       'dokument-ohne'(kennung) { const i = kennung.indexOf('/'), h = finde(x.S.haeuser, kennung.slice(0, i)), art = kennung.slice(i + 1); if (!h || !darf()) return; x.aendern(() => { const o = h.ohne || []; h.ohne = o.includes(art) ? o.filter((a) => a !== art) : o.concat(art); }, 'Vermerkt'); },
       einladen(id) {
         const p = person(id); if (!p || !darf() || !p.mail) return; const m = mail(p);
-        x.oeffne('Einladung an ' + p.name, '<dl class="angaben"><div><dt>An</dt><dd>' + esc(m.an) + '</dd></div><div><dt>Betreff</dt><dd>' + esc(m.betreff) + '</dd></div></dl><div class="mailbild">' + m.html + '</div>' + x.knopf('einladung-senden', 'Einladung senden', { id: id }) + '<p class="klein leise">Vorführung: Es geht keine E-Mail hinaus.</p>');
+        x.oeffne('Einladung an ' + p.name, '<dl class="angaben"><div><dt>An</dt><dd>' + esc(m.an) + '</dd></div><div><dt>Betreff</dt><dd>' + esc(m.betreff) + '</dd></div></dl><div class="mailbild">' + m.html + '</div>' + x.knopf('einladung-senden', 'Einladung senden', { id: id }) + (x.einladen ? '' : '<p class="klein leise">Vorführung: Es geht keine E-Mail hinaus.</p>'));
       },
-      'einladung-senden'(id) { const p = person(id); if (!p || !darf() || !p.mail) return; x.blatt.close(); x.aendern(() => einladen(p), p.name + ' ist eingeladen'); },
+      'einladung-senden'(id) { const p = person(id); if (!p || !darf() || !p.mail) return; x.blatt.close(); if (x.einladen) x.einladen([p], p.name + ' ist eingeladen'); else x.aendern(() => einladen(p), p.name + ' ist eingeladen'); },
       'alle-einladen'(hId) {
         const h = finde(x.S.haeuser, hId); if (!h || !darf()) return; const ps = eigentuemer(hId).concat(mieter(hId)).filter((p) => !p.ohneApp && p.mail && !p.eingeladen && !p.aktiv); if (!ps.length) return;
-        x.formular('Alle einladen', [{ n: 'info', typ: 'html', html: '<p class="leise">Jede Person bekommt eine eigene E-Mail mit ihrem Link.</p>' }].concat(ps.map((p) => ({ n: 'p-' + p.id, typ: 'haken', label: p.name + ', ' + p.mail, wert: true }))), 'Einladungen senden', (f) => { const da = ps.filter((p) => f['p-' + p.id]).map((p) => person(p.id)).filter(Boolean); if (!da.length) return 'Bitte mindestens eine Person auswählen.'; x.aendern(() => da.forEach(einladen), da.length === 1 ? 'Eine Einladung verschickt' : da.length + ' Einladungen verschickt'); });
+        x.formular('Alle einladen', [{ n: 'info', typ: 'html', html: '<p class="leise">Jede Person bekommt eine eigene E-Mail mit ihrem Link.</p>' }].concat(ps.map((p) => ({ n: 'p-' + p.id, typ: 'haken', label: p.name + ', ' + p.mail, wert: true }))), 'Einladungen senden', (f) => { const da = ps.filter((p) => f['p-' + p.id]).map((p) => person(p.id)).filter(Boolean); if (!da.length) return 'Bitte mindestens eine Person auswählen.'; const text = da.length === 1 ? 'Eine Einladung verschickt' : da.length + ' Einladungen verschickt'; if (x.einladen) x.einladen(da, text); else x.aendern(() => da.forEach(einladen), text); });
       },
       'passwort-setzen'(id) {
-        const p = person(id), f = document.getElementById('passwortform'); if (!p || !f) return; const a = f.querySelector('#pw1').value, aus = f.querySelector('.fehler'), sag = (t) => { aus.textContent = t; aus.hidden = false; };
+        const p = person(id), f = document.getElementById('passwortform'); if (!p || !f || x.einladen) return; const a = f.querySelector('#pw1').value, aus = f.querySelector('.fehler'), sag = (t) => { aus.textContent = t; aus.hidden = false; };
         if (a.length < 10) { sag('Das Passwort braucht mindestens 10 Zeichen.'); return; } if (a !== f.querySelector('#pw2').value) { sag('Die beiden Eingaben sind verschieden.'); return; }
         x.aendern(() => { p.aktiv = x.heute(); }); x.rein(id);
       }

@@ -49,6 +49,13 @@
     return ws.map((w, i) => { const k = Math.ceil(je[i] / 12), r = Math.ceil(rl[i] / 12); return { wohnung: w.id, vermieter: w.vermieter, kosten: k, ruecklage: r, monat: k + r, jahr: 12 * (k + r) }; });
   }
 
+  /* Zwölf aufgerundete Raten ergeben etwas mehr als der Plan, je Wohnung und Teil höchstens 11 Cent im Jahr. Bei den Kosten
+   * kommt das mit der Jahresabrechnung zurück, weil dort die gerundeten Vorschüsse abgezogen werden. Bei der Rücklage bleibt es in ihr. */
+  function rundung(S, plan) {
+    const vs = vorschuesse(S, plan), k = summe(plan.positionen, (p) => cent(p.betrag)), r = cent(plan.ruecklage), kosten = 12 * summe(vs, (v) => v.kosten) - k, rl = 12 * summe(vs, (v) => v.ruecklage) - r;
+    return { plan: k + r, jahr: summe(vs, (v) => v.jahr), kosten: kosten, ruecklage: rl, summe: kosten + rl, ok: [kosten, rl].every((x) => x >= 0 && x <= 11 * vs.length) };
+  }
+
   /* Hausgeld einer Wohnung: Soll bis zum Stichtag, Eingänge und was offen ist. */
   function hausgeld(S, h, jahr, bis) {
     const plan = planVon(S, h, jahr); if (!plan) return null;
@@ -122,6 +129,8 @@
     pruefe(a.kosten - a.abgrenzung + a.entnommen === a.giro.ausgaben, 'Jede bezahlte Rechnung ist genau einmal enthalten', 'Kosten und bezahlte Rechnungen weichen ab.');
     pruefe(!a.gruppen.some((g) => g.vorlaeufig), 'Heizkostenabrechnung liegt vor', 'Die Heizkostenabrechnung ' + jahr + ' vom Messdienst fehlt noch.');
     pruefe(a.plan, 'Wirtschaftsplan ' + jahr + ' liegt vor', 'Ohne ihn stehen die Vorschüsse nicht fest.');
+    const plan = planVon(S, h, jahr), ru = plan && rundung(S, plan);
+    if (ru) pruefe(ru.ok && summe(a.einzeln, (e) => e.sollKosten + e.sollRuecklage) - ru.summe === ru.plan, 'Vorschüsse entsprechen dem Wirtschaftsplan' + (ru.summe ? ', davon ' + (ru.summe / 100).toFixed(2).replace('.', ',') + ' Euro Rundung' : ''), 'Vorschüsse und Plan weichen um mehr als die Rundung auf ganze Cent ab.');
     pruefe(a.giro.anfang != null && a.ruecklage.anfang != null, 'Kontostände zum 31.12.' + (+jahr - 1) + ' eingetragen', 'Sie stehen auf den Kontoauszügen und werden für die Entwicklung der Konten gebraucht.');
     pruefe(a.entnommen === a.ruecklage.entnahme, 'Entnahmen aus der Rücklage passen zu den Rechnungen', 'Entnommen und mit Rechnungen belegt sind verschiedene Beträge.');
     const g2 = gegenrechnung(S, h, jahr, a); pruefe(!g2.length, 'Zweite Rechnung auf anderem Weg kommt zum selben Ergebnis', 'Abweichung bei: ' + g2.slice(0, 4).join('; '));
@@ -168,6 +177,6 @@
     return S;
   };
 
-  const W = { cent: cent, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
+  const W = { cent: cent, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
   if (typeof module !== 'undefined') module.exports = W; else G.ZuhauseWeg = W;
 })(typeof window !== 'undefined' ? window : globalThis);

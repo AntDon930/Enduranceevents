@@ -10,13 +10,13 @@ const ORT = path.join(__dirname, '..', 'zuhause');
 const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js')), W = require(path.join(ORT, 'weg.js'));
 
 const seite = path.join(ORT, 'index.html');
-const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|uebernahme\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
+const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|uebernahme\.js|server\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
   '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
 if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
 const html = fs.readFileSync(seite, 'utf8');
 assert(/address=no/.test(html) && /nointentdetection/.test(html), 'Adresserkennung der Browser muss aus sein');
 assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
-assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 7);
+assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 8);
 
 const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m = (id) => S.meldungen.find((x) => x.id === id);
 const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);
@@ -273,6 +273,8 @@ assert(S.rechnungen.some((x) => x.eigen) && S.rechnungen.filter((x) => x.eigen).
   const hand = { giroAnfang: ka[0], giroEnde: ka[1], rlAnfang: ka[2], rlEnde: ka[3], eingaenge: ka[4], ausgaben: ka[5], anzahl: a.rechnungen.length };
   assert(W.vergleiche(a, hand).every((x) => x.ok), JSON.stringify(W.vergleiche(a, hand))); assert(W.vergleiche(a, Object.assign({}, hand, { giroEnde: hand.giroEnde + .01 })).filter((x) => !x.ok).length === 1);
   /* Jeder erdachte Fehler muss auffallen. */
+  S.plaene.forEach((pl) => { const ru = W.rundung(S, pl); assert(ru.ok && ru.jahr - ru.summe === ru.plan, 'Rundung im Plan ' + pl.jahr); });
+  { const ru = W.rundung(S, S.plaene.find((pl) => pl.haus === 'l' && pl.jahr === String(+vj + 1))); assert.deepStrictEqual([ru.plan, ru.kosten, ru.ruecklage], [2465000, 28, 0]); }
   const kopie = () => JSON.parse(JSON.stringify(S)), schlecht = (tu, wort) => { const X = kopie(); tu(X); const b = W.rechne(X, 'l', vj), f = W.kontrollen(X, 'l', vj, b).filter((x) => !x.ok).map((x) => x.text + x.warum).join('|'); assert(f.includes(wort), wort + ': ' + f); };
   schlecht((X) => { X.wohnungen.find((w) => w.id === 'l1').mea = 114; }, 'Miteigentumsanteile'); schlecht((X) => { X.rechnungen = X.rechnungen.filter((r) => !r.heizkosten); }, 'Heizkostenabrechnung'); schlecht((X) => { X.plaene = []; }, 'Wirtschaftsplan'); schlecht((X) => { X.kontostaende.pop(); }, 'Kontostände'); schlecht((X) => { X.ruecklage = X.ruecklage.filter((x) => x.art !== 'entnahme'); }, 'Entnahmen'); schlecht((X) => { X.wohnungen.find((w) => w.id === 'l2').qm = 0; }, 'Wohnfläche');
   schlecht((X) => { X.rechnungen.find((r) => r.heizkosten).einzeln.l1 += .01; }, 'auf den Cent');

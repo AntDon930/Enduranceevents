@@ -434,3 +434,4 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   dialog[open] { animation: hoch .18s ease-out; }
   @keyframes hoch { from { transform: translateY(24px); opacity: 0; } }
 }
+.tafel + p { margin-top: 12px; }

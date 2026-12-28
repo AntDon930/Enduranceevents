@@ -29,9 +29,10 @@
       const jahr = alle.includes(jahr0) ? jahr0 : ps.some((p) => p.jahr === dieses()) ? dieses() : alle[0] || dieses(), p = ps.find((q) => q.jahr === jahr);
       const kopf = x.seite('Wirtschaftsplan ' + jahr, x.hausName(h) + (p ? p.beschlossenAm ? ', beschlossen am ' + x.datum(p.beschlossenAm) : ', noch nicht beschlossen' : ''), (p ? x.knopf('plan-pdf', v ? 'PDF für alle Eigentümer' : 'PDF herunterladen', { id: p.id, k: 'knopf' }) : '') + (v ? p ? p.beschlossenAm ? '' : x.knopf('plan', 'Ändern', { id: h.id + '/' + jahr, k: 'knopf zwei' }) + x.knopf('plan-beschluss', 'Beschluss eintragen', { id: p.id, k: 'knopf zwei' }) : x.knopf('plan', 'Plan erstellen', { i: x.I.plus, id: h.id + '/' + jahr }) : '')) + (alle.length > 1 ? jahre(h.id, 'plan', jahr, alle) : '');
       if (!p) return kopf + '<p class="leer">Für ' + jahr + ' gibt es noch keinen Plan.' + (v ? ' Die App schlägt die Kosten des letzten abgerechneten Jahres vor.' : '') + '</p>';
-      const vs = meine(W.vorschuesse(x.S, p));
+      const vs = meine(W.vorschuesse(x.S, p)), ru = v ? W.rundung(x.S, p) : { summe: 0 };
       return kopf + x.abschnitt('Geplante Kosten', planTabelle(h.id, p)) +
-        x.abschnitt(v ? 'Hausgeld je Wohnung in Euro' : 'Mein Hausgeld in Euro', tafel(['Wohnung', 'Kosten im Monat', 'Rücklage im Monat', 'Hausgeld im Monat', 'Im Jahr'], vs.map((z) => mitName([wohnung(z.wohnung).lage, geld(z.kosten), geld(z.ruecklage), { html: '<b>' + geld(z.monat) + '</b>' }, geld(z.jahr)], dazu(z.wohnung))).concat(vs.length > 1 ? [summe(['Zusammen'].concat(['kosten', 'ruecklage', 'monat', 'jahr'].map((k) => geld(vs.reduce((n, z) => n + z[k], 0)))))] : []), true)) +
+        x.abschnitt(v ? 'Hausgeld je Wohnung in Euro' : 'Mein Hausgeld in Euro', tafel(['Wohnung', 'Kosten im Monat', 'Rücklage im Monat', 'Hausgeld im Monat', 'Im Jahr'], vs.map((z) => mitName([wohnung(z.wohnung).lage, geld(z.kosten), geld(z.ruecklage), { html: '<b>' + geld(z.monat) + '</b>' }, geld(z.jahr)], dazu(z.wohnung))).concat(vs.length > 1 ? [summe(['Zusammen'].concat(['kosten', 'ruecklage', 'monat', 'jahr'].map((k) => geld(vs.reduce((n, z) => n + z[k], 0)))))] : []).concat(ru.summe ? [['davon Rundung', '', '', '', geld(ru.summe)], ['laut Plan', '', '', '', geld(ru.plan)]] : []), true) +
+          (ru.summe ? '<p class="klein leise">Die Monatsbeträge sind auf ganze Cent aufgerundet, deshalb kommen im Jahr ' + euro(ru.summe) + ' mehr zusammen als geplant. ' + (ru.kosten ? 'Mit der Jahresabrechnung bekommen die Eigentümer ' + (ru.ruecklage ? 'davon ' + euro(ru.kosten) : 'das') + ' zurück.' : '') + (ru.ruecklage ? ' In der Rücklage bleiben ' + euro(ru.ruecklage) + '.' : '') + '</p>' : '')) +
         (v && p.beschlossenAm ? '<p>' + x.knopf('plan-oeffnen', 'Beschluss zurücknehmen und ändern', { id: p.id, k: 'textknopf' }) + '</p>' : '');
     }
 
@@ -122,7 +123,7 @@
         const hoch = g * 1.3 + 7; y -= 6; platz(hoch * 2); reihe(kopf, true, true); zeilen.forEach((z) => { const n = seiten.length; platz(hoch + 4); if (seiten.length > n) reihe(kopf, true, true); reihe(z, z.summe, false); }); y -= 2; };
       return { text: text, tabelle: tabelle, neu: neu, block: (n) => { if (y - n < 64) neu(); }, luft: (n) => { y -= n; }, fertig: (titel, fuss) => { seiten.forEach((s, i) => { s.push({ t: fuss, x: L, y: 36, g: 8 }, { t: 'Seite ' + (i + 1) + ' von ' + seiten.length, x: r(RAND - breite('Seite ' + (i + 1) + ' von ' + seiten.length, 8)), y: 36, g: 8 }); }); return D.pdf(titel, seiten); } };
     }
-    const FUSS = 'Muster aus einer Vorführung, alle Angaben sind erfunden.';
+    const FUSS = x.MUSTER;
     const absender = () => { const v = x.S.personen.find((p) => p.rolle === 'verwaltung') || {}; return [v.firma || v.name, v.anschrift, v.tel, v.mail].filter(Boolean).join(' · '); };
     const anschrift = (s, id) => { const p = finde(x.S.personen, id) || { name: '' }; s.text(absender(), { g: 8, ab: 0 }); s.luft(24); s.text(p.name, { g: 11 }); (p.anschrift || '').split(', ').filter(Boolean).forEach((t) => s.text(t, { g: 11, ab: 0 })); s.luft(26); };
 
@@ -153,7 +154,7 @@
         s.text('Wirtschaftsplan ' + p.jahr + (p.beschlossenAm ? '' : ' - Entwurf'), { g: 17, fett: true, ab: 0 }); s.text('Wohnungseigentümergemeinschaft ' + D.adresse(h) + (p.beschlossenAm ? ', beschlossen am ' + x.datum(p.beschlossenAm) : ''), { ab: 3 });
         s.text('Ihr Hausgeld', { g: 12, fett: true, ab: 16 }); s.tabelle(['Wohnung', 'Kosten im Monat', 'Rücklage im Monat', 'Hausgeld im Monat'], es.map((e) => [wohnung(e.wohnung).lage, euro(e.kosten), euro(e.ruecklage), euro(e.monat)]).concat(es.length > 1 ? [summe(['Zusammen', euro(es.reduce((n, e) => n + e.kosten, 0)), euro(es.reduce((n, e) => n + e.ruecklage, 0)), euro(es.reduce((n, e) => n + e.monat, 0))])] : []), [290, 415, 539]);
         s.text('Geplante Kosten der Gemeinschaft im Jahr', { g: 12, fett: true, ab: 18 }); s.tabelle(['Kostenart', 'Verteilt nach', 'Betrag'], p.positionen.map((q) => [q.art, D.standardSchluessel(x.S, p.haus, q.art) === 'heizung' ? 'Wohnfläche, geschätzt' : schluessel(D.standardSchluessel(x.S, p.haus, q.art)), euro(W.cent(q.betrag))]).concat([['Erhaltungsrücklage', schluessel('mea'), euro(W.cent(p.ruecklage))], summe(['Zusammen', '', euro(p.positionen.reduce((n, q) => n + W.cent(q.betrag), 0) + W.cent(p.ruecklage))])]), [{ links: 260 }, 539]);
-        s.text('Die Monatsbeträge sind auf ganze Cent aufgerundet.', { g: 9 }); });
+        const ru = W.rundung(x.S, p); s.text('Die Monatsbeträge sind auf ganze Cent aufgerundet.' + (ru.summe ? ' In der Gemeinschaft kommen dadurch im Jahr ' + euro(ru.jahr) + ' zusammen, ' + euro(ru.summe) + ' mehr als geplant.' + (ru.kosten ? ' Was bei den Kosten zu viel gezahlt wird, kommt mit der Jahresabrechnung zurück.' : '') : ''), { g: 9 }); });
       return s.fertig('Wirtschaftsplan ' + p.jahr, FUSS);
     }
 
