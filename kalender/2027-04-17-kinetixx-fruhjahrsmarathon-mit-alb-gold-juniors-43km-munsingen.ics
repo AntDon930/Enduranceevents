@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-kinetixx-fruhjahrsmarathon-mit-alb-gold-juniors-43km-munsin
+ gen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:KinetiXx-Frühjahrsmarathon mit ALB GOLD Juniors Cup – MTB-Marathon
+  43 km
+LOCATION:Münsingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 43 km\nhttps://www.ra
+ dsport-muensingen.de/fruehjahrsklassiker-2026/
+TRANSP:TRANSPARENT
+URL:https://www.radsport-muensingen.de/fruehjahrsklassiker-2026/
+END:VEVENT
+END:VCALENDAR

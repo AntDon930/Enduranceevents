@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-raabtal-adventure-10km-mitterdorf-an-der-raab@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Raabtal Adventure
+LOCATION:Mitterdorf an der Raab\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://time2win.at/e
+ vent/1264
+TRANSP:TRANSPARENT
+URL:https://time2win.at/event/1264
+END:VEVENT
+END:VCALENDAR

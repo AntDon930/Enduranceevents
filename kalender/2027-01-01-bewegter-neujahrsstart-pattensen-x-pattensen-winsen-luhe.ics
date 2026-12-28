@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01-bewegter-neujahrsstart-pattensen-x-pattensen-winsen-luhe@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bewegter Neujahrsstart - Pattensen
+LOCATION:Pattensen (Winsen (Luhe))\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.mtv-pattensen
+ .de/de/aktuelles/newsroom/bewegter-neujahrsstart-2027/
+TRANSP:TRANSPARENT
+URL:https://www.mtv-pattensen.de/de/aktuelles/newsroom/bewegter-neujahrsst
+ art-2027/
+END:VEVENT
+END:VCALENDAR

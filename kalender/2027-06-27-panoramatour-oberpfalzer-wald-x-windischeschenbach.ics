@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-panoramatour-oberpfalzer-wald-x-windischeschenbach@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Panoramatour Oberpfälzer Wald – Radmarathon
+LOCATION:Windischeschenbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttps://www.concordia-we
+ .de/panoramatour/
+TRANSP:TRANSPARENT
+URL:https://www.concordia-we.de/panoramatour/
+END:VEVENT
+END:VCALENDAR

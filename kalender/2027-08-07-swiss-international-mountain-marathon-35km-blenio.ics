@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-07-swiss-international-mountain-marathon-35km-blenio@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:Swiss International Mountain Marathon
+LOCATION:Blenio\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 35 km\nhttps://mountainmarat
+ hon.ch/
+TRANSP:TRANSPARENT
+URL:https://mountainmarathon.ch/
+END:VEVENT
+END:VCALENDAR

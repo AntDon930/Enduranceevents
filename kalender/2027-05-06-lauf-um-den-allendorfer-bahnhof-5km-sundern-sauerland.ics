@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-lauf-um-den-allendorfer-bahnhof-5km-sundern-sauerland@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Lauf um den Allendorfer Bahnhof
+LOCATION:Sundern (Sauerland)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Bahn\nLänge: 5 km\nhttps://www.lac-veltins-
+ hochsauerland.de/de/veranstaltungen/termine/23-Lauf-um-den-Allendorfer-Ba
+ hnhof.php?splitId=9&from=2027-05-06%2010:00:00&to=2027-05-06%2014:00:00
+TRANSP:TRANSPARENT
+URL:https://www.lac-veltins-hochsauerland.de/de/veranstaltungen/termine/23
+ -Lauf-um-den-Allendorfer-Bahnhof.php?splitId=9&from=2027-05-06%2010:00:00
+ &to=2027-05-06%2014:00:00
+END:VEVENT
+END:VCALENDAR

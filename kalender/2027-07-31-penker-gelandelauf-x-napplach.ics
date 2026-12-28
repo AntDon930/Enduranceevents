@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-penker-gelandelauf-x-napplach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Penker Geländelauf
+LOCATION:Napplach\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://reisseck.at/events
+ /sport-und-spielefest-und-21-penker-gelaendelauf-sportplatz-napplach/
+TRANSP:TRANSPARENT
+URL:https://reisseck.at/events/sport-und-spielefest-und-21-penker-gelaende
+ lauf-sportplatz-napplach/
+END:VEVENT
+END:VCALENDAR

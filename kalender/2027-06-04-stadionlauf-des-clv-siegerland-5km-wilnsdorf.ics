@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-04-stadionlauf-des-clv-siegerland-5km-wilnsdorf@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Stadionlauf des CLV Siegerland
+LOCATION:Wilnsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ausdauer-cup.d
+ e/termine#wilnsdorf
+TRANSP:TRANSPARENT
+URL:https://ausdauer-cup.de/termine#wilnsdorf
+END:VEVENT
+END:VCALENDAR

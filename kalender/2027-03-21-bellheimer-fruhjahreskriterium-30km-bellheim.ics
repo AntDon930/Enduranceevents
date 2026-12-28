@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-bellheimer-fruhjahreskriterium-30km-bellheim@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Bellheimer Frühjahreskriterium – Jedermannrennen 30 km (Termin vor
+ läufig)
+LOCATION:Bellheim\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 30 km\nhttps://radsportmanager.com/
+TRANSP:TRANSPARENT
+URL:https://radsportmanager.com/
+END:VEVENT
+END:VCALENDAR

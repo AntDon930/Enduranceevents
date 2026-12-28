@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-muggelseeschwimmen-3-5km-berlin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Müggelseeschwimmen
+LOCATION:Berlin\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 3.5 km\nhttp://www.ti
+ b1848ev.de/veranstaltungen/muggelseeschwimmen/
+TRANSP:TRANSPARENT
+URL:http://www.tib1848ev.de/veranstaltungen/muggelseeschwimmen/
+END:VEVENT
+END:VCALENDAR

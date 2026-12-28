@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-deichenwand-trail-wilgartswiesen-5km-wilgartswiesen@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Deichenwand-Trail Wilgartswiesen – 5 km Deichenwand-Minitrail mit 
+ 120 Höhenmetern
+LOCATION:Wilgartswiesen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.wasgaucup.d
+ e/laeufe-und-infos-2027/
+TRANSP:TRANSPARENT
+URL:https://www.wasgaucup.de/laeufe-und-infos-2027/
+END:VEVENT
+END:VCALENDAR

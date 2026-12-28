@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-11-sommernachtslauf-auf-schloss-hof-5km-schloss-hof@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Sommernachtslauf auf Schloss Hof
+LOCATION:Schloss Hof\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://grossenzersdor
+ f.sportunion.at/wp-content/uploads/Terminuebersicht-2027-A0.pdf
+TRANSP:TRANSPARENT
+URL:https://grossenzersdorf.sportunion.at/wp-content/uploads/Terminuebersi
+ cht-2027-A0.pdf
+END:VEVENT
+END:VCALENDAR

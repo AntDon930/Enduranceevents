@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-36-bergwitztriathlon-25-5km-kemberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:36. Bergwitztriathlon – Jedermann Triathlon
+LOCATION:Kemberg\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.5 km\nhttps://www.berg
+ witztriathlon.de/
+TRANSP:TRANSPARENT
+URL:https://www.bergwitztriathlon.de/
+END:VEVENT
+END:VCALENDAR

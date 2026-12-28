@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-uttb-duathlon-schutzen-am-gebirge-19km-schutzen-am-gebirge@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:UTTB Duathlon Schützen am Gebirge
+LOCATION:Schützen am Gebirge\, Österreich
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 19 km\nhttps://uttb.at/
+ duathlon/
+TRANSP:TRANSPARENT
+URL:https://uttb.at/duathlon/
+END:VEVENT
+END:VCALENDAR

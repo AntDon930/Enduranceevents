@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-kirchberger-kirwalauf-x-kirchberg-im-wald@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Kirchberger Kirwalauf
+LOCATION:Kirchberg im Wald\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://slc-kirchberg.de/
+ kirwalauf/
+TRANSP:TRANSPARENT
+URL:https://slc-kirchberg.de/kirwalauf/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-03-austria-triathlon-podersdorf-x-podersdorf-am-see@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:Austria Triathlon Podersdorf – Langdistanz (Termin vorläufig)
+LOCATION:Podersdorf am See\, Österreich
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Triathlon / 
+ Aquathlon\nLänge: -\nhttps://www.austria-triathlon.at
+TRANSP:TRANSPARENT
+URL:https://www.austria-triathlon.at
+END:VEVENT
+END:VCALENDAR

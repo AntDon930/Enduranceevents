@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-paul-dinter-gedenkrennen-10km-markisch-buchholz@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Paul-Dinter-Gedenkrennen – Einzelzeitfahren 10 km (Termin vorläufi
+ g)
+LOCATION:Märkisch Buchholz\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Ze
+ itfahren\nLänge: 10 km\nhttps://www.radsport-kw.de/24-paul-dinter-gedenkr
+ ennen/
+TRANSP:TRANSPARENT
+URL:https://www.radsport-kw.de/24-paul-dinter-gedenkrennen/
+END:VEVENT
+END:VCALENDAR

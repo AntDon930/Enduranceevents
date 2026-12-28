@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-03-course-a-travers-etagnieres-6km-etagnieres@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Course à Travers Etagnières
+LOCATION:Etagnières\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://gymetagnieres-
+ sgfe.ch/course-a-travers-etagnieres/
+TRANSP:TRANSPARENT
+URL:https://gymetagnieres-sgfe.ch/course-a-travers-etagnieres/
+END:VEVENT
+END:VCALENDAR

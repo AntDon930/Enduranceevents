@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-kirchberger-marktlauf-x-kirchberg-an-der-pielach@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Kirchberger Marktlauf
+LOCATION:Kirchberg an der Pielach\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.facebook.com/
+ share/1HvoJNapVh/
+TRANSP:TRANSPARENT
+URL:https://www.facebook.com/share/1HvoJNapVh/
+END:VEVENT
+END:VCALENDAR

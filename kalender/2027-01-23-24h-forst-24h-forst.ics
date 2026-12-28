@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-24h-forst-24h-forst@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:24h Forst
+LOCATION:Forst\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Becken\nLänge: 24 h\nhttps://schlaugks-e
+ ckchen.de/5-forster-24-stunden-schwimmen-jetzt-mannschaft-anmelden/
+TRANSP:TRANSPARENT
+URL:https://schlaugks-eckchen.de/5-forster-24-stunden-schwimmen-jetzt-mann
+ schaft-anmelden/
+END:VEVENT
+END:VCALENDAR

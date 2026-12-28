@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-fossiliuslauf-wehingen-11km-wehingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Fossiliuslauf Wehingen
+LOCATION:Wehingen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 11 km\nhttps://www.sc-wehing
+ en.de/fossiliuslauf
+TRANSP:TRANSPARENT
+URL:https://www.sc-wehingen.de/fossiliuslauf
+END:VEVENT
+END:VCALENDAR

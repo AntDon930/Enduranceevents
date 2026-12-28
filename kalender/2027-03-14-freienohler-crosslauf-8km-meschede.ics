@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-freienohler-crosslauf-8km-meschede@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Freienohler Crosslauf
+LOCATION:Meschede\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://www.lac-veltins
+ -hochsauerland.de/de/veranstaltungen/termine/42-Freienohler-Crosslauf.php
+ ?splitId=5&from=2027-03-14%2011:00:00&to=2027-03-14%2014:00:00
+TRANSP:TRANSPARENT
+URL:https://www.lac-veltins-hochsauerland.de/de/veranstaltungen/termine/42
+ -Freienohler-Crosslauf.php?splitId=5&from=2027-03-14%2011:00:00&to=2027-0
+ 3-14%2014:00:00
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-internationaler-altenaulauf-10km-borchen@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Internationaler Altenaulauf – 10 km Christoph Rothmann Lauf ab U16
+LOCATION:Borchen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://leichtathleti
+ k.scborchen.de/altenaulauf/
+TRANSP:TRANSPARENT
+URL:https://leichtathletik.scborchen.de/altenaulauf/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-schlossinsellauf-lubben-5km-lubben-spreewald@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Schlossinsellauf Lübben
+LOCATION:Lübben (Spreewald)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 5 km\nhttps://schlossinse
+ llauf.de
+TRANSP:TRANSPARENT
+URL:https://schlossinsellauf.de
+END:VEVENT
+END:VCALENDAR

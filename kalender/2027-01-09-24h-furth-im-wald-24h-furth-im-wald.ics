@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-24h-furth-im-wald-24h-furth-im-wald@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:24h Furth im Wald
+LOCATION:Furth im Wald\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Becken\nLänge: 24 h\nhttps://www.drachen
+ triathlon.de/ausschreibung-24-stunden-schwimmen
+TRANSP:TRANSPARENT
+URL:https://www.drachentriathlon.de/ausschreibung-24-stunden-schwimmen
+END:VEVENT
+END:VCALENDAR

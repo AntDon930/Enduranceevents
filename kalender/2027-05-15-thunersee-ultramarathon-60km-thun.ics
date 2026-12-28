@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Thunersee Ultramarathon
 LOCATION:Thun\, Schweiz
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 60 km\nhttps://my.raceresult
- .com/436371/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 60 km\nhttps://100mcs.ch/lau
+ f.php?l=thunersee-ultra-2027
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/436371/
+URL:https://100mcs.ch/lauf.php?l=thunersee-ultra-2027
 END:VEVENT
 END:VCALENDAR

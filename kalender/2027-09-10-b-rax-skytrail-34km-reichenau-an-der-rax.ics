@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-10-b-rax-skytrail-34km-reichenau-an-der-rax@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270912
+SUMMARY:B'RAX Skytrail
+LOCATION:Reichenau an der Rax\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 34 km\nhttps://www.raxskytrai
+ l.run/
+TRANSP:TRANSPARENT
+URL:https://www.raxskytrail.run/
+END:VEVENT
+END:VCALENDAR

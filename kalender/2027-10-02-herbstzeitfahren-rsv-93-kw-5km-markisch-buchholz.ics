@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-02-herbstzeitfahren-rsv-93-kw-5km-markisch-buchholz@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Herbstzeitfahren RSV 93 KW – Einzelzeitfahren 5 km (Termin vorläuf
+ ig)
+LOCATION:Märkisch Buchholz\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Ze
+ itfahren\nLänge: 5 km\nhttps://www.radsport-kw.de/herbstzeitfahren-2026/
+TRANSP:TRANSPARENT
+URL:https://www.radsport-kw.de/herbstzeitfahren-2026/
+END:VEVENT
+END:VCALENDAR

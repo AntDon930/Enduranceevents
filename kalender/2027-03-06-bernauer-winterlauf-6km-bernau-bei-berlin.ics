@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-bernauer-winterlauf-6km-bernau-bei-berlin@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Bernauer Winterlauf – ca. 6 km (4 Runden)
+LOCATION:Bernau bei Berlin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://bernauer-lauff
+ reunde.de/
+TRANSP:TRANSPARENT
+URL:https://bernauer-lauffreunde.de/
+END:VEVENT
+END:VCALENDAR

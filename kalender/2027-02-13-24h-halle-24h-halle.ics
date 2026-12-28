@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-24h-halle-24h-halle@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:24h Halle
+LOCATION:Halle\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Becken\nLänge: 24 h\nhttp://svhalle.de/2
+ 4-stunden-schwimmen/
+TRANSP:TRANSPARENT
+URL:http://svhalle.de/24-stunden-schwimmen/
+END:VEVENT
+END:VCALENDAR

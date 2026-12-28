@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-b-rocken-benefiz-sternfahrt-199km-hannover@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:(B)rocken-Benefiz-Sternfahrt – RTF 199 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße · Charity\nLänge: 199 km\nhttps://w
+ ww.hallzigexpress.com/brocken/info/
+TRANSP:TRANSPARENT
+URL:https://www.hallzigexpress.com/brocken/info/
+END:VEVENT
+END:VCALENDAR

@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:Spreewald-Marathon
 LOCATION:Burg (Spreewald)\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 50 km\nhttps://lausitzer-spo
- rtevents.de/anmeldung/anm.php?N=2027041
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 50 km\nhttps://spreewaldmara
+ thon.de/wpswm/
 TRANSP:TRANSPARENT
-URL:https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027041
+URL:https://spreewaldmarathon.de/wpswm/
 END:VEVENT
 END:VCALENDAR

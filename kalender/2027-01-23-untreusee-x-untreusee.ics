@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-untreusee-x-untreusee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Untreusee
+LOCATION:Untreusee\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: -\nhttp://www.eisbade
+ n-hof.de/
+TRANSP:TRANSPARENT
+URL:http://www.eisbaden-hof.de/
+END:VEVENT
+END:VCALENDAR

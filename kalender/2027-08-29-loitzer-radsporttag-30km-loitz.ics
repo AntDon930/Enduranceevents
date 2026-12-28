@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-loitzer-radsporttag-30km-loitz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Loitzer Radsporttag – Jedermannrennen 30 km (Termin vorläufig)
+LOCATION:Loitz\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 30 km\nhttps://team-radsport.de/loitzer-radsporttag
+TRANSP:TRANSPARENT
+URL:https://team-radsport.de/loitzer-radsporttag
+END:VEVENT
+END:VCALENDAR

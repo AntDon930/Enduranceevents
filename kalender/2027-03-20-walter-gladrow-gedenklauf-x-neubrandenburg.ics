@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-walter-gladrow-gedenklauf-x-neubrandenburg@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Walter Gladrow-Gedenklauf
+LOCATION:Neubrandenburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://sv-turbine.de/eve
+ nt/29-neubrandenburger-fruehlingslauf-lc/
+TRANSP:TRANSPARENT
+URL:https://sv-turbine.de/event/29-neubrandenburger-fruehlingslauf-lc/
+END:VEVENT
+END:VCALENDAR

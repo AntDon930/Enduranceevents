@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-25-aquathlon-tri-club-bodensee-x-arbon@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Aquathlon TRI Club Bodensee
+LOCATION:Arbon\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: -\nhttps://www.triclub
+ bodensee.ch/aquathlon
+TRANSP:TRANSPARENT
+URL:https://www.triclubbodensee.ch/aquathlon
+END:VEVENT
+END:VCALENDAR

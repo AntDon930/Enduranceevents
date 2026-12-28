@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-vorlauf-zum-internationalen-kyffhauser-berglauf-6km-bad-fra
+ nkenhausen-kyffhauser@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Vorlauf zum internationalen Kyffhäuser-Berglauf
+LOCATION:Bad Frankenhausen/Kyffhäuser\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://www.kyffhaeuser
+ -laufcup.de/
+TRANSP:TRANSPARENT
+URL:https://www.kyffhaeuser-laufcup.de/
+END:VEVENT
+END:VCALENDAR

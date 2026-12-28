@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:16. Lauterlauf
 LOCATION:Lauterach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://datasport.com/
- de/events/lauterlauf-2027
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.lauterlauf
+ .de/
 TRANSP:TRANSPARENT
-URL:https://datasport.com/de/events/lauterlauf-2027
+URL:https://www.lauterlauf.de/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-benefiz-triathlon-gerlebogk-20km-gerlebogk@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Benefiz-Triathlon Gerlebogk – Jugend A\, Junioren\, Jedermann und 
+ Staffel
+LOCATION:Gerlebogk\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße · Charity\nLänge: 20 km\nhttps://
+ pacycle.de/benefiz-triathlon-gerlebogk/
+TRANSP:TRANSPARENT
+URL:https://pacycle.de/benefiz-triathlon-gerlebogk/
+END:VEVENT
+END:VCALENDAR

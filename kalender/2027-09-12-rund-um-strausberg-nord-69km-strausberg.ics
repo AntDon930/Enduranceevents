@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-rund-um-strausberg-nord-69km-strausberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Rund um Strausberg-Nord – Jedermannrennen Strecke 2026 69 km (Term
+ in vorläufig)
+LOCATION:Strausberg\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 69 km\nhttps://www.rsc-strausberg.de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-strausberg.de
+END:VEVENT
+END:VCALENDAR

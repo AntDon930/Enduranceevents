@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Allgäu Trail – Allgäu Trail 27k
 LOCATION:Oberstdorf\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 27.7 km\nhttps://www.dataspor
- t.de/anmeldeservice/ato2027
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 27.7 km\nhttps://allgaeu-trai
+ l.de/
 TRANSP:TRANSPARENT
-URL:https://www.datasport.de/anmeldeservice/ato2027
+URL:https://allgaeu-trail.de/
 END:VEVENT
 END:VCALENDAR

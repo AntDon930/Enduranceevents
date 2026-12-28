@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-jogginghosenlauf-hannover-1h-hannover@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Jogginghosenlauf Hannover – 1 hr
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 1 h\nhttps://www.halbmaratho
+ n-hannover.de/meldung?tx_ttnews%5Btt_news%5D=1744&cHash=b2c18538ed51c00af
+ 46275ed68756086
+TRANSP:TRANSPARENT
+URL:https://www.halbmarathon-hannover.de/meldung?tx_ttnews%5Btt_news%5D=17
+ 44&cHash=b2c18538ed51c00af46275ed68756086
+END:VEVENT
+END:VCALENDAR

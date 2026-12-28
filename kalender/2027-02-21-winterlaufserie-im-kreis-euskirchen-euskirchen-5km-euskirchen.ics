@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-winterlaufserie-im-kreis-euskirchen-euskirchen-5km-euskirch
+ en@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Winterlaufserie im Kreis Euskirchen - Euskirchen
+LOCATION:Euskirchen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lc-weilers
+ wist.de/veranstaltungen/2990172/2027/02/21/winterlaufserie-im-kreis-euski
+ rchen
+TRANSP:TRANSPARENT
+URL:https://www.lc-weilerswist.de/veranstaltungen/2990172/2027/02/21/winte
+ rlaufserie-im-kreis-euskirchen
+END:VEVENT
+END:VCALENDAR

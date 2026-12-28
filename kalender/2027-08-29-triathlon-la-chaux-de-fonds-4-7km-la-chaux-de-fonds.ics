@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-triathlon-la-chaux-de-fonds-4-7km-la-chaux-de-fonds@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Triathlon La Chaux-de-Fonds
+LOCATION:La Chaux-de-Fonds\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 4.7 km\nhttps://tricdf.ch
+ /
+TRANSP:TRANSPARENT
+URL:https://tricdf.ch/
+END:VEVENT
+END:VCALENDAR

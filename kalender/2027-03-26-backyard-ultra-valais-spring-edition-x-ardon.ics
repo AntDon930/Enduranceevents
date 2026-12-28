@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-26-backyard-ultra-valais-spring-edition-x-ardon@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Backyard Ultra Valais Spring Edition
+LOCATION:Ardon\, Schweiz
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://ba
+ ckyardultravalais.ch/
+TRANSP:TRANSPARENT
+URL:https://backyardultravalais.ch/
+END:VEVENT
+END:VCALENDAR

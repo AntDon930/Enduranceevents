@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-schlossberglauf-hohenems-5km-hohenems@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Schlossberglauf Hohenems
+LOCATION:Hohenems\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.lauftreff-h
+ ohenems.at/schlossberg-lauf
+TRANSP:TRANSPARENT
+URL:https://www.lauftreff-hohenems.at/schlossberg-lauf
+END:VEVENT
+END:VCALENDAR

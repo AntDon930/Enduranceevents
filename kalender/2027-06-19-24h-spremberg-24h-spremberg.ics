@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-24h-spremberg-24h-spremberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:24h Spremberg
+LOCATION:Spremberg\, Deutschland
+DESCRIPTION:Sportart: Schwimmen\nLänge: 24 h\nhttp://www.wasserwacht-sprem
+ berg.de/
+TRANSP:TRANSPARENT
+URL:http://www.wasserwacht-spremberg.de/
+END:VEVENT
+END:VCALENDAR

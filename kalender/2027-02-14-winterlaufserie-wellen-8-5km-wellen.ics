@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-winterlaufserie-wellen-8-5km-wellen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Winterlaufserie - Wellen
+LOCATION:Wellen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8.5 km\nhttps://www.tsv-well
+ en.de/winterlaufserie/
+TRANSP:TRANSPARENT
+URL:https://www.tsv-wellen.de/winterlaufserie/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-cottbuser-ostsee-triathlon-12-9km-maust@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Cottbuser Ostsee Triathlon – Supersprint
+LOCATION:Maust\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 12.9 km\nhttps://ostsee-t
+ riathlon.de/
+TRANSP:TRANSPARENT
+URL:https://ostsee-triathlon.de/
+END:VEVENT
+END:VCALENDAR

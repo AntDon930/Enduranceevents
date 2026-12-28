@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-hochrhon-bergtrail-15km-hilders@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:HochRhön-BergTrail
+LOCATION:Hilders\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 15 km\nhttps://beck-bergtrail
+ .de
+TRANSP:TRANSPARENT
+URL:https://beck-bergtrail.de
+END:VEVENT
+END:VCALENDAR

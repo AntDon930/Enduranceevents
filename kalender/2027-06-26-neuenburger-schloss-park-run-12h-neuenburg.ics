@@ -11,9 +11,11 @@ DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Neuenbürger Schloss-Park-Run
 LOCATION:Neuenbürg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 h\nhttps://my.raceresult.
- com/419659/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 h\nhttps://www.neuenbuerg
+ .de/freizeit-erlebnis/veranstaltungskalender/2264/2neuenbuerger-schloss-p
+ ark-run
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/419659/
+URL:https://www.neuenbuerg.de/freizeit-erlebnis/veranstaltungskalender/226
+ 4/2neuenbuerger-schloss-park-run
 END:VEVENT
 END:VCALENDAR

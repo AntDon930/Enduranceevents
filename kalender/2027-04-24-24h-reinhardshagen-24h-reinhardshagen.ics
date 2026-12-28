@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-24h-reinhardshagen-24h-reinhardshagen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:24h Reinhardshagen
+LOCATION:Reinhardshagen\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Becken\nLänge: 24 h\nhttp://reinhardshag
+ en.dlrg.de/
+TRANSP:TRANSPARENT
+URL:http://reinhardshagen.dlrg.de/
+END:VEVENT
+END:VCALENDAR

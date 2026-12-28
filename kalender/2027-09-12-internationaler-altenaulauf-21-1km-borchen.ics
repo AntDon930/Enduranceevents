@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-internationaler-altenaulauf-21-1km-borchen@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Internationaler Altenaulauf – Halbmarathon ab U18
+LOCATION:Borchen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://leichtathle
+ tik.scborchen.de/altenaulauf/
+TRANSP:TRANSPARENT
+URL:https://leichtathletik.scborchen.de/altenaulauf/
+END:VEVENT
+END:VCALENDAR

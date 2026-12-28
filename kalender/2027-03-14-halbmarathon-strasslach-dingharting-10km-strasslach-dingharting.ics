@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Halbmarathon Straßlach-Dingharting – 10 km Lauf
 LOCATION:Straßlach-Dingharting\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.sas-onlin
- e.net/eventportal_bs/850/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.halbmarat
+ hon-strasslach.de/
 TRANSP:TRANSPARENT
-URL:https://www.sas-online.net/eventportal_bs/850/
+URL:https://www.halbmarathon-strasslach.de/
 END:VEVENT
 END:VCALENDAR

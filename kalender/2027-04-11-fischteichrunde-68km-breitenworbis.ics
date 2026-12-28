@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-fischteichrunde-68km-breitenworbis@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Fischteichrunde – Jedermannrennen Strecke 2026 68 km (Termin vorlä
+ ufig)
+LOCATION:Breitenworbis\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 68 km\nhttps://radsport-events.de/events/23
+TRANSP:TRANSPARENT
+URL:https://radsport-events.de/events/23
+END:VEVENT
+END:VCALENDAR

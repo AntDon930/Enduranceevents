@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-cronovertical-cdo-x-cugnasco-gerra@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Cronovertical CDO
+LOCATION:Cugnasco-Gerra\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: -\nhttps://www.cdobiker
+ un.ch/cronoverticalcdo
+TRANSP:TRANSPARENT
+URL:https://www.cdobikerun.ch/cronoverticalcdo
+END:VEVENT
+END:VCALENDAR

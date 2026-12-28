@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-etappenlauf-schweizer-rhein-55-9km-basel@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270607
+SUMMARY:Etappenlauf Schweizer Rhein – Etappe 8\, 5. Juni
+LOCATION:Basel\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 55.9 km\nhttps://schweizerrh
+ ein.ch/
+TRANSP:TRANSPARENT
+URL:https://schweizerrhein.ch/
+END:VEVENT
+END:VCALENDAR

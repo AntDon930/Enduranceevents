@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-tour-des-stations-ultrafondo-the-everest-x-le-chable@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Tour des Stations – Ultrafondo The Everest – Ultracycling
+LOCATION:Le Châble\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttps://tourdesstations.
+ ch/de/ultrafondo/
+TRANSP:TRANSPARENT
+URL:https://tourdesstations.ch/de/ultrafondo/
+END:VEVENT
+END:VCALENDAR

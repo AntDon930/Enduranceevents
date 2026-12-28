@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-10-taubertal-trail-33km-adelshofen-landkreis-ansbach@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Taubertal Trail
+LOCATION:Adelshofen (Landkreis Ansbach)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 33 km\nhttps://my.raceresult.
+ com/410267/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/410267/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2028-07-23-crossing-switzerland-400km-bad-ragaz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280723
+DTEND;VALUE=DATE:20280731
+SUMMARY:Crossing Switzerland
+LOCATION:Bad Ragaz\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 400 km\nhttps://www.crossing
+ switzerland.com/
+TRANSP:TRANSPARENT
+URL:https://www.crossingswitzerland.com/
+END:VEVENT
+END:VCALENDAR

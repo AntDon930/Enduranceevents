@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-navegna-swim-run-6km-minusio@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Navegna Swim Run – Challenge
+LOCATION:Minusio\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 6 km\nhttps://www.perfor
+ mance-timing.ch/race-info/426703
+TRANSP:TRANSPARENT
+URL:https://www.performance-timing.ch/race-info/426703
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-5-8-stunden-wurzellauf-8h-farschweiler@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:5. 8-Stunden Wurzellauf – 8 hr
+LOCATION:Farschweiler\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 h\nhttps://hochwaldtrailer
+ .de/events/8-Stunden-Wurzellauf/
+TRANSP:TRANSPARENT
+URL:https://hochwaldtrailer.de/events/8-Stunden-Wurzellauf/
+END:VEVENT
+END:VCALENDAR

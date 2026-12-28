@@ -10,9 +10,10 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Zwickauer Stadtlauf
 LOCATION:Zwickau\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/435164/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://sv-vorwaerts-
+ zwickau.de/events/17-sparkassen-stadtlauf/?occurrence=2027-05-02
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/435164/
+URL:https://sv-vorwaerts-zwickau.de/events/17-sparkassen-stadtlauf/?occurr
+ ence=2027-05-02
 END:VEVENT
 END:VCALENDAR
