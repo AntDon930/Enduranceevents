@@ -86,7 +86,8 @@ p + .knoepfe { margin-top: 14px; }
 .nav a svg { width: 24px; height: 24px; }
 .nav a[aria-current] { color: var(--blau); background: var(--stein-hell); }
 .punkt { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D3262A; color: #fff; font-size: .75rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-p.frist { margin: 0 0 16px; }
+p.frist { margin: 0 0 18px; }
+.kasten + p.frist { margin: 14px 0 26px; }
 .beruhigt + .kasten { margin-top: 12px; }
 .punkte { margin: 0 0 14px; padding-left: 24px; }
 .punkte li { padding: 3px 0; }
