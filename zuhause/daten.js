@@ -203,6 +203,8 @@
     const netto = r.frei ? r.betrag : rund(r.betrag / 1.19), i = r.text.indexOf(', ');
     return { firma: i < 0 ? r.text : r.text.slice(0, i), leistung: i < 0 ? '' : r.text.slice(i + 2), nr: 'RE-' + r.datum.slice(0, 4) + '-' + String(100 + +r.id.replace(/\D/g, '')), positionen: r.positionen || [[i < 0 ? r.text : r.text.slice(i + 2).replace(/^./, (c) => c.toUpperCase()), netto]], netto: netto, steuer: rund(r.betrag - netto) };
   }
+  /* Wem gehörte die Einheit an diesem Tag? Es zählt die Umschreibung im Grundbuch. `vorher` nennt frühere Eigentümer mit ihrem letzten Tag. */
+  const eigentuemerAm = (w, tag1) => ((w.vorher || []).slice().sort((a, b) => (a.bis < b.bis ? -1 : 1)).find((x) => x.bis >= tag1) || w).vermieter;
   /* Kostenarten und wie sie auf die Wohnungen verteilt werden. Je Haus und je Rechnung lässt sich der Schlüssel ändern. */
   const HEIZUNG = 'Heizung und Wasser';
   const ARTEN = ['Reparatur', 'Wartung', HEIZUNG, 'Hausreinigung', 'Garten und Winterdienst', 'Strom', 'Versicherung', 'Verwaltung', 'Steuern, Gebühren', 'Einrichtung', 'Kauf der Immobilie', 'Sonstiges'];
@@ -216,6 +218,10 @@
   const NIE_UMLEGBAR = /grunderwerb|notar|makler|grundbuch|rechtsschutz|einkommensteuer|steuerberat/i;
   const artUmlegbar = (person, art) => { const u = (person.umlage || {})[art]; return u === undefined ? UMLEGBAR.includes(art) : u; };
   const umlegbar = (person, r) => !NIE_UMLEGBAR.test(r.text) && artUmlegbar(person, artVon(r));
+  /* § 35a EStG: welche Kostenarten Arbeit im Haushalt enthalten. Müllabfuhr, Strom, Versicherung, Verwaltung und Ablesung gehören nicht dazu.
+   * Ein Vorschlag, je Rechnung änderbar (r.p35). `lohn` sind die Arbeitskosten mit Fahrt laut Rechnung, einschließlich Umsatzsteuer. */
+  const ART35 = { Hausreinigung: 'dienst', 'Garten und Winterdienst': 'dienst', Reparatur: 'handwerk', Wartung: 'handwerk' };
+  const kat35 = (r) => (r.p35 !== undefined ? r.p35 : ART35[artVon(r)] || '');
   const jahrVon = (r) => r.heizkosten || r.datum.slice(0, 4);
   const heizAbrechnung = (S, hausId, jahr) => S.rechnungen.find((r) => r.haus === hausId && r.heizkosten === String(jahr));
   /* Eine Rechnung für das ganze Haus auf die Wohnungen verteilt, auf den Cent genau: Was beim Runden übrig bleibt, bekommt,
@@ -223,14 +229,15 @@
    * Heizkosten: Was der Messdienst je Wohnung berechnet hat, gilt genau so. Die einzelnen Rechnungen des Jahres stecken
    * darin und zählen dann nicht noch einmal (`enthalten`). Bis die Abrechnung da ist, wird vorläufig nach Wohnfläche verteilt. */
   function jeWohnung(S, r) {
+    const wem = (w) => eigentuemerAm(w, r.heizkosten ? r.heizkosten + '-12-31' : r.datum);
     const h = S.haeuser.find((x) => x.id === r.haus), ws = S.wohnungen.filter((w) => w.haus === r.haus), wohnen = ws.filter((w) => w.art !== 'garage');
-    if (r.heizkosten) return { schluessel: 'heizung', summe: r.betrag, zeilen: wohnen.filter((w) => r.einzeln[w.id]).map((w) => ({ wohnung: w.id, vermieter: w.vermieter, teil: r.einzeln[w.id], betrag: r.einzeln[w.id] })) };
+    if (r.heizkosten) return { schluessel: 'heizung', summe: r.betrag, zeilen: wohnen.filter((w) => r.einzeln[w.id]).map((w) => ({ wohnung: w.id, vermieter: wem(w), teil: r.einzeln[w.id], betrag: r.einzeln[w.id] })) };
     if (r.ausRuecklage) return { schluessel: 'mea', enthalten: true, ausRuecklage: true, summe: 0, zeilen: [] }; /* belastet niemanden noch einmal */
     let k = schluesselVon(S, r), vorlaeufig = false;
     if (k === 'heizung') { if (heizAbrechnung(S, r.haus, jahrVon(r))) return { schluessel: k, enthalten: true, summe: 0, zeilen: [] }; vorlaeufig = true; }
     const teil = k === 'mea' ? (w) => w.mea || 0 : k === 'einheit' ? (w) => (w.art === 'garage' ? 0 : 1) : (w) => (w.art === 'garage' ? 0 : w.qm || 0);
     const da = ws.filter(teil), alle = rund(da.reduce((n, w) => n + teil(w), 0)), summe = k === 'mea' ? h.nenner || 1000 : alle, cent = Math.round(r.betrag * 100);
-    const z = da.map((w) => { const genau = cent * teil(w) / summe, ganz = Math.floor(genau + 1e-9); return { wohnung: w.id, vermieter: w.vermieter, teil: teil(w), cent: ganz, rest: genau - ganz }; });
+    const z = da.map((w) => { const genau = cent * teil(w) / summe, ganz = Math.floor(genau + 1e-9); return { wohnung: w.id, vermieter: wem(w), teil: teil(w), cent: ganz, rest: genau - ganz }; });
     if (alle === summe) { let uebrig = cent - z.reduce((n, x) => n + x.cent, 0); z.slice().sort((a, b) => b.rest - a.rest).forEach((x) => { if (uebrig > 0) { x.cent += 1; uebrig -= 1; } }); } else z.forEach((x) => { x.cent = Math.round(x.cent + x.rest); });
     return { schluessel: k, vorlaeufig: vorlaeufig, summe: summe, zeilen: z.map((x) => ({ wohnung: x.wohnung, vermieter: x.vermieter, teil: x.teil, betrag: x.cent / 100 })) };
   }
@@ -245,7 +252,13 @@
   function beispieldaten() {
     const S = rohdaten(), nr = ((n) => (x) => x + 'w' + (n += 1))(0);
     S.rechnungen.forEach((r) => { r.beispiel = true; });
-    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6].replace('VJ', new Date().getFullYear() - 1) : tag(-x[6]); S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10] || undefined, text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); if (x[11]) Object.assign(S.rechnungen[S.rechnungen.length - 1], x[11]); });
+    RECHNUNGEN.forEach((x, n) => { const datum = typeof x[6] === 'string' ? x[6].replace('VJ', new Date().getFullYear() - 1) : tag(-x[6]);
+      /* Das Vorjahr von Lindenhof 4 steht vollständig unten. Anfang des Jahres sollen die laufenden Rechnungen dort nicht doppelt zählen. */
+      if (x[0] === 'l' && !x[1] && typeof x[6] !== 'string' && datum.slice(0, 4) < tag(0).slice(0, 4)) return;
+      S.rechnungen.push({ id: 'r' + (20 + n), haus: x[0], wohnung: x[1] || undefined, art: x[9], eigen: x[10] || undefined, text: x[3] + ', ' + x[4], positionen: x[5], betrag: rund(x[5].reduce((a, p) => a + p[1], 0) * (x[8] ? 1 : 1.19)), frei: x[8], datum: datum, bezahlt: x[7], bezahltAm: x[7] ? plusTage(datum, 9) : undefined, beispiel: true }); if (x[11]) Object.assign(S.rechnungen[S.rechnungen.length - 1], x[11]); });
+    /* Arbeitskosten für § 35a, so wie sie auf den Beispielrechnungen stehen: Arbeit und Anfahrt, ohne Material und Gebühren. */
+    const ARBEIT = /arbeitszeit|anfahrt|treppenhaus|rasen|hecke geschnitten|räumen und streuen|wartung mit|eingestellt|rohr gereinigt|rinnen und/i;
+    S.rechnungen.forEach((r) => { if (r.eigen || !ART35[artVon(r)]) return; if (r.positionen) r.lohn = rund(r.positionen.filter((p) => ARBEIT.test(p[0])).reduce((n, p) => n + p[1], 0) * (r.frei ? 1 : 1.19)); else if (r.haus === 'l') r.lohn = /reinigungsmittel/i.test(r.text) ? 0 : rund(r.betrag * .7); });
     /* Heizkostenabrechnung des Vorjahres vom Messdienst: zusammen genau die drei Rechnungen dieses Jahres */
     { const vj = String(new Date().getFullYear() - 1), im = tag(-1) < (+vj + 1) + '-02-20' ? tag(-1) : (+vj + 1) + '-02-20', je = [602.1, 748.3, 571.45, 705.2, 588.9, 812.65, 498.35, 685.25];
       S.rechnungen.push({ id: 'h1', haus: 'l', heizkosten: vj, art: HEIZUNG, text: 'Heizkostenabrechnung ' + vj, einzeln: Object.fromEntries(je.map((b, i) => ['l' + (i + 1), b])), betrag: rund(je.reduce((a, b) => a + b, 0)), datum: im, bezahlt: true, beispiel: true }); }
@@ -288,14 +301,14 @@
       personen.push({ id: id, name: name, rolle: 'mieter', haushalt: haushalt, wohnung: wohnung, geboren: geboren, seit: seit, kalt: kalt, neben: neben, kaution: kalt * 3,
         mail: name.toLowerCase().replace(/\s+/g, '.') + '@example.org', tel: '0171 39200 ' + (20 + personen.length) });
     };
-    mieter('hartmann', 'Julia Hartmann', 'l3', '1991-03-14', '2023-05-01', 1180, 240, 'frau');
-    mieter('berger', 'Anna Berger', 'l6', '1978-06-21', '2021-02-15', 1390, 265, 'familie');
+    mieter('hartmann', 'Julia Hartmann', 'l3', '1991-03-14', '2023-05-01', 1180, 125, 'frau');
+    mieter('berger', 'Anna Berger', 'l6', '1978-06-21', '2021-02-15', 1390, 160, 'familie');
     mieter('peters', 'Jonas Peters', 'a2', '1988-12-17', '2020-07-01', 1210, 235, 'mann');
-    mieter('wirth', 'Paul Wirth', 'l1', '1969-02-08', '2015-04-01', 990, 230, 'mann');
-    mieter('kaltenbach', 'Ines Kaltenbach', 'l2', '1994-10-11', '2022-09-01', 1360, 260, 'paar');
-    mieter('fendt', 'Omar Fendt', 'l4', '1983-01-25', '2019-03-01', 1290, 255, 'familie');
-    mieter('lohse', 'Greta Lohse', 'l5', '1957-07-03', '2009-11-01', 870, 230, 'frau');
-    mieter('novak', 'Petr Novak', 'l8', '1996-01-30', '2024-08-01', 1420, 260, 'paar');
+    mieter('wirth', 'Paul Wirth', 'l1', '1969-02-08', '2015-04-01', 990, 130, 'mann');
+    mieter('kaltenbach', 'Ines Kaltenbach', 'l2', '1994-10-11', '2022-09-01', 1360, 165, 'paar');
+    mieter('fendt', 'Omar Fendt', 'l4', '1983-01-25', '2019-03-01', 1290, 150, 'familie');
+    mieter('lohse', 'Greta Lohse', 'l5', '1957-07-03', '2009-11-01', 870, 140, 'frau');
+    mieter('novak', 'Petr Novak', 'l8', '1996-01-30', '2024-08-01', 1420, 145, 'paar');
     mieter('langc', 'Christine Lang', 'a1', '1959-09-08', '2012-04-01', 760, 185, 'frau');
     mieter('yilmaz', 'Deniz Yilmaz', 'a3', '1984-11-02', '2019-10-01', 890, 190, 'familie');
     mieter('sommerr', 'Ruth Sommer', 'a4', '1972-05-19', '2018-06-01', 1120, 230, 'paar');
@@ -306,6 +319,11 @@
     /* Ausgezogen: Die Person bleibt, das Mietverhältnis steht an der Wohnung. */
     mieter('kramer', 'Stefan Kramer', null, '1975-09-19', '2016-06-01', 980, 210, 'mann');
     wohnungen.find((w) => w.id === 'l3').frueher = [{ id: 'f1', mieter: 'kramer', name: 'Stefan Kramer', von: '2016-06-01', bis: '2023-04-15', kalt: 980, neben: 210, kaution: 2940, anschrift: 'Beispielweg 9, 20000 Hamburg', schluessel: [['wohnung', 'Wohnungsschlüssel', 3, 3], ['haus', 'Hausschlüssel', 2, 1]], moebel: ['Einbauküche', 'Herd und Backofen'], moebelFehlen: 'Kratzer in der Arbeitsplatte' }];
+    /* Drei Fälle für die Abrechnungen: ein Auszug mitten im Jahr, danach wohnt die Eigentümerin selbst dort, und eine verkaufte Wohnung. */
+    mieter('arnold', 'Eva Arnold', null, '1980-03-02', '2018-02-01', 1010, 120, 'frau');
+    Object.assign(wohnungen.find((w) => w.id === 'l7'), { nutzung: 'selbst', frueher: [{ id: 'f2', mieter: 'arnold', name: 'Eva Arnold', von: '2018-02-01', bis: vj + '-06-30', kalt: 1010, neben: 120, kaution: 3030, anschrift: 'Beispielweg 22, 80000 München' }] });
+    personen.push({ id: 'krueger', name: 'Paul Krüger', rolle: 'vermieter', mail: 'paul.krueger@example.org', tel: '089 99998 121', anschrift: 'Beispielweg 31, 80000 München' });
+    wohnungen.find((w) => w.id === 'l8').vorher = [{ id: 'ev1', vermieter: 'krueger', bis: vj + '-08-31' }];
     /* Ausgegebene Schlüssel stehen beim Mieter, Garagendrücker an der Garage. */
     [['hartmann', 3, 2, 1, 1], ['berger', 4, 2, 2, 1], ['peters', 2, 2, 1, 0], ['wirth', 2, 1, 1, 1]].forEach((k) => {
       const p = personen.find((x) => x.id === k[0]); p.schluessel = { wohnung: k[1], haus: k[2], briefkasten: k[3], keller: k[4], am: p.seit };
@@ -378,7 +396,7 @@
       ],
       dokumente: [
         { id: 'd1', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Mietvertrag', art: 'Mietvertrag', datum: '2023-04-12', von: 'brandt' },
-        { id: 'd2', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + vj, art: 'Jahresabrechnung', jahr: vj, datum: tag(-15), von: 'seidl' },
+        { id: 'd2', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + (vj - 2), art: 'Jahresabrechnung', jahr: vj - 2, datum: (vj - 1) + '-11-20', von: 'seidl' },
         { id: 'd10', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Heizkosten ' + vj, art: 'Jahresabrechnung', jahr: vj, datum: tag(-15), von: 'brandt' },
         { id: 'd11', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Jahresabrechnung ' + (vj - 1), art: 'Jahresabrechnung', jahr: vj - 1, datum: vj + '-11-28', von: 'seidl' },
         { id: 'd12', haus: 'l', wohnung: 'l3', mieter: 'hartmann', titel: 'Kautionsbestätigung', art: 'Kaution', datum: '2023-05-04', von: 'brandt' },
@@ -405,7 +423,7 @@
         { id: 'd26', haus: 'a', titel: 'Brandschutzbestimmungen', art: 'Brandschutz', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd16', haus: 'a', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd17', haus: 'a', titel: 'Protokoll der Eigentümerversammlung ' + vj, art: 'Protokoll', fuer: 'vermieter', datum: vj + '-04-20', von: 'brandt' },
-        { id: 'd27', haus: 'l', termin: 'e1', versammlung: { start: zeit(24, '18:30') }, titel: 'Tagesordnung zum ' + tag(24).split('-').reverse().join('.'), art: 'Tagesordnung', fuer: 'vermieter', datum: tag(-5), von: 'brandt', punkte: ['Begrüßung und Feststellung der Beschlussfähigkeit', 'Bericht der Hausverwaltung', 'Beschluss über den Wirtschaftsplan', 'Beschluss über den Anstrich der Fassade', 'Verschiedenes'] },
+        { id: 'd27', haus: 'l', termin: 'e1', versammlung: { start: zeit(24, '18:30') }, titel: 'Tagesordnung zum ' + tag(24).split('-').reverse().join('.'), art: 'Tagesordnung', fuer: 'vermieter', datum: tag(-5), von: 'brandt', punkte: ['Begrüßung und Feststellung der Beschlussfähigkeit', 'Bericht der Hausverwaltung', 'Beschluss über Nachschüsse und Guthaben aus der Jahresabrechnung ' + vj, 'Beschluss über den Wirtschaftsplan', 'Beschluss über den Anstrich der Fassade', 'Verschiedenes'] },
         { id: 'd28', haus: 'a', termin: 'e3', versammlung: { start: zeit(38, '19:00') }, titel: 'Tagesordnung zum ' + tag(38).split('-').reverse().join('.'), art: 'Tagesordnung', fuer: 'vermieter', datum: tag(-2), von: 'brandt', punkte: ['Begrüßung und Feststellung der Beschlussfähigkeit', 'Beschluss über die Jahresabrechnung', 'Beschluss über den Wirtschaftsplan', 'Verschiedenes'] },
         ...[['b1', 'Selbstauskunft'], ['b1', 'Einkommensnachweise'], ['b1', 'Bonitätsauskunft'], ['b2', 'Selbstauskunft'], ['b2', 'Einkommensnachweise'], ['b3', 'Selbstauskunft'], ['b3', 'Steuerbescheid']]
           .map((x, i) => ({ id: 'o1-' + i, haus: 'l', ordner: 'o1', bewerber: x[0], titel: x[1], art: 'Bewerbung', datum: tag(-3), von: 'brandt' }))
@@ -502,6 +520,6 @@
 
   /* Alles, was sich für eine andere Verwaltung austauschen lässt; dazu das Zeichen (MARKE in app.js) und die drei Farben oben in app.css. */
   const FIRMA = { name: 'A&C Hausverwaltung', app: 'Zuhause', slogan: 'Hausverwaltung, neu gedacht.', unter: 'Einfacher für Mieter, transparenter für Eigentümer.' };
-  const D = { FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, artUmlegbar: artUmlegbar, umlegbar: umlegbar, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
+  const D = { FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, artUmlegbar: artUmlegbar, umlegbar: umlegbar, NIE_UMLEGBAR: NIE_UMLEGBAR, kat35: kat35, eigentuemerAm: eigentuemerAm, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

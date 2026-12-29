@@ -75,14 +75,22 @@
     return { einheiten: ws, zeilen: zeilen, stand: stand1, anteile: teile };
   }
 
+  /* Wechselt der Eigentümer im Jahr, schuldet jeder die Monate, an deren Erstem er im Grundbuch stand. Eine Zahlung zählt für den, der
+   * bei ihr eingetragen ist (`von`), sonst für den Eigentümer am Tag des Eingangs. */
+  function jeEigentuemer(S, v, jahr, monate, bis) {
+    const w = finde(S.wohnungen, v.wohnung), wem = Array.from({ length: 12 }, (_, i) => D.eigentuemerAm(w, jahr + '-' + String(i + 1).padStart(2, '0') + '-01')), alle = wem.filter((x, i) => wem.indexOf(x) === i);
+    const da = (S.zahlungen || []).filter((z) => z.wohnung === v.wohnung && z.jahr === jahr && z.datum <= bis), fuer = (z) => { const x = z.von || D.eigentuemerAm(w, z.datum); return alle.includes(x) ? x : alle[alle.length - 1]; };
+    return alle.map((x) => {
+      const n = wem.filter((y, i) => y === x && i < monate).length, meine = da.filter((z) => fuer(z) === x), gezahlt = summe(meine, (z) => cent(z.betrag));
+      return Object.assign({}, v, { vermieter: x, monate: n, soll: n * v.monat, gezahlt: gezahlt, offen: n * v.monat - gezahlt, zahlungen: meine, geteilt: alle.length > 1, abMonat: wem.indexOf(x) + 1, bisMonat: wem.lastIndexOf(x) + 1 });
+    });
+  }
+
   /* Hausgeld einer Wohnung: Soll bis zum Stichtag, Eingänge und was offen ist. */
   function hausgeld(S, h, jahr, bis) {
     const plan = planVon(S, h, jahr); if (!plan) return null;
     const monate = bis.slice(0, 4) > jahr ? 12 : bis.slice(0, 4) < jahr ? 0 : +bis.slice(5, 7);
-    return vorschuesse(S, plan).map((v) => {
-      const da = (S.zahlungen || []).filter((z) => z.wohnung === v.wohnung && z.jahr === jahr && z.datum <= bis), gezahlt = summe(da, (z) => cent(z.betrag));
-      return Object.assign({ monate: monate, soll: monate * v.monat, gezahlt: gezahlt, offen: monate * v.monat - gezahlt, zahlungen: da }, v);
-    });
+    return [].concat(...vorschuesse(S, plan).map((v) => jeEigentuemer(S, v, jahr, monate, bis)));
   }
 
   /* Die ganze Jahresabrechnung aus den vorhandenen Daten. */
@@ -102,15 +110,15 @@
       else { const f = g.schluessel === 'heizung' ? 'flaeche' : g.schluessel; if (g.schluessel === 'heizung') g.vorlaeufig = true; g.teile = ws.map(teil(f)); g.je = verteile(g.betrag, g.teile) || ws.map(() => 0); g.gesamtteile = summe(g.teile); }
     });
     const bew = (S.ruecklage || []).filter((x) => x.haus === h && x.datum.slice(0, 4) === jahr).sort((a, b) => (a.datum < b.datum ? -1 : 1)), rArt = (a) => summe(bew.filter((x) => x.art === a), (x) => cent(x.betrag));
-    const eingaenge = (S.zahlungen || []).filter((z) => z.haus === h && z.datum.slice(0, 4) === jahr), vor = String(+jahr - 1) + '-12-31';
-    const giro = { anfang: stand(S, h, 'giro', vor), hausgeld: summe(eingaenge, (z) => cent(z.betrag)), entnahme: rArt('entnahme'), ausgaben: summe(rs, (r) => cent(r.betrag)), zufuehrung: rArt('zufuehrung') };
-    giro.ende = giro.anfang == null ? null : giro.anfang + giro.hausgeld + giro.entnahme - giro.ausgaben - giro.zufuehrung;
+    const alleEin = (S.zahlungen || []).filter((z) => z.haus === h && z.datum.slice(0, 4) === jahr), eingaenge = alleEin.filter((z) => !z.abrechnung), vor = String(+jahr - 1) + '-12-31';
+    const giro = { anfang: stand(S, h, 'giro', vor), hausgeld: summe(eingaenge, (z) => cent(z.betrag)), abrechnung: summe(alleEin.filter((z) => z.abrechnung), (z) => cent(z.betrag)), entnahme: rArt('entnahme'), ausgaben: summe(rs, (r) => cent(r.betrag)), zufuehrung: rArt('zufuehrung') };
+    giro.ende = giro.anfang == null ? null : giro.anfang + giro.hausgeld + giro.abrechnung + giro.entnahme - giro.ausgaben - giro.zufuehrung;
     const rl = { anfang: stand(S, h, 'ruecklage', vor), zufuehrung: giro.zufuehrung, zinsen: rArt('zinsen'), entnahme: giro.entnahme, bewegungen: bew.map((x) => x.id) };
     rl.ende = rl.anfang == null ? null : rl.anfang + rl.zufuehrung + rl.zinsen - rl.entnahme;
     const einzeln = ws.map((w, i) => {
       const kosten = summe(gruppen, (g) => g.je[i]), v = vs && vs.find((x) => x.wohnung === w.id), soll = v ? 12 * v.kosten : 0, sollR = v ? 12 * v.ruecklage : 0;
       const gezahlt = summe((S.zahlungen || []).filter((z) => z.wohnung === w.id && z.jahr === jahr), (z) => cent(z.betrag));
-      return { wohnung: w.id, vermieter: w.vermieter, lage: w.lage, mea: w.mea, qm: w.qm, je: gruppen.map((g) => g.je[i]), kosten: kosten, sollKosten: soll, sollRuecklage: sollR, ergebnis: kosten - soll, gezahlt: gezahlt, rueckstand: soll + sollR - gezahlt, ruecklage: null };
+      return { wohnung: w.id, vermieter: w.vermieter, lage: w.lage, mea: w.mea, qm: w.qm, je: gruppen.map((g) => g.je[i]), kosten: kosten, sollKosten: soll, sollRuecklage: sollR, ergebnis: kosten - soll, gezahlt: gezahlt, rueckstand: soll + sollR - gezahlt, rueckstaende: v ? jeEigentuemer(S, v, jahr, 12, '9999').map((x) => ({ vermieter: x.vermieter, betrag: x.offen })) : [], ruecklage: null };
     });
     if (rl.ende != null) (verteile(rl.ende, ws.map(teil('mea'))) || []).forEach((b, i) => { einzeln[i].ruecklage = b; });
     return { haus: h, jahr: jahr, gruppen: gruppen, kosten: summe(gruppen, (g) => g.betrag), abgrenzung: summe(gruppen, (g) => g.abgrenzung || 0), rechnungen: rs.map((r) => ({ id: r.id, text: r.text, art: D.artVon(r), datum: r.datum, bezahltAm: r.bezahltAm, betrag: cent(r.betrag), ausRuecklage: !!r.ausRuecklage })), entnommen: summe(entnommen, (r) => cent(r.betrag)), giro: giro, ruecklage: rl, einzeln: einzeln, plan: !!plan };
@@ -161,12 +169,28 @@
     return k;
   }
 
+  /* An wen die Abrechnung geht: Nachzahlung und Guthaben gehören dem, der beim Beschluss im Grundbuch steht, rückständiges Hausgeld bleibt
+   * bei dem, der es schuldig war. Vor dem Beschluss gilt der heutige Eigentümer. */
+  function mitEmpfaenger(S, z) {
+    const tag = z.beschluss ? z.beschluss.datum : '9999';
+    return Object.assign({}, z.werte, { einzeln: z.werte.einzeln.map((e) => { const w = finde(S.wohnungen, e.wohnung), wer = w ? D.eigentuemerAm(w, tag) : e.vermieter, rs = e.rueckstaende || [{ vermieter: e.vermieter, betrag: e.rueckstand }]; return Object.assign({}, e, { vermieter: wer, rueckstand: summe(rs.filter((x) => x.vermieter === wer), (x) => x.betrag), frueher: rs.filter((x) => x.vermieter !== wer && x.betrag) }); }) });
+  }
+  /* Was nach dem Beschluss je Wohnung zu zahlen oder auszuzahlen ist. Positiv: Nachzahlung, negativ: Guthaben. */
+  const beschlossene = (S, h, jahr) => (S.abrechnungen || []).filter((x) => x.haus === h && x.jahr === jahr && x.beschluss && ['freigegeben', 'ersetzt'].includes(x.status)).sort((x, y) => y.version - x.version)[0];
+  function nachzahlungen(S, h, jahr) {
+    const z = beschlossene(S, h, jahr); if (!z) return null;
+    return { abrechnung: z, zeilen: mitEmpfaenger(S, z).einzeln.map((e) => { const da = (S.zahlungen || []).filter((q) => q.wohnung === e.wohnung && q.abrechnung === jahr), g = summe(da, (q) => cent(q.betrag)); return { wohnung: e.wohnung, vermieter: e.vermieter, lage: e.lage, betrag: e.ergebnis, gezahlt: g, offen: e.ergebnis - g }; }) };
+  }
+
   /* Was der zweite Mensch vom Kontoauszug und aus den Belegen abliest, ohne vorher die Zahlen der App zu sehen. */
   const HANDZAHLEN = [['giroAnfang', 'Hausgeldkonto am 31.12. des Vorjahres', (a) => a.giro.anfang], ['giroEnde', 'Hausgeldkonto am 31.12.', (a) => a.giro.ende], ['rlAnfang', 'Rücklagenkonto am 31.12. des Vorjahres', (a) => a.ruecklage.anfang], ['rlEnde', 'Rücklagenkonto am 31.12.', (a) => a.ruecklage.ende],
     ['eingaenge', 'Summe aller Hausgeld-Eingänge', (a) => a.giro.hausgeld], ['ausgaben', 'Summe aller bezahlten Rechnungen', (a) => a.giro.ausgaben], ['anzahl', 'Anzahl der bezahlten Rechnungen', (a) => a.rechnungen.length]];
-  const vergleiche = (a, werte) => HANDZAHLEN.map((x) => { const soll = x[2](a), ist = x[0] === 'anzahl' ? werte[x[0]] : cent(werte[x[0]]); return { k: x[0], text: x[1], app: soll, hand: ist, ok: soll === ist }; });
+  /* Nur in Jahren, in denen Nachzahlungen eingingen oder Guthaben ausgezahlt wurden, gibt es eine achte Zahl. */
+  const handzahlen = (a) => HANDZAHLEN.concat(a.giro.abrechnung ? [['abrechnung', 'Eingegangene Nachzahlungen minus ausgezahlte Guthaben', (x) => x.giro.abrechnung]] : []);
+  const vergleiche = (a, werte) => handzahlen(a).map((x) => { const soll = x[2](a), ist = x[0] === 'anzahl' ? werte[x[0]] : cent(werte[x[0]]); return { k: x[0], text: x[1], app: soll, hand: ist, ok: soll === ist }; });
   /* Hat sich seit dem Einreichen etwas an den Daten geändert, passt der gespeicherte Stand nicht mehr. */
-  const gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  /* Wem die Wohnung heute gehört, ändert an den Zahlen nichts. */
+  const ohnePerson = (a) => JSON.stringify(a, (k, v) => (k === 'vermieter' ? undefined : v)), gleich = (a, b) => ohnePerson(a) === ohnePerson(b);
   const aktuelle = (S, h, jahr) => (S.abrechnungen || []).filter((x) => x.haus === h && x.jahr === jahr).sort((x, y) => y.version - x.version)[0];
   const freigegebene = (S, h, jahr) => (S.abrechnungen || []).filter((x) => x.haus === h && x.jahr === jahr && x.status === 'freigegeben').sort((x, y) => y.version - x.version)[0];
 
@@ -186,7 +210,6 @@
         if (m % 3 === 0 && p.jahr + '-' + mm + '-20' <= heute) S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: p.jahr + '-' + mm + '-20', art: 'zufuehrung', betrag: r, text: (m / 3) + '. Quartal' }); } });
     const dach = S.rechnungen.find((x) => x.ausRuecklage); S.ruecklage.push({ id: 'b' + (n += 1), haus: 'l', datum: dach.bezahltAm, art: 'entnahme', betrag: dach.betrag, text: 'Dach über dem Eingang' }, { id: 'b' + (n += 1), haus: 'l', datum: vj + '-12-30', art: 'zinsen', betrag: 212.36, text: '' });
     S.kontostaende = [{ id: 'k1', haus: 'l', konto: 'giro', datum: String(+vj - 1) + '-12-31', betrag: 4210.55 }, { id: 'k2', haus: 'l', konto: 'ruecklage', datum: String(+vj - 1) + '-12-31', betrag: 38500 }];
-    S.abrechnungen = [];
     S.beschluesse = [{ id: 'bs1', haus: 'l', nr: 1, datum: String(+vj - 1) + '-11-20', ort: 'Gasthof Lindenwirt', text: 'Der Wirtschaftsplan ' + vj + ' mit den Vorschüssen je Wohnung wird beschlossen.', ergebnis: 'Angenommen', stimmen: '1.000 von 1.000 Anteilen dafür' }, { id: 'bs2', haus: 'l', nr: 2, datum: String(+vj - 1) + '-11-20', ort: 'Gasthof Lindenwirt', text: 'Das Flachdach über dem Eingang wird erneuert. Bezahlt wird es aus der Erhaltungsrücklage, höchstens 4.000 €.', ergebnis: 'Angenommen', stimmen: '746 von 1.000 Anteilen dafür' },
       { id: 'bs3', haus: 'l', nr: 3, datum: vj + '-11-19', ort: 'Gasthof Lindenwirt', text: 'Der Wirtschaftsplan ' + jahr + ' mit den Vorschüssen je Wohnung wird beschlossen.', ergebnis: 'Angenommen', stimmen: '1.000 von 1.000 Anteilen dafür' }];
     /* Damit sich die Prüfung vorführen lässt: der Kontoauszug, von dem die zweite Person abliest. Er entsteht aus den einzelnen Buchungen. */
@@ -196,6 +219,15 @@
     return S;
   };
 
-  const W = { cent: cent, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planTeile: planTeile, ruecklageJe: ruecklageJe, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
+  /* Die Abrechnung des Vorjahres ist in der Vorführung schon geprüft und freigegeben. Beschlossen ist sie noch nicht. */
+  const mitAbrechnung = D.beispieldaten;
+  D.beispieldaten = () => {
+    const S = mitAbrechnung(), heute = D.tag(0), vj = String(+heute.slice(0, 4) - 1), tag = D.tag(-20) > heute.slice(0, 4) + '-01-02' ? D.tag(-20) : heute;
+    S.abrechnungen = [{ id: 'ab1', haus: 'l', jahr: vj, version: 1, status: 'freigegeben', werte: rechne(S, 'l', vj), erstellt: { wer: 'brandt', am: tag }, freigegeben: { wer: 'richter', am: tag }, verlauf: [{ am: tag + 'T10:05', wer: 'brandt', text: 'Zur Prüfung gegeben' }, { am: tag + 'T15:40', wer: 'richter', text: 'Geprüft und freigegeben' }] }];
+    S.nebenkosten = [];
+    return S;
+  };
+
+  const W = { cent: cent, summe: summe, teil: teil, handzahlen: handzahlen, mitEmpfaenger: mitEmpfaenger, beschlossene: beschlossene, nachzahlungen: nachzahlungen, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planTeile: planTeile, ruecklageJe: ruecklageJe, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
   if (typeof module !== 'undefined') module.exports = W; else G.ZuhauseWeg = W;
 })(typeof window !== 'undefined' ? window : globalThis);

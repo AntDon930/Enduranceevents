@@ -5,6 +5,7 @@
  * Schutz. Vor echten Daten müssen dieselben Regeln auf dem Server gelten. */
 (function (G) {
   'use strict';
+  const D = typeof require !== 'undefined' && typeof module !== 'undefined' ? require('./daten.js') : G.ZuhauseDaten;
   const finde = (liste, id) => liste.find((x) => x.id === id);
 
   /* Gehört diese Wohnung zu mir - als Mieter oder als Vermieter? */
@@ -16,6 +17,8 @@
     if (ich.rolle === 'vermieter') return w.vermieter === ich.id;
     return ich.rolle === 'verwaltung';
   }
+  /* Nach einem Verkauf sieht der neue Eigentümer nicht, was sein Vorgänger bezahlt hat. */
+  const gehoerte = (S, ich, wId, tag) => { const w = wId && finde(S.wohnungen, wId); return !!w && D.eigentuemerAm(w, tag) === ich.id; };
   /* Wer nur eine Garage gemietet hat, wohnt nicht im Haus und sieht dort nichts weiter. */
   const haus = (S, ich, hId) => ich.rolle === 'verwaltung' || (ich.rolle === 'hausmeister' ? (finde(S.haeuser, hId) || {}).hausmeister === ich.id : S.wohnungen.some((w) => w.haus === hId && !(ich.rolle === 'mieter' && w.art === 'garage') && meine(S, ich, w.id)));
   /* Wohnungsbezogenes sieht nur, wem die Wohnung gehört oder wer dort wohnt;
@@ -32,11 +35,11 @@
     ['haeuser', 'Häuser', 'Häuser, Wohnungen und Leistungen anlegen und ändern, neue Häuser übernehmen'],
     ['personen', 'Personen', 'Vermieter, Handwerker und Firmen anlegen und ändern, Zugänge einladen']];
   const AKTIONEN = {
-    geld: 'rechnung heizkosten schluessel-haus anteile bezahlt gebuehr plan plan-beschluss plan-oeffnen plan-pdf zahlung monat-verbuchen zahlung-weg ruecklage-neu kontostand einreichen zurueckziehen korrektur abrechnung-pdf beschluss beschluss-vermerk',
+    geld: 'rechnung heizkosten schluessel-haus anteile bezahlt gebuehr plan plan-beschluss plan-oeffnen plan-pdf zahlung monat-verbuchen zahlung-weg ruecklage-neu kontostand einreichen zurueckziehen korrektur abrechnung-pdf beschluss beschluss-vermerk nachzahlung-beschluss nachzahlung-zurueck nachzahlung-verbuchen lohn steuer-pdf nk-zahlen nk-kosten nk-kosten-weg nk-fertig nk-korrigieren nk-pdf nk-arten',
     freigabe: 'handzahlen zurueckgeben freigabe-weg',
     vertraege: 'mieter-neu auszug haushalt garage-vermieten garage-frei inventar schluessel frueher-anschrift frueher-dokument frueher-weg ordner-neu ordner-name ordner-weg bewerber bewerber-weg ordner-dokument hochladen wohnung-nutzung',
     haeuser: 'haus-neu adresse wohnung-neu garage-neu leistungen wartungen uebernahme-fertig wohnungen-speichern dokument-ohne',
-    personen: 'handwerker eigentuemer einladen einladung-senden alle-einladen',
+    personen: 'handwerker eigentuemer eigentuemerwechsel eigentuemerwechsel-zurueck einladen einladung-senden alle-einladen',
     leitung: 'kollege rolle-zuteilen rolle-aendern rolle-loeschen'
   };
   const BRAUCHT = {}; Object.keys(AKTIONEN).forEach((k) => AKTIONEN[k].split(' ').forEach((a) => { BRAUCHT[a] = k; }));
@@ -103,14 +106,17 @@
     /* Rechnungen: Verwaltung alle; Vermieter die für eigene Wohnungen, die sie selbst zahlen, und die der Gemeinschaft in Häusern, an denen sie beteiligt sind; alle anderen keine. */
     gemeinschaft: (r) => !r.wohnung && !r.eigen && (r.zahlt || 'gemeinschaft') === 'gemeinschaft',
     /* `eigen`: Der Vermieter hat sie selbst für seine Unterlagen eingetragen, dann sieht nur er sie. */
-    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' ? recht(S, ich, 'geld') || !!r.meldung : (ich.rolle === 'vermieter' && (R.gemeinschaft(r) ? haus(S, ich, r.haus) : !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && meine(S, ich, r.wohnung)))),
+    rechnung: (S, ich, r) => (r.eigen ? r.eigen === ich.id : ich.rolle === 'verwaltung' ? recht(S, ich, 'geld') || !!r.meldung : (ich.rolle === 'vermieter' && (R.gemeinschaft(r) ? haus(S, ich, r.haus) && S.wohnungen.some((w) => w.haus === r.haus && gehoerte(S, ich, w.id, r.heizkosten ? r.heizkosten + '-12-31' : r.datum)) : !!r.wohnung && (r.zahlt || 'vermieter') === 'vermieter' && gehoerte(S, ich, r.wohnung, r.datum)))),
     /* Wer eine Störung im Haus gemeldet hat, erfahren die Nachbarn nicht. */
     melder: (S, ich, m) => ich.rolle === 'verwaltung' || m.von === ich.id || (!!m.wohnung && meine(S, ich, m.wohnung)),
     /* WEG: Den Eigentümern gehört das alles gemeinsam, also sehen sie Pläne, Rücklage und Beschlüsse. Die Jahresabrechnung erst nach der
      * Freigabe durch eine zweite Person, Zahlungen anderer Eigentümer nie. */
     weg: (S, ich, hId) => (finde(S.haeuser, hId) || {}).weg === true && (ich.rolle === 'verwaltung' || (ich.rolle === 'vermieter' && haus(S, ich, hId))),
     abrechnung: (S, ich, a) => recht(S, ich, 'geld') || recht(S, ich, 'freigabe') || ich.rolle !== 'verwaltung' && (R.weg(S, ich, a.haus) && ['freigegeben', 'ersetzt'].includes(a.status)),
-    zahlung: (S, ich, z) => recht(S, ich, 'geld') || recht(S, ich, 'freigabe') || (ich.rolle === 'vermieter' && meine(S, ich, z.wohnung)),
+    zahlung: (S, ich, z) => recht(S, ich, 'geld') || recht(S, ich, 'freigabe') || (ich.rolle === 'vermieter' && (z.von ? z.von === ich.id : gehoerte(S, ich, z.wohnung, z.datum))),
+    gehoerte: gehoerte,
+    /* Nebenkostenabrechnung für den Mieter: Der Vermieter und die Verwaltung bearbeiten sie, der Mieter sieht seine erst, wenn sie fertig ist. */
+    nebenkosten: (S, ich, n) => recht(S, ich, 'geld') || (ich.rolle === 'vermieter' ? n.vermieter === ich.id : ich.rolle === 'mieter' && n.mieter === ich.id && !!n.werte),
     /* Vier Augen: Wer eingereicht hat, prüft nicht selbst. */
     pruefen: (S, ich, a) => recht(S, ich, 'freigabe') && a.status === 'pruefung' && a.erstellt.wer !== ich.id,
     verwalten: (ich) => ich.rolle === 'verwaltung',
