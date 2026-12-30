@@ -343,11 +343,21 @@
     const vorhin = vorMinuten(35);
     return {
       haeuser: [
-        { id: 'l', strasse: 'Lindenhof', nr: '4', plz: '80331', ort: 'München', gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
-        { id: 'a', strasse: 'Ahornzeile', nr: '3', plz: '80331', ort: 'München', gebuehr: 30, hausmeister: 'huber', leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
-        { id: 'k', strasse: 'Kastanienhof', nr: '11', plz: '80331', ort: 'München', gebuehr: 28, leistungen: { treppe: '0', dampf: '0', muell: 'd' + heuteTag, streu: '0', schorn: '12', ablesung: '0', rauch: '0' } }
+        { id: 'l', strasse: 'Lindenhof', nr: '4', plz: '80331', ort: 'München', standort: { lat: 48.1361, lon: 11.5672 }, gebuehr: 28, hausmeister: 'huber', leistungen: { treppe: 'w2', dampf: '3', muell: '0', streu: 'ja', schorn: '12', ablesung: '12', rauch: '12' } },
+        { id: 'a', strasse: 'Ahornzeile', nr: '3', plz: '80331', ort: 'München', standort: { lat: 48.1512, lon: 11.5461 }, gebuehr: 30, hausmeister: 'huber', leistungen: { treppe: 'w1', dampf: '0', muell: '0', streu: '0', schorn: '12', ablesung: '0', rauch: '12' } },
+        { id: 'k', strasse: 'Kastanienhof', nr: '11', plz: '80331', ort: 'München', standort: { lat: 48.1203, lon: 11.5983 }, gebuehr: 28, leistungen: { treppe: '0', dampf: '0', muell: 'd' + heuteTag, streu: '0', schorn: '12', ablesung: '0', rauch: '0' } }
       ],
       wohnungen: wohnungen,
+      /* Tagesplan: wer sich mit Büro und Außentag abwechselt, und was von Hand eingetragen ist. E-Mails kommen später aus dem Postfach. */
+      wechsel: { wer: ['brandt', 'richter'], beginn: '09:00', standort: { lat: 48.1434, lon: 11.5802 } }, tage: {}, planung: {},
+      aufgaben: [
+        { id: 'g1', art: 'mail', text: 'Ingrid Falk, Frage zu ihrer Nachzahlung', haus: 'l', faellig: tag(0), dringend: true },
+        { id: 'g2', art: 'mail', text: 'Versicherung, Unterlagen zum Wasserschaden nachreichen', haus: 'k', faellig: tag(0) },
+        { id: 'g3', art: 'anruf', text: 'Stadtwerke, neuer Abschlag für den Hausstrom', haus: 'a', faellig: tag(0) },
+        { id: 'g4', art: 'vorort', text: 'Rundgang durch Keller, Treppenhaus und Dachboden', haus: 'a', faellig: tag(0), minuten: 30 },
+        { id: 'g5', art: 'vorort', text: 'Aushang im Schaukasten tauschen', haus: 'l', faellig: tag(0), minuten: 10 },
+        { id: 'g6', art: 'vorort', text: 'Neuen Schlüsseltresor ansehen', haus: 'k', faellig: tag(2), minuten: 10 }
+      ],
       personen: personen,
       grenze: 250,
       meldungen: [
@@ -492,6 +502,8 @@
   const adresse = (h) => h.strasse + ' ' + h.nr + ', ' + (h.plz ? h.plz + ' ' : '') + h.ort;
   const eindeutig = (h) => !!(h.strasse && h.nr && h.ort && /^\d{5}$/.test(h.plz || ''));
   const route = (h) => (eindeutig(h) ? 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(adresse(h) + ', Deutschland') : '');
+  /* Der ganze Weg durch mehrere Häuser in der gegebenen Reihenfolge, vom jetzigen Standort aus. */
+  const routeDurch = (hs) => { const z = hs.filter((h) => h && eindeutig(h)).map((h) => encodeURIComponent(adresse(h) + ', Deutschland')); return z.length ? 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + z[z.length - 1] + (z.length > 1 ? '&waypoints=' + z.slice(0, -1).join('%7C') : '') : ''; };
   const karte = (h) => (eindeutig(h) ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(adresse(h) + ', Deutschland') : '');
   /* ---------- PDF: eine Seite A4 mit Text und Linien, ohne fremde Bibliothek ----------
    * inhalt: [{ t: Text, x, y, g: Größe, fett }] oder [{ linie: [x1, y, x2] }], gemessen in Punkt von links unten.
@@ -522,6 +534,6 @@
 
   /* Alles, was sich für eine andere Verwaltung austauschen lässt; dazu das Zeichen (MARKE in app.js) und die drei Farben oben in app.css. */
   const FIRMA = { name: 'A&C Hausverwaltung', app: 'Zuhause', slogan: 'Hausverwaltung, neu gedacht.', unter: 'Einfacher für Mieter, transparenter für Eigentümer.' };
-  const D = { FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, artUmlegbar: artUmlegbar, umlegbar: umlegbar, NIE_UMLEGBAR: NIE_UMLEGBAR, kat35: kat35, eigentuemerAm: eigentuemerAm, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
+  const D = { routeDurch: routeDurch, FIRMA: FIRMA, pdf: pdf, VORLAUF: VORLAUF, plusTage: plusTage, LEISTUNGEN: LEISTUNGEN, ERKLAERT: ERKLAERT, leistungenFestlegen: leistungenFestlegen, terminVereinbart: terminVereinbart, terminAbsagen: terminAbsagen, beispieldaten: beispieldaten, tag: tag, zeit: zeit, naechster: naechster, iso: iso, terminEnde: terminEnde, ics: ics, aufstellung: aufstellung, zahlbarBis: zahlbarBis, verteilung: verteilung, jeWohnung: jeWohnung, ARTEN: ARTEN, HEIZUNG: HEIZUNG, artVon: artVon, SCHLUESSEL: SCHLUESSEL, standardSchluessel: standardSchluessel, schluesselVon: schluesselVon, jahrVon: jahrVon, artUmlegbar: artUmlegbar, umlegbar: umlegbar, NIE_UMLEGBAR: NIE_UMLEGBAR, kat35: kat35, eigentuemerAm: eigentuemerAm, heizAbrechnung: heizAbrechnung, kalenderLinks: kalenderLinks, adresse: adresse, route: route, karte: karte };
   if (typeof module !== 'undefined') module.exports = D; else G.ZuhauseDaten = D;
 })(typeof window !== 'undefined' ? window : globalThis);

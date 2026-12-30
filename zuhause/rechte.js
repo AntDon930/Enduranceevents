@@ -40,7 +40,7 @@
     vertraege: 'mieter-neu auszug haushalt garage-vermieten garage-frei inventar schluessel frueher-anschrift frueher-dokument frueher-weg ordner-neu ordner-name ordner-weg bewerber bewerber-weg ordner-dokument hochladen wohnung-nutzung',
     haeuser: 'haus-neu adresse wohnung-neu garage-neu leistungen wartungen uebernahme-fertig wohnungen-speichern dokument-ohne',
     personen: 'handwerker eigentuemer eigentuemerwechsel eigentuemerwechsel-zurueck einladen einladung-senden alle-einladen',
-    leitung: 'kollege rolle-zuteilen rolle-aendern rolle-loeschen'
+    leitung: 'wechsel tag-aendern kollege rolle-zuteilen rolle-aendern rolle-loeschen'
   };
   const BRAUCHT = {}; Object.keys(AKTIONEN).forEach((k) => AKTIONEN[k].split(' ').forEach((a) => { BRAUCHT[a] = k; }));
   const leitung = (ich) => ich.rolle === 'verwaltung' && (!ich.aufgabe || ich.aufgabe === 'leitung');
@@ -79,6 +79,7 @@
     /* Zum Abstimmen braucht er die Nummer: nur bei einem Auftrag in dieser Wohnung und nur, bis er geschlossen ist. */
     telefon: (S, ich, m) => R.arbeitet(ich) && !!m.wohnung && m.status !== 'abgeschlossen' && R.meldung(S, ich, m),
     protokoll(S, ich, p) {
+      if (p.intern) return ich.rolle === 'verwaltung';
       if (ich.rolle === 'hausmeister' && p.wer === ich.id) return haus(S, ich, p.haus);
       if (ich.rolle === 'mieter' && (p.wohnung || p.wohnungen)) return false;
       /* Ein Besuch in mehreren Wohnungen: Jeder Vermieter sieht ihn bei seinen eigenen. */

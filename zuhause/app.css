@@ -499,3 +499,28 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 @media (max-width: 899px) { .nav.viel { overflow-x: auto; } .nav.viel a { flex: 1 0 auto; min-width: 40px; padding-left: 1px; padding-right: 1px; font-size: .59375rem; } .nur-lang { display: none; } .nur-kurz { display: inline; } }
 @media (min-width: 900px) { .aushang { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .aushangvorschau { align-self: start; } .aushang .aushangvorschau { position: sticky; top: 24px; } .nebeneinander { grid-template-columns: 1.4fr 1fr 1fr; } .nebeneinander > :first-child { grid-column: auto; } }
 .zu-kosten { margin-top: 14px; }
+
+/* Tagesplan: Tag und Person wählen, darunter die Halte in der Reihenfolge der Route. */
+.tagwahl { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 12px; scrollbar-width: none; }
+.tagwahl a { flex: 1 0 auto; min-width: 92px; padding: 8px 12px; border: 1.5px solid var(--stein-linie); border-radius: var(--rund); text-decoration: none; }
+.tagwahl a:hover { border-color: var(--stein); }
+.tagwahl b { display: block; font-size: .9375rem; font-weight: 600; white-space: nowrap; }
+.tagwahl small { display: block; font-size: .8125rem; color: var(--grau); white-space: nowrap; }
+.tagwahl a[aria-current] { background: var(--stein-hell); border-color: var(--blau); box-shadow: inset 0 0 0 1px var(--blau); }
+.tagesstand { margin: 18px 0 22px; font-size: 1.0625rem; }
+.verschieben { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 0; border-radius: var(--rund); background: none; color: var(--stein); }
+.verschieben:hover { background: var(--stein-hell); color: var(--blau); }
+.verschieben svg { width: 22px; }
+.zeile b.uhr { display: inline; color: var(--blau); }
+.halte { margin: 0; padding: 0; list-style: none; }
+.halt { position: relative; padding: 16px 0 10px 46px; }
+.halt:not(:last-child)::before { content: ''; position: absolute; left: 15px; top: 50px; bottom: -14px; width: 2px; background: var(--stein-linie); }
+.halt-kopf { display: flex; align-items: center; gap: 12px; }
+.halt-kopf > div { flex: 1; min-width: 0; }
+.halt-kopf b a { font-size: 1.0625rem; text-decoration: none; }
+.halt-kopf b a:hover { text-decoration: underline; }
+.halt-kopf small { display: block; font-size: .875rem; color: var(--grau); }
+.halt-kopf small.rot-text { color: var(--rot-text); }
+.nr { position: absolute; left: 0; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--blau); color: #fff; font-weight: 650; }
+.halt .liste .zeile { min-height: 54px; }
+@media (min-width: 900px) { .tagwahl a { flex: 0 0 auto; min-width: 118px; } }

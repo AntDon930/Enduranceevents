@@ -16,7 +16,7 @@
   if (MIT_SERVER) S = leereDaten(); else try { S = JSON.parse(lies(SPEICHER)); } catch (e) { /* unlesbar: neu beginnen */ }
   if (!S || !S.haeuser || !S.meldungen) S = D.beispieldaten();
   /* Gespeicherte Vorführungen von früher kennen neue Bereiche noch nicht. */
-  const ergaenze = (x) => { const neu = D.beispieldaten(); Object.keys(neu).forEach((k) => { if (!(k in x)) x[k] = neu[k]; }); x.haeuser.forEach((h) => { const n = neu.haeuser.find((y) => y.id === h.id); if (!h.plz && n) h.plz = n.plz; }); return x; };
+  const ergaenze = (x) => { const neu = D.beispieldaten(); Object.keys(neu).forEach((k) => { if (!(k in x)) x[k] = neu[k]; }); x.haeuser.forEach((h) => { const n = neu.haeuser.find((y) => y.id === h.id); if (!h.plz && n) h.plz = n.plz; if (!h.standort && n) h.standort = n.standort; }); return x; };
   if (!MIT_SERVER) S = ergaenze(S);
   let ich = MIT_SERVER ? null : S.personen.find((p) => p.id === lies(WER)) || null;
 
@@ -667,7 +667,7 @@
         abschnitt('Häuser', '<div class="tafel"><table><thead><tr><th scope="col">Haus</th><th scope="col" class="nur-breit">Vermietet</th><th scope="col">Meldungen</th><th scope="col">To-dos heute</th>' + (recht('geld') ? '<th scope="col">Offene Beträge</th>' : '') + '</tr></thead><tbody>' + S.haeuser.map((h) => { const z = zahlHaus(h); return '<tr><th scope="row"><a href="#/haus/' + esc(h.id) + '">' + esc(hausName(h)) + '</a></th><td class="nur-breit">' + z[0] + '</td><td>' + z[1] + '</td><td>' + z[2] + '</td>' + (recht('geld') ? '<td>' + esc(z[3]) + '</td>' : '') + '</tr>'; }).join('') + '</tbody></table></div>') +
         abschnitt('Nächste Termine', liste(termine().slice(0, 4).map((t) => terminZeile(t, true)), 'Keine Termine geplant.'));
     },
-    start() {
+    start(tag, wer) {
       const vorname = ich.name.split(' ')[0];
       if (ich.rolle === 'mieter') {
         const w = finde(S.wohnungen, ich.wohnung);
@@ -688,10 +688,7 @@
           f.map(freigabeZeile).join('') + WEG.umlage.faellig() +
           '<div class="spalten"><div>' + abschnitt('Nächste Termine', liste(termine().slice(0, 5).map((t) => terminZeile(t, true)), 'Keine Termine geplant.'), '<a class="textknopf" href="#/termine">Kalender</a>') + '</div><div>' + meldungsListe('Offene Meldungen', meldungen().filter((m) => offen(m) && !R.freigeben(S, ich, m) && !nurInfo(m)), 'Gerade ist nichts offen.') + abschnitt('Zuletzt im Haus', liste(protokoll().slice(0, 4).map((p) => protokollZeile(p, true)), 'Noch nichts erledigt.')) + '</div></div>';
       }
-      const neu = S.meldungen.filter(dran).sort(notfallZuerst), rest = S.meldungen.filter((m) => offen(m) && !dran(m)).sort(notfallZuerst);
-      return seite('Heute', alsDatum(heute()).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }), knopf('melden', 'Meldung anlegen', { i: I.plus, k: 'knopf zwei' })) +
-        '<div class="spalten"><div>' + meldungsListe('Neue Meldungen', neu, 'Alles angenommen.') + meldungsListe('In Arbeit', rest, 'Nichts in Arbeit.') + '</div><div>' +
-        vergangeneBesuche() + faelligeTodos(plus('todo', 'To-do')) + terminListe('', plus('termin-neu', 'Termin')) + '</div></div>';
+      return TAG.seite(tag, wer);
     },
     meldungen() {
       const alle = meldungen(), v = R.verwalten(ich);
@@ -2378,10 +2375,10 @@
   const versammlungsDokumente = (hId) => termine(hId).filter(istVersammlung).map(vollmachtZeile).concat(hausDokumente(hId).filter((d) => ['Tagesordnung', 'Teilungserklärung'].includes(d.art) || (d.art === 'Protokoll' && /versammlung/i.test(d.titel))).map((d) => dokumentZeile(d)));
   const KASTEN = { get S() { return S; }, get ich() { return ich; }, esc: esc, finde: finde, heute: heute, jetzt: jetzt, neueId: neueId, aendern: aendern, hinweis: hinweis, formular: formular, VERALTET: VERALTET, I: I, seite: seite, abschnitt: abschnitt, knopf: knopf, liste: liste, datum: datum, wann: wann, hausName: hausName, mieterVon: mieterVon, anrufen: anrufen, mailen: mailen, alsDatei: alsDatei, dateiweg: () => { const t = teilen; return { teilen: t, tu: (f) => { teilen = t; try { f(); } finally { teilen = false; } } }; }, dateiname: dateiname,
     versammlungen: (hId) => abschnitt('Nächste Versammlung', liste(termine(hId).filter(istVersammlung).map((t) => terminZeile(t)), 'Zurzeit keine geplant.'), R.verwalten(ich) ? plus('termin-neu', 'Termin', hId) : ''), versammlungsDokumente: versammlungsDokumente, belege: (hId, jahr) => dokumente((d) => d.haus === hId && d.art === 'Kontoauszug' && d.titel.includes(jahr)).map((d) => dokumentZeile(d)),
-    zurueck: zurueck, rolleVon: rolleVon, betrag: betrag, oeffne: oeffne, blatt: blatt, MARKE: MARKE, TUER_BILD: TUER_BILD, rein: (id) => A.rein(id), stempel: stempel, werkzeuge: werkzeuge, dokumentZeile: (d) => dokumentZeile(d), feld: (f) => feld(f), firmaVon: (p) => firmaVon(p), nachweis: MUSTER, zeichne: () => zeichne(),
+    zurueck: zurueck, rolleVon: rolleVon, betrag: betrag, oeffne: oeffne, blatt: blatt, MARKE: MARKE, TUER_BILD: TUER_BILD, rein: (id) => A.rein(id), stempel: stempel, werkzeuge: werkzeuge, dokumentZeile: (d) => dokumentZeile(d), feld: (f) => feld(f), firmaVon: (p) => firmaVon(p), nachweis: MUSTER, dran: (m) => dran(m), besuche: () => vergangeneBesuche(), terminListe: () => terminListe('', plus('termin-neu', 'Termin')), zeichne: () => zeichne(),
     einladen: MIT_SERVER ? (ps, text) => SERVER.einladen(ps.map((p) => p.id), text) : null };
-  const WEG = window.ZuhauseWegSeiten(KASTEN), NEUHAUS = window.ZuhauseUebernahme(KASTEN), AUSHANG = window.ZuhauseAushang(KASTEN);
-  [WEG.aktionen, NEUHAUS.aktionen, AUSHANG.aktionen].forEach((neu) => { Object.keys(neu).forEach((k) => { if (A[k]) throw new Error('Doppelte Aktion: ' + k); }); Object.assign(A, neu); });
+  const WEG = window.ZuhauseWegSeiten(KASTEN), NEUHAUS = window.ZuhauseUebernahme(KASTEN), AUSHANG = window.ZuhauseAushang(KASTEN), TAG = window.ZuhauseTagesplanSeiten(KASTEN);
+  [WEG.aktionen, NEUHAUS.aktionen, AUSHANG.aktionen, TAG.aktionen].forEach((neu) => { Object.keys(neu).forEach((k) => { if (A[k]) throw new Error('Doppelte Aktion: ' + k); }); Object.assign(A, neu); });
   /* Mit Server: erst fragen, wer angemeldet ist, dann zeichnen. */
   const SERVER = MIT_SERVER ? window.ZuhauseServer({ esc: esc, hinweis: hinweis, TUER_BILD: TUER_BILD,
     setze: (daten, wer) => { S = daten || leereDaten(); ich = wer ? finde(S.personen, wer) : null; vorDemSenden = null; },

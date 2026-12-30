@@ -7,16 +7,16 @@
 'use strict';
 const fs = require('fs'), path = require('path'), assert = require('assert'), crypto = require('crypto');
 const ORT = path.join(__dirname, '..', 'zuhause');
-const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js')), W = require(path.join(ORT, 'weg.js')), U = require(path.join(ORT, 'umlage.js'));
+const D = require(path.join(ORT, 'daten.js')), R = require(path.join(ORT, 'rechte.js')), W = require(path.join(ORT, 'weg.js')), U = require(path.join(ORT, 'umlage.js')), P = require(path.join(ORT, 'tagesplan.js'));
 
 const seite = path.join(ORT, 'index.html');
-const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|umlage\.js|umlage-seiten\.js|aushang\.js|uebernahme\.js|server\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
+const stempeln = (html) => html.replace(/"(app\.css|daten\.js|rechte\.js|weg\.js|weg-seiten\.js|umlage\.js|umlage-seiten\.js|aushang\.js|tagesplan\.js|tagesplan-seiten\.js|uebernahme\.js|server\.js|app\.js)\?v=[0-9a-f]*"/g, (_, f) =>
   '"' + f + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(ORT, f))).digest('hex').slice(0, 8) + '"');
 if (process.argv.includes('--stempeln')) fs.writeFileSync(seite, stempeln(fs.readFileSync(seite, 'utf8')));
 const html = fs.readFileSync(seite, 'utf8');
 assert(/address=no/.test(html) && /nointentdetection/.test(html), 'Adresserkennung der Browser muss aus sein');
 assert.strictEqual(html, stempeln(html), 'Stempel veraltet: node scripts/zuhause_pruefen.js --stempeln');
-assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 11);
+assert.strictEqual((html.match(/\?v=[0-9a-f]{8}"/g) || []).length, 13);
 
 const S = D.beispieldaten(), p = (id) => S.personen.find((x) => x.id === id), m = (id) => S.meldungen.find((x) => x.id === id);
 const ids = (liste, regel, wer) => liste.filter((x) => regel(S, p(wer), x)).map((x) => x.id);
@@ -46,6 +46,27 @@ S.wohnungen.forEach((w) => { assert(S.haeuser.some((h) => h.id === w.haus)); ass
   const rl = W.ruecklageJe(S, 'l'), s = (l) => l.reduce((a, b) => a + b, 0); assert.strictEqual(s(rl.anteile), rl.stand);
   rl.zeilen.forEach((z) => { assert.strictEqual(s(z.je), z.betrag); assert.strictEqual(s(z.anteile), z.stand); }); rl.einheiten.forEach((w, i) => assert.strictEqual(rl.zeilen[0].anteile[i] + s(rl.zeilen.map((z) => z.je[i])), rl.anteile[i]));
   S.plaene.forEach((pl) => W.planTeile(S, pl).forEach((q) => assert.strictEqual(s(q.je), q.betrag, q.art))); }
+
+/* Tagesplan */
+{ ['2026-04-03', '2026-04-06', '2026-05-14', '2026-05-25', '2026-06-04', '2027-03-26', '2027-03-29', '2028-04-17', '2025-04-21', '2027-01-01', '2027-01-06'].forEach((t) => assert(P.feiertag(t), t)); ['2026-04-07', '2026-12-31', '2027-01-04'].forEach((t) => assert(P.arbeitstag(t), t)); assert(!P.arbeitstag('2027-01-02')); assert.deepStrictEqual(P.naechste('2026-12-31', 3), ['2026-12-31', '2027-01-04', '2027-01-05']);
+  /* Der Wechsel: jeden Werktag genau einer im Büro, einer unterwegs, auch übers Wochenende. */
+  const T = { personen: S.personen, wechsel: S.wechsel, tage: {} }, tage = P.naechste('2027-02-01', 12); tage.forEach((t, i) => { assert.deepStrictEqual(['brandt', 'richter'].map((w) => P.einsatz(T, w, t)).sort(), ['aussen', 'buero'], t); if (i) assert.notStrictEqual(P.einsatz(T, 'brandt', t), P.einsatz(T, 'brandt', tage[i - 1]), t); assert.strictEqual(P.einsatz(T, 'albers', t), 'buero'); });
+  assert.strictEqual(P.einsatz(T, 'brandt', '2027-02-06'), 'frei'); T.tage['brandt|2027-02-06'] = 'buero'; assert.strictEqual(P.einsatz(T, 'brandt', '2027-02-06'), 'buero');
+  /* Route: kürzeste Reihenfolge wie beim Ausprobieren von Hand, Notfall zuerst, fester Termin pünktlich. */
+  const o = (lat, lon) => ({ lat: lat, lon: lon }), b = o(48.14, 11.58), h = (haus, lat, lon, m) => Object.assign({ haus: haus, standort: o(lat, lon), minuten: 20, rang: 2 }, m), folge = (r) => r.halte.map((q) => q.haus).join('');
+  const vier = [h('C', 48.20, 11.58), h('A', 48.15, 11.62), h('D', 48.17, 11.54), h('B', 48.18, 11.62)]; assert(['ABCD', 'DCBA'].includes(folge(P.route(vier, b)))); assert.strictEqual(folge(P.route(vier.map((q) => (q.haus === 'D' ? Object.assign({}, q, { rang: 0 }) : q)), b))[0], 'D');
+  const mitTermin = P.route(vier.map((q) => (q.haus === 'B' ? Object.assign({}, q, { uhr: '16:00', fest: 20 }) : q)), b); assert(mitTermin.halte[3].haus === 'B' && !mitTermin.halte[3].spaet && mitTermin.ende >= 16 * 60 + 20); assert.strictEqual(P.route([h('A', 48.2, 11.58, { uhr: '08:00', fest: 20 })], b).halte[0].spaet > 60, true);
+  assert.strictEqual(P.route(Array.from({ length: 10 }, (_, i) => h(String(i), 48.15 + i / 100, 11.58)), b).halte.length, 10); assert.strictEqual(P.route([], b).fahrt, 0); assert.strictEqual(P.route([{ haus: 'X', standort: null, minuten: 10, rang: 2 }], b).halte.length, 1);
+  /* Jede Aufgabe liegt bei genau einer Person, auch wenn niemand unterwegs ist. Die Jahresabrechnung prüft nie, wer sie eingereicht hat. */
+  const X = JSON.parse(JSON.stringify(S)), heute = D.tag(0), x = { dran: (m) => m.status === 'beantragt' }, tag = P.abTag(heute), schluessel = (pl) => [].concat(...Object.values(pl.je).map((q) => q.buero.concat(q.haus).filter((a) => !a.mit).map((a) => a.key)), pl.offen.map((a) => a.key));
+  X.abrechnungen.push({ id: 'abx', haus: 'l', jahr: '2000', status: 'pruefung', erstellt: { wer: 'brandt' } }); X.todos.push({ id: 'tx', haus: 'l', abrechnung: 'abx', text: 'Jahresabrechnung prüfen', rhythmus: null, faellig: heute });
+  [{}, { ['brandt|' + tag]: 'buero', ['richter|' + tag]: 'buero' }, { ['brandt|' + tag]: 'aussen', ['richter|' + tag]: 'aussen', ['albers|' + tag]: 'frei' }].forEach((t) => { X.tage = t; const pl = P.plan(X, tag, heute, x), k = schluessel(pl), soll = P.aufgaben(X, heute, x).filter((a) => a.tag === tag && a.ort !== 'alle').map((a) => a.key); assert.deepStrictEqual(k.slice().sort(), soll.sort()); assert(!pl.offen.length); assert(pl.je.richter.buero.some((a) => a.key === 't:tx')); assert(k.includes('v:m8') && k.includes('m:m8')); });
+  X.tage = {}; P.team(X).forEach((q) => { X.tage[q.id + '|' + tag] = 'frei'; }); assert(P.plan(X, tag, heute, x).offen.length);
+  /* Von Hand verschoben gilt, bis sich die Sache selbst ändert. */
+  X.tage = {}; const morgen = P.naechste(heute, 2)[1]; X.planung = { 'm:m2': { stand: 'beantragt', tag: morgen, wer: 'richter', ort: 'haus', minuten: 25 } }; assert(!schluessel(P.plan(X, tag, heute, x)).includes('m:m2')); assert(P.plan(X, morgen, heute, x).je.richter.haus.some((a) => a.key === 'm:m2' && a.minuten === 25)); X.planung['m:m2'].stand = 'alt'; assert(schluessel(P.plan(X, tag, heute, x)).includes('m:m2'));
+  assert(!P.aufgaben(S, heute, x).some((a) => ['t:t1', 't:t2', 't:t3'].includes(a.key)), 'Arbeit des Hausmeisters bleibt bei ihm');
+  assert(!R.protokoll(S, p('hartmann'), { haus: 'l', intern: true }) && R.protokoll(S, p('brandt'), { haus: 'l', intern: true })); ['wechsel', 'tag-aendern'].forEach((a) => assert(!R.aktion(S, p('albers'), a) && R.aktion(S, p('brandt'), a))); assert(R.aktion(S, p('albers'), 'einplanen'));
+  assert(/waypoints=/.test(D.routeDurch(S.haeuser)) && !/waypoints/.test(D.routeDurch([S.haeuser[0]])) && D.routeDurch([]) === ''); }
 
 /* Mieter: nur Eigenes und das Haus */
 assert.deepStrictEqual(ids(S.meldungen, R.meldung, 'hartmann'), ['m2', 'm3', 'm6']);
