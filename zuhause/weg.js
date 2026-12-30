@@ -93,6 +93,14 @@
     return [].concat(...vorschuesse(S, plan).map((v) => jeEigentuemer(S, v, jahr, monate, bis)));
   }
 
+  /* Was am Jahresende schon in Rechnung gestellt, aber noch nicht bezahlt war. Es zählt erst im Jahr der Zahlung, gehört aber in den Vermögensbericht (§ 28 Abs. 4 WEG). */
+  const unbezahlt = (S, h, jahr) => vomHaus(S, h).filter((r) => r.datum.slice(0, 4) <= jahr && !(r.bezahlt && r.bezahltAm && r.bezahltAm.slice(0, 4) <= jahr)).sort((a, b) => (a.datum < b.datum ? -1 : 1));
+  /* Plan und Ergebnis je Kostenart, für den Vergleich in der Abrechnung. */
+  function planVergleich(a) {
+    const plan = a.geplant || [], ist = (art) => summe(a.gruppen.filter((g) => g.art === art), (g) => g.betrag), soll = (art) => summe(plan.filter((p) => p.art === art), (p) => p.betrag);
+    return D.ARTEN.filter((art) => a.gruppen.some((g) => g.art === art) || plan.some((p) => p.art === art)).map((art) => ({ art: art, plan: soll(art), ist: ist(art), mehr: ist(art) - soll(art) }));
+  }
+
   /* Die ganze Jahresabrechnung aus den vorhandenen Daten. */
   function rechne(S, h, jahr) {
     const ws = einheiten(S, h), rs = bezahltIm(S, h, jahr), plan = planVon(S, h, jahr), vs = plan ? vorschuesse(S, plan) : null;
@@ -121,7 +129,7 @@
       return { wohnung: w.id, vermieter: w.vermieter, lage: w.lage, mea: w.mea, qm: w.qm, je: gruppen.map((g) => g.je[i]), kosten: kosten, sollKosten: soll, sollRuecklage: sollR, ergebnis: kosten - soll, gezahlt: gezahlt, rueckstand: soll + sollR - gezahlt, rueckstaende: v ? jeEigentuemer(S, v, jahr, 12, '9999').map((x) => ({ vermieter: x.vermieter, betrag: x.offen })) : [], ruecklage: null };
     });
     if (rl.ende != null) (verteile(rl.ende, ws.map(teil('mea'))) || []).forEach((b, i) => { einzeln[i].ruecklage = b; });
-    return { haus: h, jahr: jahr, gruppen: gruppen, kosten: summe(gruppen, (g) => g.betrag), abgrenzung: summe(gruppen, (g) => g.abgrenzung || 0), rechnungen: rs.map((r) => ({ id: r.id, text: r.text, art: D.artVon(r), datum: r.datum, bezahltAm: r.bezahltAm, betrag: cent(r.betrag), ausRuecklage: !!r.ausRuecklage })), entnommen: summe(entnommen, (r) => cent(r.betrag)), giro: giro, ruecklage: rl, einzeln: einzeln, plan: !!plan };
+    return { haus: h, jahr: jahr, gruppen: gruppen, kosten: summe(gruppen, (g) => g.betrag), abgrenzung: summe(gruppen, (g) => g.abgrenzung || 0), rechnungen: rs.map((r) => ({ id: r.id, text: r.text, art: D.artVon(r), datum: r.datum, bezahltAm: r.bezahltAm, betrag: cent(r.betrag), ausRuecklage: !!r.ausRuecklage })), entnommen: summe(entnommen, (r) => cent(r.betrag)), giro: giro, ruecklage: rl, einzeln: einzeln, plan: !!plan, geplant: plan ? plan.positionen.map((p) => ({ art: p.art, betrag: cent(p.betrag) })) : [], unbezahlt: unbezahlt(S, h, jahr).map((r) => ({ id: r.id, text: r.text, datum: r.datum, betrag: cent(r.betrag) })) };
   }
 
   /* Zweite Rechnung auf einem anderen Weg: Rechnung für Rechnung, mit exakten Brüchen statt Runden. Sie nutzt nichts von
@@ -224,10 +232,12 @@
   D.beispieldaten = () => {
     const S = mitAbrechnung(), heute = D.tag(0), vj = String(+heute.slice(0, 4) - 1), tag = D.tag(-20) > heute.slice(0, 4) + '-01-02' ? D.tag(-20) : heute;
     S.abrechnungen = [{ id: 'ab1', haus: 'l', jahr: vj, version: 1, status: 'freigegeben', werte: rechne(S, 'l', vj), erstellt: { wer: 'brandt', am: tag }, freigegeben: { wer: 'richter', am: tag }, verlauf: [{ am: tag + 'T10:05', wer: 'brandt', text: 'Zur Prüfung gegeben' }, { am: tag + 'T15:40', wer: 'richter', text: 'Geprüft und freigegeben' }] }];
+    S.erlaeuterungen = [{ haus: 'l', jahr: vj, allgemein: 'Das Flachdach über dem Eingang wurde wie beschlossen erneuert und aus der Erhaltungsrücklage bezahlt. Es belastet das Ergebnis der Eigentümer nicht.', texte: { Reparatur: 'Hier steht nur die laufende Instandhaltung. Größere Schäden gab es nicht.' } }];
+    S.abrechnungen[0].erlaeuterung = { allgemein: S.erlaeuterungen[0].allgemein, texte: S.erlaeuterungen[0].texte };
     S.nebenkosten = [];
     return S;
   };
 
-  const W = { cent: cent, summe: summe, teil: teil, handzahlen: handzahlen, mitEmpfaenger: mitEmpfaenger, beschlossene: beschlossene, nachzahlungen: nachzahlungen, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planTeile: planTeile, ruecklageJe: ruecklageJe, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
+  const W = { planVergleich: planVergleich, unbezahlt: unbezahlt, cent: cent, summe: summe, teil: teil, handzahlen: handzahlen, mitEmpfaenger: mitEmpfaenger, beschlossene: beschlossene, nachzahlungen: nachzahlungen, einheiten: einheiten, verteile: verteile, vorschuesse: vorschuesse, rundung: rundung, planTeile: planTeile, ruecklageJe: ruecklageJe, planVon: planVon, hausgeld: hausgeld, rechne: rechne, gegenrechnung: gegenrechnung, kontrollen: kontrollen, HANDZAHLEN: HANDZAHLEN, vergleiche: vergleiche, gleich: gleich, aktuelle: aktuelle, freigegebene: freigegebene, bezahltIm: bezahltIm };
   if (typeof module !== 'undefined') module.exports = W; else G.ZuhauseWeg = W;
 })(typeof window !== 'undefined' ? window : globalThis);

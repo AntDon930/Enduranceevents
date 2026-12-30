@@ -498,3 +498,4 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 .nur-kurz { display: none; }
 @media (max-width: 899px) { .nav.viel { overflow-x: auto; } .nav.viel a { flex: 1 0 auto; min-width: 40px; padding-left: 1px; padding-right: 1px; font-size: .59375rem; } .nur-lang { display: none; } .nur-kurz { display: inline; } }
 @media (min-width: 900px) { .aushang { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .aushangvorschau { align-self: start; } .aushang .aushangvorschau { position: sticky; top: 24px; } .nebeneinander { grid-template-columns: 1.4fr 1fr 1fr; } .nebeneinander > :first-child { grid-column: auto; } }
+.zu-kosten { margin-top: 14px; }

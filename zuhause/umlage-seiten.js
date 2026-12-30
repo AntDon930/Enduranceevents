@@ -99,12 +99,15 @@
         (v ? '<section><details class="weitere"><summary>Arbeitskosten je Rechnung ändern</summary>' + x.liste(W.bezahltIm(x.S, h.id, jahr).filter((r) => D.kat35(r) || r.p35 === '').map((r) => lohnZeile(r)), 'Keine.') + '</details></section>' : '');
     }
     const lohnZeile = (r) => '<button type="button" class="zeile" data-a="lohn" data-id="' + esc(r.id) + '"><div><b>' + esc(r.text) + '</b><small>' + esc(kurz(r.datum) + ' · ' + euro(cent(r.betrag))) + '</small></div><span>' + (r.lohn == null ? '<span class="rot-text">Bitte eintragen</span>' : r.p35 === '' ? 'Zählt nicht' : 'Arbeit ' + euro(cent(r.lohn))) + '</span>' + x.I.weiter + '</button>';
-    function steuerPdf(h, jahr, es) {
-      const s = b.satz(), wer = [...new Set(es.map((e) => e.vermieter))];
-      wer.forEach((id, i) => { if (i) s.neu(); const meine = es.filter((e) => e.vermieter === id), gs = meine[0].zeilen.map((z, n) => Object.assign({}, z, { anteil: meine.reduce((k, e) => k + e.zeilen[n].anteil, 0) }));
-        b.anschrift(s, id); bescheinigung(s, 'Bescheinigung nach § 35a EStG für ' + jahr + (W.freigegebene(x.S, h.id, jahr) ? '' : ' - vorläufig'), 'Wohnungseigentümergemeinschaft ' + D.adresse(h) + ', ' + meine.map((e) => e.lage).join(', ') + '. Anlage zur Jahresabrechnung ' + jahr + '.', gs);
+    function steuerTeil(s, h, jahr, meine, nummer) {
+      const gs = meine[0].zeilen.map((z, n) => Object.assign({}, z, { anteil: meine.reduce((k, e) => k + e.zeilen[n].anteil, 0) }));
+        bescheinigung(s, (nummer || '') + 'Bescheinigung nach § 35a EStG für ' + jahr + (W.freigegebene(x.S, h.id, jahr) ? '' : ' - vorläufig'), 'Wohnungseigentümergemeinschaft ' + D.adresse(h) + ', ' + meine.map((e) => e.lage).join(', ') + '. Anlage zur Jahresabrechnung ' + jahr + '.', gs);
         if (meine.length > 1) { s.text('Davon je Wohnung', { g: 11, fett: true, ab: 14 }); s.tabelle(['Wohnung', 'Dienstleistungen', 'Handwerker'], meine.map((e) => [e.lage, euro(e.summen.dienst), euro(e.summen.handwerk)]), [420, 539]); }
-        s.text('Für selbst bewohnte Wohnungen gibt es 20 Prozent der Arbeitskosten zurück, im Jahr höchstens 4.000 Euro für Dienstleistungen und 1.200 Euro für Handwerker. Bei vermieteten Wohnungen gehören die Kosten stattdessen zu den Werbungskosten.', { g: 9 }); });
+        s.text('Für selbst bewohnte Wohnungen gibt es 20 Prozent der Arbeitskosten zurück, im Jahr höchstens 4.000 Euro für Dienstleistungen und 1.200 Euro für Handwerker. Bei vermieteten Wohnungen gehören die Kosten stattdessen zu den Werbungskosten.', { g: 9 });
+    }
+    function steuerPdf(h, jahr, es) {
+      const s = b.satz();
+      [...new Set(es.map((e) => e.vermieter))].forEach((id, i) => { if (i) s.neu(); b.anschrift(s, id); steuerTeil(s, h, jahr, es.filter((e) => e.vermieter === id)); });
       return s.fertig('Bescheinigung nach § 35a EStG ' + jahr);
     }
 
@@ -256,6 +259,6 @@
       const n = finde(x.S.nebenkosten || [], d.nebenkosten); if (!n || !n.werte) return ''; const a = n.werte;
       return '<div class="summen"><div><b>' + euro(Math.abs(a.ergebnis)) + '</b><span>' + (a.ergebnis > 0 ? 'Nachzahlung' : a.ergebnis < 0 ? 'Guthaben' : 'Ausgeglichen') + '</span></div></div><h3 class="kalender-titel">Kosten in Euro</h3>' + tafel(['Kostenart', 'Anteil'], a.zeilen.map((z) => [name(z), geld(z.anteil)]).concat([summe(['Zusammen', geld(a.kosten)]), ['Vorausgezahlt', '−' + geld(a.voraus)]])) + '<div class="knoepfe">' + x.werkzeuge('nk-pdf', n.jahr + '/' + n.wohnung + '~' + n.mieter) + '</div>';
     }
-    return { aktionen: A, nebenkosten: nebenkosten, steuer: steuer, beschlussStand: beschlussStand, offenePosten: offenePosten, faellig: faellig, wechselListe: wechselListe, einladungSeite: einladungSeite, imBlatt: imBlatt };
+    return { aktionen: A, steuerTeil: steuerTeil, steuerVon: (h, jahr) => M.steuer(x.S, h, jahr), nebenkosten: nebenkosten, steuer: steuer, beschlussStand: beschlussStand, offenePosten: offenePosten, faellig: faellig, wechselListe: wechselListe, einladungSeite: einladungSeite, imBlatt: imBlatt };
   };
 })();

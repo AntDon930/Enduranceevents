@@ -35,7 +35,7 @@
     ['haeuser', 'Häuser', 'Häuser, Wohnungen und Leistungen anlegen und ändern, neue Häuser übernehmen'],
     ['personen', 'Personen', 'Vermieter, Handwerker und Firmen anlegen und ändern, Zugänge einladen']];
   const AKTIONEN = {
-    geld: 'rechnung heizkosten schluessel-haus anteile bezahlt gebuehr plan plan-beschluss plan-oeffnen plan-pdf zahlung monat-verbuchen zahlung-weg ruecklage-neu kontostand einreichen zurueckziehen korrektur abrechnung-pdf beschluss beschluss-vermerk nachzahlung-beschluss nachzahlung-zurueck nachzahlung-verbuchen lohn steuer-pdf nk-zahlen nk-kosten nk-kosten-weg nk-fertig nk-korrigieren nk-pdf nk-arten',
+    geld: 'rechnung heizkosten schluessel-haus anteile bezahlt gebuehr plan plan-beschluss plan-oeffnen plan-pdf zahlung monat-verbuchen zahlung-weg ruecklage-neu kontostand erlaeuterung einreichen zurueckziehen korrektur abrechnung-pdf beschluss beschluss-vermerk nachzahlung-beschluss nachzahlung-zurueck nachzahlung-verbuchen lohn steuer-pdf nk-zahlen nk-kosten nk-kosten-weg nk-fertig nk-korrigieren nk-pdf nk-arten',
     freigabe: 'handzahlen zurueckgeben freigabe-weg',
     vertraege: 'mieter-neu auszug haushalt garage-vermieten garage-frei inventar schluessel frueher-anschrift frueher-dokument frueher-weg ordner-neu ordner-name ordner-weg bewerber bewerber-weg ordner-dokument hochladen wohnung-nutzung',
     haeuser: 'haus-neu adresse wohnung-neu garage-neu leistungen wartungen uebernahme-fertig wohnungen-speichern dokument-ohne',
