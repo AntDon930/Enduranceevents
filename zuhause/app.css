@@ -483,3 +483,18 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
   .kal span:not(.mehr) { height: auto; padding: 2px 6px; font-size: .75rem; font-weight: 600; line-height: 1.35; color: #fff; white-space: nowrap; text-overflow: ellipsis; }
   .kal span.eigen { color: var(--blau); }
 }
+
+/* Aushänge: links die Felder, rechts das Blatt, wie es gedruckt aussieht. */
+.aushang { display: grid; gap: 28px; }
+.aushang form { display: grid; gap: 16px; align-content: start; }
+.aushang textarea { min-height: 220px; }
+.aushang [data-feld=textEn] textarea { min-height: 150px; }
+.nebeneinander { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.nebeneinander > :first-child { grid-column: 1 / 3; }
+.aushangblatt { display: block; width: 100%; height: auto; border: 1px solid var(--stein-linie); border-radius: 4px; background: #fff; }
+.aushangvorschau + .knoepfe { margin-top: 14px; }
+.vorlagen .kachel { aspect-ratio: 4 / 3; }
+.vorlagen .kachel svg { width: 34%; }
+.nur-kurz { display: none; }
+@media (max-width: 899px) { .nav.viel { overflow-x: auto; } .nav.viel a { flex: 1 0 auto; min-width: 40px; padding-left: 1px; padding-right: 1px; font-size: .59375rem; } .nur-lang { display: none; } .nur-kurz { display: inline; } }
+@media (min-width: 900px) { .aushang { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .aushangvorschau { align-self: start; } .aushang .aushangvorschau { position: sticky; top: 24px; } .nebeneinander { grid-template-columns: 1.4fr 1fr 1fr; } .nebeneinander > :first-child { grid-column: auto; } }

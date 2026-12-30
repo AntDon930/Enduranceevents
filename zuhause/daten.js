@@ -414,7 +414,7 @@
         { id: 'd23', haus: 'a', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-01-01', von: 'brandt', auszug: vertrag('30 €') },
         { id: 'd24', haus: 'k', titel: 'Verwaltervertrag', art: 'Verwaltervertrag', fuer: 'vermieter', datum: vj + '-04-01', von: 'brandt', auszug: vertrag('28 €') },
         { id: 'd21', haus: 'a', wohnung: 'a2', meldung: 'm1', titel: 'Protokoll Heizungsbau Klein', art: 'Protokoll', datum: tag(-2), von: 'brandt' },
-        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt', neu: true },
+        { id: 'd14', haus: 'l', titel: 'Bekanntmachung: Neue Zeiten der Müllabfuhr', art: 'Bekanntmachung', fuer: 'alle', datum: tag(-2), von: 'brandt', neu: true, aushang: { vorlage: 'frei', bild: 'tonne', titel: 'Neue Zeiten der Müllabfuhr', text: 'Die Tonnen werden ab sofort an anderen Tagen geleert.\n\n- Restmüll und Bioabfall: jeden Dienstag\n- Papier: jeden zweiten Donnerstag\n\nDer Hausmeister stellt die Tonnen wie bisher am Vorabend an die Straße.' } },
         { id: 'd15', haus: 'l', titel: 'Hausordnung', art: 'Hausordnung', fuer: 'alle', datum: vj + '-03-01', von: 'brandt' },
         { id: 'd18', haus: 'l', thema: 'Dach erneuern', titel: 'Vergleich der Angebote mit Empfehlung', art: 'Empfehlung', fuer: 'vermieter', datum: tag(-6), von: 'brandt' },
         { id: 'd19', haus: 'l', thema: 'Dach erneuern', titel: 'Angebot Dachdeckerei Nord', art: 'Angebot', fuer: 'vermieter', datum: tag(-12), von: 'brandt' },
@@ -508,7 +508,9 @@
     const schrift = (n) => '<< /Type /Font /Subtype /Type1 /BaseFont /' + n + ' /Encoding /WinAnsiEncoding >>';
     const teile = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [' + seiten.map((_, i) => erste + 2 * i + ' 0 R').join(' ') + '] /Count ' + seiten.length + ' >>', schrift('Helvetica'), schrift('Helvetica-Bold'), '<< /Title (' + pdfText(titel) + ') >>'];
     seiten.forEach((s, i) => {
-      const z = s.map((e) => (e.linie ? '0.6 w ' + e.linie[0] + ' ' + e.linie[1] + ' m ' + e.linie[2] + ' ' + e.linie[1] + ' l S' : 'BT /F' + (e.fett ? 2 : 1) + ' ' + e.g + ' Tf ' + e.x + ' ' + e.y + ' Td (' + pdfText(e.t) + ') Tj ET')).join('\n');
+      /* Außer Text und Linien: Flächen, Rahmen und gezeichnete Zeichen für Aushänge, dieselben Angaben wie in aushang.js. */
+      const rgb = (c) => [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) / 2.55) / 100).join(' ');
+      const z = s.map((e) => (e.weg ? 'q ' + rgb(e.farbe) + (e.strich ? ' RG ' + e.strich + ' w 1 J 1 j ' : ' rg ') + e.weg + (e.strich ? ' S' : ' f') + ' Q' : e.farbe ? 'q ' + rgb(e.farbe) + ' rg BT /F' + (e.fett ? 2 : 1) + ' ' + e.g + ' Tf ' + e.x + ' ' + e.y + ' Td (' + pdfText(e.t) + ') Tj ET Q' : e.linie ? '0.6 w ' + e.linie[0] + ' ' + e.linie[1] + ' m ' + e.linie[2] + ' ' + e.linie[1] + ' l S' : 'BT /F' + (e.fett ? 2 : 1) + ' ' + e.g + ' Tf ' + e.x + ' ' + e.y + ' Td (' + pdfText(e.t) + ') Tj ET')).join('\n');
       teile.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ' + (erste + 2 * i + 1) + ' 0 R >>', '<< /Length ' + z.length + ' >>\nstream\n' + z + '\nendstream');
     });
     let aus = '%PDF-1.4\n'; const stellen = [];
