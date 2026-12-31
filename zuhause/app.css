@@ -524,3 +524,9 @@ dialog::backdrop { background: rgba(3, 32, 61, .55); }
 .nr { position: absolute; left: 0; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--blau); color: #fff; font-weight: 650; }
 .halt .liste .zeile { min-height: 54px; }
 @media (min-width: 900px) { .tagwahl a { flex: 0 0 auto; min-width: 118px; } }
+.gruppen-titel { padding-bottom: 10px; border-bottom: 1.5px solid var(--blau); }
+.gruppen-titel + .teil { margin-top: 18px; }
+.aushang fieldset .haken { margin: 0; }
+.teil + .vorlagen { margin-top: 10px; }
+.aushang [data-feld=weitere] textarea { min-height: 96px; }
+.aushang fieldset .haken span { font-weight: 400; }
