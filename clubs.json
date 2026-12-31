@@ -1,5 +1,51 @@
 [
  {
+  "id": "dresden-the-syn-social-ride",
+  "name": "The SYN Dresden – Social Ride",
+  "art": "Fahrrad",
+  "stadt": "Dresden",
+  "treffpunkt": "Alaunplatz, Äußere Neustadt",
+  "lat": 51.07086,
+  "lon": 13.75621,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-01",
+    "uhrzeit": "12:00",
+    "bezeichnung": "New Year’s Gravel Ride: 64 km, 500 Höhenmeter auf Schotter, niemand bleibt zurück"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-02",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Saturday Social Ride: 54 km, 480 Höhenmeter auf Asphalt, niemand bleibt zurück"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   56,
+   56
+  ],
+  "merkmale": [
+   "no_drop"
+  ],
+  "strava": "https://www.strava.com/clubs/447862",
+  "beschreibung_de": "Rennrad-Ausfahrten der SYN-Community in Dresden ab dem Alaunplatz, im geselligen Tempo. Die Termine werden einzeln im Strava-Club angekündigt.",
+  "beschreibung_en": "Road rides by the SYN community in Dresden, starting at Alaunplatz at a social pace. Dates are announced individually in the Strava club.",
+  "land": "Deutschland",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31",
+  "quelle": [
+   "https://www.strava.com/clubs/447862",
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
   "id": "hamburg-parkrun-alstervorland",
   "name": "Alstervorland parkrun",
   "art": "Laufen",
@@ -746,12 +792,6 @@
      40,
      40
     ]
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-29",
-    "uhrzeit": "18:30",
-    "bezeichnung": "FAR Nord: letzte Tour des Jahres ab Norwegerstraße"
    }
   ],
   "distanz_km": [
@@ -834,6 +874,43 @@
   "land": "Deutschland",
   "geprueft": "2026-12-21",
   "zuletzt_aktiv": "2026-12-21"
+ },
+ {
+  "id": "hamburg-slow-circle-run-club",
+  "name": "SLOW CIRCLE RUN CLUB",
+  "art": "Laufen",
+  "stadt": "Hamburg",
+  "land": "Deutschland",
+  "treffpunkt": "Kjeks am Stadtpark",
+  "lat": 53.58837,
+  "lon": 10.01197,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-03",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Neujahrs Run: 5 km im Stadtpark in ruhigem Tempo (8–9 min/km) ab Café Kjeks"
+   }
+  ],
+  "strava": "https://www.strava.com/clubs/1983285",
+  "beschreibung_de": "Hamburgs Slow Running Club: 5 km durch den Stadtpark im ganz ruhigen Tempo von 8–9 min/km, Anfänger ausdrücklich willkommen. Die Termine werden einzeln angekündigt.",
+  "beschreibung_en": "Hamburg's slow running club: 5 km through the Stadtpark at a very easy 8–9 min/km, beginners explicitly welcome. Dates are announced individually.",
+  "quelle": [
+   "https://www.strava.com/clubs/1983285",
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
+  ],
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31",
+  "distanz_km": [
+   5
+  ],
+  "pace": {
+   "von": "8:00",
+   "bis": "9:00"
+  },
+  "merkmale": [
+   "anfaengerfreundlich"
+  ]
  },
  {
   "id": "leipzig-parkrun-kuechenholz",
@@ -3024,6 +3101,18 @@
     "wochentag": 4,
     "uhrzeit": "17:30",
     "bezeichnung": "Track Thursday im Carl-Kaufmann-Stadion: Einlaufen, Mobility, Intervalle im eigenen Tempo"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-02",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Longrun 22 km (6:00–6:30 min/km) ab Europahalle"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-16",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Longrun 15 km (6:00–6:30 min/km) ab Europahalle"
    }
   ],
   "instagram": "https://www.instagram.com/stark_running/",
@@ -3033,10 +3122,10 @@
   "quelle": [
    "https://socialrunclubs.de/karlsruhe/stark-running/",
    "https://www.strava.com/clubs/1112119",
-   "Strava-Club-Termine, abgerufen am 10.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-10",
-  "zuletzt_aktiv": "2026-12-10"
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31"
  },
  {
   "id": "karlsruhe-slow-running-club",
@@ -3766,6 +3855,12 @@
     "wochentag": 1,
     "uhrzeit": "20:30",
     "bezeichnung": "Late Night Run Club: 10 km Richtung St. Ottilien"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 5,
+    "uhrzeit": "19:30",
+    "bezeichnung": "Güterbahnhof Urban Run ab Eugen-Martin-Straße 14"
    }
   ],
   "strava": "https://www.strava.com/clubs/freiburg-run",
@@ -3775,9 +3870,9 @@
    "https://socialrunclubs.de/freiburg-im-breisgau/freiburg-run-club/",
    "https://freiburg.run/community-run/",
    "https://www.strava.com/clubs/freiburg-run",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-17",
+  "geprueft": "2026-12-31",
   "distanz_km": [
    8,
    8
@@ -3788,7 +3883,7 @@
   },
   "webseite": "https://freiburg.run/community-run/",
   "instagram": "https://www.instagram.com/freiburg.run/",
-  "zuletzt_aktiv": "2026-12-17"
+  "zuletzt_aktiv": "2026-12-31"
  },
  {
   "id": "freiburg-community-trailrun",
@@ -16114,6 +16209,12 @@
      5,
      5
     ]
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-01",
+    "uhrzeit": "09:00",
+    "bezeichnung": "parkrun-Sonderausgabe an Neujahr"
    }
   ],
   "distanz_km": [
@@ -16142,10 +16243,10 @@
   "quelle": [
    "https://images.parkrun.com/events.json",
    "https://parkruns.de/wienburgpark",
-   "Strava-Club-Termine, abgerufen am 20.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-20",
-  "zuletzt_aktiv": "2026-11-20"
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31"
  },
  {
   "id": "bochum-kemnadersee-parkrun",
@@ -16730,6 +16831,12 @@
     "ab": "2026-11-18",
     "uhrzeit": "19:00",
     "bezeichnung": "Interval Session auf der Bahn an der Rußheide (Mühlenstraße 121), Tempo frei wählbar"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-01",
+    "uhrzeit": "13:00",
+    "bezeichnung": "New Year’s Special ab M Kaffee, Gehrenberg 7: 10 oder 21 km gemeinsam in 6:30–7:00 min/km, Taschenabgabe, danach Kaffee"
    }
   ],
   "merkmale": [
@@ -16743,9 +16850,9 @@
    "https://socialrunclubs.de/bielefeld/up-running-club-bielefeld/",
    "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24273804_Running-Clubs-in-OWL-16-Lauftreffs-mit-Zeiten-und-Paces-im-Ueberblick.html",
    "https://www.strava.com/clubs/1276964",
-   "Strava-Club-Termine, abgerufen am 10.11.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-11-10",
+  "geprueft": "2026-12-31",
   "distanz_km": [
    5,
    7
@@ -16754,7 +16861,7 @@
    "von": "6:30",
    "bis": "7:30"
   },
-  "zuletzt_aktiv": "2026-11-10"
+  "zuletzt_aktiv": "2026-12-31"
  },
  {
   "id": "bonn-absolute-run",
@@ -17392,6 +17499,12 @@
     "datum": "2027-01-10",
     "uhrzeit": "09:00",
     "bezeichnung": "Winterlaufserie Wersten, 5 km (Lauf 1 von 5) ab Aufm Rott 49B; kostenlose Anmeldung über rausgegangen.de"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-24",
+    "uhrzeit": "09:00",
+    "bezeichnung": "Winterlaufserie Wersten, 5 km (Lauf 2 von 5) ab Aufm Rott 49B; kostenlose Anmeldung über rausgegangen.de"
    }
   ],
   "distanz_km": [
@@ -17406,10 +17519,10 @@
    "https://socialrunclubs.de/duesseldorf/lauftreff-wersten/",
    "https://www.strava.com/clubs/LauftreffWersten",
    "https://www.strava.com/clubs/1837359",
-   "Strava-Club-Termine, abgerufen am 28.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-28",
-  "zuletzt_aktiv": "2026-12-28"
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31"
  },
  {
   "id": "duesseldorf-oace",
@@ -29381,7 +29494,7 @@
  },
  {
   "land": "Deutschland",
-  "geprueft": "2026-12-17",
+  "geprueft": "2026-12-31",
   "anmeldung": "nein",
   "sprachen": [
    "de",
@@ -29407,6 +29520,18 @@
     "uhrzeit": "07:30",
     "ab": "2026-10-28",
     "bezeichnung": "Morning Miles, lockerer Lauf ab Zeit für Brot, Eppendorfer Baum 25"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-07",
+    "uhrzeit": "19:00",
+    "bezeichnung": "Social Run x Ratsherrn ab Ratsherrn Diele (Zugang über den Hof), Taschenabgabe"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-10",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Long Run 17 km ab U Hoheluftbrücke, keine Taschenabgabe"
    }
   ],
   "strava": "https://www.strava.com/clubs/176543",
@@ -29419,9 +29544,9 @@
   "beschreibung_en": "Tuesdays at 7 pm track session at Linne-Kampfbahn in two groups (beginner and advanced), changing rooms available; every other Wednesday at 7:30 am an easy morning run from Zeit für Brot in Eppendorf.",
   "quelle": [
    "https://www.strava.com/clubs/176543",
-   "Strava-Club-Termine, abgerufen am 17.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "zuletzt_aktiv": "2026-12-17"
+  "zuletzt_aktiv": "2026-12-31"
  },
  {
   "land": "Deutschland",
@@ -31333,6 +31458,12 @@
     "wochentag": 4,
     "uhrzeit": "19:00",
     "bezeichnung": "Girls Run (nur Frauen), 7 km in 6:30 oder 7:30 min/km"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2026-12-31",
+    "uhrzeit": "10:00",
+    "bezeichnung": "2026 Farewell Run ab Schmiedgasse 6: 50 km in sieben Innrunden (6:00–6:30 min/km), auch einzelne Runden möglich"
    }
   ],
   "strava": "https://www.strava.com/clubs/ptownrunclub",
@@ -31340,10 +31471,10 @@
   "beschreibung_en": "Run club in Passau: the big Monday social run in four pace groups along the Inn, an early bird run on Wednesday mornings and a women-only run on Thursdays. Bring bright clothing or a headlamp in the dark.",
   "quelle": [
    "https://www.strava.com/clubs/ptownrunclub",
-   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-05",
-  "zuletzt_aktiv": "2026-12-05",
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31",
   "distanz_km": [
    6,
    9
@@ -31827,12 +31958,6 @@
     "rhythmus": "woechentlich",
     "wochentag": 3,
     "uhrzeit": "18:30"
-   },
-   {
-    "rhythmus": "einmalig",
-    "datum": "2026-12-30",
-    "uhrzeit": "10:30",
-    "bezeichnung": "Last Ride 2026 gemeinsam mit SLOWcial Gravel Berlin; Treffpunkt und Route folgen im Strava-Club"
    }
   ],
   "rad_typ": "Gravel",
@@ -32021,6 +32146,12 @@
     "wochentag": 6,
     "uhrzeit": "10:00",
     "bezeichnung": "Exposure Therapy: Intervalle auf einer Runde ab Mom’s Café & Bar (Europaplatz 16), jede:r im eigenen Tempo, danach Kaffee"
+   },
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-16",
+    "uhrzeit": "11:00",
+    "bezeichnung": "CTTRC × Zeit für Brot, Hauptstraße 146: 3 km für Einsteiger oder 5 km, danach Zimtschnecken und Kaffee"
    }
   ],
   "kosten": {
@@ -32033,10 +32164,10 @@
   "beschreibung_en": "Run club in Heidelberg: an easy 5–8 km run from Theodor-Heuss bridge on Tuesdays and interval sessions in Bahnstadt on Saturdays, followed by coffee. Everyone is welcome, no pressure.",
   "quelle": [
    "https://www.strava.com/clubs/1240325",
-   "Strava-Club-Termine, abgerufen am 05.12.2026 über das Strava-Konto des Betreibers"
+   "Strava-Club-Termine, abgerufen am 31.12.2026 über das Strava-Konto des Betreibers"
   ],
-  "geprueft": "2026-12-05",
-  "zuletzt_aktiv": "2026-12-05",
+  "geprueft": "2026-12-31",
+  "zuletzt_aktiv": "2026-12-31",
   "distanz_km": [
    5,
    8

@@ -2502,17 +2502,6 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
-  "schluessel": "club:dresden-the-syn-social-ride",
-  "name": "The SYN Dresden – Social Ride",
-  "stadt": "Dresden",
-  "art": "Fahrrad",
-  "letzter_beleg": "2026-12-20",
-  "grund": "War bis 21.12.2026 Club mit Einzelterminen (Treffpunkt Alaunplatz, Äußere Neustadt); nach dem letzten Termin kein kommender Termin angekündigt. Wieder aufnehmen, sobald ein neuer Termin steht.",
-  "hinweis": "aus clubs.json übernommen am 21.12.2026",
-  "geprueft": "2026-12-21",
-  "strava": "https://www.strava.com/clubs/447862"
- },
- {
   "schluessel": "ig:astafahrrad",
   "name": "AStA BikeClub Düsseldorf",
   "stadt": "Düsseldorf",
@@ -3345,17 +3334,6 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
- },
- {
-  "schluessel": "strava:1983285",
-  "name": "SLOW CIRCLE RUN CLUB",
-  "stadt": "Hamburg",
-  "art": "Laufen",
-  "strava": "https://www.strava.com/clubs/1983285",
-  "letzter_beleg": "2026-12-06",
-  "grund": "War bis 07.12.2026 Club mit Einzelterminen (Treffpunkt Kjeks am Stadtpark); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
-  "hinweis": "Strava-Mitgliedschaft des Betreibers",
-  "geprueft": "2026-12-07"
  },
  {
   "schluessel": "club:hamburg-gravel-hamburg-granfondo",
