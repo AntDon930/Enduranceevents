@@ -1,5 +1,22 @@
 [
  {
+  "slug": "vo2max",
+  "titel": "VO2max: Was die maximale Sauerstoffaufnahme über deine Ausdauer verrät – und was nicht",
+  "titel_en": "VO2max: what maximal oxygen uptake tells you about your endurance – and what it doesn’t",
+  "teaser": "Die Zahl auf deiner Uhr beschreibt die Größe deines Motors. Was sie begrenzt, wie viel davon angeboren ist, womit sie steigt – und warum sie allein kein Rennen entscheidet.",
+  "teaser_en": "The number on your watch describes the size of your engine. What limits it, how much is inherited, what makes it rise – and why it does not decide a race on its own.",
+  "datum": "2026-12-31",
+  "kategorie": "Training",
+  "serie": "wissenschaft",
+  "lesezeit_min": 7,
+  "bild": "bilder/blog/vo2max.webp",
+  "bild_klein": "bilder/blog/vo2max-480.webp",
+  "bild_alt": "Radfahrerfeld von oben auf einer breiten Straße im Frühling, am Rand Zuschauer",
+  "bild_alt_en": "Bunch of cyclists seen from above on a wide road in spring, spectators along the side",
+  "bild_nachweis": "Giro d’Italia 2016, 2. Etappe bei Arnhem. Foto: Michielverbeek, <a href=\"https://commons.wikimedia.org/wiki/File:Arnhem_Gelredome-traverse,_peloton_Giro_d%27Italia_2e_etappe_IMG_0147_2016-05-07_12.31.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>",
+  "bild_nachweis_en": "Giro d’Italia 2016, stage 2 near Arnhem. Photo: Michielverbeek, <a href=\"https://commons.wikimedia.org/wiki/File:Arnhem_Gelredome-traverse,_peloton_Giro_d%27Italia_2e_etappe_IMG_0147_2016-05-07_12.31.jpg\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\">CC BY-SA 4.0</a>"
+ },
+ {
   "slug": "nervositaet-vor-dem-start",
   "titel": "Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst",
   "titel_en": "Mental strength: how to handle nerves before the start",

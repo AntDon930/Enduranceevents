@@ -197,7 +197,7 @@ Beitrag das nicht, ist der Test rot und der Beitrag geht nicht live.
 | Mo 21.12.2026 | [x] `koppeltraining` (21.12.) | Q | Triathlon | Koppeltraining: Warum sich die Beine nach dem Rad so komisch anfühlen |
 | Do 24.12.2026 | [x] `erster-trailrun` (24.12.) | L | Laufen | Dein erster Trailrun: Was anders ist als auf der Straße |
 | Mo 28.12.2026 | [x] `nervositaet-vor-dem-start` (28.12.) | Q | alle | Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst |
-| Do 31.12.2026 | [ ] | W | alle | VO2max: Was die maximale Sauerstoffaufnahme über deine Ausdauer verrät – und was nicht (Herzminutenvolumen, Sauerstofftransport, Trainierbarkeit und Erblichkeit, Schätzungen der Uhren) |
+| Do 31.12.2026 | [x] `vo2max` (31.12.) | W | alle | VO2max: Was die maximale Sauerstoffaufnahme über deine Ausdauer verrät – und was nicht (Herzminutenvolumen, Sauerstofftransport, Trainierbarkeit und Erblichkeit, Schätzungen der Uhren) |
 | Mo 04.01.2027 | [ ] | L | Fahrrad | Gravel-Events: Das musst du vor deinem ersten Rennen wissen |
 | Do 07.01.2027 | [ ] | L | Schwimmen | Kraulen lernen als Erwachsener: Der Weg zum ersten Freiwasserschwimmen |
 | Mo 11.01.2027 | [ ] | E | Laufen | Frühjahrs-Halbmarathons 2027: Die schönsten Rennen im März und April |
