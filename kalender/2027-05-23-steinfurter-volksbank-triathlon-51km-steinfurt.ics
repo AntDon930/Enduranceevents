@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-steinfurter-volksbank-triathlon-51km-steinfurt@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Steinfurter Volksbank Triathlon – Olympische Distanz 51 km (1 km S
+ chwimmen / 40 km Rad / 10 km Laufen)
+LOCATION:Steinfurt\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 51 km\nhttps://triteam-st
+ einfurt.de/triathlon/
+TRANSP:TRANSPARENT
+URL:https://triteam-steinfurt.de/triathlon/
+END:VEVENT
+END:VCALENDAR

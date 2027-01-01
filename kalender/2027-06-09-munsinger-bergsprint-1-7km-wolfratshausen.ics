@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-09-munsinger-bergsprint-1-7km-wolfratshausen@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Münsinger Bergsprint – Jedermannrennen 1.7 km (Termin vorläufig)
+LOCATION:Wolfratshausen\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 1.7 km\nhttps://turbo-sport.eu/veranstaltungen/muensinger-be
+ rgsprint
+TRANSP:TRANSPARENT
+URL:https://turbo-sport.eu/veranstaltungen/muensinger-bergsprint
+END:VEVENT
+END:VCALENDAR

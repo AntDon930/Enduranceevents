@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-nordic-open-water-seeschwimmen-hemmelsdorfer-see-3-8km-offe
+ ndorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Nordic Open Water Seeschwimmen Hemmelsdorfer See – 3 Runden 3\,75 
+ km
+LOCATION:Offendorf\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 3.8 km\nhttps://swim-
+ now.de/
+TRANSP:TRANSPARENT
+URL:https://swim-now.de/
+END:VEVENT
+END:VCALENDAR

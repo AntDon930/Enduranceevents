@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-24-wertachxrun-schwabmunchen-6km-schwabmunchen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:WertachXrun - Schwabmünchen – 6 km \, 10+ Hindernisse
+LOCATION:Schwabmünchen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Hindernis\nLänge: 6 km\nhttps://www.time2ru
+ n.org/
+TRANSP:TRANSPARENT
+URL:https://www.time2run.org/
+END:VEVENT
+END:VCALENDAR

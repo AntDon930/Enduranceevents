@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tdm-reservation" content="1">
+<!-- Erzeugt von scripts/build_blog.py aus blog.json und scripts/blog_texte/nervositaet-vor-dem-start.html – nicht von Hand ändern. -->
+<title>Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst – Endurance Events</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://endurance-events.de/blog/nervositaet-vor-dem-start.html">
+<link rel="alternate" hreflang="de" href="https://endurance-events.de/blog/nervositaet-vor-dem-start.html">
+<link rel="alternate" hreflang="en" href="https://endurance-events.de/blog/en/nervositaet-vor-dem-start.html">
+<link rel="alternate" hreflang="x-default" href="https://endurance-events.de/blog/nervositaet-vor-dem-start.html">
+<meta name="theme-color" content="#0b1220">
+<!-- Gewählte Sprache EN: gleich zur anderen Fassung (build_blog.py). -->
+<script>try { if (localStorage.getItem('endurance-lang') === 'en') { window.EE_UMLEITUNG = true; location.replace('en/nervositaet-vor-dem-start.html' + location.hash); } } catch (e) { /* ignorieren */ }</script>
+<!-- Wartungsmodus: wortgleich wie in Startseite, Liste und Karte (test_wartung). -->
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('https://firestore.googleapis.com/v1/projects/endurance-5177a/databases/(default)/documents/config/wartung', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var f = d && d.fields && d.fields.aktiv;
+      if (f && f.booleanValue === true) location.replace('../wartung.html');
+    })
+    .catch(function () { /* ohne Antwort läuft die Seite normal */ });
+})();
+</script>
+<!-- Farbschema hell/dunkel: wortgleich wie in den anderen Seiten (test_farbschema_skript). -->
+<script>
+(function () {
+  var wahl = null;
+  try { wahl = localStorage.getItem('endurance-theme'); } catch (e) { /* privater Modus */ }
+  var hell = wahl ? wahl === 'light'
+    : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  var setze = function (h) {
+    document.documentElement.setAttribute('data-theme', h ? 'light' : 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', h ? '#ffffff' : '#0b1220');
+  };
+  setze(hell);
+  document.addEventListener('DOMContentLoaded', function () {
+    var knopf = document.querySelector('.theme-btn');
+    if (!knopf) return;
+    knopf.addEventListener('click', function () {
+      hell = document.documentElement.getAttribute('data-theme') !== 'light';
+      setze(hell);
+      try { localStorage.setItem('endurance-theme', hell ? 'light' : 'dark'); } catch (e) { /* ignorieren */ }
+    });
+  });
+})();
+</script>
+<meta name="description" content="Startfieber musst du nicht loswerden, nur lenken: Aufregung umdeuten, langsam atmen, mit dir selbst reden und Wenn-dann-Pläne schmieden – was die Sportpsychologie dazu weiß.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Endurance Events">
+<meta property="og:title" content="Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst">
+<meta property="og:description" content="Startfieber musst du nicht loswerden, nur lenken: Aufregung umdeuten, langsam atmen, mit dir selbst reden und Wenn-dann-Pläne schmieden – was die Sportpsychologie dazu weiß.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://endurance-events.de/blog/nervositaet-vor-dem-start.html">
+<meta property="og:image" content="https://endurance-events.de/bilder/blog/nervositaet-vor-dem-start.webp">
+<meta property="article:published_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst", "description": "Startfieber musst du nicht loswerden, nur lenken: Aufregung umdeuten, langsam atmen, mit dir selbst reden und Wenn-dann-Pläne schmieden – was die Sportpsychologie dazu weiß.", "datePublished": "2026-12-28", "inLanguage": "de", "image": "https://endurance-events.de/bilder/blog/nervositaet-vor-dem-start.webp", "mainEntityOfPage": "https://endurance-events.de/blog/nervositaet-vor-dem-start.html", "publisher": {"@type": "Organization", "name": "Endurance Events", "url": "https://endurance-events.de"}}</script>
+<link rel="stylesheet" href="../vendor/fonts/barlow.css">
+<link rel="stylesheet" href="../site.css?v=8c4c26ed">
+<link rel="stylesheet" href="../blog.css?v=e51de366">
+</head>
+<body>
+
+<!-- Dieselbe Kopfzeile wie Liste und Karte (site.css). -->
+<header class="site-header top-bar">
+  <a class="brand" href="../index.html">
+    <span class="brand-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 46 L26 20 L38 34 L51 17"/><circle cx="51" cy="17" r="5" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <h1 class="brand-name" id="page-title">Endurance Events</h1>
+  </a>
+  <nav class="site-nav" aria-label="Seiten">
+    <a class="nav-link" href="../events.html" id="nav-events">Events</a>
+    <a class="nav-link nav-neu" href="../clubs.html" id="nav-clubs">Clubs<span class="nav-neu-text">new</span></a>
+    <a class="nav-link" href="../karte.html" id="nav-map">Karte</a>
+    <a class="nav-link active" href="../blog.html" id="nav-blog" aria-current="page">Blog</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn theme-btn" id="theme-btn" aria-label="Hell / Dunkel – Light / Dark" title="Hell / Dunkel – Light / Dark">
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div id="auth-mount"></div>
+  </div>
+</header>
+
+
+<div class="lese-fortschritt" aria-hidden="true"><span id="lese-balken"></span></div>
+<main class="blog-main">
+<article class="beitrag">
+  <a class="beitrag-zurueck" href="../blog.html" id="blog-zurueck">← Alle Beiträge</a>
+  <header class="beitrag-hero">
+    <img class="beitrag-hero-bild" src="../bilder/blog/nervositaet-vor-dem-start.webp" srcset="../bilder/blog/nervositaet-vor-dem-start-480.webp 480w, ../bilder/blog/nervositaet-vor-dem-start.webp 960w" sizes="(max-width: 1120px) 100vw, 1120px" alt="Start des Zürcher Silvesterlaufs im Dezember, das Läuferfeld aus der Ferne zwischen Zuschauern" width="960" height="640" fetchpriority="high">
+    <div class="beitrag-hero-text">
+      <div class="blog-meta">
+        <span>28. Dezember 2026</span><span aria-hidden="true">·</span><span>6 Min. Lesezeit</span>
+      </div>
+      <h1>Mentale Stärke: Wie du mit Nervosität vor dem Start umgehst</h1>
+    </div>
+  </header>
+  <p class="beitrag-nachweis">Start des Zürcher Silvesterlaufs 2024. Foto: Zürcher Silvesterlauf fernblau, <a href="https://commons.wikimedia.org/wiki/File:Z%C3%BCrcher_Silvesterlauf_2024.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a></p>
+  <div class="beitrag-spalte">
+  <nav class="beitrag-inhalt" aria-labelledby="inhalt-titel">
+    <h2 id="inhalt-titel">Inhalt</h2>
+    <ol><li><a href="#nervositaet-ist-kein-leistungskiller">Nervosität ist kein Leistungskiller</a></li><li><a href="#sag-nicht-ich-bin-ruhig-sag-ich-freue-mich">Sag nicht „Ich bin ruhig“ – sag „Ich freue mich“</a></li><li><a href="#langsam-atmen-wenn-es-zu-viel-wird">Langsam atmen, wenn es zu viel wird</a></li><li><a href="#wie-du-mit-dir-selbst-redest">Wie du mit dir selbst redest</a></li><li><a href="#wenn-dann-plaene-fuer-die-momente-die-du-fuerchtest">Wenn-dann-Pläne für die Momente, die du fürchtest</a></li><li><a href="#die-nacht-davor">Die Nacht davor</a></li><li><a href="#eine-routine-nimmt-dir-entscheidungen-ab">Eine Routine nimmt dir Entscheidungen ab</a></li></ol>
+  </nav>
+<p class="beitrag-lead">Feuchte Hände, ein flauer Magen, der dritte Gang zur Toilette in zwanzig Minuten: Vor dem Start ist fast jeder nervös, vom Einsteiger beim ersten Volkslauf bis zur Profi-Triathletin. Die gute Nachricht aus der Sportpsychologie lautet: Du musst die Aufregung nicht loswerden. Es reicht, wenn du lernst, sie zu lenken. Dafür gibt es ein paar einfache Werkzeuge, die gut untersucht sind und die du schon im Training üben kannst.</p>
+
+<div class="beitrag-text">
+
+<h2 id="nervositaet-ist-kein-leistungskiller">Nervosität ist kein Leistungskiller</h2>
+<p>Die Angst vor der Angst ist oft größer als ihr Schaden. Zwei britische Sportpsychologen haben 48 Studien zusammengefasst, in denen Sportler vor Wettkämpfen nach ihren Sorgen gefragt wurden. Der Zusammenhang zwischen Sorgen und schlechterer Leistung war vorhanden, aber schwach. Deutlich stärker hing die Leistung mit dem Selbstvertrauen zusammen<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>.</p>
+<p>Daraus folgt etwas Praktisches. Es bringt wenig, die Nervosität mit aller Kraft wegdrücken zu wollen. Lohnender ist es, das Vertrauen in die eigene Vorbereitung zu stärken und der Aufregung eine Aufgabe zu geben. Körperlich ist sie ohnehin sinnvoll: Der Puls geht hoch, die Muskeln werden besser durchblutet, du bist wach. Dein Körper stellt sich auf Leistung ein.</p>
+
+<h2 id="sag-nicht-ich-bin-ruhig-sag-ich-freue-mich">Sag nicht „Ich bin ruhig“ – sag „Ich freue mich“</h2>
+<p>Die meisten Menschen glauben, man müsse sich vor einer wichtigen Aufgabe beruhigen. Die Harvard-Forscherin Alison Wood Brooks hat das überprüft. Ihre Versuchspersonen mussten vor Publikum singen, eine Rede halten oder unter Zeitdruck rechnen. Wer sich vorher sagte „Ich bin aufgeregt und freue mich“, schnitt besser ab als die, die versuchten, ruhig zu werden<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>.</p>
+<p>Der Grund ist einleuchtend. Angst und Vorfreude fühlen sich im Körper fast gleich an: schneller Puls, Kribbeln, Anspannung. Von Aufregung zu Vorfreude ist es deshalb ein kleiner Schritt. Von Aufregung zu Gelassenheit ist es ein großer<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Untersucht wurde das nicht im Sport, aber in Situationen, die einem Start sehr ähnlich sind.</p>
+<p>Zwei weitere Arbeiten stützen den Gedanken. In einem Stresstest bekam ein Teil der Teilnehmer vorher erklärt, dass Herzklopfen ein nützliches Zeichen ist. Bei ihnen arbeitete das Herz danach effizienter, und die Blutgefäße blieben weiter<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>. Und in einem Versuch mit 127 Golfern puttete die Gruppe genauer, der die Aufgabe als Herausforderung statt als Bedrohung vorgestellt worden war<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>.</p>
+<p>Für die Startlinie heißt das: Deute die Signale um. Aus „Mir ist schlecht vor Angst“ wird „Mein Körper fährt hoch, es geht gleich los“. Sag dir den Satz ruhig halblaut vor. Genau so wurde es in den Versuchen gemacht<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>.</p>
+
+<h2 id="langsam-atmen-wenn-es-zu-viel-wird">Langsam atmen, wenn es zu viel wird</h2>
+<p>Manchmal schießt die Aufregung über das Ziel hinaus. Dann hilft das einfachste Werkzeug, das du immer dabeihast: der Atem. Eine Übersicht über 15 Studien an Gesunden zeigt, was langsames Atmen mit weniger als zehn Atemzügen pro Minute bewirkt. Der beruhigende Teil des Nervensystems wird aktiver. Die Teilnehmer fühlten sich entspannter und wacher und berichteten weniger Anspannung und Angst<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>.</p>
+<p>Ein einfaches Muster für den Startbereich: vier Sekunden durch die Nase einatmen, sechs Sekunden ausatmen. Das sind sechs Atemzüge pro Minute. Zwei bis drei Minuten reichen meist. Die genaue Zählweise ist dabei Geschmackssache. Wichtig ist, dass du langsamer atmest als sonst und länger aus als ein.</p>
+
+<h2 id="wie-du-mit-dir-selbst-redest">Wie du mit dir selbst redest</h2>
+<p>Was du dir im Kopf erzählst, beeinflusst, wie anstrengend sich etwas anfühlt. Eine Auswertung von 32 Studien fand für gezielte Selbstgespräche im Sport einen mittelgroßen positiven Effekt auf die Leistung. Besonders gut wirkten sie, wenn die Sportler sie vorher geübt hatten<sup class="q"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>.</p>
+<p>Für Ausdauersport gibt es dazu ein anschauliches Experiment. 24 sportliche Erwachsene fuhren auf dem Ergometer bis zur Erschöpfung. Ein Teil von ihnen übte danach zwei Wochen lang kurze, motivierende Sätze, die sie sich unter Belastung selbst sagten. Beim zweiten Test hielt diese Gruppe rund 18 Prozent länger durch, und die Belastung kam ihr auf halber Strecke leichter vor. In der Vergleichsgruppe änderte sich nichts<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>.</p>
+<p>Leg dir also zwei oder drei Sätze zurecht, einen für den Start und einen für die harte Phase. Sie sollten kurz sein, positiv und in deinen eigenen Worten. Eine systematische Übersicht nennt neben Selbstgesprächen noch zwei weitere Techniken, die Ausdauerleistung in Studien zuverlässig verbessern: sich das Rennen vorher bildlich vorzustellen und sich konkrete Ziele zu setzen<sup class="q"><a href="#q8" aria-label="Quelle 8">[8]</a></sup>.</p>
+
+<h2 id="wenn-dann-plaene-fuer-die-momente-die-du-fuerchtest">Wenn-dann-Pläne für die Momente, die du fürchtest</h2>
+<p>Viel Nervosität kommt aus Was-wäre-wenn-Gedanken. Was, wenn ich zu schnell loslaufe? Was, wenn ich Seitenstechen bekomme? Dagegen hilft eine Technik, die Psychologen Wenn-dann-Plan nennen. Du legst vorher fest, was du in genau dieser Situation tust.</p>
+<p>In einem Feldversuch legten sich Sportler solche Pläne für störende Gedanken, Gefühle und körperliche Zustände zurecht. Sie erreichten ihre sportlichen Ziele häufiger als die Sportler ohne solche Pläne<sup class="q"><a href="#q9" aria-label="Quelle 9">[9]</a></sup>. Für dein Rennen könnten die Pläne so aussehen:</p>
+
+<div class="beitrag-tabelle-huelle">
+<table class="zweispaltig">
+  <thead><tr><th>Wenn …</th><th>… dann</th></tr></thead>
+  <tbody>
+    <tr><td>ich im Startblock unruhig werde</td><td>atme ich zehnmal langsam aus und sage mir: „Ich freue mich darauf.“</td></tr>
+    <tr><td>alle um mich herum losrennen</td><td>schaue ich auf mein eigenes Tempo und lasse sie ziehen.</td></tr>
+    <tr><td>es in der zweiten Hälfte hart wird</td><td>sage ich meinen Satz und denke nur bis zur nächsten Markierung.</td></tr>
+    <tr><td>etwas schiefgeht (Schnürsenkel, Trinkflasche, Kette)</td><td>bleibe ich kurz stehen, löse es und laufe ruhig wieder an.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="die-nacht-davor">Die Nacht davor</h2>
+<p>Schlecht geschlafen vor dem Wettkampf? Damit bist du in bester Gesellschaft. In einer Befragung von 283 australischen Spitzensportlern gaben 64 Prozent an, im vergangenen Jahr mindestens einmal vor einem wichtigen Wettkampf schlechter geschlafen zu haben. Die meisten konnten nicht einschlafen, und der häufigste Grund waren Gedanken an das Rennen<sup class="q"><a href="#q10" aria-label="Quelle 10">[10]</a></sup>.</p>
+<p>Unter Trainern gilt deshalb die Regel, dass die vorletzte Nacht wichtiger ist als die letzte. Geh in den Tagen davor früh ins Bett und nimm die unruhige Nacht als das, was sie ist: normal. Wenn du wach liegst, hilft dasselbe langsame Atmen wie im Startblock.</p>
+
+<h2 id="eine-routine-nimmt-dir-entscheidungen-ab">Eine Routine nimmt dir Entscheidungen ab</h2>
+<p>Ein großer Teil der Unruhe am Wettkampfmorgen entsteht durch Kleinigkeiten: Wo ist die Startnummer, reicht die Zeit, was esse ich? Erfahrene Sportler haben dafür einen festen Ablauf. Sie packen die Tasche am Vorabend, frühstücken wie vor langen Trainingseinheiten, sind früh vor Ort und wärmen sich immer gleich auf. Das ist Erfahrungswissen und keine Studie. Es folgt aber derselben Logik wie die Wenn-dann-Pläne: Was vorher entschieden ist, kann dich nicht mehr beschäftigen.</p>
+<p>Üben kannst du das alles im Training. Sprich deine Sätze bei harten Intervallen, atme vor einer Testeinheit bewusst langsam und spiel den Wettkampfmorgen bei einem Vorbereitungslauf einmal durch. Wie die letzten Tage vor dem Rennen aussehen sollten, steht in <a href="tapering.html">unserem Beitrag zum Tapering</a>.</p>
+
+<section class="beitrag-cta">
+  <h2>Nervosität braucht ein Ziel</h2>
+  <p>Am besten übst du den Umgang mit dem Startfieber an einer echten Startlinie. Such dir ein Rennen, auf das du dich freuen kannst.</p>
+  <div class="cta-knoepfe">
+    <a class="cta-knopf" href="../events.html">Events entdecken</a>
+    <a class="cta-knopf leise" href="../clubs.html">Gruppe in deiner Nähe finden</a>
+  </div>
+</section>
+
+<section class="beitrag-quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Quellen</h2>
+  <ol>
+    <li id="q1">Woodman T., Hardy L.: The relative impact of cognitive anxiety and self-confidence upon sport performance: a meta-analysis. J Sports Sci 2003;21:443–457. <a href="https://doi.org/10.1080/0264041031000101809" rel="noopener">doi:10.1080/0264041031000101809</a></li>
+    <li id="q2">Brooks A. W.: Get excited: reappraising pre-performance anxiety as excitement. J Exp Psychol Gen 2014;143:1144–1158. <a href="https://doi.org/10.1037/a0035325" rel="noopener">doi:10.1037/a0035325</a></li>
+    <li id="q3">Jamieson J. P., Nock M. K., Mendes W. B.: Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress. J Exp Psychol Gen 2012;141:417–422. <a href="https://doi.org/10.1037/a0025719" rel="noopener">doi:10.1037/a0025719</a></li>
+    <li id="q4">Moore L. J. et al.: The effect of challenge and threat states on performance: an examination of potential mechanisms. Psychophysiology 2012;49:1417–1425. <a href="https://doi.org/10.1111/j.1469-8986.2012.01449.x" rel="noopener">doi:10.1111/j.1469-8986.2012.01449.x</a></li>
+    <li id="q5">Zaccaro A. et al.: How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing. Front Hum Neurosci 2018;12:353. <a href="https://doi.org/10.3389/fnhum.2018.00353" rel="noopener">doi:10.3389/fnhum.2018.00353</a></li>
+    <li id="q6">Hatzigeorgiadis A. et al.: Self-Talk and Sports Performance: A Meta-Analysis. Perspect Psychol Sci 2011;6:348–356. <a href="https://doi.org/10.1177/1745691611413136" rel="noopener">doi:10.1177/1745691611413136</a></li>
+    <li id="q7">Blanchfield A. W. et al.: Talking yourself out of exhaustion: the effects of self-talk on endurance performance. Med Sci Sports Exerc 2014;46:998–1007. <a href="https://doi.org/10.1249/mss.0000000000000184" rel="noopener">doi:10.1249/mss.0000000000000184</a></li>
+    <li id="q8">McCormick A., Meijen C., Marcora S.: Psychological Determinants of Whole-Body Endurance Performance. Sports Med 2015;45:997–1015. <a href="https://doi.org/10.1007/s40279-015-0319-6" rel="noopener">doi:10.1007/s40279-015-0319-6</a></li>
+    <li id="q9">Achtziger A., Gollwitzer P. M., Sheeran P.: Implementation intentions and shielding goal striving from unwanted thoughts and feelings. Pers Soc Psychol Bull 2008;34:381–393. <a href="https://doi.org/10.1177/0146167207311201" rel="noopener">doi:10.1177/0146167207311201</a></li>
+    <li id="q10">Juliff L. E., Halson S. L., Peiffer J. J.: Understanding sleep disturbance in athletes prior to important competitions. J Sci Med Sport 2015;18:13–18. <a href="https://doi.org/10.1016/j.jsams.2014.02.007" rel="noopener">doi:10.1016/j.jsams.2014.02.007</a></li>
+  </ol>
+  <p>Alle Quellen abgerufen am 28. Dezember 2026.</p>
+</section>
+
+</div>
+  <div class="beitrag-teilen">
+    <span id="teilen-text">Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.</span>
+    <button type="button" class="cta-knopf leise" id="teilen-knopf">Beitrag teilen</button>
+  </div>
+  </div>
+  <section class="beitrag-weitere" aria-labelledby="weitere-titel">
+    <h2 id="weitere-titel">Weitere Beiträge</h2>
+    <ul class="blog-liste">
+    <li class="blog-karte"><a href="vo2max.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/vo2max-480.webp" alt="Radfahrerfeld von oben auf einer breiten Straße im Frühling, am Rand Zuschauer" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag serie-wissenschaft">Wissenschaft</span></span></div>
+      <div class="blog-karte-text"><h3>VO2max: Was die maximale Sauerstoffaufnahme über deine Ausdauer verrät – und was nicht</h3><div class="blog-meta"><span>31. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="laktat.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/laktat-480.webp" alt="Schwimmstart eines Triathlons in der Dämmerung, Schwimmer und Begleitboote auf dem See" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag serie-wissenschaft">Wissenschaft</span></span></div>
+      <div class="blog-karte-text"><h3>Laktat: Warum die „Milchsäure“ kein Abfallprodukt ist</h3><div class="blog-meta"><span>17. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="saisonplanung.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/saisonplanung-480.webp" alt="Hunderte Schwimmer im Morgenlicht kurz nach dem Start eines Triathlons, von oben gesehen, dahinter Begleitboote" loading="lazy" width="480" height="320"><span class="blog-tags"></span></div>
+      <div class="blog-karte-text"><h3>Saisonplanung 2027: So findest du deine Ziele für das neue Jahr</h3><div class="blog-meta"><span>10. Dezember 2026</span><span aria-hidden="true">·</span><span>7 Min.</span></div></div>
+    </a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="seiten-footer">
+    <a id="footer-impressum" href="../impressum.html">Impressum</a>
+    <a id="footer-datenschutz" href="../datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script defer src="../vendor/firebase-10.14.1/firebase-app-compat.js"></script>
+<script defer src="../vendor/firebase-10.14.1/firebase-auth-compat.js"></script>
+<script defer src="../firebase-config.js"></script>
+<script defer src="../auth.js"></script>
+<script defer src="../stats.js?v=8b948eef"></script>
+<script>
+(function () {
+  // Diese Seite ist deutsch. Gibt es die andere Fassung, wechselt DE/EN
+  // dorthin; sonst schaltet DE/EN nur die Bedienung um.
+  if (window.EE_UMLEITUNG) return;
+  var SEITE = 'de', ANDERE = 'en/nervositaet-vor-dem-start.html';
+  var T = {
+    de: { events: 'Events', clubs: 'Clubs', map: 'Karte', blog: 'Blog', back: '← Alle Beiträge', share: 'Beitrag teilen', share_text: 'Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.', copied: 'Link kopiert', imprint: 'Impressum', privacy: 'Datenschutz' },
+    en: { events: 'Events', clubs: 'Clubs', map: 'Map', blog: 'Blog', back: '← All articles', share: 'Share article', share_text: 'Found this helpful? Share it with your training partners.', copied: 'Link copied', imprint: 'Legal notice', privacy: 'Privacy' }
+  };
+  function setze(lang) {
+    try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+    var t = T[lang];
+    document.getElementById('nav-events').textContent = t.events;
+    // Nur den Text setzen – das Schildchen „new“ bleibt stehen.
+    document.getElementById('nav-clubs').firstChild.nodeValue = t.clubs;
+    document.getElementById('nav-map').textContent = t.map;
+    document.getElementById('nav-blog').textContent = t.blog;
+    document.getElementById('blog-zurueck').textContent = t.back;
+    document.getElementById('teilen-knopf').textContent = t.share;
+    document.getElementById('teilen-text').textContent = t.share_text;
+    document.getElementById('footer-impressum').textContent = t.imprint;
+    document.getElementById('footer-datenschutz').textContent = t.privacy;
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  var lang = SEITE;
+  if (!ANDERE) {
+    try { var s = localStorage.getItem('endurance-lang'); if (s === 'de' || s === 'en') lang = s; } catch (e) { /* ignorieren */ }
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () {
+    lang = b.dataset.lang;
+    if (ANDERE && lang !== SEITE) {
+      try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+      location.href = ANDERE;
+      return;
+    }
+    setze(lang);
+  }); });
+  setze(lang);
+  // Teilen: Teilen-Dialog des Geräts, sonst den Link kopieren.
+  var knopf = document.getElementById('teilen-knopf');
+  knopf.addEventListener('click', function () {
+    var daten = { title: document.title, url: location.href.split('#')[0] };
+    if (navigator.share) { navigator.share(daten).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(daten.url).then(function () {
+      knopf.textContent = T[lang].copied;
+      setTimeout(function () { knopf.textContent = T[lang].share; }, 2000);
+    }).catch(function () {});
+  });
+  // Lesefortschritt oben am Rand – nur Anzeige, nichts wird gespeichert.
+  var balken = document.getElementById('lese-balken');
+  var artikel = document.querySelector('.beitrag-spalte');
+  var geplant = false;
+  function fortschritt() {
+    geplant = false;
+    var r = artikel.getBoundingClientRect();
+    var weg = Math.min(Math.max(-r.top / Math.max(r.height - innerHeight, 1), 0), 1);
+    balken.style.transform = 'scaleX(' + weg.toFixed(3) + ')';
+  }
+  addEventListener('scroll', function () { if (!geplant) { geplant = true; requestAnimationFrame(fortschritt); } }, { passive: true });
+  fortschritt();
+})();
+</script>
+
+</body>
+</html>

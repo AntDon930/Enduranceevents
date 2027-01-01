@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-01-sylter-aprilscherzmarathon-42-2km-sylt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Sylter Aprilscherzmarathon – Marathon
+LOCATION:Sylt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://my.raceresu
+ lt.com/437186/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/437186/
+END:VEVENT
+END:VCALENDAR

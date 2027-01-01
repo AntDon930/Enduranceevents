@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-gravelride-von-der-aurach-in-den-steigerwald-60km-herzogena
+ urach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Gravelride - Von der Aurach in den Steigerwald – Gravel Ride 60 km
+LOCATION:Herzogenaurach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 60 km\nhttp://rc-herzogenau
+ rach.de/
+TRANSP:TRANSPARENT
+URL:http://rc-herzogenaurach.de/
+END:VEVENT
+END:VCALENDAR

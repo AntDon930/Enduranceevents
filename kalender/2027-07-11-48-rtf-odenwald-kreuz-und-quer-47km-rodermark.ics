@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-48-rtf-odenwald-kreuz-und-quer-47km-rodermark@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:48. RTF Odenwald kreuz und quer – RTF 47 km
+LOCATION:Rödermark\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 47 km\nhttp://www.vcfrankfu
+ rt.de
+TRANSP:TRANSPARENT
+URL:http://www.vcfrankfurt.de
+END:VEVENT
+END:VCALENDAR

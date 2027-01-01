@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-windhagen-run-and-bike-5km-windhagen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Windhagen Run and Bike – 5 km-Lauf
+LOCATION:Windhagen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 5 km\nhttps://www.windh
+ agen-run-and-bike.de/STARTSEITE-NEWS/
+TRANSP:TRANSPARENT
+URL:https://www.windhagen-run-and-bike.de/STARTSEITE-NEWS/
+END:VEVENT
+END:VCALENDAR

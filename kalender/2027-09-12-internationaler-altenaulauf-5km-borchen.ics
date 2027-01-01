@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-internationaler-altenaulauf-5km-borchen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Internationaler Altenaulauf – 5 km Lauf ab U12
+LOCATION:Borchen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://leichtathletik
+ .scborchen.de/altenaulauf/
+TRANSP:TRANSPARENT
+URL:https://leichtathletik.scborchen.de/altenaulauf/
+END:VEVENT
+END:VCALENDAR

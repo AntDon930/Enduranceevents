@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-mtb-rhein-main-cup-dexheim-x-dexheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:MTB Rhein-Main-Cup - Dexheim – Cross-Country
+LOCATION:Dexheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.mtb-rh
+ ein-main-cup.de/pages/rennen/18.09.2027-dexheim.php
+TRANSP:TRANSPARENT
+URL:https://www.mtb-rhein-main-cup.de/pages/rennen/18.09.2027-dexheim.php
+END:VEVENT
+END:VCALENDAR

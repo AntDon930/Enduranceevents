@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-05-bavarian-orienteering-festival-x-nurnberg@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Bavarian Orienteering Festival
+LOCATION:Nürnberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://munich-o-fest.de/
+TRANSP:TRANSPARENT
+URL:https://munich-o-fest.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-27-point-of-return-79h-munster@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Point of Return – Unsupported Ultracycling 79 h
+LOCATION:Münster\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 79 h\nhttps://www.pointofre
+ turn.de/
+TRANSP:TRANSPARENT
+URL:https://www.pointofreturn.de/
+END:VEVENT
+END:VCALENDAR

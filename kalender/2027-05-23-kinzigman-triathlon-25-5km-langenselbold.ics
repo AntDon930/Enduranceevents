@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-kinzigman-triathlon-25-5km-langenselbold@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Kinzigman Triathlon – Volkstriathlon 25\,5 km (0\,5 km Schwimmen /
+  20 km Rad / 5 km Laufen)
+LOCATION:Langenselbold\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.5 km\nhttps://kinzigma
+ n.wordpress.com/
+TRANSP:TRANSPARENT
+URL:https://kinzigman.wordpress.com/
+END:VEVENT
+END:VCALENDAR

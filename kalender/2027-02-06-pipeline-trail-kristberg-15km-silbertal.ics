@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-pipeline-trail-kristberg-15km-silbertal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Pipeline.Trail Kristberg
+LOCATION:Silbertal\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 15 km\nhttps://atleta.cc/e/dH
+ vr5V5dcDSt
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvr5V5dcDSt
+END:VEVENT
+END:VCALENDAR

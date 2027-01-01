@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-31-9-silvester-gravelride-radsportgemeinschaft-hann-33km-hanno
+ ver@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:9. Silvester Gravelride - Radsportgemeinschaft Hannover – Gravel R
+ ide 33 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 33 km\nhttps://radsportgeme
+ inschaft-hannover.de/events/silvester-ctf-2025-2/
+TRANSP:TRANSPARENT
+URL:https://radsportgemeinschaft-hannover.de/events/silvester-ctf-2025-2/
+END:VEVENT
+END:VCALENDAR

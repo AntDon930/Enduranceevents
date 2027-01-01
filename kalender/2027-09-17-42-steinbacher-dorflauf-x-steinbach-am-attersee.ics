@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-17-42-steinbacher-dorflauf-x-steinbach-am-attersee@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:42. Steinbacher Dorflauf
+LOCATION:Steinbach am Attersee\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.steinbacher-s
+ portverein.at/dorflauf/
+TRANSP:TRANSPARENT
+URL:https://www.steinbacher-sportverein.at/dorflauf/
+END:VEVENT
+END:VCALENDAR

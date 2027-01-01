@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-sulzbacher-mtb-bergzeitfahren-5km-malsch-sulzbach@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Sulzbacher MTB Bergzeitfahren – Hillclimb 5 km (Termin vorläufig)
+LOCATION:Malsch-Sulzbach\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Ze
+ itfahren\nLänge: 5 km\nhttp://www.rc-sulzbach.de/
+TRANSP:TRANSPARENT
+URL:http://www.rc-sulzbach.de/
+END:VEVENT
+END:VCALENDAR

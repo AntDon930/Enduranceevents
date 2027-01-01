@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-dillier-classic-gipfel-granfondo-51km-bad-zurzach@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Dillier Classic - Gipfel Granfondo – Jedermannrennen 51 km
+LOCATION:Bad Zurzach\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 51 km\nhttps://www.silvandi
+ llier.ch/dillier-classics
+TRANSP:TRANSPARENT
+URL:https://www.silvandillier.ch/dillier-classics
+END:VEVENT
+END:VCALENDAR

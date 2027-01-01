@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-marktlauf-rund-um-ruhstorf-5-2km-ruhstorf-an-der-rott@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Marktlauf Rund um Ruhstorf – 5.200 m Jugend U18 und U20\, Frauen u
+ nd Männer
+LOCATION:Ruhstorf an der Rott\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.2 km\nhttps://laruhstorf.d
+ e/veranstaltungen/#Marktlauf
+TRANSP:TRANSPARENT
+URL:https://laruhstorf.de/veranstaltungen/#Marktlauf
+END:VEVENT
+END:VCALENDAR

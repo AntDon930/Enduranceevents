@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-aquathlon-baggersee-innsbruck-1-2km-innsbruck@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Aquathlon Baggersee Innsbruck – Teambewerb mit zwei Personen
+LOCATION:Innsbruck\, Österreich
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: 1.2 km\nhttps://www.tt
+ ci.at/veranstaltungen/ikb-aquathlon-baggersee-innsbruck-24-04-2027/
+TRANSP:TRANSPARENT
+URL:https://www.ttci.at/veranstaltungen/ikb-aquathlon-baggersee-innsbruck-
+ 24-04-2027/
+END:VEVENT
+END:VCALENDAR

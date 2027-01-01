@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-29-osterlauf-langenlebarn-10km-aubad@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Osterlauf Langenlebarn – 10 km Lauf
+LOCATION:Aubad\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.time-now-
+ sports.at/osterlauf-langenlebarn-2027/
+TRANSP:TRANSPARENT
+URL:https://www.time-now-sports.at/osterlauf-langenlebarn-2027/
+END:VEVENT
+END:VCALENDAR

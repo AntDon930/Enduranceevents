@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-ilse-see-lauf-grossraschen-6-5km-grossraschen@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Ilse-See-Lauf Großräschen – 6\,5 km Lauf und Walken
+LOCATION:Großräschen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6.5 km\nhttps://www.lausitze
+ r-sportevents.de/anmeldung/anm.php?N=2027051
+TRANSP:TRANSPARENT
+URL:https://www.lausitzer-sportevents.de/anmeldung/anm.php?N=2027051
+END:VEVENT
+END:VCALENDAR

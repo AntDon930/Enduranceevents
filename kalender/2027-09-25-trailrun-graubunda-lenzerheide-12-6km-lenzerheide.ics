@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-25-trailrun-graubunda-lenzerheide-12-6km-lenzerheide@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Trailrun Graubünda Lenzerheide – Roland Arena Gams Trail 12.6 km
+LOCATION:Lenzerheide\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 12.6 km\nhttps://lenzerheide.
+ run/
+TRANSP:TRANSPARENT
+URL:https://lenzerheide.run/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-fernsehturm-steinegge-ultra-45-6km-dissen-am-teutoburger-wa
+ ld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Fernsehturm Steinegge Ultra – 45\,6 km (3 Runden\, 1.380 hm)
+LOCATION:Dissen am Teutoburger Wald\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 45.6 km\nhttps://ultra-uwe-un
+ terwegs.de/veranstaltungen/uwes-laufangebote/
+TRANSP:TRANSPARENT
+URL:https://ultra-uwe-unterwegs.de/veranstaltungen/uwes-laufangebote/
+END:VEVENT
+END:VCALENDAR

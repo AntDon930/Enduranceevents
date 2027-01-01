@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-wilde-geest-270-270km-syke-barrien@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Wilde Geest 270 – Bikepacking 270 km
+LOCATION:Syke-Barrien\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 270 km\nhttps://www.rsv-bv.
+ de/wilde-geest-270/
+TRANSP:TRANSPARENT
+URL:https://www.rsv-bv.de/wilde-geest-270/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-27-rtf-neu-anspach-41km-neu-anspach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:RTF Neu Anspach – Radmarathon 41 km
+LOCATION:Neu-Anspach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 41 km\nhttp://www.rv-anspac
+ h.de
+TRANSP:TRANSPARENT
+URL:http://www.rv-anspach.de
+END:VEVENT
+END:VCALENDAR

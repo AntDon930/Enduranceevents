@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-23-kilometre-vertical-de-fully-x-fully@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Kilomètre Vertical de Fully
+LOCATION:Fully\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://kmvertical.ch/
+TRANSP:TRANSPARENT
+URL:https://kmvertical.ch/
+END:VEVENT
+END:VCALENDAR

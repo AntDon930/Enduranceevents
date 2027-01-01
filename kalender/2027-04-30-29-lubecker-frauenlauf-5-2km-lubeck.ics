@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-30-29-lubecker-frauenlauf-5-2km-lubeck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:29. Lübecker Frauenlauf – 5\,2 km Ladies Run\, Frauen bis JG 2013\
+ , inkl. Team-Wertung
+LOCATION:Lübeck\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.2 km\nhttps://www.davengo.
+ com/event/overview/29-luebecker-frauenlauf-2027
+TRANSP:TRANSPARENT
+URL:https://www.davengo.com/event/overview/29-luebecker-frauenlauf-2027
+END:VEVENT
+END:VCALENDAR

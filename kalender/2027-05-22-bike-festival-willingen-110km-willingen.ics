@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-bike-festival-willingen-110km-willingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Bike Festival Willingen – Lange Strecke 110km
+LOCATION:Willingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 110 km\nhttps://www.b
+ ike-festival.de
+TRANSP:TRANSPARENT
+URL:https://www.bike-festival.de
+END:VEVENT
+END:VCALENDAR

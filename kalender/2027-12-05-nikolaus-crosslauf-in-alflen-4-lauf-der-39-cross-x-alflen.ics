@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-05-nikolaus-crosslauf-in-alflen-4-lauf-der-39-cross-x-alflen@a
+ ntdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Nikolaus - Crosslauf in Alflen - 4. Lauf der 39. Crosslaufserie Co
+ chem - Zell
+LOCATION:Alflen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttp://www.sportverein-alf
+ len.de
+TRANSP:TRANSPARENT
+URL:http://www.sportverein-alflen.de
+END:VEVENT
+END:VCALENDAR

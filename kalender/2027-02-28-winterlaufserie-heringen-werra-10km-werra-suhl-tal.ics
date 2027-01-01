@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-winterlaufserie-heringen-werra-10km-werra-suhl-tal@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Winterlaufserie Heringen (Werra)
+LOCATION:Werra-Suhl-Tal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://triathletensc
+ hmiede.de/Ausschreibung-13-Winterlaufserie-2027.pdf
+TRANSP:TRANSPARENT
+URL:https://triathletenschmiede.de/Ausschreibung-13-Winterlaufserie-2027.p
+ df
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,122 @@
+{
+ "thema": "Was kostet dich der zu schnelle Start?",
+ "ohne_sprecher": true,
+ "seed": 41,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/34010308/",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0251513",
+  "https://pubmed.ncbi.nlm.nih.gov/24983344/",
+  "https://journals.sagepub.com/doi/10.3233/JSA-200354"
+ ],
+ "_quellen": {
+  "smyth2021": "Smyth B (2021), PLoS One 16(5):e0251513, „How recreational marathon runners hit the wall“: über 4 Mio. Marathon-Ergebnisse; Einbruch = anhaltend deutlich langsamer in der zweiten Rennhälfte. 28 % der Männer, 17 % der Frauen brechen ein; Tempo dann relativ 0,40 (Männer) bzw. 0,37 (Frauen) langsamer als zwischen km 5 und 20; über 10,7 km (Männer) bzw. 9,6 km (Frauen); Kosten gegenüber der geschätzten aktuellen Bestzeit im Schnitt 31,5 min (Männer) und 33,2 min (Frauen). Am 25.12.2026 am Abstract (PubMed) und am Volltext (PLoS) geprüft.",
+  "ursache": "Die Studie misst den Einbruch, nicht direkt den zu schnellen Start. Dass ein schneller Beginn und der Einbruch eng zusammenhängen, berichten Berndsen, Lawlor & Smyth (2020, J Sports Analytics, „Exploring the wall in marathon running“) und Smyth (2018, J Sports Analytics 4:229–242, „Fast starters and slow finishers“, 1,7 Mio. Läufer: ein schneller Start kostet Zielzeit in allen Leistungsgruppen) – beide nur über Suchergebnis-Zusammenfassungen gelesen, die Seiten selbst waren gesperrt (403). Deshalb nennt das Reel keine Minutenzahl „je Sekunde zu schnell“.",
+  "deaner": "Deaner RO et al. (2015), Med Sci Sports Exerc 47:607–616: 91.929 Ergebnisse aus 14 US-Marathons, zweite Hälfte im Schnitt 15,6 % (Männer) bzw. 11,7 % (Frauen) langsamer – Hintergrund, nicht im Bild.",
+  "km30": "„Ab Kilometer 30“: Smyth nennt „typically after the 20-mile mark“ (32 km) als übliche Stelle; die Kurve im Bild ist eine Schemazeichnung, keine Messkurve.",
+  "faustregel": "„Die ersten fünf Kilometer bewusst langsamer als Zieltempo“ ist eine Trainer-Faustregel, kein Studienergebnis."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "DER SCHNELLE",
+   "START?"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt",
+  "deko": "tacho",
+  "tacho_text": "ZU SCHNELL",
+  "dx": -170
+ },
+ "caption": [
+  "Was kostet dich der zu schnelle Start im Marathon? 🧱",
+  "Bist du schon mal eingebrochen – bei welchem Kilometer? 👇",
+  "#marathon #marathontraining #laufen #pacing #laufwissen"
+ ],
+ "szenen": [
+  {
+   "bild": "start",
+   "titel": "ZU SCHNELL GESTARTET?",
+   "titel_g": 96,
+   "pille": "ZU SCHNELL!",
+   "pille_bei": 1.4,
+   "text": "Was kostet dich ein zu schneller Start im Marathon?"
+  },
+  {
+   "bild": "zahl",
+   "zahl": 30,
+   "vor": "> ",
+   "nach": " MIN",
+   "oben": "EIN EINBRUCH KOSTET",
+   "einheit": "IM SCHNITT",
+   "zeile": "GEGENÜBER DER EIGENEN BESTZEIT",
+   "g": 60,
+   "zaehlen": 1.0,
+   "text": "Über dreißig Minuten. So viel verlieren Läufer im Schnitt, wenn sie am Ende einbrechen."
+  },
+  {
+   "bild": "balken",
+   "oben": "SO VIELE BRECHEN EIN",
+   "oben_g": 88,
+   "balken": [
+    [
+     "MÄNNER",
+     28,
+     "28 %",
+     "coral"
+    ],
+    [
+     "FRAUEN",
+     17,
+     "17 %",
+     "blau"
+    ]
+   ],
+   "ab": [
+    0.4,
+    2.6
+   ],
+   "zeile": "4 MIO. MARATHON-ERGEBNISSE",
+   "g": 64,
+   "zeile_bei": 4.0,
+   "text": "Mehr als jeder vierte Mann bricht ein. Und jede sechste Frau. Das zeigen vier Millionen Marathon-Ergebnisse."
+  },
+  {
+   "bild": "tempoverlauf",
+   "titel": "TEMPO IM MARATHON",
+   "einbruch_km": 30,
+   "einbruch_bei": 2.4,
+   "marke": "−40 % TEMPO",
+   "marke2": "10 KM LANG",
+   "marke2_bei": 4.6,
+   "text": "Der Einbruch kommt meist ab Kilometer dreißig. Dann fällt das Tempo um vierzig Prozent. Zehn Kilometer lang.",
+   "zeile": "DIE MAUER: MEIST AB KM 30",
+   "g": 64,
+   "zeile_bei": 0.9
+  },
+  {
+   "bild": "figur",
+   "pose": "zeigen",
+   "titel": "FAUSTREGEL",
+   "blasen": [
+    "ERSTE 5 KM:",
+    "BEWUSST BREMSEN"
+   ],
+   "blasen_bei": [
+    1.2,
+    2.6
+   ],
+   "zeile": "SPART KRAFT FÜR DEN SCHLUSS",
+   "g": 72,
+   "text": "Faustregel: Lauf die ersten fünf Kilometer bewusst langsamer als dein Zieltempo."
+  },
+  {
+   "bild": "schluss",
+   "frage": "SCHON MAL EINGEBROCHEN?",
+   "g": 92,
+   "blase": "BEI KM …?",
+   "text": "Bist du schon mal eingebrochen? Bei welchem Kilometer?"
+  }
+ ]
+}

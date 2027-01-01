@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-obertrubacher-crosslauf-8-4km-obertrubach@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Obertrubacher Crosslauf – 8\,4 km Crosslauf
+LOCATION:Obertrubach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8.4 km\nhttps://spvgg-obertru
+ bach.de/ausschreibung/
+TRANSP:TRANSPARENT
+URL:https://spvgg-obertrubach.de/ausschreibung/
+END:VEVENT
+END:VCALENDAR

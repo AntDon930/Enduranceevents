@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01-neujahrslauf-heidenau-x-heidenau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neujahrslauf - Heidenau
+LOCATION:Heidenau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.heidenau.de/?
+ object=tx%2C2458.37.1&ModID=11&FID=2458.9421.1
+TRANSP:TRANSPARENT
+URL:https://www.heidenau.de/?object=tx%2C2458.37.1&ModID=11&FID=2458.9421.
+ 1
+END:VEVENT
+END:VCALENDAR

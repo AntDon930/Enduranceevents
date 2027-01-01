@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-5x-uetli-20km-zurich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:5x Uetli
+LOCATION:Zürich\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 20 km\nhttps://x-uetli.ch/ev
+ ent/5x-uetli-2027/
+TRANSP:TRANSPARENT
+URL:https://x-uetli.ch/event/5x-uetli-2027/
+END:VEVENT
+END:VCALENDAR

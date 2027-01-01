@@ -1,0 +1,203 @@
+{
+ "thema": "Laufschuhe: Wann sind sie durch? Dämpfung, 800 km, weich gegen hart",
+ "seed": 61,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/4025676/",
+  "https://pubmed.ncbi.nlm.nih.gov/31877062/",
+  "https://bjsm.bmj.com/content/early/2008/09/26/bjsm.2008.047761.full.pdf"
+ ],
+ "_quellen": {
+  "maschine": "Cook SD, Kester MA, Brunet ME (1985), Am J Sports Med 13(4):248-253: im Maschinentest nach 50 Meilen (rund 80 km) noch etwa 75 % der anfänglichen Stoßdämpfung, nach 100–150 Meilen etwa 67 %. Am 14.12.2026 am PubMed-Eintrag geprüft. Schuhe von 1985 – heutige Schäume können sich anders verhalten.",
+  "fuss": "Dieselbe Arbeit: von Freiwilligen im Training getragene Schuhe hatten nach 500 Meilen (rund 800 km) noch etwa 70 %; kein Unterschied nach Preis oder Modell.",
+  "ausgleich": "Kong PW, Candelaria NG, Smith DR (2009), Br J Sports Med 43:745-749: 24 Läufer, 200 Meilen (rund 320 km) im selben Paar; Standzeit und Gelenkwinkel änderten sich, die äußeren Kräfte laut Zusammenfassung nicht („maintain constant external loads“ – aus dem Gedächtnis, die Websuche am 14.12.2026 zeigte nur die Kinematik). Deshalb sagt das Reel seit dem 20.12.2026 nur noch, dass sich der Schritt anpasst – der Satz „Die Belastung bleibt gleich“ ist gestrichen.",
+  "verletzung": "Malisoux L et al. (2020), Am J Sports Med 48(2):473-480: 848 Freizeitläufer, zufällig weiche oder härtere Schuhe, 6 Monate; in härteren Schuhen höheres Verletzungsrisiko (SHR 1,52; 95 %-KI 1,07–2,16). Der Schutz der weicheren Dämpfung zeigte sich nur bei LEICHTEREN Läufern (SHR 1,80), bei schwereren nicht (1,23, nicht signifikant). Deshalb im Reel KEINE Aussage über schwere Läufer. Die Pflaster im Bild (2 gegen 3) stehen für das Verhältnis, nicht für Zahlen. Neue Schuhe verschiedener Härte – kein direkter Beleg für abgelaufene Schuhe.",
+  "faustregel": "„800 km“ ist eine verbreitete Faustregel; die Anzeichen (hart, platt, es zwickt) sind Erfahrungswerte, keine Messung.",
+  "anlass": "14.12.2026, vom Nutzer: Bildschirmfotos eines fremden Reels zum Thema („Bitte hier ein Video dazu schneiden“). Eigenes Skript, eigene Szenen und Farben; nichts übernommen außer dem Thema und den öffentlich zugänglichen Studien. Sprecher: Aaron (20.12.2026)."
+ },
+ "cover": {
+  "titel": [
+   "WANN SIND",
+   "LAUFSCHUHE",
+   "DURCH?"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "denken",
+  "deko": "schuh",
+  "dx": -150,
+  "schuh_dx": 240,
+  "schuh_b": 460
+ },
+ "caption": [
+  "Wann sind Laufschuhe durch? 👟",
+  "Wie viele Kilometer haben deine Schuhe? 👇",
+  "#laufschuhe #laufen #lauftraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "pruefstand",
+   "text": "Schon nach achtzig Kilometern verliert ein Laufschuh ein Viertel seiner Dämpfung. Zumindest an der Maschine.",
+   "teile": [
+    [
+     0.0,
+     4.03,
+     11
+    ],
+    [
+     4.03,
+     5.27,
+     4
+    ]
+   ],
+   "start_bei": 0.3,
+   "lauf_dauer": 2.6,
+   "pille_bei": 2.8
+  },
+  {
+   "bild": "schuhkm",
+   "text": "Am Fuß echter Läufer hielt er länger: Nach achthundert Kilometern waren noch siebzig Prozent übrig. Egal, ob teuer oder günstig.",
+   "teile": [
+    [
+     5.27,
+     7.21,
+     7
+    ],
+    [
+     7.21,
+     10.5,
+     8
+    ],
+    [
+     10.5,
+     12.16,
+     5
+    ]
+   ],
+   "start_bei": 1.94,
+   "lauf_dauer": 2.4,
+   "preis_bei": 5.23
+  },
+  {
+   "bild": "ausgleich",
+   "text": "Und dein Körper gleicht aus: Lässt die Dämpfung nach, passt du deinen Schritt an.",
+   "teile": [
+    [
+     12.16,
+     13.68,
+     5
+    ],
+    [
+     13.68,
+     15.68,
+     9
+    ]
+   ],
+   "rechts": "DEIN SCHRITT",
+   "gleich": "PASST SICH AN",
+   "gleich_bei": 2.52,
+   "zeile_bei": 2.72,
+   "start_bei": 0.3,
+   "dauer_platt": 2.0
+  },
+  {
+   "bild": "weichhart",
+   "text": "Trotzdem: Bei über achthundert Läufern gab es in härteren Schuhen mehr Verletzungen.",
+   "teile": [
+    [
+     15.68,
+     16.32,
+     1
+    ],
+    [
+     16.32,
+     19.91,
+     11
+    ]
+   ]
+  },
+  {
+   "bild": "luftmerk",
+   "titel": "800 KM",
+   "eintraege": [
+    "FAUSTREGEL",
+    "KEIN VERFALLSDATUM"
+   ],
+   "g": 88,
+   "text": "Achthundert Kilometer sind also eine Faustregel, kein Verfallsdatum.",
+   "teile": [
+    [
+     19.91,
+     22.43,
+     6
+    ],
+    [
+     22.43,
+     23.62,
+     2
+    ]
+   ]
+  },
+  {
+   "bild": "schuhcheck",
+   "text": "Fühlt sich die Sohle hart und platt an, oder zwickt es plötzlich: tauschen.",
+   "teile": [
+    [
+     23.62,
+     26.77,
+     12
+    ],
+    [
+     26.77,
+     27.33,
+     1
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "WIE VIELE KM?",
+   "g": 120,
+   "blase": "DEINE SCHUHE?",
+   "blase_g": 80,
+   "text": "Wie viele Kilometer haben deine Schuhe?",
+   "teile": [
+    [
+     27.33,
+     29.1,
+     6
+    ]
+   ]
+  }
+ ],
+ "stimme": "noch ohne Sprecher (nur Beat) – nächster Sprecher laut Wechsel: Dennis",
+ "zeiten": [
+  [
+   0.0,
+   5.27
+  ],
+  [
+   5.27,
+   12.16
+  ],
+  [
+   12.16,
+   15.68
+  ],
+  [
+   15.68,
+   19.91
+  ],
+  [
+   19.91,
+   23.62
+  ],
+  [
+   23.62,
+   27.33
+  ],
+  [
+   27.33,
+   30.22
+  ]
+ ]
+}

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-tubingen-fast-10k-10km-tubingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Tübingen fast 10K
+LOCATION:Tübingen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://lav-tuebingen
+ .com/events/tuebingen-fast-10k
+TRANSP:TRANSPARENT
+URL:https://lav-tuebingen.com/events/tuebingen-fast-10k
+END:VEVENT
+END:VCALENDAR

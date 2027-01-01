@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-07-25-gondo-marathon-84km-gondo@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:25. Gondo Marathon – Doppelmarathon 84 km
+LOCATION:Gondo\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 84 km\nhttps://gondoevent.ch/
+TRANSP:TRANSPARENT
+URL:https://gondoevent.ch/
+END:VEVENT
+END:VCALENDAR

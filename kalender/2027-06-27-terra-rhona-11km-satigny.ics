@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-terra-rhona-11km-satigny@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Terra Rhona – Strecke über 11 km für Personen ab 16 Jahren
+LOCATION:Satigny\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 11 km\nhttps://terra-rhona.c
+ h/accueil/
+TRANSP:TRANSPARENT
+URL:https://terra-rhona.ch/accueil/
+END:VEVENT
+END:VCALENDAR

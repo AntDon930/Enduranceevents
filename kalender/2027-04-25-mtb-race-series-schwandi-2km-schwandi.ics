@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-mtb-race-series-schwandi-2km-schwandi@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:MTB Race Series Schwändi – Cross-Country 2 km
+LOCATION:Schwändi\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 2 km\nhttps://mtbrace
+ series.ch/schwaendi/
+TRANSP:TRANSPARENT
+URL:https://mtbraceseries.ch/schwaendi/
+END:VEVENT
+END:VCALENDAR

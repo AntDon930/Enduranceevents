@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-brevet-600-schwarzwald-nancy-600km-stuttgart@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Brevet 600 - Schwarzwald - Nancy – Brevet 600 km
+LOCATION:Stuttgart\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 600 km\nhttp://ara-schoenbu
+ ch.de/
+TRANSP:TRANSPARENT
+URL:http://ara-schoenbuch.de/
+END:VEVENT
+END:VCALENDAR

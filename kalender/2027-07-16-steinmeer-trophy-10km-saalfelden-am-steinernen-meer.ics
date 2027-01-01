@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-16-steinmeer-trophy-10km-saalfelden-am-steinernen-meer@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270718
+SUMMARY:Steinmeer Trophy
+LOCATION:Saalfelden am Steinernen Meer\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://steinmeertrop
+ hy.at/
+TRANSP:TRANSPARENT
+URL:https://steinmeertrophy.at/
+END:VEVENT
+END:VCALENDAR

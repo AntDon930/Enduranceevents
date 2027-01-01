@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-19-team-run-landkreis-leipzig-5km-borna@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Team Run Landkreis Leipzig
+LOCATION:Borna\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.neuseenspo
+ rt.de/ausschreibung-team-run-lkl
+TRANSP:TRANSPARENT
+URL:https://www.neuseensport.de/ausschreibung-team-run-lkl
+END:VEVENT
+END:VCALENDAR

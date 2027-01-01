@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-57-int-lustenauer-crosslaufserie-5-lauf-12km-lustenau@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:57. Int. Lustenauer Crosslaufserie - 5. Lauf – Langdistanz 12 km
+LOCATION:Lustenau\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 12 km\nhttps://www.tslustenau
+ .at/crosslaufserie-2026/
+TRANSP:TRANSPARENT
+URL:https://www.tslustenau.at/crosslaufserie-2026/
+END:VEVENT
+END:VCALENDAR

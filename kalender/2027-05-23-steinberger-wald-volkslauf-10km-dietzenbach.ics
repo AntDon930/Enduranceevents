@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-steinberger-wald-volkslauf-10km-dietzenbach@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Steinberger Wald-Volkslauf
+LOCATION:Dietzenbach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://sc-steinberg-
+ langlauf.de/volkslauf/
+TRANSP:TRANSPARENT
+URL:https://sc-steinberg-langlauf.de/volkslauf/
+END:VEVENT
+END:VCALENDAR

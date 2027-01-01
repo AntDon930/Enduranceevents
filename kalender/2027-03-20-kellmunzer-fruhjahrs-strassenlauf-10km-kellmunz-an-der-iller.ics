@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-kellmunzer-fruhjahrs-strassenlauf-10km-kellmunz-an-der-ille
+ r@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Kellmünzer Frühjahrs Straßenlauf
+LOCATION:Kellmünz an der Iller\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://laufportal.sp
+ ortprogramme.org/event/aa0e61c4-31e5-4ff2-a539-0a4a24bdf81a
+TRANSP:TRANSPARENT
+URL:https://laufportal.sportprogramme.org/event/aa0e61c4-31e5-4ff2-a539-0a
+ 4a24bdf81a
+END:VEVENT
+END:VCALENDAR

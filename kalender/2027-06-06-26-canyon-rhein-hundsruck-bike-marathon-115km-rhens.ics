@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-26-canyon-rhein-hundsruck-bike-marathon-115km-rhens@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:26. CANYON-Rhein-Hundsrück-Bike-Marathon – RTF 115 km
+LOCATION:Rhens\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 115 km\nhttps://www.mtb-rhe
+ ns.de
+TRANSP:TRANSPARENT
+URL:https://www.mtb-rhens.de
+END:VEVENT
+END:VCALENDAR

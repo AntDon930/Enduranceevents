@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-rtf-taler-und-hohen-46km-lohmar@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:RTF 'Täler und Höhen' – RTF 46 km
+LOCATION:Lohmar\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 46 km\nhttps://rtvlohmar.de
+ /unsere-rtf-taeler-und-hoehen/
+TRANSP:TRANSPARENT
+URL:https://rtvlohmar.de/unsere-rtf-taeler-und-hoehen/
+END:VEVENT
+END:VCALENDAR

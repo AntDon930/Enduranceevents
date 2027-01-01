@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-auffahrtslauf-st-gallen-21-1km-st-gallen@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Auffahrtslauf St. Gallen – Halbmarathon
+LOCATION:St. Gallen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://auffahrtsla
+ uf.ch/
+TRANSP:TRANSPARENT
+URL:https://auffahrtslauf.ch/
+END:VEVENT
+END:VCALENDAR

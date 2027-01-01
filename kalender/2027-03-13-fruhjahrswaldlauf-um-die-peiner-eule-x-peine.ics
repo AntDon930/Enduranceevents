@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-fruhjahrswaldlauf-um-die-peiner-eule-x-peine@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Frühjahrswaldlauf um die Peiner Eule
+LOCATION:Peine\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.lgpeinerland.
+ de/termine/fruehjahrswaldlauf-um-den-eulepokal-copy/
+TRANSP:TRANSPARENT
+URL:https://www.lgpeinerland.de/termine/fruehjahrswaldlauf-um-den-eulepoka
+ l-copy/
+END:VEVENT
+END:VCALENDAR

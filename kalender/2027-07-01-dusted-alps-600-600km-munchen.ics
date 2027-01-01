@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-01-dusted-alps-600-600km-munchen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:dusted Alps 600 – Bikepacking dusted Alps 600 600 km
+LOCATION:München\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 600 km\nhttps://www.dustand
+ distance.cc/dusted-alps
+TRANSP:TRANSPARENT
+URL:https://www.dustanddistance.cc/dusted-alps
+END:VEVENT
+END:VCALENDAR

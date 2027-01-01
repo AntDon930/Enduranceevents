@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-arnstadter-bach-ultra-60km-arnstadt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Arnstädter Bach-Ultra
+LOCATION:Arnstadt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 60 km\nhttps://timing.sporti
+ dent.com/meldung/entries.php?wkid=20270828639508&sprache=de
+TRANSP:TRANSPARENT
+URL:https://timing.sportident.com/meldung/entries.php?wkid=20270828639508&
+ sprache=de
+END:VEVENT
+END:VCALENDAR

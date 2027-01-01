@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-neujahrslauf-wallendorf-5km-wallendorf-luppe@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Neujahrslauf - Wallendorf
+LOCATION:Wallendorf (Luppe)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lg-mersebu
+ rg.de/Laufszene/Termine/2027-01-02-Neujahrslauf.png
+TRANSP:TRANSPARENT
+URL:https://www.lg-merseburg.de/Laufszene/Termine/2027-01-02-Neujahrslauf.
+ png
+END:VEVENT
+END:VCALENDAR

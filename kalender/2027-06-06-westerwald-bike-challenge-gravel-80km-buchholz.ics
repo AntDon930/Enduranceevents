@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-westerwald-bike-challenge-gravel-80km-buchholz@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Westerwald Bike Challenge Gravel – Gravel Ride 80 km
+LOCATION:Buchholz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 80 km\nhttps://rsc-buchholz
+ .de/
+TRANSP:TRANSPARENT
+URL:https://rsc-buchholz.de/
+END:VEVENT
+END:VCALENDAR

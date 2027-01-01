@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-04-hoch-firmenlauf-6km-ortenaukreis@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Hoch³ Firmenlauf
+LOCATION:Ortenaukreis\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.hoch3-gro.
+ de/hoch3-lauf
+TRANSP:TRANSPARENT
+URL:https://www.hoch3-gro.de/hoch3-lauf
+END:VEVENT
+END:VCALENDAR

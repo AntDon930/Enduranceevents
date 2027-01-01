@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-zwickauer-stadtlauf-10km-zwickau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Zwickauer Stadtlauf
+LOCATION:Zwickau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://sv-vorwaerts-
+ zwickau.de/events/17-sparkassen-stadtlauf/?occurrence=2027-05-02
+TRANSP:TRANSPARENT
+URL:https://sv-vorwaerts-zwickau.de/events/17-sparkassen-stadtlauf/?occurr
+ ence=2027-05-02
+END:VEVENT
+END:VCALENDAR

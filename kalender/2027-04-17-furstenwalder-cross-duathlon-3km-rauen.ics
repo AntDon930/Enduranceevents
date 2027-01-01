@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-furstenwalder-cross-duathlon-3km-rauen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Fürstenwalder Cross-Duathlon – 6\,0 - 18\,0 - 3\,0 km
+LOCATION:Rauen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 3 km\nhttps://tv-fuerst
+ enwalde.org/ausschreibung-cross-duathlon/
+TRANSP:TRANSPARENT
+URL:https://tv-fuerstenwalde.org/ausschreibung-cross-duathlon/
+END:VEVENT
+END:VCALENDAR

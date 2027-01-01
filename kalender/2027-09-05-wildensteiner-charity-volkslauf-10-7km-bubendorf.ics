@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-wildensteiner-charity-volkslauf-10-7km-bubendorf@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Wildensteiner Charity Volkslauf – Lauf 10\,7 km
+LOCATION:Bubendorf\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: 10.7 km\nhttp://ww
+ w.lc-wildenstein.ch/charity_volkslauf
+TRANSP:TRANSPARENT
+URL:http://www.lc-wildenstein.ch/charity_volkslauf
+END:VEVENT
+END:VCALENDAR

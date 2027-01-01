@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-altmuhltal-panoramalauf-30km-kratzmuhle@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Altmühltal Panoramalauf
+LOCATION:Kratzmühle\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 30 km\nhttps://altmuehltal-b
+ ewegt.de/panoramalauf/
+TRANSP:TRANSPARENT
+URL:https://altmuehltal-bewegt.de/panoramalauf/
+END:VEVENT
+END:VCALENDAR

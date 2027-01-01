@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-go-halbmarathon-saarbrucken-21-1km-saarbrucken@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:GO Halbmarathon Saarbrücken – Halbmarathon
+LOCATION:Saarbrücken\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://saar05-leic
+ htathletik.de/event/21-go-halbmarathon-14-03-2027/
+TRANSP:TRANSPARENT
+URL:https://saar05-leichtathletik.de/event/21-go-halbmarathon-14-03-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-4-hannover-96-young-swim-run-3-5km-hannover@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:4. Hannover 96 YOUNG SWIM&RUN
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 3.5 km\nhttp://www.hanno
+ ver96.de/verein/abteilungen
+TRANSP:TRANSPARENT
+URL:http://www.hannover96.de/verein/abteilungen
+END:VEVENT
+END:VCALENDAR

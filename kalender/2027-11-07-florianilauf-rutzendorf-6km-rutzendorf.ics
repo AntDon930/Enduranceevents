@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-07-florianilauf-rutzendorf-6km-rutzendorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Florianilauf Rutzendorf – 6 km für Erwachsene
+LOCATION:Rutzendorf\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://grossenzersdor
+ f.sportunion.at/wp-content/uploads/Terminuebersicht-2027-A0.pdf
+TRANSP:TRANSPARENT
+URL:https://grossenzersdorf.sportunion.at/wp-content/uploads/Terminuebersi
+ cht-2027-A0.pdf
+END:VEVENT
+END:VCALENDAR

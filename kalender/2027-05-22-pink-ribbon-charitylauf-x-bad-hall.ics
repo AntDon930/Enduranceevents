@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-pink-ribbon-charitylauf-x-bad-hall@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Pink Ribbon Charitylauf – Spendenlauf\, Runde ca. 1 km\, freie Dau
+ er (9:30–13:30 Uhr)
+LOCATION:Bad Hall\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: -\nhttps://pinkrib
+ bonlauf.com/
+TRANSP:TRANSPARENT
+URL:https://pinkribbonlauf.com/
+END:VEVENT
+END:VCALENDAR

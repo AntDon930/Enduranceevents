@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-eichelsbacher-neujahrslauf-5km-eichelsbach@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Eichelsbacher Neujahrslauf
+LOCATION:Eichelsbach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://fc-eichelsbach
+ .de/2026/2-eichelsbacher-neujahrslauf/
+TRANSP:TRANSPARENT
+URL:https://fc-eichelsbach.de/2026/2-eichelsbacher-neujahrslauf/
+END:VEVENT
+END:VCALENDAR

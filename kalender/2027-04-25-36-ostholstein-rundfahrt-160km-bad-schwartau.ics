@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-36-ostholstein-rundfahrt-160km-bad-schwartau@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:36. Ostholstein-Rundfahrt – RTF 160 km
+LOCATION:Bad Schwartau\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 160 km\nhttps://www.rst-lue
+ beck.de
+TRANSP:TRANSPARENT
+URL:https://www.rst-luebeck.de
+END:VEVENT
+END:VCALENDAR

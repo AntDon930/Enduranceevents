@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-04-berliner-nikolauslauf-42-2km-krumme-lanke@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Berliner Nikolauslauf – Achtel Marathon Jahrgänge 1924 bis 2014
+LOCATION:Krumme Lanke\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.berline
+ r-nikolauslauf.com/startseite/
+TRANSP:TRANSPARENT
+URL:https://www.berliner-nikolauslauf.com/startseite/
+END:VEVENT
+END:VCALENDAR

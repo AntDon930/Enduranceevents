@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-01-bipper-laufcup-niederbipp-8km-niederbipp@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Bipper Laufcup Niederbipp
+LOCATION:Niederbipp\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://bipperlaufcup.
+ lgniederbipp.ch/
+TRANSP:TRANSPARENT
+URL:https://bipperlaufcup.lgniederbipp.ch/
+END:VEVENT
+END:VCALENDAR

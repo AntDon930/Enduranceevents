@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-lengerich-teuto-ride-rtf-durch-das-tecklenburger-78km-lenge
+ rich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Lengerich Teuto-Ride RTF durch das Tecklenburger Land - TMT – RTF 
+ 78 km
+LOCATION:Lengerich\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 78 km\nhttps://www.rsv-conc
+ ordia-lengerich.de
+TRANSP:TRANSPARENT
+URL:https://www.rsv-concordia-lengerich.de
+END:VEVENT
+END:VCALENDAR

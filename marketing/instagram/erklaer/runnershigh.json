@@ -1,0 +1,112 @@
+{
+ "thema": "Runner's High: Es sind nicht die Endorphine",
+ "ohne_sprecher": true,
+ "seed": 61,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/33582575/",
+  "https://pubmed.ncbi.nlm.nih.gov/26438875/",
+  "https://pubmed.ncbi.nlm.nih.gov/35081831/",
+  "https://www.scientificamerican.com/article/new-brain-effects-behind-runner-s-high/"
+ ],
+ "_quellen": {
+  "versuch": "Siebers M, Biedermann SV, Bindila L, Lutz B, Fuss J (2021), Psychoneuroendocrinology 126:105173 (UKE Hamburg): doppelblind, randomisiert, placebokontrolliert, N = 63; 45 min Laufen auf dem Laufband in moderater Intensität gegen Gehen; Laufen → mehr Euphorie, weniger Angst, höhere Plasmaspiegel der Endocannabinoide Anandamid und 2-AG. Der Opioid-Blocker Naltrexon verhinderte weder Euphorie noch Angstlösung noch den Anstieg; der Anteil mit Runner's High war in beiden Gruppen vergleichbar. „Die Hälfte bekam einen Blocker“ = Naltrexon gegen Placebo.",
+  "schranke": "Fuss J et al. (2015), PNAS 112:13105–13108 (Mäuse): Angstlösung und Schmerzdämpfung nach dem Laufen hängen an Cannabinoid-Rezeptoren, nicht an Opioid-Rezeptoren. Dass Endorphine (große, wasserlösliche Peptide) die Blut-Hirn-Schranke nicht passieren, Anandamid (fettlöslich) schon: Fuss in Scientific American 2015 und in den Einleitungen beider Arbeiten.",
+  "vorsicht": "Beim Menschen ist die Beteiligung der Endocannabinoide plausibel, aber nicht bewiesen (Siebers et al. 2022, Neuroscientist, „Evidence and Open Questions“) – deshalb im Reel „der beste Kandidat“. Die Zeichnung der Schranke ist schematisch. 45 Minuten sind die Dauer des Versuchs, keine Mindestdauer."
+ },
+ "cover": {
+  "titel": [
+   "RUNNER'S HIGH:",
+   "KEINE",
+   "ENDORPHINE"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "jubeln",
+  "deko": "molekuele",
+  "hoehe": 640
+ },
+ "caption": [
+  "Runner's High: Es sind nicht die Endorphine 🧠",
+  "Hattest du schon mal ein Runner's High? 👇",
+  "#runnershigh #laufen #lauftraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "kopf",
+   "titel": "RUNNER'S HIGH",
+   "frage": "ENDORPHINE?",
+   "falsch": "FALSCHE SPUR",
+   "frage_bei": 0.5,
+   "falsch_bei": 2.0,
+   "text": "Das Runner's High kommt nicht von Endorphinen."
+  },
+  {
+   "bild": "schranke",
+   "titel": "ENDORPHINE: ZU GROSS",
+   "titel_g": 84,
+   "gross": true,
+   "zeile": "KOMMEN NICHT INS GEHIRN",
+   "zeile_bei": 3.0,
+   "text": "Endorphine sind große Moleküle. Die Blut-Hirn-Schranke lässt sie gar nicht ins Gehirn."
+  },
+  {
+   "bild": "versuch",
+   "titel": "DER VERSUCH",
+   "marken": [
+    "63 LÄUFER",
+    "45 MINUTEN"
+   ],
+   "marken_bei": 1.0,
+   "gruppen_bei": 4.0,
+   "text": "In Hamburg liefen dreiundsechzig Menschen fünfundvierzig Minuten. Bei der Hälfte waren die Endorphine blockiert."
+  },
+  {
+   "bild": "versuch",
+   "titel": "DAS ERGEBNIS",
+   "marken": [
+    "63 LÄUFER",
+    "45 MINUTEN"
+   ],
+   "marken_bei": -5,
+   "ergebnis": true,
+   "ergebnis_bei": 0.5,
+   "zeile": "BEI BEIDEN GLEICH OFT",
+   "zeile_bei": 2.2,
+   "text": "Das Hochgefühl kam trotzdem. In beiden Gruppen gleich oft."
+  },
+  {
+   "bild": "schranke",
+   "titel": "ENDOCANNABINOIDE",
+   "titel_g": 84,
+   "klein": true,
+   "klein_bei": 1.0,
+   "zeile": "KLEIN UND FETTLÖSLICH",
+   "zeile_bei": 3.6,
+   "zeile2": "SCHLÜPFEN DURCH",
+   "zeile2_bei": 5.4,
+   "text": "Der beste Kandidat: Endocannabinoide. Körpereigene Stoffe, klein und fettlöslich. Sie schlüpfen durch."
+  },
+  {
+   "bild": "luftmerk",
+   "titel": "MERK DIR",
+   "eintraege": [
+    "NICHT ENDORPHINE",
+    "SONDERN ENDOCANNABINOIDE"
+   ],
+   "g": 80,
+   "bei": [
+    0.6,
+    2.0
+   ],
+   "text": "Merk dir: Dein Hoch macht der Körper selbst. Nur nicht mit Endorphinen."
+  },
+  {
+   "bild": "schluss",
+   "frage": "SCHON MAL ERLEBT?",
+   "g": 118,
+   "blase": "RUNNER'S HIGH?",
+   "blase_g": 84,
+   "text": "Hattest du schon mal ein Runner's High?"
+  }
+ ]
+}

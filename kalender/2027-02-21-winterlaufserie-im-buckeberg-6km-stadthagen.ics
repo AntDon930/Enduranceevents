@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-winterlaufserie-im-buckeberg-6km-stadthagen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Winterlaufserie im Bückeberg – 6 km für Laufen und Walking
+LOCATION:Stadthagen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://tsv-eintracht-
+ bueckeberge.de/lauf-und-walkingtreff/#Winterlauf
+TRANSP:TRANSPARENT
+URL:https://tsv-eintracht-bueckeberge.de/lauf-und-walkingtreff/#Winterlauf
+END:VEVENT
+END:VCALENDAR

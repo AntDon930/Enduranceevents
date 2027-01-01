@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-spatsommercross-70km-borchen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Spätsommercross – Gravel Ride 70 km
+LOCATION:Borchen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 70 km\nhttps://rad-treff-bo
+ rchen.de
+TRANSP:TRANSPARENT
+URL:https://rad-treff-borchen.de
+END:VEVENT
+END:VCALENDAR

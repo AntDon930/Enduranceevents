@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-06-abendlauf-wengen-8km-lauterbrunnen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Abendlauf Wengen
+LOCATION:Lauterbrunnen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8 km\nhttps://trackmaxx.ch/r
+ egistration/?race=alw27-2
+TRANSP:TRANSPARENT
+URL:https://trackmaxx.ch/registration/?race=alw27-2
+END:VEVENT
+END:VCALENDAR

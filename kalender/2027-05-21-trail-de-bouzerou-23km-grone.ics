@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-21-trail-de-bouzerou-23km-grone@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270523
+SUMMARY:Trail de Bouzerou
+LOCATION:Grône\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 23 km\nhttps://www.mso.swiss/
+ events/2611-trail-de-bouzerou-raiffeisen
+TRANSP:TRANSPARENT
+URL:https://www.mso.swiss/events/2611-trail-de-bouzerou-raiffeisen
+END:VEVENT
+END:VCALENDAR

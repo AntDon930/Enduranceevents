@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-bruchsaler-hoffnungslauf-x-bruchsal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Bruchsaler Hoffnungslauf
+LOCATION:Bruchsal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.caritas-bruch
+ sal.de/spendenundengagieren/hoffnungslauf/hoffnungslauf.aspx
+TRANSP:TRANSPARENT
+URL:https://www.caritas-bruchsal.de/spendenundengagieren/hoffnungslauf/hof
+ fnungslauf.aspx
+END:VEVENT
+END:VCALENDAR

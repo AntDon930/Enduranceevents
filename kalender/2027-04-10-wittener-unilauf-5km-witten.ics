@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-wittener-unilauf-5km-witten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Wittener Unilauf
+LOCATION:Witten\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.uni-wh.de/
+ campus/wittener-unilauf
+TRANSP:TRANSPARENT
+URL:https://www.uni-wh.de/campus/wittener-unilauf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-17-marathon-neuchatel-21-1km-neuchatel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Marathon Neuchâtel – Semi-marathon 21.1 km
+LOCATION:Neuchâtel\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://marathonneu
+ chatel.ch
+TRANSP:TRANSPARENT
+URL:https://marathonneuchatel.ch
+END:VEVENT
+END:VCALENDAR

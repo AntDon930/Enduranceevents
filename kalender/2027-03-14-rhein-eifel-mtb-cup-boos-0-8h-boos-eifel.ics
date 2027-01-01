@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-rhein-eifel-mtb-cup-boos-0-8h-boos-eifel@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Rhein-Eifel-MTB-Cup Boos – Cross-Country 2.5 km
+LOCATION:Boos / Eifel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 45 min\nhttps://www.r
+ hein-eifel-mtb-cup.de/veranstalter/fbi-sv-boos
+TRANSP:TRANSPARENT
+URL:https://www.rhein-eifel-mtb-cup.de/veranstalter/fbi-sv-boos
+END:VEVENT
+END:VCALENDAR

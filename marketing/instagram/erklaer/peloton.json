@@ -1,0 +1,153 @@
+{
+ "thema": "Was bringt Windschatten im Peloton?",
+ "ohne_sprecher": true,
+ "seed": 52,
+ "quellen": [
+  "https://doi.org/10.1016/j.jweia.2018.06.011",
+  "https://www.sciencedaily.com/releases/2018/07/180711105539.htm",
+  "https://research.tue.nl/en/publications/aerodynamic-drag-in-cycling-pelotons-new-insights-by-cfd-simulati"
+ ],
+ "_quellen": {
+  "blocken": "Blocken B et al. (2018), J Wind Eng Ind Aerodyn 179:319–337, „Aerodynamic drag in cycling pelotons: New insights by CFD simulation and wind tunnel testing“: Strömungssimulation, geprüft an vier Windkanal-Versuchen, einer davon mit einem Feld aus 121 Modellen. Pressemitteilung (Elsevier/TU Eindhoven, ScienceDaily 11.07.2018): mitten im Feld nur 5–10 % des Luftwiderstands eines Einzelfahrers, in der Mitte und hinten etwa 5–7 %; frühere Schätzungen aus kleinen Gruppen: 50–70 %; „als führe man 12 bis 15 km/h in einem Feld, das 54 km/h fährt“. Am 25.12.2026 an der Pressemitteilung geprüft, der Volltext lag nicht vor.",
+  "karte": "Die Farben der einzelnen Fahrer im Bild sind eine schematische Verteilung (vorn viel, Mitte/hinten wenig), keine Werte je Platz aus der Studie. Beschriftet sind nur die belegten Zahlen. Im Bild steht ein Feld aus 31 Fahrern, nicht 121.",
+  "watt": "Keine Watt-Angabe: Sie hinge von Tempo, Fahrer und Rollwiderstand ab und stünde nicht in der Quelle – stattdessen der Tempo-Vergleich aus der Pressemitteilung.",
+  "ausreisser": "„Deshalb kommen Ausreißer so selten durch“ ist die Deutung der Pressemitteilung, kein Messwert."
+ },
+ "cover": {
+  "titel": [
+   "WAS BRINGT",
+   "WINDSCHATTEN",
+   "IM PELOTON?"
+  ],
+  "hervor": 1,
+  "farbe": "blau",
+  "figur": "radler",
+  "dx": -140,
+  "deko": "feld",
+  "feld_dx": 340,
+  "feld_dy": -40,
+  "feld_n": 21,
+  "hoehe": 560
+ },
+ "caption": [
+  "Was bringt Windschatten im Peloton wirklich? 🚴",
+  "Fährst du lieber vorne im Wind oder versteckst du dich im Feld? 👇",
+  "#rennrad #radsport #windschatten #peloton #radtraining"
+ ],
+ "szenen": [
+  {
+   "bild": "peloton",
+   "modus": "frage",
+   "titel": "WAS BRINGT WINDSCHATTEN?",
+   "titel_g": 88,
+   "text": "Was bringt Windschatten im Peloton wirklich?"
+  },
+  {
+   "bild": "peloton",
+   "modus": "alt",
+   "titel": "FRÜHER GEDACHT",
+   "marken": [
+    [
+     "50–70 % BLEIBEN",
+     540,
+     1490,
+     2.4,
+     "gelb"
+    ]
+   ],
+   "text": "Lange hieß es: Im Feld bleibt mehr als die Hälfte des Luftwiderstands."
+  },
+  {
+   "bild": "peloton",
+   "modus": "karte",
+   "titel": "121 FAHRER IM WINDKANAL",
+   "titel_g": 76,
+   "farbe_bei": 0.6,
+   "marken": [
+    [
+     "VORNE: AM MEISTEN WIND",
+     540,
+     566,
+     2.0,
+     "coral"
+    ],
+    [
+     "MITTE & HINTEN: NUR 5–10 %",
+     540,
+     1490,
+     3.9,
+     "gruen"
+    ]
+   ],
+   "text": "Dann kamen hunderteinundzwanzig Fahrer in den Windkanal. Mitten im Feld und hinten bleiben nur fünf bis zehn Prozent."
+  },
+  {
+   "bild": "tachos",
+   "oben": [
+    "DAS FELD FÄHRT",
+    54,
+    "54"
+   ],
+   "unten": [
+    "FÜR DICH FÜHLT ES SICH AN WIE",
+    15,
+    "12–15"
+   ],
+   "unten_bei": 3.3,
+   "text": "Das Feld fährt vierundfünfzig Kilometer pro Stunde. Für dich fühlt es sich an wie zwölf bis fünfzehn."
+  },
+  {
+   "bild": "peloton",
+   "modus": "solo",
+   "titel": "DER AUSREISSER",
+   "solo_y": 640,
+   "feld_oben": 900,
+   "feld_abstand": 78,
+   "marken": [
+    [
+     "ALLEIN: 100 %",
+     850,
+     640,
+     2.4,
+     "coral"
+    ],
+    [
+     "IM FELD: 5–10 %",
+     850,
+     915,
+     3.2,
+     "gruen"
+    ]
+   ],
+   "text": "Deshalb kommen Ausreißer so selten durch. Vorne allein zahlst du voll."
+  },
+  {
+   "bild": "peloton",
+   "modus": "karte",
+   "titel": "MERK DIR",
+   "farbe_bei": -2,
+   "ring_bei": 1.2,
+   "ring_reihen": [
+    3,
+    7
+   ],
+   "marken": [
+    [
+     "BESTER PLATZ: MITTE & HINTEN",
+     540,
+     1490,
+     1.6,
+     "gruen"
+    ]
+   ],
+   "text": "Merk dir: Die besten Plätze sind in der Mitte und hinten."
+  },
+  {
+   "bild": "schluss",
+   "frage": "VORNE ODER IM FELD?",
+   "g": 112,
+   "blase": "Wo fährst du?",
+   "text": "Fährst du lieber vorne oder versteckst du dich im Feld?"
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "thema": "Was kostet Gegenwind wirklich?",
+ "seed": 33,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/5574828/",
+  "https://pubmed.ncbi.nlm.nih.gov/7380693/"
+ ],
+ "_quellen": {
+  "pugh": "Pugh LG (1971), J Physiol 213(2):255-76: O2-Aufnahme steigt mit dem Quadrat der Windgeschwindigkeit; 65-kg-Athlet bei 4,45 m/s (Marathontempo): VO2 3,0 → 5,0 l/min bei 18,5 m/s Wind (= 66,6 km/h, +67 %); 1 m hinter einem anderen Läufer: Luftwiderstand praktisch aufgehoben, VO2 −6,5 % bei Mittelstreckentempo.",
+  "davies": "Davies CT (1980), J Appl Physiol 48(4):702-9: Luftwiderstand an einem windstillen Tag 7,8 % (Sprint, 10 m/s), 4 % (Mittelstrecke, 6 m/s), 2 % (Marathon, 5 m/s = 18 km/h) der Energiekosten; scheinbarer Wirkungsgrad gegen den Wind +0,35, mit dem Wind −1,2 – je Einheit Windarbeit kostet Gegenwind also rund 2,9 Einheiten Energie, Rückenwind spart nur rund 0,8."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "GEGENWIND",
+   "WIRKLICH?"
+  ],
+  "hervor": 1,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Was kostet dich Gegenwind wirklich? 💨",
+  "Windschatten oder selbst führen – was machst du? 👇",
+  "#gegenwind #windschatten #laufen #lauftraining #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "wind",
+   "titel": "WAS KOSTET GEGENWIND?",
+   "titel_g": 92,
+   "staerke": 2.5,
+   "text": "Was kostet dich Gegenwind wirklich?",
+   "teile": [
+    [
+     0,
+     2.35,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 2,
+   "nach": " %",
+   "oben": "BEI WINDSTILLE",
+   "einheit": "DEINER ENERGIE",
+   "zeile": "FÜR DEN LUFTWIDERSTAND",
+   "g": 72,
+   "klein": "bei 18 km/h · Davies 1980",
+   "zaehlen": 0.6,
+   "text": "Bei Windstille fast nichts. Selbst im schnellen Marathontempo gehen nur zwei Prozent deiner Energie in die Luft.",
+   "teile": [
+    [
+     2.56,
+     3.39,
+     2
+    ],
+    [
+     3.5,
+     4.32,
+     2
+    ],
+    [
+     4.53,
+     9.19,
+     13
+    ]
+   ]
+  },
+  {
+   "bild": "wind",
+   "titel": "IM QUADRAT",
+   "titel_g": 110,
+   "staerke": 1.2,
+   "staerke_bis": 3,
+   "box": [
+    [
+     "WIND",
+     "× 2"
+    ],
+    [
+     "MEHRAUFWAND",
+     "× 4"
+    ]
+   ],
+   "zeile": "DOPPELTER WIND = VIERFACHE KOSTEN",
+   "g": 62,
+   "klein": "Pugh 1971",
+   "text": "Aber der Mehraufwand wächst im Quadrat. Doppelter Wind kostet das Vierfache.",
+   "teile": [
+    [
+     9.33,
+     11.92,
+     6
+    ],
+    [
+     12.16,
+     14.26,
+     5
+    ]
+   ],
+   "box_bei": [
+    2.7,
+    3.6
+   ],
+   "staerke_bei": 2.7,
+   "zeile_bei": 3.9
+  },
+  {
+   "bild": "balken",
+   "oben": "STURM MIT 67 KM/H",
+   "oben_g": 96,
+   "balken": [
+    [
+     "WINDSTILL",
+     100,
+     "100 %",
+     "blau"
+    ],
+    [
+     "IM STURM",
+     167,
+     "+67 %",
+     "coral"
+    ]
+   ],
+   "zeile": "SAUERSTOFF BEI MARATHONTEMPO · Pugh 1971",
+   "g": 44,
+   "text": "Im Sturm brauchte ein Läufer im Versuch zwei Drittel mehr Sauerstoff.",
+   "teile": [
+    [
+     14.46,
+     16.56,
+     7
+    ],
+    [
+     16.67,
+     18.47,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "wind",
+   "richtung": "rueck",
+   "titel": "UND RÜCKENWIND?",
+   "titel_g": 100,
+   "staerke": 2,
+   "zeile": "GIBT NUR EINEN TEIL ZURÜCK",
+   "g": 76,
+   "klein": "Davies 1980",
+   "text": "Und Rückenwind? Gibt dir nur einen Teil davon zurück.",
+   "teile": [
+    [
+     18.69,
+     19.41,
+     2
+    ],
+    [
+     19.58,
+     21.17,
+     7
+    ]
+   ],
+   "zeile_bei": 1.0
+  },
+  {
+   "bild": "wind",
+   "schatten": true,
+   "titel": "DER TRICK: WINDSCHATTEN",
+   "titel_g": 84,
+   "staerke": 2.5,
+   "zeile": "LUFTWIDERSTAND FAST WEG",
+   "g": 76,
+   "klein": "Pugh 1971",
+   "text": "Der Trick: Lauf einen Meter hinter jemandem. Dann ist der Luftwiderstand fast weg.",
+   "teile": [
+    [
+     21.42,
+     21.85,
+     2
+    ],
+    [
+     22.09,
+     22.41,
+     1
+    ],
+    [
+     22.54,
+     24.09,
+     4
+    ],
+    [
+     24.32,
+     26.24,
+     6
+    ]
+   ],
+   "meter_bei": 1.0,
+   "zeile_bei": 3.0
+  },
+  {
+   "bild": "schluss",
+   "frage": "WINDSCHATTEN ODER FÜHREN?",
+   "g": 84,
+   "blase": "WAS MACHST DU?",
+   "blase_g": 80,
+   "text": "Windschatten oder selbst führen? Ab in die Kommentare!",
+   "teile": [
+    [
+     26.46,
+     28.14,
+     4
+    ],
+    [
+     28.36,
+     29.45,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   2.45
+  ],
+  [
+   2.45,
+   9.26
+  ],
+  [
+   9.26,
+   14.36
+  ],
+  [
+   14.36,
+   18.58
+  ],
+  [
+   18.58,
+   21.3
+  ],
+  [
+   21.3,
+   26.35
+  ],
+  [
+   26.35,
+   29.68
+  ]
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – gegenwind.mp3 neben dieser Datei"
+}

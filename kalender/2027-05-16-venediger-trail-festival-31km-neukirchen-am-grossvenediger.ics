@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-16-venediger-trail-festival-31km-neukirchen-am-grossvenediger@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Venediger Trail Festival – Trail Classic
+LOCATION:Neukirchen am Großvenediger\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 31 km\nhttps://www.wildkogel-
+ arena.at/de/venediger-trail.html
+TRANSP:TRANSPARENT
+URL:https://www.wildkogel-arena.at/de/venediger-trail.html
+END:VEVENT
+END:VCALENDAR

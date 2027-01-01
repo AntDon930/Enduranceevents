@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-wyhler-radrennen-30km-wyhl-am-kaiserstuhl@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Wyhler Radrennen – Hobbyrennen 30 km
+LOCATION:Wyhl am Kaiserstuhl\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 30 km\nhttps://kaiserstuhl-
+ tuniberg-cup.de/etappe-wyhl
+TRANSP:TRANSPARENT
+URL:https://kaiserstuhl-tuniberg-cup.de/etappe-wyhl
+END:VEVENT
+END:VCALENDAR

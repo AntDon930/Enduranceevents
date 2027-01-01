@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-kochercup-10km-aalen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Kochercup – Sparkassen-Hauptlauf 10 km
+LOCATION:Aalen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.kocher-cu
+ p.de/
+TRANSP:TRANSPARENT
+URL:https://www.kocher-cup.de/
+END:VEVENT
+END:VCALENDAR

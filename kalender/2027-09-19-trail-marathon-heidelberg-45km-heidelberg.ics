@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-trail-marathon-heidelberg-45km-heidelberg@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Trail Marathon Heidelberg – Heart Core Trail
+LOCATION:Heidelberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 45 km\nhttps://www.trailmarat
+ hon-heidelberg.de/
+TRANSP:TRANSPARENT
+URL:https://www.trailmarathon-heidelberg.de/
+END:VEVENT
+END:VCALENDAR

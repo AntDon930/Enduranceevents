@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-14-rsg-triathlon-x-hugelsheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:RSG Triathlon
+LOCATION:Hügelsheim\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://rsg-ried-rasta
+ tt.de/veranstaltungen/rsg-triathlon/
+TRANSP:TRANSPARENT
+URL:https://rsg-ried-rastatt.de/veranstaltungen/rsg-triathlon/
+END:VEVENT
+END:VCALENDAR

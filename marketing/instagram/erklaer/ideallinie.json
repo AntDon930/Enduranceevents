@@ -1,0 +1,114 @@
+{
+ "thema": "Warum dein Marathon länger als 42,195 km ist",
+ "ohne_sprecher": true,
+ "seed": 44,
+ "quellen": [
+  "https://en.wikipedia.org/wiki/Short_course_prevention_factor",
+  "https://www.aims-worldrunning.org/articles/742-the-long-run.html",
+  "https://tryterra.co/research/london-marathon-data"
+ ],
+ "_quellen": {
+  "vermessung": "World Athletics/AIMS: Vermessen wird die kürzeste mögliche Linie (SPR, 30 cm vom Bordstein) mit dem geeichten Fahrrad; dazu der Sicherheitszuschlag (short course prevention factor) 0,1 % = 1 m je km, also 42 m beim Marathon – der Kurs ist mindestens 42,195 km, nie kürzer.",
+  "kurve": "Geometrie, keine Studie: Ein Viertelkreis mit 1 m größerem Radius ist π/2 ≈ 1,57 m länger – gilt für jede 90-Grad-Kurve.",
+  "london": "Terra Research (Auswertung eines Wearable-Datenanbieters, kein Fachartikel): 571 Läufer beim London Marathon, Median der Uhren 42.722 m = +527 m (1,25 %); schnellstes Viertel 42.547 m, langsamstes 42.856 m. Die Uhr-Distanz enthält auch GPS-Fehler (Feldstudie Two Oceans: 0,6–1,9 %), der echte Mehrweg ist also kleiner als die Anzeige.",
+  "minuten": "527 m bei 4 h Zielzeit (5:41/km) ≈ 3:00 min – eigene Umrechnung."
+ },
+ "cover": {
+  "titel": [
+   "DEIN MARATHON",
+   "IST LÄNGER ALS",
+   "42,195 KM"
+  ],
+  "hervor": 2,
+  "farbe": "coral",
+  "figur": "laeufer",
+  "mund": "angestrengt",
+  "deko": "linie"
+ },
+ "caption": [
+  "Warum dein Marathon länger als 42,195 km ist 📏",
+  "Was stand nach deinem Marathon auf der Uhr? 👇",
+  "#marathon #laufen #marathontraining #laufwissen #lauftraining"
+ ],
+ "szenen": [
+  {
+   "bild": "kurs",
+   "titel": "42,195 KM? VON WEGEN.",
+   "titel_g": 92,
+   "echt_bei": 0.2,
+   "echt_dauer": 3.2,
+   "text": "Dein Marathon ist länger als zweiundvierzig Komma zwei Kilometer.",
+   "zeile": "DEIN WEG IST LÄNGER",
+   "g": 88
+  },
+  {
+   "bild": "kurs",
+   "titel": "SO WIRD VERMESSEN",
+   "titel_g": 100,
+   "ideal_bei": 0.4,
+   "ideal_dauer": 3.0,
+   "links": "KÜRZESTE LINIE",
+   "links_bei": 1.6,
+   "text": "Vermessen wird nämlich die kürzeste mögliche Linie. Eng durch jede Kurve.",
+   "zeile": "ENG DURCH JEDE KURVE",
+   "g": 88
+  },
+  {
+   "bild": "kurve90",
+   "titel": "1 METER WEITER AUSSEN",
+   "titel_g": 92,
+   "innen_bei": 0.3,
+   "aussen_bei": 0.3,
+   "meter_bei": 2.2,
+   "pille": "+1,6 m JE KURVE",
+   "pille_bei": 4.6,
+   "text": "Läufst du eine Kurve nur einen Meter weiter außen, sind das schon ein Komma sechs Meter mehr."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 42,
+   "vor": "+",
+   "nach": " m",
+   "oben": "SICHERHEITSZUSCHLAG",
+   "einheit": "1 METER PRO KILOMETER",
+   "zeile": "DAMIT KEIN KURS ZU KURZ IST",
+   "g": 64,
+   "text": "Dazu kommt ein Sicherheitszuschlag: ein Meter pro Kilometer."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 42.7,
+   "format": "{:.1f}",
+   "nach": " KM",
+   "oben": "LONDON · 571 LAUFUHREN",
+   "einheit": "+527 METER",
+   "zeile": "BEI 4 STUNDEN: RUND 3 MINUTEN",
+   "g": 68,
+   "text": "In London zeigten die Uhren von über fünfhundert Läufern im Mittel zweiundvierzig Komma sieben Kilometer. Bei vier Stunden sind das rund drei Minuten."
+  },
+  {
+   "bild": "kurs",
+   "titel": "MERK DIR",
+   "titel_g": 120,
+   "ideal_bei": 0.1,
+   "ideal_dauer": 2.6,
+   "echt_bei": 0.1,
+   "echt_dauer": 3.4,
+   "links": "KURVEN INNEN",
+   "links_bei": 0.9,
+   "rechts": "NICHT AUSSEN RUM",
+   "rechts_bei": 2.0,
+   "text": "Merk dir: Lauf Kurven innen. Und auf geradem Weg zur nächsten.",
+   "zeile": "INNEN LAUFEN SPART METER",
+   "g": 80
+  },
+  {
+   "bild": "schluss",
+   "frage": "WAS STAND AUF DEINER UHR?",
+   "g": 84,
+   "blase": "42,195 ODER MEHR?",
+   "blase_g": 72,
+   "text": "Was stand nach deinem Marathon auf der Uhr?"
+  }
+ ]
+}

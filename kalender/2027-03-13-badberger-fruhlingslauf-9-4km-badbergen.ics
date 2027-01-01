@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-badberger-fruhlingslauf-9-4km-badbergen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Badberger Frühlingslauf – 9\,4 km Sparkassen-Cup-Lauf
+LOCATION:Badbergen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9.4 km\nhttps://www.sparkass
+ en-cup.com/veranstaltungen/2990971/2027/03/13/badberger-fruehlingslauf
+TRANSP:TRANSPARENT
+URL:https://www.sparkassen-cup.com/veranstaltungen/2990971/2027/03/13/badb
+ erger-fruehlingslauf
+END:VEVENT
+END:VCALENDAR

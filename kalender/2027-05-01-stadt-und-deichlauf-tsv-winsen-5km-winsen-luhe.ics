@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-stadt-und-deichlauf-tsv-winsen-5km-winsen-luhe@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Stadt- und Deichlauf TSV Winsen
+LOCATION:Winsen (Luhe)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.tsvwinsen.
+ com/deichlauf/
+TRANSP:TRANSPARENT
+URL:https://www.tsvwinsen.com/deichlauf/
+END:VEVENT
+END:VCALENDAR

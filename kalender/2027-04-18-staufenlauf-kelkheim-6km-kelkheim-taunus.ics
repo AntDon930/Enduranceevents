@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-staufenlauf-kelkheim-6km-kelkheim-taunus@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Staufenlauf Kelkheim
+LOCATION:Kelkheim (Taunus)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.skiclub-ke
+ lkheim.de/staufenlauf/
+TRANSP:TRANSPARENT
+URL:https://www.skiclub-kelkheim.de/staufenlauf/
+END:VEVENT
+END:VCALENDAR

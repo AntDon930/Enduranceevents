@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-brevet-200-kraichgau-kringel-207km-stuttgart@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Brevet 200 - Kraichgau Kringel – Brevet 207 km
+LOCATION:Stuttgart\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 207 km\nhttp://ara-schoenbu
+ ch.de/kraichgau-kringel/
+TRANSP:TRANSPARENT
+URL:http://ara-schoenbuch.de/kraichgau-kringel/
+END:VEVENT
+END:VCALENDAR

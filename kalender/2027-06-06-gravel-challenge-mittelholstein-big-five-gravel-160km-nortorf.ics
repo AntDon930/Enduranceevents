@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-gravel-challenge-mittelholstein-big-five-gravel-160km-norto
+ rf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Gravel Challenge Mittelholstein - Big Five Gravel Series – Gravel 
+ Ride 160 km
+LOCATION:Nortorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 160 km\nhttp://www.nortorf.
+ bike
+TRANSP:TRANSPARENT
+URL:http://www.nortorf.bike
+END:VEVENT
+END:VCALENDAR

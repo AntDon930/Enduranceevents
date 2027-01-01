@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-09-ckw-cup-mtb-hergiswil-b-w-x-hergiswil-bei-willisau@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:CKW-Cup MTB Hergiswil b. W. – Cross-Country
+LOCATION:Hergiswil bei Willisau\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.ckw-cu
+ p.ch/
+TRANSP:TRANSPARENT
+URL:https://www.ckw-cup.ch/
+END:VEVENT
+END:VCALENDAR

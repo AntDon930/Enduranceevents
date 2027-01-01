@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-01-business2run-varena-5km-vocklabruck@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Business2run Varena
+LOCATION:Vöcklabruck\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.business2r
+ un.at/events/varena
+TRANSP:TRANSPARENT
+URL:https://www.business2run.at/events/varena
+END:VEVENT
+END:VCALENDAR

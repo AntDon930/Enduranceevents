@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-11-one-twenty-6-8km-sonthofen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:ONE TWENTY – Team Time Trail 12.07 6.8 km
+LOCATION:Sonthofen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 6.8 km\nhttps://www.rad-rac
+ e.com/onetwenty-2027
+TRANSP:TRANSPARENT
+URL:https://www.rad-race.com/onetwenty-2027
+END:VEVENT
+END:VCALENDAR

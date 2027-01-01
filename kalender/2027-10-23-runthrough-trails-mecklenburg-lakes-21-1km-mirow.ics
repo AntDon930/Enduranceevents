@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-23-runthrough-trails-mecklenburg-lakes-21-1km-mirow@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:RunThrough Trails Mecklenburg Lakes – Halbmarathon mit etwa 120 Me
+ tern Höhenmetern
+LOCATION:Mirow\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 21.1 km\nhttps://www.runthrou
+ gh.co.uk/event/trails-mecklenburg-lakes-october-2027
+TRANSP:TRANSPARENT
+URL:https://www.runthrough.co.uk/event/trails-mecklenburg-lakes-october-20
+ 27
+END:VEVENT
+END:VCALENDAR

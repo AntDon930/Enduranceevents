@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-24-hohenbergtrail-birkweiler-5km-birkweiler@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Hohenbergtrail Birkweiler – 5 km Kastanienbuschlauf mit 220 Höhenm
+ etern
+LOCATION:Birkweiler\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.fkp-enduran
+ ceteam.de/about-1
+TRANSP:TRANSPARENT
+URL:https://www.fkp-enduranceteam.de/about-1
+END:VEVENT
+END:VCALENDAR

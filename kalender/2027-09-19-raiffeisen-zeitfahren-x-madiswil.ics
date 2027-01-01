@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-raiffeisen-zeitfahren-x-madiswil@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Raiffeisen Zeitfahren – Einzelzeitfahren
+LOCATION:Madiswil\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Zeitfahren\nLänge: -\nhttps://vmcaarwangen
+ .ch/clubrennen?b=1000830&c=ED1000120&s=djEt33vOLfb9OhDynCJCh06DS_2xn9H0d9
+ GmTtIoxtrJbbw=
+TRANSP:TRANSPARENT
+URL:https://vmcaarwangen.ch/clubrennen?b=1000830&c=ED1000120&s=djEt33vOLfb
+ 9OhDynCJCh06DS_2xn9H0d9GmTtIoxtrJbbw=
+END:VEVENT
+END:VCALENDAR

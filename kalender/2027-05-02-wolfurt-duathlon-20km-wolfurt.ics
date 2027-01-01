@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-wolfurt-duathlon-20km-wolfurt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Wolfurt Duathlon
+LOCATION:Wolfurt\, Österreich
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 20 km\nhttps://www.tria
+ thlon-austria.at/de/service-termine/eventdbshow-1.-wolfurt-duathlon-02.05
+ .2027
+TRANSP:TRANSPARENT
+URL:https://www.triathlon-austria.at/de/service-termine/eventdbshow-1.-wol
+ furt-duathlon-02.05.2027
+END:VEVENT
+END:VCALENDAR

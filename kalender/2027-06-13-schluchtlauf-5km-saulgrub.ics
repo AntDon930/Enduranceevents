@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-schluchtlauf-5km-saulgrub@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Schluchtlauf
+LOCATION:Saulgrub\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://skiclub-bad-ko
+ hlgrub.de/veranstaltungen.php?id=101
+TRANSP:TRANSPARENT
+URL:https://skiclub-bad-kohlgrub.de/veranstaltungen.php?id=101
+END:VEVENT
+END:VCALENDAR

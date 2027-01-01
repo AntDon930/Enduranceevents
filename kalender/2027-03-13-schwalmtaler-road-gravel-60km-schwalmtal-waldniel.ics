@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-13-schwalmtaler-road-gravel-60km-schwalmtal-waldniel@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Schwalmtaler Road & Gravel – Gravel Ride 60 km
+LOCATION:Schwalmtal- Waldniel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 60 km\nhttps://www.rsc-schw
+ almtal.de/
+TRANSP:TRANSPARENT
+URL:https://www.rsc-schwalmtal.de/
+END:VEVENT
+END:VCALENDAR

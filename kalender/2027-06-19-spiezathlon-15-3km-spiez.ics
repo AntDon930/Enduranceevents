@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-spiezathlon-15-3km-spiez@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Spiezathlon – Triathlon Fun 15.3 km (0.3 km Schwimmen / 12.5 km Ra
+ d / 2.5 km Laufen)
+LOCATION:Spiez\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 15.3 km\nhttps://www.spie
+ zathlon.ch/
+TRANSP:TRANSPARENT
+URL:https://www.spiezathlon.ch/
+END:VEVENT
+END:VCALENDAR

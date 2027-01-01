@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-12h-grunberg-12h-grunberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:12h Grünberg
+LOCATION:Grünberg\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Becken\nLänge: 12 h\nhttps://gruenberg.d
+ lrg.de/
+TRANSP:TRANSPARENT
+URL:https://gruenberg.dlrg.de/
+END:VEVENT
+END:VCALENDAR

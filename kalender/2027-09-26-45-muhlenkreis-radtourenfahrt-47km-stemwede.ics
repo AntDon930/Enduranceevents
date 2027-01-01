@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-45-muhlenkreis-radtourenfahrt-47km-stemwede@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:45. Mühlenkreis Radtourenfahrt – RTF 47 km
+LOCATION:Stemwede\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 47 km\nhttp://rsc-niedermeh
+ nen.de/
+TRANSP:TRANSPARENT
+URL:http://rsc-niedermehnen.de/
+END:VEVENT
+END:VCALENDAR

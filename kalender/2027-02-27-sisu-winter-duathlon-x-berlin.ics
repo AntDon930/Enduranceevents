@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-sisu-winter-duathlon-x-berlin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:SISU-Winter-Duathlon – Cross-Duathlon
+LOCATION:Berlin\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: -\nhttps://sisu-berlin.
+ de/20-sisu-winter-duathlon/
+TRANSP:TRANSPARENT
+URL:https://sisu-berlin.de/20-sisu-winter-duathlon/
+END:VEVENT
+END:VCALENDAR

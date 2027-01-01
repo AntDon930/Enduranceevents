@@ -1,0 +1,364 @@
+{
+ "thema": "Warum Läufer Sonnenbrille tragen",
+ "seed": 52,
+ "quellen": [
+  "https://cronfa.swan.ac.uk/Record/cronfa35692",
+  "https://pubmed.ncbi.nlm.nih.gov/28968413/",
+  "https://www.sciencedaily.com/releases/2017/10/171031111451.htm",
+  "https://pubmed.ncbi.nlm.nih.gov/21879350/",
+  "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+ ],
+ "_quellen": {
+  "gesicht": "Brick NE, McElhinney MJ, Metcalfe RS (2018), Psychol Sport Exerc 34:20-28: 24 trainierte Läufer, vier 6-Minuten-Läufe bei 70 % der Geschwindigkeit an der VO2max; Sauerstoffverbrauch beim Lächeln 2,78 % niedriger als beim Stirnrunzeln und 2,23 % niedriger als in der Kontrolle (d = −0,23 / −0,19). Im Balkenbild umgekehrt als Mehrverbrauch gegenüber Lächeln gezeigt. GEMESSEN WURDE STIRNRUNZELN, NICHT BLINZELN – und keine Studie hat gemessen, dass eine Sonnenbrille die Laufökonomie verbessert. Die Brücke „Blinzeln → verkrampftes Gesicht → mehr Aufwand“ ist ein Schluss von uns, kein Studienergebnis; das Bild sagt es in der Quellenzeile. de Morree & Marcora (2012): Aktivität des Stirnrunzel-Muskels steigt mit der Belastung (Radfahren).",
+  "uv": "Pratt H et al. (2017), PLoS One 12(10):e0185297: Augenlider werden beim Eincremen überproportional ausgelassen (Median 14 % der Lidregion gegen 7 % im übrigen Gesicht); im Text „10 % aller Hautkrebsfälle am Augenlid“, die Pressemitteilung der Universität Liverpool nennt 5–10 %; die Autoren empfehlen UV-Sonnenbrillen. WHO: Sonnenbrille mit 99–100 % UV-A/UV-B-Schutz, am besten seitlich geschlossen.",
+  "wind": "Wind, Staub, Mücken: Erfahrungssatz, keine Studie.",
+  "witz": "„Niemand sieht, wie sehr du leidest“ ist ein Scherz.",
+  "umbau": "Umbau 07.12.2026 nach einem Vorbild des Nutzers (englisches Reel): Die Kette Blinzeln → Anspannung in Stirn/Kiefer/Nacken → Haltung → flachere Atmung ist NICHT gemessen (plausible Erklärung, im Reel ohne Zahl); gemessen ist nur Stirnrunzeln gegen Lächeln (Brick 2018). „Profis tragen sie auch abends im Flutlicht“ ist eine Beobachtung aus Stadionrennen, keine Studie. UV, Wind/Staub/Mücken sind aus dem Reel heraus."
+ },
+ "cover": {
+  "titel": [
+   "WARUM LÄUFER",
+   "SONNENBRILLE",
+   "TRAGEN"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "cool"
+ },
+ "caption": [
+  "Warum tragen Läufer Sonnenbrille? 😎",
+  "Läufst du mit oder ohne? 👇",
+  "#laufen #lauftraining #sonnenbrille #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "figur",
+   "pose": "brille",
+   "titel": "WARUM SONNENBRILLE?",
+   "titel_g": 96,
+   "blasen": [
+    "Nicht nur Look!"
+   ],
+   "blasen_bei": [
+    2.3
+   ],
+   "zeile": "",
+   "text": "Warum tragen Läufer Sonnenbrille? Nicht nur wegen des Looks.",
+   "teile": [
+    [
+     0.0,
+     1.98,
+     4
+    ],
+    [
+     2.19,
+     3.49,
+     5
+    ]
+   ],
+   "grund": "sommer",
+   "funkeln": true
+  },
+  {
+   "bild": "gesicht",
+   "pose": "blinzeln",
+   "titel": "1 · BLINZELN",
+   "pfeile": [
+    [
+     "AUGEN",
+     "l",
+     "augen"
+    ],
+    [
+     "STIRN",
+     "r",
+     "stirn"
+    ],
+    [
+     "KIEFER",
+     "r",
+     "kiefer"
+    ],
+    [
+     "NACKEN",
+     "l",
+     "nacken"
+    ]
+   ],
+   "bei": [
+    1.3,
+    2.9,
+    3.45,
+    3.9
+   ],
+   "text": "Ohne Brille kneifst du die Augen zusammen. Das spannt Stirn, Kiefer und Nacken an.",
+   "teile": [
+    [
+     3.67,
+     5.73,
+     7
+    ],
+    [
+     5.94,
+     6.13,
+     1
+    ],
+    [
+     6.2,
+     6.93,
+     2
+    ],
+    [
+     7.02,
+     7.91,
+     3
+    ],
+    [
+     7.98,
+     8.36,
+     1
+    ]
+   ]
+  },
+  {
+   "bild": "haltung",
+   "titel": "2 · HALTUNG",
+   "links": "LOCKER",
+   "rechts": "VERKRAMPFT",
+   "bei": [
+    0.15,
+    0.9
+   ],
+   "zeile": "WENIGER PLATZ ZUM ATMEN",
+   "zeile_bei": 2.0,
+   "g": 80,
+   "text": "Die Anspannung zieht in die Haltung, und du atmest flacher.",
+   "teile": [
+    [
+     8.57,
+     8.87,
+     1
+    ],
+    [
+     8.95,
+     10.83,
+     8
+    ],
+    [
+     10.9,
+     11.54,
+     1
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "3 · MEHR SAUERSTOFF",
+   "oben_g": 84,
+   "balken": [
+    [
+     "LÄCHELN",
+     0.25,
+     "±0",
+     "blau"
+    ],
+    [
+     "NORMAL",
+     2.2,
+     "+2,2 %",
+     "gelb"
+    ],
+    [
+     "STIRNRUNZELN",
+     2.8,
+     "+2,8 %",
+     "coral"
+    ]
+   ],
+   "ab": [
+    0.2,
+    1.0,
+    1.65
+   ],
+   "zeile": "GLEICHES TEMPO · 24 LÄUFER",
+   "zeile_bei": 3.0,
+   "g": 72,
+   "text": "Im Labor kostete ein Stirnrunzeln fast 3 Prozent mehr Sauerstoff als ein Lächeln.",
+   "teile": [
+    [
+     11.76,
+     14.13,
+     5
+    ],
+    [
+     14.24,
+     14.49,
+     1
+    ],
+    [
+     14.59,
+     16.71,
+     7
+    ]
+   ],
+   "gesichter": [
+    "laecheln",
+    "normal",
+    "stirn"
+   ],
+   "raster": [
+    "+1 %",
+    "+2 %",
+    "+3 %"
+   ]
+  },
+  {
+   "bild": "gesicht",
+   "pose": "brille",
+   "titel": "MIT BRILLE",
+   "farbe": "gruen",
+   "pfeile": [
+    [
+     "STIRN LOCKER",
+     "r",
+     "stirn"
+    ],
+    [
+     "KIEFER LOCKER",
+     "r",
+     "kiefer"
+    ],
+    [
+     "NACKEN LOCKER",
+     "l",
+     "nacken"
+    ]
+   ],
+   "bei": [
+    0.35,
+    0.75,
+    1.1
+   ],
+   "zeile": "",
+   "text": "Mit Brille bleibt dein Gesicht locker.",
+   "teile": [
+    [
+     16.92,
+     17.05,
+     1
+    ],
+    [
+     17.12,
+     18.68,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "flutlicht",
+   "titel": "SOGAR IM FLUTLICHT",
+   "zeile": "PROFIS TRAGEN SIE AUCH ABENDS",
+   "g": 72,
+   "text": "Deshalb tragen Profis sie sogar abends im Flutlicht.",
+   "teile": [
+    [
+     18.88,
+     21.09,
+     8
+    ]
+   ]
+  },
+  {
+   "bild": "gesicht",
+   "pose": "leiden",
+   "titel": "UND JA …",
+   "schweiss": true,
+   "pfeile": [],
+   "zeile": "NIEMAND SIEHT, WIE DU LEIDEST",
+   "zeile_bei": 0.7,
+   "g": 76,
+   "text": "Und ja: Niemand sieht, wie sehr du leidest.",
+   "teile": [
+    [
+     21.19,
+     21.68,
+     2
+    ],
+    [
+     21.77,
+     22.19,
+     2
+    ],
+    [
+     22.4,
+     23.21,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "MIT ODER OHNE?",
+   "g": 110,
+   "blase": "SONNENBRILLE?",
+   "blase_g": 80,
+   "text": "Läufst du mit oder ohne?",
+   "teile": [
+    [
+     23.28,
+     24.96,
+     4
+    ],
+    [
+     25.08,
+     25.71,
+     1
+    ]
+   ],
+   "grund": "sommer",
+   "paar": [
+    "cool",
+    "blinzeln"
+   ],
+   "paar_worte": [
+    "MIT",
+    "OHNE"
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   3.58
+  ],
+  [
+   3.58,
+   8.47
+  ],
+  [
+   8.47,
+   11.65
+  ],
+  [
+   11.65,
+   16.82
+  ],
+  [
+   16.82,
+   18.78
+  ],
+  [
+   18.78,
+   21.14
+  ],
+  [
+   21.14,
+   23.25
+  ],
+  [
+   23.25,
+   25.94
+  ]
+ ],
+ "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, Tempo 1,2, Pausen 0,2 s, atempo 0,97) – sonnenbrille.mp3 neben dieser Datei"
+}

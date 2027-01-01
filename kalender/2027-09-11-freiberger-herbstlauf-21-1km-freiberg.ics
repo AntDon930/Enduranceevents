@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-freiberger-herbstlauf-21-1km-freiberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Freiberger Herbstlauf – 21\,1 km Halbmarathon Intersport Noack ab 
+ U18\, Limit 100
+LOCATION:Freiberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://lausitzer-s
+ portevents.de/anmeldung/anm.php?N=2027095
+TRANSP:TRANSPARENT
+URL:https://lausitzer-sportevents.de/anmeldung/anm.php?N=2027095
+END:VEVENT
+END:VCALENDAR

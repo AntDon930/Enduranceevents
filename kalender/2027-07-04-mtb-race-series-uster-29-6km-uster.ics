@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-mtb-race-series-uster-29-6km-uster@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:MTB Race Series Uster – Cross-Country 29.6 km
+LOCATION:Uster\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 29.6 km\nhttps://mtbr
+ aceseries.ch/uster/
+TRANSP:TRANSPARENT
+URL:https://mtbraceseries.ch/uster/
+END:VEVENT
+END:VCALENDAR

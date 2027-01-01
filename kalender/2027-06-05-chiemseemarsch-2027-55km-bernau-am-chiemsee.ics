@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-chiemseemarsch-2027-55km-bernau-am-chiemsee@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Chiemseemarsch 2027 – 55 km rund um den Chiemsee
+LOCATION:Bernau am Chiemsee\, Deutschland
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 55 km\nhttps://chiemseemarsc
+ h.de/
+TRANSP:TRANSPARENT
+URL:https://chiemseemarsch.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-eberswalder-stundenlauf-1h-eberswalde@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Eberswalder Stundenlauf – 1 hr
+LOCATION:Eberswalde\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 1 h\nhttp://www.barnimer-spa
+ rkassen-lauf-cup.de/laeufe.php
+TRANSP:TRANSPARENT
+URL:http://www.barnimer-sparkassen-lauf-cup.de/laeufe.php
+END:VEVENT
+END:VCALENDAR

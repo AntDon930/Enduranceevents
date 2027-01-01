@@ -1,0 +1,192 @@
+{
+ "thema": "Bringen Carbonschuhe auch langsamen Läufern was?",
+ "ohne_sprecher": true,
+ "seed": 63,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/36626911/",
+  "https://doi.org/10.1007/s40279-017-0811-2"
+ ],
+ "_quellen": {
+  "joubert": "Joubert DP, Dominy TA, Burns GT (2023), Int J Sports Physiol Perform 18:164–170: 16 Läufer, Nike ZoomX Vaporfly Next% 2 gegen einen gleich schweren Vergleichsschuh. Sauerstoffverbrauch bei 12 km/h −1,4 % (SD 1,1 %; p < 0,001), bei 10 km/h −0,9 % (SD 1,8 %; p = 0,065, also nicht signifikant). Einleitung: bei 13–18 km/h spart die Vaporfly-Reihe ca. 2,7–4,2 %. Am 25.12.2026 am Abstract (PubMed) geprüft.",
+  "hoogkamer": "Hoogkamer W et al. (2018), Sports Med 48:1009–1019: im Schnitt 4 % weniger Energie bei 14, 16 und 18 km/h (18 schnelle Läufer) – Herkunft der „4 %“.",
+  "streuung": "„Bei manchen war kein Vorteil messbar“ folgt aus der Streuung bei 10 km/h (Mittel 0,9 %, Standardabweichung 1,8 %: das Band reicht unter null) und daraus, dass der Unterschied dort nicht signifikant war. Einzelwerte je Läufer nennt das Abstract nicht – das Bild zeigt deshalb Mittelwert und Streuband, keine Einzelpunkte.",
+  "minuten": "„Zwei Minuten im Vier-Stunden-Marathon“ ist eine Beispielrechnung (0,9 % von 240 min ≈ 2,2 min, unter der Annahme, dass 1 % Energie etwa 1 % Zeit entspricht), kein Messwert. Vier Stunden entsprechen 10,5 km/h.",
+  "faustregel": "„Je schneller, desto mehr“ fasst die drei Messpunkte zusammen. Eine neuere Studie (Bolliger et al. 2026, laut Suchergebnis) fand zwischen 7,5 und 12 km/h keinen klaren Tempo-Effekt – die Lage ist also nicht endgültig."
+ },
+ "cover": {
+  "titel": [
+   "CARBON AUCH",
+   "FÜR LANGSAME",
+   "LÄUFER?"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "denken",
+  "dx": -190,
+  "deko": "carbon",
+  "schuh_dx": 230,
+  "schuh_b": 500
+ },
+ "caption": [
+  "Bringen Carbonschuhe auch langsamen Läufern was? 👟",
+  "Läufst du mit Carbon – und spürst du den Unterschied? 👇",
+  "#carbonschuhe #laufschuhe #laufen #marathon #laufwissen"
+ ],
+ "szenen": [
+  {
+   "bild": "carbonhook",
+   "titel": "CARBON FÜR ALLE?",
+   "titel_g": 110,
+   "marken": [
+    [
+     "CARBONPLATTE",
+     "platte",
+     0.9
+    ],
+    [
+     "FEDERNDER SCHAUM",
+     "schaum",
+     1.7
+    ]
+   ],
+   "text": "Bringen Carbonschuhe auch langsamen Läufern etwas?"
+  },
+  {
+   "bild": "tempozeilen",
+   "titel": "ENERGIE GESPART",
+   "zeilen": [
+    [
+     "SCHNELL",
+     "13–18 KM/H",
+     4.0,
+     "BIS 4 %",
+     "coral"
+    ],
+    [
+     "5:00 /KM",
+     "12 KM/H",
+     1.4,
+     "1,4 %",
+     "gelb"
+    ],
+    [
+     "6:00 /KM",
+     "10 KM/H",
+     0.9,
+     "0,9 %",
+     "blau"
+    ]
+   ],
+   "ab": [
+    0.6,
+    99,
+    99
+   ],
+   "max": 4.4,
+   "text": "Schnelle Läufer sparen mit ihnen bis zu vier Prozent Energie."
+  },
+  {
+   "bild": "tempozeilen",
+   "titel": "ENERGIE GESPART",
+   "zeilen": [
+    [
+     "SCHNELL",
+     "13–18 KM/H",
+     4.0,
+     "BIS 4 %",
+     "coral"
+    ],
+    [
+     "5:00 /KM",
+     "12 KM/H",
+     1.4,
+     "1,4 %",
+     "gelb"
+    ],
+    [
+     "6:00 /KM",
+     "10 KM/H",
+     0.9,
+     "0,9 %",
+     "blau"
+    ]
+   ],
+   "ab": [
+    -9,
+    0.5,
+    4.3
+   ],
+   "max": 4.4,
+   "text": "Bei Tempo fünf Minuten pro Kilometer bleiben eins Komma vier Prozent. Bei Tempo sechs Minuten nur noch null Komma neun."
+  },
+  {
+   "bild": "streuung",
+   "titel": "TEMPO 6:00 – 16 LÄUFER",
+   "titel_g": 84,
+   "mittel": 0.9,
+   "streu": 1.8,
+   "mittel_text": "IM SCHNITT 0,9 %",
+   "pille": "BEI MANCHEN: KEIN VORTEIL",
+   "pille_g": 64,
+   "pille_bei": 2.3,
+   "koepfe_bei": 2.3,
+   "text": "Und der Effekt schwankt stark. Bei manchen Läufern war gar kein Vorteil messbar."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 2,
+   "vor": "CA. ",
+   "nach": " MIN",
+   "oben": "4-STUNDEN-MARATHON",
+   "einheit": "SCHNELLER",
+   "zeile": "BEI 0,9 % ERSPARNIS – GERECHNET",
+   "g": 56,
+   "zaehlen": 0.8,
+   "text": "Im Vier-Stunden-Marathon wären null Komma neun Prozent gerade mal zwei Minuten."
+  },
+  {
+   "bild": "tempozeilen",
+   "titel": "MERK DIR",
+   "zeilen": [
+    [
+     "SCHNELL",
+     "13–18 KM/H",
+     4.0,
+     "BIS 4 %",
+     "coral"
+    ],
+    [
+     "5:00 /KM",
+     "12 KM/H",
+     1.4,
+     "1,4 %",
+     "gelb"
+    ],
+    [
+     "6:00 /KM",
+     "10 KM/H",
+     0.9,
+     "0,9 %",
+     "blau"
+    ]
+   ],
+   "ab": [
+    -9,
+    -9,
+    -9
+   ],
+   "max": 4.4,
+   "zeile": "JE SCHNELLER, DESTO MEHR",
+   "g": 84,
+   "zeile_bei": 1.0,
+   "text": "Merk dir: Je schneller du läufst, desto mehr bringt der Carbonschuh."
+  },
+  {
+   "bild": "schluss",
+   "frage": "LÄUFST DU CARBON?",
+   "g": 120,
+   "blase": "Spürst du was?",
+   "text": "Läufst du mit Carbon? Spürst du den Unterschied?"
+  }
+ ]
+}

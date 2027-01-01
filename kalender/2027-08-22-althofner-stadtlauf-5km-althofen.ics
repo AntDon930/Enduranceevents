@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-althofner-stadtlauf-5km-althofen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Althofner Stadtlauf
+LOCATION:Althofen\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.laufclub-a
+ lthofen.at
+TRANSP:TRANSPARENT
+URL:https://www.laufclub-althofen.at
+END:VEVENT
+END:VCALENDAR

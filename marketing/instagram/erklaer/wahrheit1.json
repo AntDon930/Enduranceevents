@@ -1,0 +1,111 @@
+{
+ "thema": "Gefühlte Wahrheiten, Part 1: 6:00er Pace macht mich nicht schneller",
+ "seed": 7,
+ "quellen": [
+  "https://doi.org/10.1123/ijspp.5.3.276",
+  "https://pubmed.ncbi.nlm.nih.gov/25010379/"
+ ],
+ "_quellen": {
+  "serie": "Kurzserie „Gefühlte Wahrheiten“ (Idee des Nutzers, 03.12.2026): rund 15 s, Satz + kurze Auflösung, auf Spaß angelegt.",
+  "achtzig": "Rund 80 % der Einheiten locker, 20 % hart: Seiler 2010 (IJSPP 5:276) und Stöggl & Sperlich 2014 – dieselben Quellen wie im Reel „locker“."
+ },
+ "stimme": "Aaron (Runway, voiceId C8ZGTRs8koIlo6hG4dtq, eleven_v4, speed 1.2, atempo 0.97)",
+ "caption": [
+  "Gefühlte Wahrheiten, Part 1 🐢",
+  "Was ist deine gefühlte Wahrheit beim Laufen? 👇",
+  "#laufen #lauftraining #läuferprobleme #runnersofinstagram #lockerlaufen"
+ ],
+ "cover": {
+  "titel": [
+   "GEFÜHLTE",
+   "WAHRHEITEN",
+   "PART 1"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "laeufer",
+  "mund": "laecheln"
+ },
+ "szenen": [
+  {
+   "bild": "wahrheit",
+   "part": 1,
+   "satz": [
+    "„6:00er Pace macht",
+    "mich nicht schneller.“"
+   ],
+   "satz_bei": 2.1,
+   "text": "Gefühlte Wahrheiten, Part 1: 6:00er Pace macht mich nicht schneller.",
+   "teile": [
+    [
+     0,
+     2.03,
+     4
+    ],
+    [
+     2.27,
+     4.26,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 80,
+   "nach": " %",
+   "oben": "DOCH! PROFIS LAUFEN",
+   "einheit": "LOCKER",
+   "zeile": "LANGSAM MACHT SCHNELL",
+   "g": 96,
+   "zaehlen": 1.2,
+   "klein": "Seiler 2010",
+   "text": "Doch! Selbst Profis laufen rund 80 Prozent ihrer Einheiten locker. Langsam macht schnell.",
+   "teile": [
+    [
+     4.54,
+     4.93,
+     1
+    ],
+    [
+     5.17,
+     8.55,
+     9
+    ],
+    [
+     8.82,
+     10.12,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEINE GEFÜHLTE WAHRHEIT?",
+   "g": 88,
+   "blase": "AB IN DIE KOMMENTARE!",
+   "blase_g": 72,
+   "text": "Was ist deine gefühlte Wahrheit?",
+   "teile": [
+    [
+     10.38,
+     11.85,
+     5
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   4.4
+  ],
+  [
+   4.4,
+   10.25
+  ],
+  [
+   10.25,
+   12.07
+  ]
+ ]
+}

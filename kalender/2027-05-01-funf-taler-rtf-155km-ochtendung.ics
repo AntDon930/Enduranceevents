@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-funf-taler-rtf-155km-ochtendung@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fünf-Täler-RTF – RTF 155 km
+LOCATION:Ochtendung\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 155 km\nhttps://djk-ochtend
+ ung.kurabu.com/de/categories/radsport
+TRANSP:TRANSPARENT
+URL:https://djk-ochtendung.kurabu.com/de/categories/radsport
+END:VEVENT
+END:VCALENDAR

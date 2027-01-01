@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-3-torgauer-heide-ride-154km-torgau-ot-bennewitz@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:3. Torgauer Heide Ride – RTF 154 km
+LOCATION:Torgau OT Bennewitz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 154 km\nhttp://www.ssv1952-
+ torgau.de
+TRANSP:TRANSPARENT
+URL:http://www.ssv1952-torgau.de
+END:VEVENT
+END:VCALENDAR

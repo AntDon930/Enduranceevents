@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-41-rodgau-odenwald-kreisel-120km-rodermark@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:41. Rodgau Odenwald Kreisel – RTF 120 km
+LOCATION:Rödermark\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 120 km\nhttp://www.vcfrankf
+ urt.de
+TRANSP:TRANSPARENT
+URL:http://www.vcfrankfurt.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-ostseetour-450km-leipzig@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Ostseetour – Radmarathon 450 km
+LOCATION:Leipzig\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 450 km\nhttp://www.ostseeto
+ ur.info
+TRANSP:TRANSPARENT
+URL:http://www.ostseetour.info
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-steinfurter-volksbank-triathlon-25-5km-steinfurt@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Steinfurter Volksbank Triathlon – Volksdistanz 25\,5 km (0\,5 km S
+ chwimmen / 20 km Rad / 5 km Laufen)
+LOCATION:Steinfurt\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.5 km\nhttps://triteam-
+ steinfurt.de/triathlon/
+TRANSP:TRANSPARENT
+URL:https://triteam-steinfurt.de/triathlon/
+END:VEVENT
+END:VCALENDAR

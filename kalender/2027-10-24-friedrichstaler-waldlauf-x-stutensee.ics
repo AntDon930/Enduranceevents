@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-24-friedrichstaler-waldlauf-x-stutensee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Friedrichstaler Waldlauf
+LOCATION:Stutensee\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.tv-friedrichs
+ tal.de/?option=com_content&view=article&id=879&catid=4&Itemid=128
+TRANSP:TRANSPARENT
+URL:https://www.tv-friedrichstal.de/?option=com_content&view=article&id=87
+ 9&catid=4&Itemid=128
+END:VEVENT
+END:VCALENDAR

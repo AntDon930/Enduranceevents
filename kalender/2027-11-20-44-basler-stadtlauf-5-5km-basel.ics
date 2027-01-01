@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-20-44-basler-stadtlauf-5-5km-basel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:44. Basler Stadtlauf – Lauf 5\,5 km
+LOCATION:Basel\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.5 km\nhttp://www.baslersta
+ dtlauf.ch/
+TRANSP:TRANSPARENT
+URL:http://www.baslerstadtlauf.ch/
+END:VEVENT
+END:VCALENDAR

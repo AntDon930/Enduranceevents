@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-nlv-blv-meisterschaft-cross-bremen-6km-bremen@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:NLV + BLV Meisterschaft Cross Bremen
+LOCATION:Bremen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://ladv.de/ausschr
+ eibung/detail/50259/NLV-BLV--Meisterschaft-Cross-Bremen.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50259/NLV-BLV--Meisterschaft-Cros
+ s-Bremen.htm
+END:VEVENT
+END:VCALENDAR

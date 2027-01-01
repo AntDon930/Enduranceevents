@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-10-gertfred-sprotte-gedachtnisfahrt-in-den-odenwald-210km-wies
+ loch@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Gertfred Sprotte Gedächtnisfahrt in den Odenwald – Radmarathon 210
+  km
+LOCATION:Wiesloch\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 210 km\nhttps://www.rsc-wie
+ sloch.de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-wiesloch.de
+END:VEVENT
+END:VCALENDAR

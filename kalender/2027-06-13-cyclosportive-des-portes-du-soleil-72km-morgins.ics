@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-cyclosportive-des-portes-du-soleil-72km-morgins@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Cyclosportive des Portes du Soleil – RTF 72 km
+LOCATION:Morgins\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 72 km\nhttps://cyclosportiv
+ e-portesdusoleil.com
+TRANSP:TRANSPARENT
+URL:https://cyclosportive-portesdusoleil.com
+END:VEVENT
+END:VCALENDAR

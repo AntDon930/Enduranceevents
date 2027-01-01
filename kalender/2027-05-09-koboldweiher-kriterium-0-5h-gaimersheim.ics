@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-koboldweiher-kriterium-0-5h-gaimersheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Koboldweiher Kriterium – Hobbyrennen 30 min (Termin vorläufig)
+LOCATION:Gaimersheim\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 30 min\nhttps://www.radsport-gaimersheim.de/koboldweiher-kri
+ terium
+TRANSP:TRANSPARENT
+URL:https://www.radsport-gaimersheim.de/koboldweiher-kriterium
+END:VEVENT
+END:VCALENDAR

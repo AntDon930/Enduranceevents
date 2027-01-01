@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-quedlinburger-waldlauf-5-6km-quedlinburg@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Quedlinburger Waldlauf – Mathilden-Lauf 5\,6 km
+LOCATION:Quedlinburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.6 km\nhttps://www.leichtat
+ hletik-quedlinburg.de/quedlinburger-waldlauf/
+TRANSP:TRANSPARENT
+URL:https://www.leichtathletik-quedlinburg.de/quedlinburger-waldlauf/
+END:VEVENT
+END:VCALENDAR

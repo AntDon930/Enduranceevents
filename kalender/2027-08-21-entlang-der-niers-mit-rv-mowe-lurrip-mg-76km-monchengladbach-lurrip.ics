@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-21-entlang-der-niers-mit-rv-mowe-lurrip-mg-76km-monchengladbac
+ h-lurrip@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Entlang der Niers mit RV Möwe Lürrip MG – RTF 76 km
+LOCATION:Mönchengladbach-Lürrip\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 76 km\nhttps://www.rv-moewe
+ .de
+TRANSP:TRANSPARENT
+URL:https://www.rv-moewe.de
+END:VEVENT
+END:VCALENDAR

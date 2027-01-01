@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-in-die-holsteinische-schweiz-138km-kaltenkirchen@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:In die Holsteinische Schweiz – RTF 138 km
+LOCATION:Kaltenkirchen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 138 km\nhttps://www.rsc-kat
+ tenberg.de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-kattenberg.de
+END:VEVENT
+END:VCALENDAR

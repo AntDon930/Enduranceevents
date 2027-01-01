@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-ruhrschleife-bzw-pizza-rtf-66km-gevelsberg-silschede@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Ruhrschleife bzw. "Pizza-RTF" – RTF 66 km
+LOCATION:Gevelsberg-Silschede\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 66 km\nhttp://www.rsc-silsc
+ hede.de
+TRANSP:TRANSPARENT
+URL:http://www.rsc-silschede.de
+END:VEVENT
+END:VCALENDAR

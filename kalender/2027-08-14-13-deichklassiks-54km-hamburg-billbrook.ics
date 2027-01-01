@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-13-deichklassiks-54km-hamburg-billbrook@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:13. Deichklassiks – RTF 54 km
+LOCATION:Hamburg - Billbrook\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 54 km\nhttps://www.rv-alton
+ a.de/rtf-deichklassiks-rv-altona/
+TRANSP:TRANSPARENT
+URL:https://www.rv-altona.de/rtf-deichklassiks-rv-altona/
+END:VEVENT
+END:VCALENDAR

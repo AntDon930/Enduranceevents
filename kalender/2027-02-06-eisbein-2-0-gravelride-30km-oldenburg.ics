@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-eisbein-2-0-gravelride-30km-oldenburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Eisbein 2.0 - Gravelride – Gravel Ride 30 km
+LOCATION:Oldenburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 30 km\nhttps://rscoldenburg
+ .de/
+TRANSP:TRANSPARENT
+URL:https://rscoldenburg.de/
+END:VEVENT
+END:VCALENDAR

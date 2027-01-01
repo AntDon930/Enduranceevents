@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-vienna-swim-run-winter-cup-3-4km-wien@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Vienna Swim/Run Winter Cup – Age Group 3\,4 km (0\,4 km Schwimmen 
+ / 3 km Laufen)
+LOCATION:Wien\, Österreich
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: 3.4 km\nhttps://triath
+ lon-wien.com/vienna-swim-run-winter-cup/
+TRANSP:TRANSPARENT
+URL:https://triathlon-wien.com/vienna-swim-run-winter-cup/
+END:VEVENT
+END:VCALENDAR

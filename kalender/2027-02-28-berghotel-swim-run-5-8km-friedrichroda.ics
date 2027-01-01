@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-berghotel-swim-run-5-8km-friedrichroda@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Berghotel Swim & Run – Einzel 5\,75 km (0\,75 km Schwimmen / 5 km 
+ Laufen)
+LOCATION:Friedrichroda\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: 5.8 km\nhttps://www.tr
+ iathlon-friedrichroda.de/
+TRANSP:TRANSPARENT
+URL:https://www.triathlon-friedrichroda.de/
+END:VEVENT
+END:VCALENDAR

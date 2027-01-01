@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-12-8-8-zuger-trophy-walchwil-walchwilerberg-5-2km-walchwil-wal
+ chwilerberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:8. 8. Zuger-Trophy Walchwil-Walchwilerberg – 5.2 km / 490 hm
+LOCATION:Walchwil-Walchwilerberg\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5.2 km\nhttps://www.zuger-tro
+ phy.ch
+TRANSP:TRANSPARENT
+URL:https://www.zuger-trophy.ch
+END:VEVENT
+END:VCALENDAR

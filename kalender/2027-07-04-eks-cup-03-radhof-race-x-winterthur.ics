@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-eks-cup-03-radhof-race-x-winterthur@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:EKS Cup #03 Radhof Race – Cross-Country
+LOCATION:Winterthur\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.eks-cu
+ p.ch/
+TRANSP:TRANSPARENT
+URL:https://www.eks-cup.ch/
+END:VEVENT
+END:VCALENDAR

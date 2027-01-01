@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-bike-festival-willingen-72km-willingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Bike Festival Willingen – Mittlere Strecke 72km
+LOCATION:Willingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 72 km\nhttps://www.bi
+ ke-festival.de
+TRANSP:TRANSPARENT
+URL:https://www.bike-festival.de
+END:VEVENT
+END:VCALENDAR

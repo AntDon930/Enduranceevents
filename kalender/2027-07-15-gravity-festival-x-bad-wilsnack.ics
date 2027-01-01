@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-15-gravity-festival-x-bad-wilsnack@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270720
+SUMMARY:Gravity Festival
+LOCATION:Bad Wilsnack\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.orbit360.cc/gr
+ avity-festival
+TRANSP:TRANSPARENT
+URL:https://www.orbit360.cc/gravity-festival
+END:VEVENT
+END:VCALENDAR

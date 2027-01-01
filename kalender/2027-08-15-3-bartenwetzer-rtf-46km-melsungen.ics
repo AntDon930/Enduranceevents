@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-3-bartenwetzer-rtf-46km-melsungen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:3. Bartenwetzer RTF – RTF 46 km
+LOCATION:Melsungen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 46 km\nhttps://www.mt-melsu
+ ngen-radsport.de/
+TRANSP:TRANSPARENT
+URL:https://www.mt-melsungen-radsport.de/
+END:VEVENT
+END:VCALENDAR

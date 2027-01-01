@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-zwettler-stadtlauf-8-7km-zwettl@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Zwettler Stadtlauf – Hauptlauf
+LOCATION:Zwettl\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 8.7 km\nhttps://sc-zwickl.zw
+ ettl.at/2026/12/37-zwettler-sparkasse-stadtlauf-am-26-06-2027/
+TRANSP:TRANSPARENT
+URL:https://sc-zwickl.zwettl.at/2026/12/37-zwettler-sparkasse-stadtlauf-am
+ -26-06-2027/
+END:VEVENT
+END:VCALENDAR

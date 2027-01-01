@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-breitenbacher-gelandelauf-x-breitenbach-am-inn@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Breitenbacher Geländelauf
+LOCATION:Breitenbach am Inn\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://lauftreff-breitenb
+ ach.com/ausschreibung
+TRANSP:TRANSPARENT
+URL:https://lauftreff-breitenbach.com/ausschreibung
+END:VEVENT
+END:VCALENDAR

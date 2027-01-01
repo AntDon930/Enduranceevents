@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-hohenheimer-schlossradrennen-17km-stuttgart@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Hohenheimer Schloßradrennen – Hobbyrennen 17 km (Termin vorläufig)
+LOCATION:Stuttgart\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 17 km\nhttps://tv-plieningen.de/
+TRANSP:TRANSPARENT
+URL:https://tv-plieningen.de/
+END:VEVENT
+END:VCALENDAR

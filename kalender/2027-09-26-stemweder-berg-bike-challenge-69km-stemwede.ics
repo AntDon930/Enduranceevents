@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-stemweder-berg-bike-challenge-69km-stemwede@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Stemweder Berg Bike Challenge – CTF 69 km
+LOCATION:Stemwede\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 69 km\nhttp://rsc-nie
+ dermehnen.de/
+TRANSP:TRANSPARENT
+URL:http://rsc-niedermehnen.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-ellwanger-lauf-in-den-fruhling-10km-ellwangen-jagst@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ellwanger Lauf in den Frühling – Hauptlauf 10 km
+LOCATION:Ellwangen (Jagst)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://leichtathleti
+ k-ellwangen.de/
+TRANSP:TRANSPARENT
+URL:https://leichtathletik-ellwangen.de/
+END:VEVENT
+END:VCALENDAR

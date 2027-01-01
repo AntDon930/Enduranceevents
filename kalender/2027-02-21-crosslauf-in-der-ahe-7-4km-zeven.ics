@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-crosslauf-in-der-ahe-7-4km-zeven@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Crosslauf in der Ahe
+LOCATION:Zeven\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7.4 km\nhttps://www.lav-zeven
+ .de/veranstaltung/1-lauf-oste-cup/
+TRANSP:TRANSPARENT
+URL:https://www.lav-zeven.de/veranstaltung/1-lauf-oste-cup/
+END:VEVENT
+END:VCALENDAR

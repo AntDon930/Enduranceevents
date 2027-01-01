@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-kapp-vam-muollenkoatten-tour-61km-schwelm@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:„Käpp vam Müöllenkoatten-Tour“ – RTF 61 km
+LOCATION:Schwelm\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 61 km\nhttp://www.schwelmer
+ rsc.de
+TRANSP:TRANSPARENT
+URL:http://www.schwelmerrsc.de
+END:VEVENT
+END:VCALENDAR

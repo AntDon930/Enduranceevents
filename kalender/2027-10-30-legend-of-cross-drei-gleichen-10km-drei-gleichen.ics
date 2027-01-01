@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-30-legend-of-cross-drei-gleichen-10km-drei-gleichen@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271101
+SUMMARY:Legend of Cross - Drei Gleichen
+LOCATION:Drei Gleichen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10 km\nhttps://www.legendofcr
+ oss.de/race/
+TRANSP:TRANSPARENT
+URL:https://www.legendofcross.de/race/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-20-schloss-marienburg-marathon-42-2km-nordstemmen-adensen@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Schloss Marienburg Marathon – Marathon
+LOCATION:Nordstemmen-Adensen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttp://www.schloss-
+ marienburg-marathon.de
+TRANSP:TRANSPARENT
+URL:http://www.schloss-marienburg-marathon.de
+END:VEVENT
+END:VCALENDAR

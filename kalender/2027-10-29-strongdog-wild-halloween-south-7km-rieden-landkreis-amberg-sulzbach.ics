@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-29-strongdog-wild-halloween-south-7km-rieden-landkreis-amberg-
+ sulzbach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:StrongDog Wild Halloween South – 7 km mit bis zu 30 Hindernissen
+LOCATION:Rieden (Landkreis Amberg-Sulzbach)\, Deutschland
+DESCRIPTION:Sportart: Laufen / Hindernis\nLänge: 7 km\nhttps://strongdog.d
+ e/event/wild-halloween-2027/
+TRANSP:TRANSPARENT
+URL:https://strongdog.de/event/wild-halloween-2027/
+END:VEVENT
+END:VCALENDAR

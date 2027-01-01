@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-barockstadt-fulda-triathlon-51-5km-fulda@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Barockstadt Fulda Triathlon – Olympische Distanz
+LOCATION:Fulda\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 51.5 km\nhttps://www.wff.
+ de/barockstadt-triathlon/
+TRANSP:TRANSPARENT
+URL:https://www.wff.de/barockstadt-triathlon/
+END:VEVENT
+END:VCALENDAR

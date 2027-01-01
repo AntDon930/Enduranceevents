@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-duathlon-amstetten-17-6km-amstetten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Duathlon Amstetten – Sprintdistanz
+LOCATION:Amstetten\, Österreich
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 17.6 km\nhttps://mosti-
+ man.at/duathlon-amstetten/
+TRANSP:TRANSPARENT
+URL:https://mosti-man.at/duathlon-amstetten/
+END:VEVENT
+END:VCALENDAR

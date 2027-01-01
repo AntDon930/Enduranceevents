@@ -1,0 +1,143 @@
+{
+ "thema": "Was kostet dich eine Woche Pause?",
+ "ohne_sprecher": true,
+ "seed": 12,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/6511559/",
+  "https://pubmed.ncbi.nlm.nih.gov/10966148/",
+  "https://pubmed.ncbi.nlm.nih.gov/11252068/"
+ ],
+ "_quellen": {
+  "coyle": "Coyle EF et al. (1984), J Appl Physiol 57(6):1857–1864 (Abstract geprüft): 7 Ausdauertrainierte, 12/21/56/84 Tage ohne Training. VO2max −7 % in den ersten 21 Tagen, stabil nach 56 Tagen bei −16 %; nach 84 Tagen immer noch über Untrainierten (50,8 gegen 43,3 ml/kg/min). Der frühe Verlust kommt vom kleineren Schlagvolumen, der spätere aus dem Muskel.",
+  "mujika": "Mujika & Padilla (2000, Sports Med 30:79–87; 2001, MSSE 33:413–421): Bei gut Trainierten fallen VO2max und Blutvolumen schnell, das Schlagvolumen sinkt; die Werte bleiben über denen Untrainierter.",
+  "eine_woche": "Für genau 7 Tage Pause habe ich KEINE Studie mit einem VO2max-Verlust gefunden; die frühesten belegten Messpunkte sind 12–21 Tage (Coyle), Übersichten nennen 2–4 Wochen. „Fast nichts“ ist deshalb eine Einordnung, keine Messzahl."
+ },
+ "cover": {
+  "titel": [
+   "1 WOCHE",
+   "PAUSE:",
+   "FORM WEG?"
+  ],
+  "hervor": 2,
+  "farbe": "navy",
+  "figur": "kalender",
+  "text": "7"
+ },
+ "caption": [
+  "Was kostet dich eine Woche Laufpause? 🛋️",
+  "Wie lang war deine längste Laufpause? 👇",
+  "#laufpause #laufen #lauftraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "frage",
+   "aktion": "kalender",
+   "tage": 7,
+   "symbol": "",
+   "zeile": "1 WOCHE PAUSE: FORM WEG?",
+   "g": 72,
+   "text": "Was kostet dich eine Woche Pause?"
+  },
+  {
+   "bild": "figur",
+   "pose": "daumen",
+   "titel": "1 WOCHE PAUSE",
+   "titel_g": 120,
+   "blasen": [
+    "Fast nichts!"
+   ],
+   "blasen_bei": [
+    0.2
+   ],
+   "zeile": "MESSBAR ERST AB 2–3 WOCHEN",
+   "g": 76,
+   "text": "Fast nichts. Messbar wird der Verlust erst nach zwei bis drei Wochen."
+  },
+  {
+   "bild": "balken",
+   "oben": "MAXIMALE SAUERSTOFFAUFNAHME",
+   "oben_g": 76,
+   "ab": [
+    0.2,
+    1.6,
+    7.2,
+    9.6
+   ],
+   "balken": [
+    [
+     "TRAINIERT",
+     100,
+     "100 %",
+     "blau"
+    ],
+    [
+     "3 WOCHEN",
+     93,
+     "−7 %",
+     "coral"
+    ],
+    [
+     "8 WOCHEN",
+     84,
+     "−16 %",
+     "coral"
+    ],
+    [
+     "12 WOCHEN",
+     84,
+     "STABIL",
+     "gruen"
+    ]
+   ],
+   "zeile": "OHNE TRAINING · GUT TRAINIERTE SPORTLER",
+   "g": 52,
+   "text": "Nach drei Wochen ohne Training fehlten Ausdauersportlern sieben Prozent ihrer maximalen Sauerstoffaufnahme. Nach acht Wochen waren es sechzehn Prozent. Danach blieb der Wert stabil."
+  },
+  {
+   "bild": "balken",
+   "oben": "VERGLEICH NACH 12 WOCHEN",
+   "oben_g": 92,
+   "ab": [
+    0.3,
+    1.3
+   ],
+   "balken": [
+    [
+     "UNTRAINIERT",
+     43.3,
+     "43",
+     "blau"
+    ],
+    [
+     "12 WOCHEN PAUSE",
+     50.8,
+     "51",
+     "gruen"
+    ]
+   ],
+   "zeile": "SAUERSTOFFAUFNAHME IN ml/kg/min",
+   "g": 52,
+   "text": "Und selbst nach zwölf Wochen lagen sie noch klar über Untrainierten."
+  },
+  {
+   "bild": "figur",
+   "pose": "zeigen",
+   "titel": "MERK DIR",
+   "titel_g": 130,
+   "blasen": [
+    "Deine Basis bleibt."
+   ],
+   "zeile": "1 WOCHE PAUSE KOSTET FAST NICHTS",
+   "g": 68,
+   "text": "Merk dir: Eine Woche Pause kostet dich fast nichts. Deine Basis bleibt."
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEINE LÄNGSTE PAUSE?",
+   "g": 96,
+   "blase": "WIE VIELE WOCHEN?",
+   "blase_g": 72,
+   "text": "Wie lang war deine längste Laufpause?"
+  }
+ ]
+}

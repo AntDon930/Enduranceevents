@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-4-hellride-osnabruck-tmt-117km-osnabruck@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:4. HellRide Osnabrück - TMT – RTF 117 km
+LOCATION:Osnabrück\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 117 km\nhttp://www.rsg-hell
+ ern.de
+TRANSP:TRANSPARENT
+URL:http://www.rsg-hellern.de
+END:VEVENT
+END:VCALENDAR

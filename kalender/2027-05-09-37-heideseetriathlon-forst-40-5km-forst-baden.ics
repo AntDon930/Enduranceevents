@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-37-heideseetriathlon-forst-40-5km-forst-baden@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:37. Heideseetriathlon Forst – Sprintdistanz 40.5 km
+LOCATION:Forst (Baden)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 40.5 km\nhttps://www.tvfo
+ rst-triathlon.de/
+TRANSP:TRANSPARENT
+URL:https://www.tvforst-triathlon.de/
+END:VEVENT
+END:VCALENDAR

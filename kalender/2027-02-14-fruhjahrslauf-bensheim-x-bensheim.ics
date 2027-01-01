@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-fruhjahrslauf-bensheim-x-bensheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Frühjahrslauf Bensheim
+LOCATION:Bensheim\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://fjl-bensheim.onep
+ age.me/
+TRANSP:TRANSPARENT
+URL:https://fjl-bensheim.onepage.me/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-40-osthessenrundfahrt-ctf-112km-petersberg@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:40. Osthessenrundfahrt - CTF – CTF 112 km
+LOCATION:Petersberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 112 km\nhttps://www.r
+ sf-petersberg.de
+TRANSP:TRANSPARENT
+URL:https://www.rsf-petersberg.de
+END:VEVENT
+END:VCALENDAR

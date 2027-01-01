@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-8-back-to-steel-72km-koln@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:8. Back to Steel – Vintage-Tour 72 km
+LOCATION:Köln\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 72 km\nhttps://www.viktoria
+ -loevenich.de/back-to-steel/
+TRANSP:TRANSPARENT
+URL:https://www.viktoria-loevenich.de/back-to-steel/
+END:VEVENT
+END:VCALENDAR

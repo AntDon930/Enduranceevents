@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-21-dornbirner-stadtlauf-10km-dornbirn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Dornbirner Stadtlauf
+LOCATION:Dornbirn\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.dornbirn.
+ at/sport-und-freizeit/sport/termine-und-veranstaltungen/25-dornbirner-spa
+ rkasse-stadtlauf
+TRANSP:TRANSPARENT
+URL:https://www.dornbirn.at/sport-und-freizeit/sport/termine-und-veranstal
+ tungen/25-dornbirner-sparkasse-stadtlauf
+END:VEVENT
+END:VCALENDAR

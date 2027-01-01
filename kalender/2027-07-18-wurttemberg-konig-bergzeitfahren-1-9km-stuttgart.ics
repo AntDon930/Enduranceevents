@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-wurttemberg-konig-bergzeitfahren-1-9km-stuttgart@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Württemberg-König Bergzeitfahren – Bergzeitfahren 1.9 km (Termin v
+ orläufig)
+LOCATION:Stuttgart\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Ze
+ itfahren\nLänge: 1.9 km\nhttps://www.wuerttemberg-koenig.de
+TRANSP:TRANSPARENT
+URL:https://www.wuerttemberg-koenig.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2028-05-06-sempacherseelauf-21-1km-sursee@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+SUMMARY:Sempacherseelauf – Warteliste - Halbmarathon 21.1 km
+LOCATION:Sursee\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.sempach
+ erseelauf.ch/
+TRANSP:TRANSPARENT
+URL:https://www.sempacherseelauf.ch/
+END:VEVENT
+END:VCALENDAR

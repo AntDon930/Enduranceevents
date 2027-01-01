@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-brevet-circuit-333-333km-nortorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Brevet Circuit 333 – Brevet 333 km
+LOCATION:Nortorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 333 km\nhttps://www.nortorf
+ .bike/veranstaltungen/cirquit-333/
+TRANSP:TRANSPARENT
+URL:https://www.nortorf.bike/veranstaltungen/cirquit-333/
+END:VEVENT
+END:VCALENDAR

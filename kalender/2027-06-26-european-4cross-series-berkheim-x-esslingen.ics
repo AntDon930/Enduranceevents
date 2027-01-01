@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-european-4cross-series-berkheim-x-esslingen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:European 4Cross Series - Berkheim – MTB
+LOCATION:Esslingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.tsv-be
+ rkheim.de/index.php/european-4cross-series
+TRANSP:TRANSPARENT
+URL:https://www.tsv-berkheim.de/index.php/european-4cross-series
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-benefitz-ctf-gravelride-sportler-gegen-hunger-33km-goldenst
+ edt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Benefitz-CTF-/Gravelride 'Sportler gegen Hunger – Gravel Ride 33 k
+ m
+LOCATION:Goldenstedt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 33 km\nhttps://-
+TRANSP:TRANSPARENT
+URL:https://-
+END:VEVENT
+END:VCALENDAR

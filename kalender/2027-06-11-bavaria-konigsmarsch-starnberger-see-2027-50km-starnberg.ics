@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-11-bavaria-konigsmarsch-starnberger-see-2027-50km-starnberg@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270613
+SUMMARY:Bavaria Königsmarsch Starnberger See 2027 – 50 km Nachtwanderung
+LOCATION:Starnberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 50 km\nhttps://koenigsmarsch
+ .de/
+TRANSP:TRANSPARENT
+URL:https://koenigsmarsch.de/
+END:VEVENT
+END:VCALENDAR

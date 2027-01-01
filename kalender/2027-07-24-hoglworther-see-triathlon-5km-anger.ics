@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-24-hoglworther-see-triathlon-5km-anger@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Höglwörther See Triathlon
+LOCATION:Anger\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 5 km\nhttps://time2win.at
+ /event/1269
+TRANSP:TRANSPARENT
+URL:https://time2win.at/event/1269
+END:VEVENT
+END:VCALENDAR

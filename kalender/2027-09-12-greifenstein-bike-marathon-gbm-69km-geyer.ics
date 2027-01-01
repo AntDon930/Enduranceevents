@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-greifenstein-bike-marathon-gbm-69km-geyer@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Greifenstein Bike Marathon - GBM – MTB-Marathon 69 km (Termin vorl
+ äufig)
+LOCATION:Geyer\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Mo
+ untainbike\nLänge: 69 km\nhttp://www.der-sportmacher.de
+TRANSP:TRANSPARENT
+URL:http://www.der-sportmacher.de
+END:VEVENT
+END:VCALENDAR

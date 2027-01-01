@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-21-russelsheimer-rheinhessen-rtf-ins-land-der-re-43km-russe
+ lsheim-am-main@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:21. Rüsselsheimer Rheinhessen-RTF 'Ins Land der Reben' – RTF 43 km
+LOCATION:Rüsselsheim am Main\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 43 km\nhttp://www.radsport-
+ bauschheim.de
+TRANSP:TRANSPARENT
+URL:http://www.radsport-bauschheim.de
+END:VEVENT
+END:VCALENDAR

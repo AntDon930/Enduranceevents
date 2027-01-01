@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-rennsteigride-67km-schmiedefeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Rennsteigride – MTB-Marathon 67 km
+LOCATION:Schmiedefeld\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 67 km\nhttps://rennst
+ eigride.de/
+TRANSP:TRANSPARENT
+URL:https://rennsteigride.de/
+END:VEVENT
+END:VCALENDAR

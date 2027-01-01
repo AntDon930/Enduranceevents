@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-gossmarer-einzelzeitfahren-10km-gossmar@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Goßmarer Einzelzeitfahren – Einzelzeitfahren 10 km (Termin vorläuf
+ ig)
+LOCATION:Goßmar\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Ze
+ itfahren\nLänge: 10 km\nhttps://rc-luckau.jimdofree.com/
+TRANSP:TRANSPARENT
+URL:https://rc-luckau.jimdofree.com/
+END:VEVENT
+END:VCALENDAR

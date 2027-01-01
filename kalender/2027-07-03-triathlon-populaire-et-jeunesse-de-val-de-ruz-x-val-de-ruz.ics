@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-triathlon-populaire-et-jeunesse-de-val-de-ruz-x-val-de-ruz@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Triathlon Populaire et Jeunesse de Val-de-Ruz
+LOCATION:Val-de-Ruz\, Schweiz
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://trivdr.ch/
+TRANSP:TRANSPARENT
+URL:https://trivdr.ch/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-crosslauf-um-den-bahberg-9km-zeven@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Crosslauf um den Bahberg – 9000 m für Frauen\, Männer\, Senioren u
+ nd Jugend U20
+LOCATION:Zeven\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9 km\nhttps://www.lav-zeven.d
+ e/veranstaltung/3-lauf-oste-cup/
+TRANSP:TRANSPARENT
+URL:https://www.lav-zeven.de/veranstaltung/3-lauf-oste-cup/
+END:VEVENT
+END:VCALENDAR

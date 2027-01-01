@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-kiepenkerl-rtf-129km-munster@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Kiepenkerl RTF – RTF 129 km
+LOCATION:Münster\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 129 km\nhttps://www.rsv-mue
+ nster.de/termine/
+TRANSP:TRANSPARENT
+URL:https://www.rsv-muenster.de/termine/
+END:VEVENT
+END:VCALENDAR

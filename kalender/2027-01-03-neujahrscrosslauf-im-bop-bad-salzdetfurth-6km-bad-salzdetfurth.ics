@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-neujahrscrosslauf-im-bop-bad-salzdetfurth-6km-bad-salzdetfu
+ rth@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Neujahrscrosslauf im BOP - Bad Salzdetfurth
+LOCATION:Bad Salzdetfurth\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://sportstadt.bad-
+ salzdetfurth.de/MTB/Veranstaltungen-in-Bad-Salzdetfurth/Neujahrscrosslauf
+ -im-BOP.php?ModID=11&FID=2568.20319.1
+TRANSP:TRANSPARENT
+URL:https://sportstadt.bad-salzdetfurth.de/MTB/Veranstaltungen-in-Bad-Salz
+ detfurth/Neujahrscrosslauf-im-BOP.php?ModID=11&FID=2568.20319.1
+END:VEVENT
+END:VCALENDAR

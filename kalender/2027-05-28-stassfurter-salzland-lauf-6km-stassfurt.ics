@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-28-stassfurter-salzland-lauf-6km-stassfurt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Staßfurter Salzland-Lauf – 6\,0 km wobau-Lauf
+LOCATION:Staßfurt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://my.raceresult.
+ com/437880/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/437880/
+END:VEVENT
+END:VCALENDAR

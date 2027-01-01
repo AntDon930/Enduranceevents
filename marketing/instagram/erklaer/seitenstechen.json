@@ -1,0 +1,147 @@
+{
+ "thema": "Was ist Seitenstechen wirklich? Bauchfell statt Zwerchfell",
+ "ohne_sprecher": true,
+ "seed": 63,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/25178498/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281377/",
+  "https://pubmed.ncbi.nlm.nih.gov/11984289/"
+ ],
+ "_quellen": {
+  "ueberblick": "Morton D, Callister R (2015), Sports Med 45:23–35, „Exercise-related transient abdominal pain (ETAP)“: rund 70 % der Läufer hatten es im letzten Jahr, in einem einzelnen Lauf etwa jeder Fünfte; häufiger bei Jüngeren, unabhängig von Geschlecht und Körperbau; verstärkt nach dem Essen, besonders durch hypertone (zuckerreiche) Getränke. Von allen Theorien erklärt die Reizung des wandständigen Bauchfells (parietales Peritoneum) die Merkmale am besten – „further investigations are required“. Im Reel deshalb „die beste Erklärung“.",
+  "zwerchfell": "Gegen die Zwerchfell-Theorie (Durchblutungsmangel/Krampf): Seitenstechen tritt auch beim Reiten auf (kaum Atemarbeit), die Lungenfunktion ist während des Stechens nicht eingeschränkt (Morton & Callister 2006), die Muskelaktivität an der Stelle nicht erhöht (2008) – die Übersicht nennt die Theorie „unlikely“.",
+  "reibung": "Reibung zwischen wandständigem und organseitigem Blatt des Bauchfells, verstärkt durch einen vollen Magen oder weniger Gleitflüssigkeit: Hypothese von Morton & Callister (2000), in der Übersicht als plausibel beschrieben, nicht direkt gemessen. Die Lupe im Bild ist schematisch.",
+  "hilfe": "Vorbeugen laut Übersicht („commonly purported“, überwiegend Erfahrungswissen): mindestens 2 Stunden vorher keine großen Mengen essen und trinken, vor allem keine hypertonen Getränke (Fruchtsaft, Limo). Hilfe im Moment: Was knapp 600 Betroffene am häufigsten nutzten – tief atmen (40 %), auf die Stelle drücken (31 %), dehnen (22 %), nach vorn beugen (18 %); Plunkett & Hopkins 1999: Vorbeugen, Gurt enger, Lippenbremse halfen. „Tempo raus“: Der Schmerz lässt nach, wenn die Bewegung nachlässt. Die Übersicht nennt die Techniken insgesamt „equivocal“ – im Reel „das hilft den meisten“.",
+  "ort": "Am häufigsten seitlich im mittleren Bauch am Rippenbogen; bei Jüngeren öfter links (Morton & Callister 2002) – daher die Schlussfrage."
+ },
+ "cover": {
+  "titel": [
+   "WAS IST",
+   "SEITENSTECHEN",
+   "WIRKLICH?"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "stopp",
+  "deko": "stich",
+  "stich_dx": 120,
+  "stich_dy": 430
+ },
+ "caption": [
+  "Was ist Seitenstechen wirklich? ⚡",
+  "Wo sticht es bei dir: links oder rechts? 👇",
+  "#seitenstechen #laufen #lauftraining #laufwissen #marathon"
+ ],
+ "szenen": [
+  {
+   "bild": "rumpf",
+   "titel": "SEITENSTECHEN",
+   "stich": true,
+   "stich_bei": 0.3,
+   "zwerchfell": true,
+   "zwerchfell_bei": 1.3,
+   "kein": "KEIN KRAMPF",
+   "kein_bei": 2.3,
+   "text": "Seitenstechen ist kein Krampf im Zwerchfell."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 70,
+   "nach": " %",
+   "oben": "SEITENSTECHEN",
+   "einheit": "ALLER LÄUFER",
+   "zeile": "IM LETZTEN JAHR",
+   "g": 84,
+   "text": "Rund siebzig Prozent aller Läufer hatten es im letzten Jahr."
+  },
+  {
+   "bild": "rumpf",
+   "titel": "DAS BAUCHFELL",
+   "lupe": true,
+   "lupe_bei": 1.6,
+   "bauchfell": true,
+   "bauchfell_bei": 0.6,
+   "zeile": "EINE AN DER WAND, EINE UM DIE ORGANE",
+   "g": 60,
+   "zeile_bei": 4.4,
+   "text": "Die beste Erklärung: dein Bauchfell. Zwei glatte Häute. Eine an der Bauchwand, eine um die Organe."
+  },
+  {
+   "bild": "rumpf",
+   "titel": "BEIM LAUFEN",
+   "lupe": true,
+   "lupe_bei": -5,
+   "bauchfell": true,
+   "bauchfell_bei": -5,
+   "reibung": true,
+   "reibung_bei": 0.5,
+   "stich": true,
+   "stich_bei": 1.2,
+   "magen": true,
+   "magen_bei": 2.8,
+   "lupe_titel": "SIE REIBEN ANEINANDER",
+   "zeile": "VOLLER MAGEN = MEHR DRUCK",
+   "g": 72,
+   "zeile_bei": 4.0,
+   "text": "Beim Laufen reiben sie aneinander. Ein voller Magen drückt sie noch fester zusammen."
+  },
+  {
+   "bild": "hilfen",
+   "titel": "VORBEUGEN",
+   "kacheln": [
+    [
+     "teller",
+     "2 STUNDEN VORHER",
+     "NICHTS GROSSES ESSEN"
+    ],
+    [
+     "saft",
+     "KEIN SAFT",
+     "KEINE LIMO VOR DEM LAUF"
+    ]
+   ],
+   "bei": [
+    0.5,
+    3.0
+   ],
+   "text": "Deshalb: Zwei Stunden vorher nichts Großes essen. Und keinen Saft, keine Limo."
+  },
+  {
+   "bild": "hilfen",
+   "titel": "WENN ES STICHT",
+   "kacheln": [
+    [
+     "tempo",
+     "TEMPO RAUS"
+    ],
+    [
+     "atmen",
+     "TIEF ATMEN"
+    ],
+    [
+     "druck",
+     "DRAUFDRÜCKEN"
+    ],
+    [
+     "beugen",
+     "VORBEUGEN"
+    ]
+   ],
+   "bei": [
+    1.2,
+    2.1,
+    3.0,
+    3.9
+   ],
+   "text": "Und wenn es sticht: Tempo raus, tief atmen, draufdrücken, nach vorn beugen."
+  },
+  {
+   "bild": "schluss",
+   "frage": "LINKS ODER RECHTS?",
+   "g": 112,
+   "blase": "WO STICHT ES BEI DIR?",
+   "blase_g": 76,
+   "text": "Wo sticht es bei dir: links oder rechts?"
+  }
+ ]
+}

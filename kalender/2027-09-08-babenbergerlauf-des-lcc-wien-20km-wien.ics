@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-08-babenbergerlauf-des-lcc-wien-20km-wien@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Babenbergerlauf des LCC-Wien
+LOCATION:Wien\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 20 km\nhttps://www.lcc-wien.
+ at/index.php?option=com_content&view=article&id=747
+TRANSP:TRANSPARENT
+URL:https://www.lcc-wien.at/index.php?option=com_content&view=article&id=7
+ 47
+END:VEVENT
+END:VCALENDAR

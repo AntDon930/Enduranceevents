@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-hennigsdorfer-feuerwehr-und-bahnenlauf-5km-hennigsdorf@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Hennigsdorfer Feuerwehr- und Bahnenlauf – 5.000 m \, mehrere Alter
+ sklassen für Erwachsene
+LOCATION:Hennigsdorf\, Deutschland
+DESCRIPTION:Sportart: Laufen / Bahn\nLänge: 5 km\nhttps://myracepartner.co
+ m/veranstaltung/?event-id=671749
+TRANSP:TRANSPARENT
+URL:https://myracepartner.com/veranstaltung/?event-id=671749
+END:VEVENT
+END:VCALENDAR

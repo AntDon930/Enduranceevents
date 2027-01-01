@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-backyard-ultra-val-de-ruz-x-val-de-ruz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270420
+SUMMARY:Backyard Ultra Val-de-Ruz
+LOCATION:Val-de-Ruz\, Schweiz
+DESCRIPTION:Sportart: Laufen / Backyard Ultra\nLänge: Open End\nhttps://ba
+ ckyard-valderuz.ch/fr
+TRANSP:TRANSPARENT
+URL:https://backyard-valderuz.ch/fr
+END:VEVENT
+END:VCALENDAR

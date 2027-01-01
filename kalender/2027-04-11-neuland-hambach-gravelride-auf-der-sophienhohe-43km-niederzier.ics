@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-neuland-hambach-gravelride-auf-der-sophienhohe-43km-niederz
+ ier@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:NEULAND HAMBACH Gravelride 'Auf der Sophienhöhe' – Gravel Ride 43 
+ km
+LOCATION:Niederzier\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 43 km\nhttp://www.svmalefin
+ kbach.de
+TRANSP:TRANSPARENT
+URL:http://www.svmalefinkbach.de
+END:VEVENT
+END:VCALENDAR

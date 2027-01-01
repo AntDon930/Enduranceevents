@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-eifel-ahr-pfingstklassiker-110km-bonn-lannesdorf@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Eifel - Ahr - Pfingstklassiker – RTF 110 km
+LOCATION:Bonn Lannesdorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://www.rtc-meh
+ lem.de
+TRANSP:TRANSPARENT
+URL:https://www.rtc-mehlem.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-ried-odenwald-tour-124km-burstadt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ried-Odenwald-Tour – RTF 124 km
+LOCATION:Bürstadt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 124 km\nhttp://www.rv03-bue
+ rstadt.de/
+TRANSP:TRANSPARENT
+URL:http://www.rv03-buerstadt.de/
+END:VEVENT
+END:VCALENDAR

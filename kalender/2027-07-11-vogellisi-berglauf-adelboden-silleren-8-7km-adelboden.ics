@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-vogellisi-berglauf-adelboden-silleren-8-7km-adelboden@antdo
+ n930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Vogellisi Berglauf Adelboden-Silleren – 8.7 km / 860 / 705 / 135 h
+ m
+LOCATION:Adelboden\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8.7 km\nhttps://www.vogellisi
+ -berglauf.ch
+TRANSP:TRANSPARENT
+URL:https://www.vogellisi-berglauf.ch
+END:VEVENT
+END:VCALENDAR

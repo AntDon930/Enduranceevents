@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-15-morobbia-trail-21-1km-bellinzona@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Morobbia Trail – Halbmarathon
+LOCATION:Bellinzona\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 21.1 km\nhttps://morobbia-tra
+ il.ch/it
+TRANSP:TRANSPARENT
+URL:https://morobbia-trail.ch/it
+END:VEVENT
+END:VCALENDAR

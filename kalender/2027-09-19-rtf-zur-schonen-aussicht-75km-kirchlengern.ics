@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-rtf-zur-schonen-aussicht-75km-kirchlengern@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:RTF Zur Schönen Aussicht – RTF 75 km
+LOCATION:Kirchlengern\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 75 km\nhttps://www.rtc-kirc
+ hlengern.de
+TRANSP:TRANSPARENT
+URL:https://www.rtc-kirchlengern.de
+END:VEVENT
+END:VCALENDAR

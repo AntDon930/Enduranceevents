@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-sanbe-snow-run-dog-trail-7km-san-bernardino@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:SanBe Snow Run & Dog Trail – SanbeSNOWrun 7 km
+LOCATION:San Bernardino\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7 km\nhttps://www.visit-moesa
+ no.ch/it/cosa-fare/trail-running/sanberun
+TRANSP:TRANSPARENT
+URL:https://www.visit-moesano.ch/it/cosa-fare/trail-running/sanberun
+END:VEVENT
+END:VCALENDAR

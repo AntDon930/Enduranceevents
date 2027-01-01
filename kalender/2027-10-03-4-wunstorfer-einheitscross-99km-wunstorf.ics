@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-4-wunstorfer-einheitscross-99km-wunstorf@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:4. Wunstorfer Einheitscross – CTF 99 km
+LOCATION:Wunstorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 99 km\nhttps://www.rs
+ cwunstorf.de
+TRANSP:TRANSPARENT
+URL:https://www.rscwunstorf.de
+END:VEVENT
+END:VCALENDAR

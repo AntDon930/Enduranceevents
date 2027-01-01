@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-25-7-tage-frankreich-1000km-grossostheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270704
+SUMMARY:7 Tage Frankreich
+LOCATION:Großostheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 1000 km\nhttps://rsv-wenigu
+ mstadt.de/termine
+TRANSP:TRANSPARENT
+URL:https://rsv-wenigumstadt.de/termine
+END:VEVENT
+END:VCALENDAR

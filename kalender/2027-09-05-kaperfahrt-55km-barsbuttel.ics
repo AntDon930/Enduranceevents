@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-kaperfahrt-55km-barsbuttel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Kaperfahrt – RTF 55 km
+LOCATION:Barsbüttel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 55 km\nhttps://www.fcstpaul
+ i-radsport.de
+TRANSP:TRANSPARENT
+URL:https://www.fcstpauli-radsport.de
+END:VEVENT
+END:VCALENDAR

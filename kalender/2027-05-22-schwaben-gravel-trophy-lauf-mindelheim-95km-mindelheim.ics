@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-schwaben-gravel-trophy-lauf-mindelheim-95km-mindelheim@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Schwaben Gravel Trophy Lauf Mindelheim – Gravel Ride 95 km
+LOCATION:Mindelheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 95 km\nhttps://www.brt27.de
+TRANSP:TRANSPARENT
+URL:https://www.brt27.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-pfaffikersee-community-ultra-run-26-1km-wetzikon-zh@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Pfäffikersee Community Ultra Run – 26\,1 km (3 Runden)
+LOCATION:Wetzikon ZH\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 26.1 km\nhttps://laufsportal
+ .ch
+TRANSP:TRANSPARENT
+URL:https://laufsportal.ch
+END:VEVENT
+END:VCALENDAR

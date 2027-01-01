@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-lauterner-landschaftslaufe-23-5km-heubach@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Lauterner Landschaftsläufe – 23\,5 km als längere Distanz des Laut
+ erner Landschaftslaufs
+LOCATION:Heubach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 23.5 km\nhttps://www.svlaute
+ rn.de/landschaftslaeufe/ostalb-laufcup-2015/
+TRANSP:TRANSPARENT
+URL:https://www.svlautern.de/landschaftslaeufe/ostalb-laufcup-2015/
+END:VEVENT
+END:VCALENDAR

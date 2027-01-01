@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-short-track-triathlon-tus-griesheim-24-5km-griesheim@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Short-Track Triathlon TuS Griesheim – Sprintdistanz (auch offene K
+ lasse und Staffel)
+LOCATION:Griesheim\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 24.5 km\nhttps://www.tusg
+ riesheim.de/de/vereinssport/sportarten/triathlon/triathlon-die-tus-events
+ /short-track/
+TRANSP:TRANSPARENT
+URL:https://www.tusgriesheim.de/de/vereinssport/sportarten/triathlon/triat
+ hlon-die-tus-events/short-track/
+END:VEVENT
+END:VCALENDAR

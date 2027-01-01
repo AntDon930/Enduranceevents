@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-32-elbracht-cup-42km-herzebrock-clarholz@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:32. Elbracht Cup – RTF 42 km
+LOCATION:Herzebrock Clarholz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 42 km\nhttp://www.herzebroc
+ kersv.de
+TRANSP:TRANSPARENT
+URL:http://www.herzebrockersv.de
+END:VEVENT
+END:VCALENDAR

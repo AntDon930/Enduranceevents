@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-09-11-7-trail-verbier-saint-bernard-5eme-edition-le-43km-le-ch
+ able@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:11. 7. Trail Verbier Saint-Bernard (5ème édition) Le Chable – 43 k
+ m / 7'000 / 4'000 / 2'500 hm
+LOCATION:Le Chable\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 43 km\nhttps://www.trailvsb.c
+ om
+TRANSP:TRANSPARENT
+URL:https://www.trailvsb.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2028-01-02-eulenkopflauf-42-2km-wuppertal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Eulenkopflauf – Marathon
+LOCATION:Wuppertal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.eulenko
+ pflauf.de/indexx.php
+TRANSP:TRANSPARENT
+URL:https://www.eulenkopflauf.de/indexx.php
+END:VEVENT
+END:VCALENDAR

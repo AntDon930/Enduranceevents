@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-25-26-race-across-the-alps-x-nauders@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270627
+SUMMARY:26. Race Across the Alps – RATA Legends Double Women (RATA & 3Länd
+ er Giro)
+LOCATION:Nauders\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: -\nhttps://raceacrossthealp
+ s.com/
+TRANSP:TRANSPARENT
+URL:https://raceacrossthealps.com/
+END:VEVENT
+END:VCALENDAR

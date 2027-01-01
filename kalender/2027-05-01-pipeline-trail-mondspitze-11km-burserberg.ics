@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-pipeline-trail-mondspitze-11km-burserberg@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Pipeline Trail Mondspitze
+LOCATION:Bürserberg\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 11 km\nhttps://atleta.cc/e/dH
+ vrzClitRLp
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvrzClitRLp
+END:VEVENT
+END:VCALENDAR

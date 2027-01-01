@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-09-confidential-gravelride-xxl-480km-essen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Confidential Gravelride XXL – Ultracycling 480 km
+LOCATION:Essen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 480 km\nhttps://bikingtom.c
+ om/confidential-gravelride-xxl/
+TRANSP:TRANSPARENT
+URL:https://bikingtom.com/confidential-gravelride-xxl/
+END:VEVENT
+END:VCALENDAR

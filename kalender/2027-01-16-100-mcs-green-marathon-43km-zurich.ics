@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-100-mcs-green-marathon-43km-zurich@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:100 MCS Green Marathon
+LOCATION:Zürich\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 43 km\nhttps://www.100marath
+ onclub.ch/termine/100mcs_marathons?b=1001449&c=ED1000243&s=djEtI7PMzpUIAG
+ 6GcS_w-vN5lOG7GtxLqzYyJkrpptaCVUE=
+TRANSP:TRANSPARENT
+URL:https://www.100marathonclub.ch/termine/100mcs_marathons?b=1001449&c=ED
+ 1000243&s=djEtI7PMzpUIAG6GcS_w-vN5lOG7GtxLqzYyJkrpptaCVUE=
+END:VEVENT
+END:VCALENDAR

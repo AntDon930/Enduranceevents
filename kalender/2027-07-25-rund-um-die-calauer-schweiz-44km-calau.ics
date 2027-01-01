@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-25-rund-um-die-calauer-schweiz-44km-calau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Rund um die „Calauer Schweiz“ – RTF 44 km
+LOCATION:Calau\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 44 km\nhttps://www.facebook
+ .com/rsvcalau1890
+TRANSP:TRANSPARENT
+URL:https://www.facebook.com/rsvcalau1890
+END:VEVENT
+END:VCALENDAR

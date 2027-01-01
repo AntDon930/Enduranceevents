@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-03-the-distance-650km-samerberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:THE.DISTANCE – Ultracycling 650 km
+LOCATION:Samerberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 650 km\nhttps://www.the-dis
+ tance.cc/
+TRANSP:TRANSPARENT
+URL:https://www.the-distance.cc/
+END:VEVENT
+END:VCALENDAR

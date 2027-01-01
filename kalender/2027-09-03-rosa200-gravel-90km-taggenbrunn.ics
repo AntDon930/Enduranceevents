@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-03-rosa200-gravel-90km-taggenbrunn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270905
+SUMMARY:Rosa200 Gravel – Gravel Ride 90 km
+LOCATION:Taggenbrunn\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 90 km\nhttps://www.rosa200g
+ ravel.at
+TRANSP:TRANSPARENT
+URL:https://www.rosa200gravel.at
+END:VEVENT
+END:VCALENDAR

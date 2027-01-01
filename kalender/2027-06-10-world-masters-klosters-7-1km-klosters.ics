@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-10-world-masters-klosters-7-1km-klosters@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:World Masters Klosters – 7.1 km / 700 hm
+LOCATION:Klosters\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 7.1 km\nhttps://www.wmmrc2027
+ -klosters.com
+TRANSP:TRANSPARENT
+URL:https://www.wmmrc2027-klosters.com
+END:VEVENT
+END:VCALENDAR

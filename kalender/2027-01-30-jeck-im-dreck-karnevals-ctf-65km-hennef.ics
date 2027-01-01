@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-jeck-im-dreck-karnevals-ctf-65km-hennef@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Jeck im Dreck - Karnevals CTF – CTF 65 km
+LOCATION:Hennef\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 65 km\nhttps://www.ci
+ to-hennef.de/2026/12/11/hennef-alaaf-es-geht-wieder-los/
+TRANSP:TRANSPARENT
+URL:https://www.cito-hennef.de/2026/12/11/hennef-alaaf-es-geht-wieder-los/
+END:VEVENT
+END:VCALENDAR

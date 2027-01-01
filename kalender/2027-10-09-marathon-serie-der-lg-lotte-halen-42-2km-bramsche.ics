@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-09-marathon-serie-der-lg-lotte-halen-42-2km-bramsche@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Marathon-Serie der LG Lotte/Halen
+LOCATION:Bramsche\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://lg-lottehal
+ en.jimdofree.com
+TRANSP:TRANSPARENT
+URL:https://lg-lottehalen.jimdofree.com
+END:VEVENT
+END:VCALENDAR

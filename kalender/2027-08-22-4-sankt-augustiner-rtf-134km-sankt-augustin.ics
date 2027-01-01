@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-22-4-sankt-augustiner-rtf-134km-sankt-augustin@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:4. Sankt Augustiner RTF – RTF 134 km
+LOCATION:Sankt Augustin\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 134 km\nhttps://bikeundski.
+ de/radsport/rtf-in-augustin/
+TRANSP:TRANSPARENT
+URL:https://bikeundski.de/radsport/rtf-in-augustin/
+END:VEVENT
+END:VCALENDAR

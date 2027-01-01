@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-4-gravel-tour-r-h-ein-flach-204km-griesheim@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:4. Gravel-Tour R(h)ein flach – Radmarathon 204 km
+LOCATION:Griesheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 204 km\nhttps://www.tusgrie
+ sheim.de/de/vereinssport/sportarten/radsport/
+TRANSP:TRANSPARENT
+URL:https://www.tusgriesheim.de/de/vereinssport/sportarten/radsport/
+END:VEVENT
+END:VCALENDAR

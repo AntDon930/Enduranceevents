@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-gevatterseemarathon-42-2km-buckeburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Gevatterseemarathon – Marathon
+LOCATION:Bückeburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://jobst-von-p
+ alombini.webnode.page/l/a71-gevatterseemarathon/
+TRANSP:TRANSPARENT
+URL:https://jobst-von-palombini.webnode.page/l/a71-gevatterseemarathon/
+END:VEVENT
+END:VCALENDAR

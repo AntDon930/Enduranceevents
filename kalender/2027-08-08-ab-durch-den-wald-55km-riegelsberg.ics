@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-ab-durch-den-wald-55km-riegelsberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Ab durch den Wald – Gravel Ride 55 km
+LOCATION:Riegelsberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 55 km\nhttps://www.rsf.phoe
+ nix.de
+TRANSP:TRANSPARENT
+URL:https://www.rsf.phoenix.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-17-gravel-for-barbecue-100km-werne@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Gravel for Barbecue – Gravel Ride 100 km
+LOCATION:Werne\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 100 km\nhttp://www.rsc-wern
+ e.de
+TRANSP:TRANSPARENT
+URL:http://www.rsc-werne.de
+END:VEVENT
+END:VCALENDAR

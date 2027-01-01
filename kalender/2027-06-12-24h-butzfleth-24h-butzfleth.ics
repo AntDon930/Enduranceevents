@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-24h-butzfleth-24h-butzfleth@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:24h Bützfleth
+LOCATION:Bützfleth\, Deutschland
+DESCRIPTION:Sportart: Schwimmen\nLänge: 24 h\nhttps://freibad-buetzfleth.n
+ etlify.app/
+TRANSP:TRANSPARENT
+URL:https://freibad-buetzfleth.netlify.app/
+END:VEVENT
+END:VCALENDAR

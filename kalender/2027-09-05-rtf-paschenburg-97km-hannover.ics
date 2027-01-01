@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-05-rtf-paschenburg-97km-hannover@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:RTF 'Paschenburg' – RTF 97 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 97 km\nhttp://www.hrc1912.d
+ e
+TRANSP:TRANSPARENT
+URL:http://www.hrc1912.de
+END:VEVENT
+END:VCALENDAR

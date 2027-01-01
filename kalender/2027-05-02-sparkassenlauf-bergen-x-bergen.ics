@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-sparkassenlauf-bergen-x-bergen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Sparkassenlauf Bergen
+LOCATION:Bergen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://ladv.de/ausschrei
+ bung/detail/49570/Sparkassenlauf-und-Wandertag-TuS-Bergen-von-1867-e-Berg
+ en.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/49570/Sparkassenlauf-und-Wanderta
+ g-TuS-Bergen-von-1867-e-Bergen.htm
+END:VEVENT
+END:VCALENDAR

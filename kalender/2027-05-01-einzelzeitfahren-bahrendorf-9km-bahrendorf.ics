@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-einzelzeitfahren-bahrendorf-9km-bahrendorf@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Einzelzeitfahren Bahrendorf – Einzelzeitfahren 9 km
+LOCATION:Bahrendorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Zeitfahren\nLänge: 9 km\nhttp://www.rsv-os
+ terweddingen.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsv-osterweddingen.de/
+END:VEVENT
+END:VCALENDAR

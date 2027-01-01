@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-22-run-fun-tuttlingen-b-braun-marathon-42-2km-tuttlingen@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:22. run&fun Tuttlingen B.Braun Marathon
+LOCATION:Tuttlingen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttp://www.runundfu
+ n.de
+TRANSP:TRANSPARENT
+URL:http://www.runundfun.de
+END:VEVENT
+END:VCALENDAR

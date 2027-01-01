@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-hechtsee-x-treme-5km-x-treme@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Hechtsee X-treme
+LOCATION:X-treme\, Österreich
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 5 km\nhttp://www.alpe
+ n-open-watercup.com
+TRANSP:TRANSPARENT
+URL:http://www.alpen-open-watercup.com
+END:VEVENT
+END:VCALENDAR

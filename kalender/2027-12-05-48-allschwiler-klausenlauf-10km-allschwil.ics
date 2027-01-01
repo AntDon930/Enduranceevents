@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-05-48-allschwiler-klausenlauf-10km-allschwil@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:48. Allschwiler Klausenlauf – Lauf 10\,0 km
+LOCATION:Allschwil\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.allschwile
+ r-klausenlauf.ch/
+TRANSP:TRANSPARENT
+URL:http://www.allschwiler-klausenlauf.ch/
+END:VEVENT
+END:VCALENDAR

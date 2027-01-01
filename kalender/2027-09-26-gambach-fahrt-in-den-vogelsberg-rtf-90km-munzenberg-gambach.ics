@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-gambach-fahrt-in-den-vogelsberg-rtf-90km-munzenberg-gambach
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Gambach fährt in den Vogelsberg (RTF) – RTF 90 km
+LOCATION:Münzenberg/Gambach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 90 km\nhttps://rvwgambach.d
+ e/
+TRANSP:TRANSPARENT
+URL:https://rvwgambach.de/
+END:VEVENT
+END:VCALENDAR

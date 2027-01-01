@@ -1,0 +1,95 @@
+{
+ "thema": "Warum du beim Laufen aufs Klo musst",
+ "seed": 83,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4008808/",
+  "https://pubmed.ncbi.nlm.nih.gov/22229513/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3141050"
+ ],
+ "_quellen": {
+  "haeufigkeit": "de Oliveira EP, Burini RC, Jeukendrup A (2014), Sports Med 44 Suppl 1:S79–85: Je nach Methode und Wettkampf berichten 30–90 % der Langstreckenläufer über Magen-Darm-Beschwerden.",
+  "durchblutung": "ter Steege RW, Kolkman JJ (2012), Aliment Pharmacol Ther 35:516–528 (Übersicht): Bei langer und/oder intensiver Belastung kann die Durchblutung der Bauchorgane um 80 % oder mehr sinken. Das ist die OBERGRENZE bei hoher Intensität, kein Durchschnitt – das Reel sagt „bis zu“. van Wijck K et al. (2011), PLoS One: Minderdurchblutung des Darms schon bei 70 % der Maximalleistung messbar.",
+  "erschuetterung": "Mechanische Ursache (Auf-und-ab bei jedem Schritt) nennt die Übersicht von de Oliveira et al. als zweiten Faktor neben der Durchblutung; Läufer sind häufiger betroffen als Radfahrer.",
+  "tipps": "de Oliveira et al. 2014, Empfehlungen: ballaststoffreiche Kost am Tag (oder den Tagen) davor meiden, Fett/Eiweiß/Fruktose kurz vor dem Start meiden, nicht dehydriert laufen, Ernährung im Training üben. „100 %“ beim ruhenden Darm ist der Bezugswert, keine Messung.",
+  "geprueft": "Am 25.12.2026 per Websuche (PubMed-/PMC-Abstracts und Zusammenfassungen), nicht im Volltext."
+ },
+ "cover": {
+  "titel": [
+   "WARUM MUSST DU",
+   "BEIM LAUFEN",
+   "AUFS KLO?"
+  ],
+  "hervor": 2,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt",
+  "deko": "dixi",
+  "dx": -260,
+  "dixi_dx": 250,
+  "dixi_k": 0.82,
+  "hoehe": 620
+ },
+ "caption": [
+  "Warum musst du beim Laufen immer aufs Klo? 🚽",
+  "Hand aufs Herz: Hat es dich schon mal erwischt? 👇",
+  "#laufen #lauftraining #laufwissen #marathon #läuferprobleme"
+ ],
+ "szenen": [
+  {
+   "bild": "dixi",
+   "text": "Kaum läufst du los, musst du aufs Klo? Damit bist du nicht allein.",
+   "titel": "SCHON WIEDER?"
+  },
+  {
+   "bild": "zahl",
+   "text": "Je nach Studie trifft es dreißig bis neunzig Prozent aller Läufer.",
+   "oben": "MAGEN-DARM-PROBLEME",
+   "vor": "30–",
+   "zahl": 90,
+   "nach": " %",
+   "einheit": "ALLER LÄUFER",
+   "zeile": "JE NACH STUDIE"
+  },
+  {
+   "bild": "blut",
+   "text": "Der Grund: Beim Laufen fließt dein Blut in die Muskeln. Der Darm bekommt bis zu achtzig Prozent weniger.",
+   "wechsel_bei": 1.2,
+   "zahl_bei": 4.2
+  },
+  {
+   "bild": "blut",
+   "text": "Dazu kommt die Erschütterung. Bei jedem einzelnen Schritt.",
+   "fertig": true,
+   "schuetteln": true,
+   "schuettel_bei": 0.6
+  },
+  {
+   "bild": "hilft",
+   "text": "Was hilft: Am Tag davor wenig Ballaststoffe. Vor dem Lauf nichts Fettiges. Und genug trinken.",
+   "titel": "WAS HILFT",
+   "eintraege": [
+    [
+     "WENIG BALLASTSTOFFE",
+     "ja"
+    ],
+    [
+     "NICHTS FETTIGES",
+     "ja"
+    ],
+    [
+     "GENUG TRINKEN",
+     "ja"
+    ]
+   ],
+   "g": 84
+  },
+  {
+   "bild": "schluss",
+   "text": "Hand aufs Herz: Hat es dich schon mal erwischt?",
+   "frage": "SCHON MAL ERWISCHT?",
+   "g": 120,
+   "blase": "Hand aufs Herz!"
+  }
+ ]
+}

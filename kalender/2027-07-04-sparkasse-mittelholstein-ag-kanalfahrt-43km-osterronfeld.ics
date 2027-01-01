@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-sparkasse-mittelholstein-ag-kanalfahrt-43km-osterronfeld@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Sparkasse Mittelholstein AG Kanalfahrt – Radmarathon 43 km
+LOCATION:Osterrönfeld\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 43 km\nhttps://www.rbc-1894
+ .de/rbc-rtf-2/rbc-rtf-2-2-2/
+TRANSP:TRANSPARENT
+URL:https://www.rbc-1894.de/rbc-rtf-2/rbc-rtf-2-2-2/
+END:VEVENT
+END:VCALENDAR

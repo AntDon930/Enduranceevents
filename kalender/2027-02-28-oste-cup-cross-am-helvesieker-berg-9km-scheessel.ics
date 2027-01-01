@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-oste-cup-cross-am-helvesieker-berg-9km-scheessel@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Oste-Cup - Cross am Helvesieker Berg
+LOCATION:Scheeßel\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9 km\nhttps://www.lav-zeven.d
+ e/veranstaltung/2-lauf-oste-cup/
+TRANSP:TRANSPARENT
+URL:https://www.lav-zeven.de/veranstaltung/2-lauf-oste-cup/
+END:VEVENT
+END:VCALENDAR

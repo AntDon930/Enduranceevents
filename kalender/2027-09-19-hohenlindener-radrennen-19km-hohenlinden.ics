@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-hohenlindener-radrennen-19km-hohenlinden@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Hohenlindener Radrennen – Hobbyrennen 19 km (Termin vorläufig)
+LOCATION:Hohenlinden\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 19 km\nhttps://hohenlinden.bayern-rundfahrt.com
+TRANSP:TRANSPARENT
+URL:https://hohenlinden.bayern-rundfahrt.com
+END:VEVENT
+END:VCALENDAR

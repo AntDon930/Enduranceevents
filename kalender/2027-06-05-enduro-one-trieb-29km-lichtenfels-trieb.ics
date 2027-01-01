@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-enduro-one-trieb-29km-lichtenfels-trieb@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Enduro One Trieb – Enduro 29 km
+LOCATION:Lichtenfels-Trieb\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 29 km\nhttps://www.en
+ duro-one.com/tourstopp-1-trieb/
+TRANSP:TRANSPARENT
+URL:https://www.enduro-one.com/tourstopp-1-trieb/
+END:VEVENT
+END:VCALENDAR

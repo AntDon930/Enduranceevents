@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-kassel-rtf-44km-kassel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Kassel RTF – RTF 44 km
+LOCATION:Kassel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 44 km\nhttp://www.zweirad-k
+ assel.de
+TRANSP:TRANSPARENT
+URL:http://www.zweirad-kassel.de
+END:VEVENT
+END:VCALENDAR

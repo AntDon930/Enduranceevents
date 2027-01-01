@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-grosser-fritz-neuser-preis-x-schwabach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Großer Fritz Neuser Preis
+LOCATION:Schwabach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad\nLänge: -\nhttps://rcherpersdorf.de/veransta
+ ltungen/stadtparkrennen-schwabach/
+TRANSP:TRANSPARENT
+URL:https://rcherpersdorf.de/veranstaltungen/stadtparkrennen-schwabach/
+END:VEVENT
+END:VCALENDAR

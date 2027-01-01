@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-rund-um-das-herzogtum-gps-120km-grossheirath-rossach@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Rund um das Herzogtum - GPS – RTF 120 km
+LOCATION:Großheirath-Rossach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 120 km\nhttps://coburger-ra
+ dsport.de
+TRANSP:TRANSPARENT
+URL:https://coburger-radsport.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-rodgauer-landschaftsultra-50km-rodgau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Rodgauer Landschaftsultra
+LOCATION:Rodgau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 50 km\nhttps://rlt-rodgau.de
+ /rodgauer-landschaftsultra/
+TRANSP:TRANSPARENT
+URL:https://rlt-rodgau.de/rodgauer-landschaftsultra/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-fmt-winter-edition-55km-alt-schwerin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:FMT – Winter-Edition
+LOCATION:Alt Schwerin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 55 km\nhttps://fishermanstra
+ il.wordpress.com/ausschreibung/14-fmt-winter-edition/
+TRANSP:TRANSPARENT
+URL:https://fishermanstrail.wordpress.com/ausschreibung/14-fmt-winter-edit
+ ion/
+END:VEVENT
+END:VCALENDAR

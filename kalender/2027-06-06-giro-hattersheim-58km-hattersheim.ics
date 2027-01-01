@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-giro-hattersheim-58km-hattersheim@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Giro Hattersheim – Radmarathon 58 km
+LOCATION:Hattersheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 58 km\nhttps://www.rc-hatte
+ rsheim.de/de/veranstaltungen/39-giro-hattersheim-2026/
+TRANSP:TRANSPARENT
+URL:https://www.rc-hattersheim.de/de/veranstaltungen/39-giro-hattersheim-2
+ 026/
+END:VEVENT
+END:VCALENDAR

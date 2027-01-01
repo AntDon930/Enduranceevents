@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-07-pipeline-trail-schesaplana-18km-brand-bei-bludenz@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Pipeline Trail Schesaplana
+LOCATION:Brand bei Bludenz\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 18 km\nhttps://atleta.cc/e/dH
+ vrO8V0VkxU
+TRANSP:TRANSPARENT
+URL:https://atleta.cc/e/dHvrO8V0VkxU
+END:VEVENT
+END:VCALENDAR

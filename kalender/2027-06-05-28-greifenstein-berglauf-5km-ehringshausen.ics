@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-28-greifenstein-berglauf-5km-ehringshausen@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:28. Greifenstein Berglauf
+LOCATION:Ehringshausen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.berglauf-gr
+ eifenstein.de/
+TRANSP:TRANSPARENT
+URL:https://www.berglauf-greifenstein.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-zehn-freunde-team-triathlon-frankfurt-22-6km-frankfurt-am-m
+ ain@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Zehn Freunde Team Triathlon Frankfurt
+LOCATION:Frankfurt am Main\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 22.6 km\nhttps://zehnfreu
+ nde-triathlon.de/triathlon-frankfurt
+TRANSP:TRANSPARENT
+URL:https://zehnfreunde-triathlon.de/triathlon-frankfurt
+END:VEVENT
+END:VCALENDAR

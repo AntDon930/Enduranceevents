@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-vollmond-community-run-walk-marktheidenfeld-7-5km-marktheid
+ enfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Vollmond Community Run & Walk - Marktheidenfeld
+LOCATION:Marktheidenfeld\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.5 km\nhttps://rickyssportt
+ reff.de/wpa-events/vollmond-longrun/
+TRANSP:TRANSPARENT
+URL:https://rickyssporttreff.de/wpa-events/vollmond-longrun/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-bergfexe-trail-26km-bliesen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Bergfexe-Trail – 26 km : die lange Runde
+LOCATION:Bliesen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 26 km\nhttps://www.bergfexe.d
+ e/trail/
+TRANSP:TRANSPARENT
+URL:https://www.bergfexe.de/trail/
+END:VEVENT
+END:VCALENDAR

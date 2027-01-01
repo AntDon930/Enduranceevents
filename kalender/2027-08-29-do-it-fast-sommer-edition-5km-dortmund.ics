@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-do-it-fast-sommer-edition-5km-dortmund@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Do It Fast - Sommer Edition – 5 km 2 × 2\,5 km
+LOCATION:Dortmund\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://doitfast.de/so
+ mmer/
+TRANSP:TRANSPARENT
+URL:https://doitfast.de/sommer/
+END:VEVENT
+END:VCALENDAR

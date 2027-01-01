@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-3-taler-classic-marathon-muhlviertel-41km-windhaag-bei-perg
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:3 Täler Classic Marathon Mühlviertel – Medium 41 km
+LOCATION:Windhaag bei Perg\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 41 km\nhttps://www.mt
+ b-windhaag.com
+TRANSP:TRANSPARENT
+URL:https://www.mtb-windhaag.com
+END:VEVENT
+END:VCALENDAR

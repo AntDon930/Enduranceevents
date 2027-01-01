@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-02-kap-arkona-lauf-x-garz-rugen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Kap Arkona Lauf
+LOCATION:Garz/Rügen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://kap-arkona-lauf.d
+ e/
+TRANSP:TRANSPARENT
+URL:https://kap-arkona-lauf.de/
+END:VEVENT
+END:VCALENDAR

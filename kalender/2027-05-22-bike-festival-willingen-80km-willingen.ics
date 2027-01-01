@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-bike-festival-willingen-80km-willingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Bike Festival Willingen – Bike Marathon - Lange Strecke 80km
+LOCATION:Willingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 80 km\nhttp://www.bik
+ efestival-willingen.com/
+TRANSP:TRANSPARENT
+URL:http://www.bikefestival-willingen.com/
+END:VEVENT
+END:VCALENDAR

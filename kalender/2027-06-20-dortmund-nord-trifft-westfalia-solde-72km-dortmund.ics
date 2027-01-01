@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-dortmund-nord-trifft-westfalia-solde-72km-dortmund@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Dortmund Nord trifft Westfalia Sölde – RTF 72 km
+LOCATION:Dortmund\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 72 km\nhttps://www.do-nord.
+ de
+TRANSP:TRANSPARENT
+URL:https://www.do-nord.de
+END:VEVENT
+END:VCALENDAR

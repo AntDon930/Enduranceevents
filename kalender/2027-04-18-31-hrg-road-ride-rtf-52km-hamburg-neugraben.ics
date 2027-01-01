@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-31-hrg-road-ride-rtf-52km-hamburg-neugraben@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:31. HRG Road Ride (RTF) – RTF 52 km
+LOCATION:Hamburg-Neugraben\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 52 km\nhttp://www.harburger
+ -rg.de/
+TRANSP:TRANSPARENT
+URL:http://www.harburger-rg.de/
+END:VEVENT
+END:VCALENDAR

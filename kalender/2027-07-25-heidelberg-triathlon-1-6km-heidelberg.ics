@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-25-heidelberg-triathlon-1-6km-heidelberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Heidelberg Triathlon – 1\,6 km Schwimmen im Neckar
+LOCATION:Heidelberg\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 1.6 km\nhttp://www.heidel
+ berg-triathlon.de/
+TRANSP:TRANSPARENT
+URL:http://www.heidelberg-triathlon.de/
+END:VEVENT
+END:VCALENDAR

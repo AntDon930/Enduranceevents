@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-52-run-le-mont-sur-lausanne-5-2km-le-mont-sur-lausanne@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:52 RUN \, Le Mont-sur-Lausanne
+LOCATION:Le Mont-sur-Lausanne\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.2 km\nhttps://collectif52.
+ ch/evenements/montain-festival#52run
+TRANSP:TRANSPARENT
+URL:https://collectif52.ch/evenements/montain-festival#52run
+END:VEVENT
+END:VCALENDAR

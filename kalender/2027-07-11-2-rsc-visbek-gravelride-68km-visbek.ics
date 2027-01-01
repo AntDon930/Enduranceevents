@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-11-2-rsc-visbek-gravelride-68km-visbek@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:2. RSC Visbek GravelRide – Gravel Ride 68 km
+LOCATION:Visbek\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 68 km\nhttps://www.rsc-visb
+ ek.de
+TRANSP:TRANSPARENT
+URL:https://www.rsc-visbek.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-rennsteigride-100km-schmiedefeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Rennsteigride – MTB-Marathon 100 km
+LOCATION:Schmiedefeld\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 100 km\nhttps://renns
+ teigride.de/
+TRANSP:TRANSPARENT
+URL:https://rennsteigride.de/
+END:VEVENT
+END:VCALENDAR

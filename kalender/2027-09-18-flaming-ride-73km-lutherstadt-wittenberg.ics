@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-flaming-ride-73km-lutherstadt-wittenberg@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Fläming Ride – RTF 73 km
+LOCATION:Lutherstadt Wittenberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 73 km\nhttp://www.rsv-luthe
+ rstadt-wittenberg.de
+TRANSP:TRANSPARENT
+URL:http://www.rsv-lutherstadt-wittenberg.de
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-winterlaufserie-im-kreis-euskirchen-kreuzweingar-5km-kreuzw
+ eingarten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Winterlaufserie im Kreis Euskirchen - Kreuzweingarten
+LOCATION:Kreuzweingarten\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lc-weilers
+ wist.de/veranstaltungen/2990166/2027/01/17/winterlaufserie-im-kreis-euski
+ rchen
+TRANSP:TRANSPARENT
+URL:https://www.lc-weilerswist.de/veranstaltungen/2990166/2027/01/17/winte
+ rlaufserie-im-kreis-euskirchen
+END:VEVENT
+END:VCALENDAR

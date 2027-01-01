@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-20-nassau-rundfahrt-150km-idstein@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:20. Nassau-Rundfahrt – RTF 150 km
+LOCATION:Idstein\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 150 km\nhttp://www.rsv-idst
+ ein.org
+TRANSP:TRANSPARENT
+URL:http://www.rsv-idstein.org
+END:VEVENT
+END:VCALENDAR

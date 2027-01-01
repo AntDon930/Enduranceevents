@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-internationaler-kaiserstuhllauf-17-8km-ihringen@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Internationaler Kaiserstuhllauf – Hauptlauf 17\,8 km
+LOCATION:Ihringen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 17.8 km\nhttps://www.tv-ihrin
+ gen.de/p/39-internationaler-kaiserstuhllauf.php
+TRANSP:TRANSPARENT
+URL:https://www.tv-ihringen.de/p/39-internationaler-kaiserstuhllauf.php
+END:VEVENT
+END:VCALENDAR

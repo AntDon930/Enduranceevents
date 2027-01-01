@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-21-jedermann-triathlon-neustrelitz-20km-neustrelitz@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Jedermann-Triathlon Neustrelitz – 20 km Radfahren über Lindenberg\
+ , Userin und Groß Quassow
+LOCATION:Neustrelitz\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 20 km\nhttps://jedermann-
+ triathlon.de/
+TRANSP:TRANSPARENT
+URL:https://jedermann-triathlon.de/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-05-krampuslauf-ried-im-traunkreis-7-6km-ried-im-traunkreis@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Krampuslauf Ried im Traunkreis – 7\,6 km Große Krampus Runde\, rot
+ e Markierung
+LOCATION:Ried im Traunkreis\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7.6 km\nhttps://krampuslauf-
+ ried.at/
+TRANSP:TRANSPARENT
+URL:https://krampuslauf-ried.at/
+END:VEVENT
+END:VCALENDAR

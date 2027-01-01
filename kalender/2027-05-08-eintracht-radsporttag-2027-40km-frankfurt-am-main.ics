@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-eintracht-radsporttag-2027-40km-frankfurt-am-main@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Eintracht Radsporttag 2027 – RTF 40 km
+LOCATION:Frankfurt am Main\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 40 km\nhttps://radsport.ein
+ tracht.de
+TRANSP:TRANSPARENT
+URL:https://radsport.eintracht.de
+END:VEVENT
+END:VCALENDAR

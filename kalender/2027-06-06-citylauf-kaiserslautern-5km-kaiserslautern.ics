@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-citylauf-kaiserslautern-5km-kaiserslautern@antdon930.github
+ .io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Citylauf Kaiserslautern – 5.000 Meter für Eliteläufe und Volkslauf
+LOCATION:Kaiserslautern\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.fck-runnin
+ g.de/citylauf/allgemeines/
+TRANSP:TRANSPARENT
+URL:https://www.fck-running.de/citylauf/allgemeines/
+END:VEVENT
+END:VCALENDAR

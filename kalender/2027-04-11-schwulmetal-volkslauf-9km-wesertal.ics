@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-schwulmetal-volkslauf-9km-wesertal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Schwülmetal Volkslauf
+LOCATION:Wesertal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9 km\nhttps://www.tsvlippold
+ sberg.de/events
+TRANSP:TRANSPARENT
+URL:https://www.tsvlippoldsberg.de/events
+END:VEVENT
+END:VCALENDAR

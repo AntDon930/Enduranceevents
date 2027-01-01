@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-wolkersdorfer-crosslauf-6km-wolkersdorf-im-weinviertel@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Wolkersdorfer Crosslauf
+LOCATION:Wolkersdorf im Weinviertel\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://www.lcwolkersdo
+ rf.at/crosslauf/
+TRANSP:TRANSPARENT
+URL:https://www.lcwolkersdorf.at/crosslauf/
+END:VEVENT
+END:VCALENDAR

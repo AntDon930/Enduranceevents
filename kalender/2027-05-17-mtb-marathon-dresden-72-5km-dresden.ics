@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-mtb-marathon-dresden-72-5km-dresden@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:MTB Marathon Dresden – MTB-Marathon 72\,5 km (Termin vorläufig)
+LOCATION:Dresden\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Mo
+ untainbike\nLänge: 72.5 km\nhttp://www.mtb-marathon-dresden.de
+TRANSP:TRANSPARENT
+URL:http://www.mtb-marathon-dresden.de
+END:VEVENT
+END:VCALENDAR

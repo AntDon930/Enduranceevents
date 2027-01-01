@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-rietberger-rtf-44km-rietberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Rietberger RTF
+LOCATION:Rietberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 44 km\nhttp://www.rsc-rietb
+ erg.de
+TRANSP:TRANSPARENT
+URL:http://www.rsc-rietberg.de
+END:VEVENT
+END:VCALENDAR

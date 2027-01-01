@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-vr-triathlon-lauingen-51-4km-lauingen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:VR-Triathlon Lauingen – Kurzdistanz 51\,4 km (1\,4 km Schwimmen / 
+ 40 km Rad / 10 km Laufen)
+LOCATION:Lauingen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 51.4 km\nhttps://triathlo
+ n.tvl.de/vr-triathlon/ausschreibung-tri/
+TRANSP:TRANSPARENT
+URL:https://triathlon.tvl.de/vr-triathlon/ausschreibung-tri/
+END:VEVENT
+END:VCALENDAR

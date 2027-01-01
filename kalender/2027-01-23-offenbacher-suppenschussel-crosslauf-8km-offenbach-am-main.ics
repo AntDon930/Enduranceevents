@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-offenbacher-suppenschussel-crosslauf-8km-offenbach-am-main@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Offenbacher Suppenschüssel-Crosslauf – 8.000 m
+LOCATION:Offenbach am Main\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://www.offenbacher
+ -lc.de/index.php/crosslauf-start
+TRANSP:TRANSPARENT
+URL:https://www.offenbacher-lc.de/index.php/crosslauf-start
+END:VEVENT
+END:VCALENDAR

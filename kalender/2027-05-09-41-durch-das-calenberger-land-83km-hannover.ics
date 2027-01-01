@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-41-durch-das-calenberger-land-83km-hannover@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:41. Durch das Calenberger Land – RTF 83 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 83 km\nhttps://radsportgeme
+ inschaft-hannover.de
+TRANSP:TRANSPARENT
+URL:https://radsportgemeinschaft-hannover.de
+END:VEVENT
+END:VCALENDAR

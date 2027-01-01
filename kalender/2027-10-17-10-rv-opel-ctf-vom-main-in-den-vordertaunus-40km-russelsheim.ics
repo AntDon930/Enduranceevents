@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-17-10-rv-opel-ctf-vom-main-in-den-vordertaunus-40km-russelshei
+ m@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:10. RV Opel CTF vom Main in den Vordertaunus – CTF 40 km
+LOCATION:Rüsselsheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 40 km\nhttp://www.rv-
+ opel-1888.de
+TRANSP:TRANSPARENT
+URL:http://www.rv-opel-1888.de
+END:VEVENT
+END:VCALENDAR

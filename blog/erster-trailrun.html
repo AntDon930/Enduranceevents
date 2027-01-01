@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tdm-reservation" content="1">
+<!-- Erzeugt von scripts/build_blog.py aus blog.json und scripts/blog_texte/erster-trailrun.html – nicht von Hand ändern. -->
+<title>Dein erster Trailrun: Was anders ist als auf der Straße – Endurance Events</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://endurance-events.de/blog/erster-trailrun.html">
+<link rel="alternate" hreflang="de" href="https://endurance-events.de/blog/erster-trailrun.html">
+<link rel="alternate" hreflang="en" href="https://endurance-events.de/blog/en/erster-trailrun.html">
+<link rel="alternate" hreflang="x-default" href="https://endurance-events.de/blog/erster-trailrun.html">
+<meta name="theme-color" content="#0b1220">
+<!-- Gewählte Sprache EN: gleich zur anderen Fassung (build_blog.py). -->
+<script>try { if (localStorage.getItem('endurance-lang') === 'en') { window.EE_UMLEITUNG = true; location.replace('en/erster-trailrun.html' + location.hash); } } catch (e) { /* ignorieren */ }</script>
+<!-- Wartungsmodus: wortgleich wie in Startseite, Liste und Karte (test_wartung). -->
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('https://firestore.googleapis.com/v1/projects/endurance-5177a/databases/(default)/documents/config/wartung', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var f = d && d.fields && d.fields.aktiv;
+      if (f && f.booleanValue === true) location.replace('../wartung.html');
+    })
+    .catch(function () { /* ohne Antwort läuft die Seite normal */ });
+})();
+</script>
+<!-- Farbschema hell/dunkel: wortgleich wie in den anderen Seiten (test_farbschema_skript). -->
+<script>
+(function () {
+  var wahl = null;
+  try { wahl = localStorage.getItem('endurance-theme'); } catch (e) { /* privater Modus */ }
+  var hell = wahl ? wahl === 'light'
+    : !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  var setze = function (h) {
+    document.documentElement.setAttribute('data-theme', h ? 'light' : 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', h ? '#ffffff' : '#0b1220');
+  };
+  setze(hell);
+  document.addEventListener('DOMContentLoaded', function () {
+    var knopf = document.querySelector('.theme-btn');
+    if (!knopf) return;
+    knopf.addEventListener('click', function () {
+      hell = document.documentElement.getAttribute('data-theme') !== 'light';
+      setze(hell);
+      try { localStorage.setItem('endurance-theme', hell ? 'light' : 'dark'); } catch (e) { /* ignorieren */ }
+    });
+  });
+})();
+</script>
+<meta name="description" content="Tempo vergessen, bergauf gehen, bergab üben: Was im Gelände anders läuft als auf Asphalt – und wie du das passende erste Rennen findest.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Endurance Events">
+<meta property="og:title" content="Dein erster Trailrun: Was anders ist als auf der Straße">
+<meta property="og:description" content="Tempo vergessen, bergauf gehen, bergab üben: Was im Gelände anders läuft als auf Asphalt – und wie du das passende erste Rennen findest.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://endurance-events.de/blog/erster-trailrun.html">
+<meta property="og:image" content="https://endurance-events.de/bilder/blog/erster-trailrun.webp">
+<meta property="article:published_time" content="2026-12-24">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dein erster Trailrun: Was anders ist als auf der Straße", "description": "Tempo vergessen, bergauf gehen, bergab üben: Was im Gelände anders läuft als auf Asphalt – und wie du das passende erste Rennen findest.", "datePublished": "2026-12-24", "inLanguage": "de", "image": "https://endurance-events.de/bilder/blog/erster-trailrun.webp", "mainEntityOfPage": "https://endurance-events.de/blog/erster-trailrun.html", "publisher": {"@type": "Organization", "name": "Endurance Events", "url": "https://endurance-events.de"}}</script>
+<link rel="stylesheet" href="../vendor/fonts/barlow.css">
+<link rel="stylesheet" href="../site.css?v=8c4c26ed">
+<link rel="stylesheet" href="../blog.css?v=e51de366">
+</head>
+<body>
+
+<!-- Dieselbe Kopfzeile wie Liste und Karte (site.css). -->
+<header class="site-header top-bar">
+  <a class="brand" href="../index.html">
+    <span class="brand-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor"
+           stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 46 L26 20 L38 34 L51 17"/><circle cx="51" cy="17" r="5" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <h1 class="brand-name" id="page-title">Endurance Events</h1>
+  </a>
+  <nav class="site-nav" aria-label="Seiten">
+    <a class="nav-link" href="../events.html" id="nav-events">Events</a>
+    <a class="nav-link nav-neu" href="../clubs.html" id="nav-clubs">Clubs<span class="nav-neu-text">new</span></a>
+    <a class="nav-link" href="../karte.html" id="nav-map">Karte</a>
+    <a class="nav-link active" href="../blog.html" id="nav-blog" aria-current="page">Blog</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn theme-btn" id="theme-btn" aria-label="Hell / Dunkel – Light / Dark" title="Hell / Dunkel – Light / Dark">
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="lang-switch" id="lang-switch">
+      <button type="button" class="lang-btn" data-lang="de">DE</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div id="auth-mount"></div>
+  </div>
+</header>
+
+
+<div class="lese-fortschritt" aria-hidden="true"><span id="lese-balken"></span></div>
+<main class="blog-main">
+<article class="beitrag">
+  <a class="beitrag-zurueck" href="../blog.html" id="blog-zurueck">← Alle Beiträge</a>
+  <header class="beitrag-hero">
+    <img class="beitrag-hero-bild" src="../bilder/blog/erster-trailrun.webp" srcset="../bilder/blog/erster-trailrun-480.webp 480w, ../bilder/blog/erster-trailrun.webp 960w" sizes="(max-width: 1120px) 100vw, 1120px" alt="Läuferinnen und Läufer auf einer matschigen Crossstrecke über eine Wiese im Winter, im Hintergrund kahle Bäume" width="960" height="640" fetchpriority="high">
+    <div class="beitrag-hero-text">
+      <div class="blog-meta">
+        <span class="blog-tag sport-laufen">Laufen</span><span>24. Dezember 2026</span><span aria-hidden="true">·</span><span>6 Min. Lesezeit</span>
+      </div>
+      <h1>Dein erster Trailrun: Was anders ist als auf der Straße</h1>
+    </div>
+  </header>
+  <p class="beitrag-nachweis">Manchester Area Cross Country League, Heaton Park, Februar 2026. Foto: King Februarius, <a href="https://commons.wikimedia.org/wiki/File:Cross-country_runners_at_Heaton_Park_MACCL.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a></p>
+  <div class="beitrag-spalte">
+  <nav class="beitrag-inhalt" aria-labelledby="inhalt-titel">
+    <h2 id="inhalt-titel">Inhalt</h2>
+    <ol><li><a href="#was-ein-trailrun-eigentlich-ist">Was ein Trailrun eigentlich ist</a></li><li><a href="#vergiss-dein-tempo-rechne-in-hoehenmetern">Vergiss dein Tempo – rechne in Höhenmetern</a></li><li><a href="#bergauf-gehen-ist-taktik-kein-aufgeben">Bergauf: Gehen ist Taktik, kein Aufgeben</a></li><li><a href="#bergab-hier-entscheidet-sich-der-muskelkater">Bergab: Hier entscheidet sich der Muskelkater</a></li><li><a href="#warum-starke-beine-mehr-zaehlen-als-auf-der-strasse">Warum starke Beine mehr zählen als auf der Straße</a></li><li><a href="#ausruestung-weniger-als-die-kataloge-behaupten">Ausrüstung: weniger, als die Kataloge behaupten</a></li><li><a href="#so-liest-du-eine-ausschreibung">So liest du eine Ausschreibung</a></li><li><a href="#sechs-bis-acht-wochen-reichen">Sechs bis acht Wochen reichen</a></li></ol>
+  </nav>
+<p class="beitrag-lead">Zehn Kilometer auf der Straße kennst du. Zehn Kilometer über Wurzeln, Schotter und einen Berg sind ein anderer Sport: langsamer, abwechslungsreicher und für viele der Grund, warum sie beim Laufen geblieben sind. Wer vom Asphalt kommt, muss dafür nicht bei null anfangen. Ein paar Dinge funktionieren im Gelände aber anders, und wer sie vorher kennt, hat am ersten Trail deutlich mehr Freude.</p>
+
+<div class="beitrag-text">
+
+<h2 id="was-ein-trailrun-eigentlich-ist">Was ein Trailrun eigentlich ist</h2>
+<p>Trailrunning heißt Laufen abseits der Straße: auf Wald- und Wanderwegen, über Wiesen, Schotter und Bergpfade. Die Grenzen zu Berglauf, Crosslauf und Skyrunning sind fließend. Selbst in der Forschung wurden die Begriffe lange durcheinander benutzt. Eine Fachgesellschaft empfiehlt deshalb, jedes Rennen über vier Angaben zu beschreiben: Distanz, Untergrund, Höhenmeter und Höhenlage<sup class="q"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>.</p>
+<p>Für dich heißt das: Das Wort „Trail“ im Namen sagt wenig. Ein Acht-Kilometer-Trail durch den Stadtwald und ein Acht-Kilometer-Trail mit 600 Höhenmetern sind zwei verschiedene Veranstaltungen. Entscheidend sind die Zahlen in der Ausschreibung. In unserer Liste stehen derzeit rund 590 Trail-Veranstaltungen in Deutschland, Österreich, der Schweiz und Südtirol. Viele davon bieten eine Strecke bis 15 Kilometer an.</p>
+
+<h2 id="vergiss-dein-tempo-rechne-in-hoehenmetern">Vergiss dein Tempo – rechne in Höhenmetern</h2>
+<p>Auf der Straße ist die Pace deine Währung. Im Gelände taugt sie wenig, und der Grund ist reine Physik. Forscher um den Physiologen Alberto Minetti haben auf einem Laufband gemessen, wie viel Energie Laufen bei verschiedenen Steigungen kostet. In der Ebene waren es etwa 3,4 Joule pro Kilogramm Körpergewicht und Meter. Bei 45 Prozent Steigung war es mehr als das Fünffache<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Die Kosten steigen dabei gleichmäßig mit der Steigung an<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>.</p>
+<p>Eine Zielzeit lässt sich deshalb nicht aus deiner 10-km-Bestzeit ableiten. Unter Trailläufern gilt als grobe Faustregel, 100 Höhenmeter im Aufstieg wie einen zusätzlichen Kilometer zu rechnen. Das ist Erfahrungswissen und keine Formel, aber es bewahrt dich vor der größten Überraschung. Aus 12 Kilometern mit 500 Höhenmetern werden so gefühlte 17.</p>
+<p>Lauf nach Anstrengung statt nach Uhr. Im Anstieg sollte der Atem kontrolliert bleiben, ganze Sätze dürfen aber schwerfallen. Wer am ersten Berg schon keucht, bezahlt das auf der zweiten Hälfte.</p>
+
+<h2 id="bergauf-gehen-ist-taktik-kein-aufgeben">Bergauf: Gehen ist Taktik, kein Aufgeben</h2>
+<p>Der vielleicht wichtigste Unterschied zur Straße: Im Trail wird gegangen, und zwar auch ganz vorn im Feld. Dahinter steckt keine Schwäche, sondern eine Rechnung. In einem Versuch von Forschern aus Udine und Boulder stiegen 15 Läufer auf einem steilen Laufband gleich schnell nach oben, einmal gehend und einmal laufend. Ab einer Neigung von knapp 16 Grad, das sind etwa 28 Prozent Steigung, war Gehen sparsamer. Im Schnitt kostete es gut acht Prozent weniger Energie<sup class="q"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>.</p>
+<p>Die Technik dafür heißt Power-Hiking: zügige Schritte, der Oberkörper leicht nach vorn, bei sehr steilen Stücken die Hände auf den Oberschenkeln. Wo es flacher wird, läufst du wieder an. Beim Bergauflaufen selbst werden die Schritte kürzer und schneller, und du landest von allein weiter vorn auf dem Fuß<sup class="q"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>. Kleine Schritte sind also richtig. Große Sätze kosten nur Kraft.</p>
+
+<h2 id="bergab-hier-entscheidet-sich-der-muskelkater">Bergab: Hier entscheidet sich der Muskelkater</h2>
+<p>Bergab fühlt sich leicht an, und für den Kreislauf ist es das auch. Bei 20 Prozent Gefälle kostet Laufen nur etwa halb so viel Energie wie in der Ebene. Wird es noch steiler, steigen die Kosten wieder, weil du bremsen musst<sup class="q"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>.</p>
+<p>Die Arbeit erledigen dabei die Muskeln. Sie fangen bei jedem Schritt dein Körpergewicht ab, während sie gedehnt werden. Diese Bremsarbeit hinterlässt kleine Schäden in den Muskelfasern, die du ein bis zwei Tage später als Muskelkater spürst. Eine Übersichtsarbeit von 2020 kommt zu zwei Ergebnissen, die für Einsteiger wichtig sind. Erstens trifft es die am stärksten, die Bergablaufen am wenigsten gewohnt sind. Zweitens ist die wirksamste Vorbeugung, es vorher zu üben<sup class="q"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>. Schon wenige Einheiten mit Bergabpassagen machen den Muskel deutlich widerstandsfähiger.</p>
+<p>Zur Technik: Schau zwei, drei Meter voraus statt auf die Füße. Mach kurze, schnelle Schritte und halte die Arme etwas breiter für das Gleichgewicht. Lehn dich nicht nach hinten, denn dann bremst jeder Schritt mit voller Wucht. Auf nassen Wurzeln und losem Geröll ist langsamer immer richtig.</p>
+
+<h2 id="warum-starke-beine-mehr-zaehlen-als-auf-der-strasse">Warum starke Beine mehr zählen als auf der Straße</h2>
+<p>Auf der Straße sagen drei Werte die Leistung recht gut vorher: die maximale Sauerstoffaufnahme, die Schwelle und die Laufökonomie. Für Trailrennen reicht das nicht. Eine Forschergruppe untersuchte neun gut trainierte Trailläufer vor einem 27-Kilometer-Rennen. Das klassische Modell erklärte die Zielzeiten nur schlecht. Deutlich besser wurde die Vorhersage, als die Ermüdungsresistenz der Oberschenkelmuskulatur und die Ökonomie am Berg dazukamen<sup class="q"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>.</p>
+<p>Zwei Einheiten Kraft pro Woche mit Kniebeugen, Ausfallschritten und Wadenheben zahlen sich im Gelände deshalb doppelt aus. Wie du das angehst, steht in <a href="krafttraining-fuer-laeufer.html">unserem Beitrag zum Krafttraining für Läufer</a>.</p>
+
+<h2 id="ausruestung-weniger-als-die-kataloge-behaupten">Ausrüstung: weniger, als die Kataloge behaupten</h2>
+<p>Für den ersten Trail auf Waldwegen reichen deine normalen Laufschuhe. Sobald es matschig, steil oder steinig wird, lohnen sich Trailschuhe: Sie haben eine Sohle mit Profil und schützen die Zehen besser. Das Thema Füße ist nicht nebensächlich. In einer Auswertung von 16 Studien mit über 8.600 Trailläufern war der Fuß die am häufigsten betroffene Körperstelle, und Schürfwunden und Blasen waren die häufigsten Blessuren<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>. Gut sitzende Schuhe, eingelaufene Socken und ein Pflaster in der Tasche sind die halbe Miete.</p>
+<p>Viele Veranstalter schreiben außerdem eine Pflichtausrüstung vor, etwa Regenjacke, Becher, Rettungsdecke oder Handy. Bei kurzen Rennen ist die Liste kurz, kontrolliert wird sie trotzdem. Lies sie früh und lauf mindestens einmal mit dem vollen Gepäck.</p>
+<p>Dasselbe gilt fürs Essen und Trinken. Beschwerden im Magen-Darm-Bereich wie Übelkeit sind laut derselben Auswertung das häufigste gesundheitliche Problem bei Trailrennen<sup class="q"><a href="#q7" aria-label="Quelle 7">[7]</a></sup>. Probiere im Training aus, was du verträgst, und nimm im Rennen nichts Neues.</p>
+
+<h2 id="so-liest-du-eine-ausschreibung">So liest du eine Ausschreibung</h2>
+
+<div class="beitrag-tabelle-huelle">
+<table class="zweispaltig">
+  <thead><tr><th>Angabe</th><th>Worauf du beim ersten Mal achtest</th></tr></thead>
+  <tbody>
+    <tr><td>Distanz</td><td>8 bis 15 Kilometer genügen. Wähle lieber kürzer, als du auf der Straße läufst.</td></tr>
+    <tr><td>Höhenmeter</td><td>Bis etwa 500 im Aufstieg ist für den Einstieg gut machbar. Das ist Erfahrungswissen und hängt von deinem Training ab.</td></tr>
+    <tr><td>Untergrund</td><td>Wald- und Forstwege sind einfacher als alpine Pfade. Fotos und das Höhenprofil verraten mehr als der Name.</td></tr>
+    <tr><td>Zeitlimit</td><td>Rechne mit deiner gefühlten Distanz und lass dir Luft.</td></tr>
+    <tr><td>Pflichtausrüstung und Verpflegung</td><td>Was musst du tragen, und wo gibt es Wasser?</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="sechs-bis-acht-wochen-reichen">Sechs bis acht Wochen reichen</h2>
+<p>Wenn du zehn Kilometer am Stück laufen kannst, bist du nah dran. Erfahrene Trailläufer raten Einsteigern meist zu drei Dingen. Verlege einen Lauf pro Woche ins Gelände und such dir dafür eine hügelige Runde. Übe dort bewusst das Gehen bergauf und das lockere Laufen bergab. Und steigere zuerst die Höhenmeter, nicht die Kilometer. In den letzten Tagen vor dem Rennen fährst du den Umfang zurück wie vor jedem Wettkampf. Wie das geht, steht in <a href="tapering.html">unserem Beitrag zum Tapering</a>.</p>
+<p>Am Renntag selbst gilt: Starte hinten, geh den ersten Anstieg und bleib an den Verpflegungsstellen ruhig einen Moment stehen. Im Trail schaut niemand auf die Uhr.</p>
+
+<section class="beitrag-cta">
+  <h2>Finde deinen ersten Trail</h2>
+  <p>Von der Waldrunde bis zum Bergpfad: Such dir eine kurze Strecke in deiner Nähe – oder eine Gruppe, die dich ins Gelände mitnimmt.</p>
+  <div class="cta-knoepfe">
+    <a class="cta-knopf" href="../events.html?sportart=Laufen&amp;art2=Trail">Trailläufe entdecken</a>
+    <a class="cta-knopf leise" href="../clubs.html">Gruppe in deiner Nähe finden</a>
+  </div>
+</section>
+
+<section class="beitrag-quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Quellen</h2>
+  <ol>
+    <li id="q1">Scheer V. et al.: Defining Off-road Running: A Position Statement from the Ultra Sports Science Foundation. Int J Sports Med 2020;41:275–284. <a href="https://doi.org/10.1055/a-1096-0980" rel="noopener">doi:10.1055/a-1096-0980</a></li>
+    <li id="q2">Minetti A. E. et al.: Energy cost of walking and running at extreme uphill and downhill slopes. J Appl Physiol 2002;93:1039–1046. <a href="https://doi.org/10.1152/japplphysiol.01177.2001" rel="noopener">doi:10.1152/japplphysiol.01177.2001</a></li>
+    <li id="q3">Vernillo G. et al.: Biomechanics and Physiology of Uphill and Downhill Running. Sports Med 2017;47:615–629. <a href="https://doi.org/10.1007/s40279-016-0605-y" rel="noopener">doi:10.1007/s40279-016-0605-y</a></li>
+    <li id="q4">Giovanelli N. et al.: Energetics of vertical kilometer foot races; is steeper cheaper? J Appl Physiol 2016;120:370–375. <a href="https://doi.org/10.1152/japplphysiol.00546.2015" rel="noopener">doi:10.1152/japplphysiol.00546.2015</a></li>
+    <li id="q5">Bontemps B. et al.: Downhill Running: What Are The Effects and How Can We Adapt? A Narrative Review. Sports Med 2020;50:2083–2110. <a href="https://doi.org/10.1007/s40279-020-01355-z" rel="noopener">doi:10.1007/s40279-020-01355-z</a></li>
+    <li id="q6">Ehrström S. et al.: Short Trail Running Race: Beyond the Classic Model for Endurance Running Performance. Med Sci Sports Exerc 2018;50:580–588. <a href="https://doi.org/10.1249/mss.0000000000001467" rel="noopener">doi:10.1249/mss.0000000000001467</a></li>
+    <li id="q7">Viljoen C. T. et al.: Epidemiology of Injury and Illness Among Trail Runners: A Systematic Review. Sports Med 2021;51:917–943. <a href="https://doi.org/10.1007/s40279-020-01418-1" rel="noopener">doi:10.1007/s40279-020-01418-1</a></li>
+  </ol>
+  <p>Alle Quellen abgerufen am 24. Dezember 2026.</p>
+</section>
+
+</div>
+  <div class="beitrag-teilen">
+    <span id="teilen-text">Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.</span>
+    <button type="button" class="cta-knopf leise" id="teilen-knopf">Beitrag teilen</button>
+  </div>
+  </div>
+  <section class="beitrag-weitere" aria-labelledby="weitere-titel">
+    <h2 id="weitere-titel">Weitere Beiträge</h2>
+    <ul class="blog-liste">
+    <li class="blog-karte"><a href="neujahrslaeufe.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/neujahrslaeufe-480.webp" alt="Läuferfeld beim London Marathon, von oben fotografiert" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-laufen">Laufen</span></span></div>
+      <div class="blog-karte-text"><h3>Neujahrsläufe 2027: Mit Schwung ins neue Jahr</h3><div class="blog-meta"><span>14. Dezember 2026</span><span aria-hidden="true">·</span><span>5 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="erster-10-km-lauf.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/erster-10-km-lauf-480.webp" alt="Läuferfeld von hinten auf der Reichsbrücke in Wien, im Hintergrund eine Kirche mit spitzen Türmen" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-laufen">Laufen</span></span></div>
+      <div class="blog-karte-text"><h3>Dein erster 10-km-Lauf: Vom Einsteiger zur ersten Startnummer</h3><div class="blog-meta"><span>30. November 2026</span><span aria-hidden="true">·</span><span>6 Min.</span></div></div>
+    </a></li>
+    <li class="blog-karte"><a href="crosslaeufe-winterlaufserien.html">
+      <div class="blog-karte-bild"><img src="../bilder/blog/crosslaeufe-winterlaufserien-480.webp" alt="Läuferinnen und Läufer auf einer matschigen Crossstrecke über eine Wiese im Winter, im Hintergrund kahle Bäume" loading="lazy" width="480" height="320"><span class="blog-tags"><span class="blog-tag sport-laufen">Laufen</span></span></div>
+      <div class="blog-karte-text"><h3>Crossläufe und Winterlaufserien: Wettkampfspaß in der kalten Jahreszeit</h3><div class="blog-meta"><span>9. November 2026</span><span aria-hidden="true">·</span><span>5 Min.</span></div></div>
+    </a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="seiten-footer">
+    <a id="footer-impressum" href="../impressum.html">Impressum</a>
+    <a id="footer-datenschutz" href="../datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script defer src="../vendor/firebase-10.14.1/firebase-app-compat.js"></script>
+<script defer src="../vendor/firebase-10.14.1/firebase-auth-compat.js"></script>
+<script defer src="../firebase-config.js"></script>
+<script defer src="../auth.js"></script>
+<script defer src="../stats.js?v=8b948eef"></script>
+<script>
+(function () {
+  // Diese Seite ist deutsch. Gibt es die andere Fassung, wechselt DE/EN
+  // dorthin; sonst schaltet DE/EN nur die Bedienung um.
+  if (window.EE_UMLEITUNG) return;
+  var SEITE = 'de', ANDERE = 'en/erster-trailrun.html';
+  var T = {
+    de: { events: 'Events', clubs: 'Clubs', map: 'Karte', blog: 'Blog', back: '← Alle Beiträge', share: 'Beitrag teilen', share_text: 'Hat dir der Beitrag geholfen? Teil ihn mit deinen Trainingspartnern.', copied: 'Link kopiert', imprint: 'Impressum', privacy: 'Datenschutz' },
+    en: { events: 'Events', clubs: 'Clubs', map: 'Map', blog: 'Blog', back: '← All articles', share: 'Share article', share_text: 'Found this helpful? Share it with your training partners.', copied: 'Link copied', imprint: 'Legal notice', privacy: 'Privacy' }
+  };
+  function setze(lang) {
+    try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+    var t = T[lang];
+    document.getElementById('nav-events').textContent = t.events;
+    // Nur den Text setzen – das Schildchen „new“ bleibt stehen.
+    document.getElementById('nav-clubs').firstChild.nodeValue = t.clubs;
+    document.getElementById('nav-map').textContent = t.map;
+    document.getElementById('nav-blog').textContent = t.blog;
+    document.getElementById('blog-zurueck').textContent = t.back;
+    document.getElementById('teilen-knopf').textContent = t.share;
+    document.getElementById('teilen-text').textContent = t.share_text;
+    document.getElementById('footer-impressum').textContent = t.imprint;
+    document.getElementById('footer-datenschutz').textContent = t.privacy;
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  var lang = SEITE;
+  if (!ANDERE) {
+    try { var s = localStorage.getItem('endurance-lang'); if (s === 'de' || s === 'en') lang = s; } catch (e) { /* ignorieren */ }
+  }
+  document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () {
+    lang = b.dataset.lang;
+    if (ANDERE && lang !== SEITE) {
+      try { localStorage.setItem('endurance-lang', lang); } catch (e) { /* ignorieren */ }
+      location.href = ANDERE;
+      return;
+    }
+    setze(lang);
+  }); });
+  setze(lang);
+  // Teilen: Teilen-Dialog des Geräts, sonst den Link kopieren.
+  var knopf = document.getElementById('teilen-knopf');
+  knopf.addEventListener('click', function () {
+    var daten = { title: document.title, url: location.href.split('#')[0] };
+    if (navigator.share) { navigator.share(daten).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(daten.url).then(function () {
+      knopf.textContent = T[lang].copied;
+      setTimeout(function () { knopf.textContent = T[lang].share; }, 2000);
+    }).catch(function () {});
+  });
+  // Lesefortschritt oben am Rand – nur Anzeige, nichts wird gespeichert.
+  var balken = document.getElementById('lese-balken');
+  var artikel = document.querySelector('.beitrag-spalte');
+  var geplant = false;
+  function fortschritt() {
+    geplant = false;
+    var r = artikel.getBoundingClientRect();
+    var weg = Math.min(Math.max(-r.top / Math.max(r.height - innerHeight, 1), 0), 1);
+    balken.style.transform = 'scaleX(' + weg.toFixed(3) + ')';
+  }
+  addEventListener('scroll', function () { if (!geplant) { geplant = true; requestAnimationFrame(fortschritt); } }, { passive: true });
+  fortschritt();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-mtb-gravel-rennen-naturerlebnis-am-kappelberg-63km-fellbach
+ @antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:MTB/Gravel-Rennen - Naturerlebnis am Kappelberg – Gravel Race 63 k
+ m (Termin vorläufig)
+LOCATION:Fellbach\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / Gr
+ avel\nLänge: 63 km\nhttps://fast-and-forest.com/
+TRANSP:TRANSPARENT
+URL:https://fast-and-forest.com/
+END:VEVENT
+END:VCALENDAR

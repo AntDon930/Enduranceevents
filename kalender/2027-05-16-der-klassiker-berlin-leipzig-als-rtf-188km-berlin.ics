@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-16-der-klassiker-berlin-leipzig-als-rtf-188km-berlin@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Der Klassiker Berlin-Leipzig als RTF – RTF 188 km
+LOCATION:Berlin\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 188 km\nhttp://www.acleipzi
+ g.de
+TRANSP:TRANSPARENT
+URL:http://www.acleipzig.de
+END:VEVENT
+END:VCALENDAR

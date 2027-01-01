@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-violer-strassenlauf-5km-viol@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Viöler Straßenlauf – 5 km als mittlere Distanz
+LOCATION:Viöl\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.sv-enge-sa
+ nde.de/waterkant-cup/die-l%C3%A4ufe/
+TRANSP:TRANSPARENT
+URL:https://www.sv-enge-sande.de/waterkant-cup/die-l%C3%A4ufe/
+END:VEVENT
+END:VCALENDAR

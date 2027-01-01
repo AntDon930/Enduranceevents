@@ -1,0 +1,133 @@
+{
+ "thema": "Was kostet dich jedes Lebensjahr beim Laufen?",
+ "seed": 84,
+ "ohne_sprecher": true,
+ "quellen": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2375571",
+  "https://www.frontiersin.org/articles/10.3389/fphys.2021.649282/full",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7959843/"
+ ],
+ "_quellen": {
+  "verlauf": "Tanaka H, Seals DR (2008), J Physiol 586:55–63 (Übersicht, Masters-Athleten): Die Ausdauerleistung bleibt bis etwa 35 erhalten, sinkt bis 50–60 mäßig und danach zunehmend steiler; Hauptgrund neben der sinkenden VO2max ist weniger Trainingsumfang und -intensität.",
+  "rate": "Lepers R, Burfoot A, Stapley PJ (2021), Front Physiol 12:649282: Läufer, die über fünf Jahrzehnte Marathons unter 3 Stunden liefen und durchgehend trainierten, verloren im Schnitt rund 0,67 % Tempo pro Jahr – unter 7 % pro Jahrzehnt bis mindestens 60. Das gilt für Läufer, die dranbleiben (kleine, sehr gut trainierte Gruppe); im Reel „Läufer, die dranbleiben … rund 0,7 %“.",
+  "rechnung": "Rechenbeispiel: 0,67 % von 240 Minuten (Marathon in 4:00 h) = 1,6 Minuten pro Jahr. Kein Studienergebnis.",
+  "kurve": "Die Kurve ist schematisch: bis 35 flach, 35–60 mit 0,7 % pro Jahr, danach steiler (der Wert für 60+ ist ein Beispiel, die Studien nennen dafür keine einheitliche Zahl; andere Arbeiten setzen den Knick erst bei 70–75 an).",
+  "geprueft": "Am 25.12.2026 per Websuche (Abstracts/PMC-Zusammenfassungen), nicht im Volltext."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTET",
+   "DICH JEDES",
+   "LEBENSJAHR?"
+  ],
+  "hervor": 2,
+  "farbe": "coral",
+  "figur": "laeufer",
+  "deko": "torte",
+  "dx": -250,
+  "torte_dx": 250,
+  "torte_k": 0.78,
+  "torte_zahl": "40",
+  "hoehe": 640
+ },
+ "caption": [
+  "Was kostet dich jedes Lebensjahr beim Laufen? 🎂",
+  "Wie alt warst du bei deiner Bestzeit? 👇",
+  "#laufen #lauftraining #laufwissen #marathon #mastersrunning"
+ ],
+ "szenen": [
+  {
+   "bild": "torte",
+   "text": "Was kostet dich jedes Lebensjahr beim Laufen? Weniger, als du denkst.",
+   "titel": "JEDES JAHR LANGSAMER?",
+   "alter": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "bild": "alterskurve",
+   "text": "Bis etwa fünfunddreißig hältst du dein Niveau.",
+   "oben": "TEMPO UND ALTER",
+   "linie": "gruen",
+   "zone": [
+    20,
+    35,
+    "BIS 35: NIVEAU HALTEN",
+    "gruen"
+   ],
+   "lauf_dauer": 1.8,
+   "alter_von": 20,
+   "alter_bis": 35
+  },
+  {
+   "bild": "alterskurve",
+   "text": "Danach verlieren Läufer, die dranbleiben, nur rund null Komma sieben Prozent pro Jahr.",
+   "oben": "TEMPO UND ALTER",
+   "linie": "gelb",
+   "zone": [
+    35,
+    60,
+    "−0,7 % PRO JAHR",
+    "gelb"
+   ],
+   "zone_bei": 2.6,
+   "lauf_dauer": 3.4,
+   "alter_von": 35,
+   "alter_bis": 60
+  },
+  {
+   "bild": "zahl",
+   "text": "Bei einem Vier-Stunden-Marathon sind das gut anderthalb Minuten.",
+   "oben": "MARATHON IN 4:00 H",
+   "vor": "+",
+   "zahl": 1.6,
+   "format": "{:.1f}",
+   "nach": " MIN",
+   "einheit": "PRO JAHR",
+   "zeile": "0,7 % VON 240 MINUTEN",
+   "g": 72
+  },
+  {
+   "bild": "alterskurve",
+   "text": "Erst ab etwa sechzig wird die Kurve steiler.",
+   "oben": "TEMPO UND ALTER",
+   "linie": "coral",
+   "zone": [
+    60,
+    80,
+    "AB 60: STEILER",
+    "coral"
+   ],
+   "lauf_dauer": 1.8,
+   "alter_von": 60,
+   "alter_bis": 80
+  },
+  {
+   "bild": "hilft",
+   "text": "Merk dir: Wer weiter trainiert, verliert pro Jahr weniger als ein Prozent.",
+   "titel": "MERK DIR",
+   "eintraege": [
+    [
+     "WEITER TRAINIEREN",
+     "ja"
+    ],
+    [
+     "WENIGER ALS 1 % PRO JAHR",
+     "ja"
+    ]
+   ],
+   "g": 76
+  },
+  {
+   "bild": "schluss",
+   "text": "Wie alt warst du bei deiner Bestzeit?",
+   "frage": "DEINE BESTZEIT?",
+   "blase": "Wie alt warst du?"
+  }
+ ]
+}

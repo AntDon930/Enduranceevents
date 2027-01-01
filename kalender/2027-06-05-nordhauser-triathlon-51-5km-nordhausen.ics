@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-nordhauser-triathlon-51-5km-nordhausen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Nordhäuser Triathlon
+LOCATION:Nordhausen\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 51.5 km\nhttps://triathlo
+ n-nordhausen.de/
+TRANSP:TRANSPARENT
+URL:https://triathlon-nordhausen.de/
+END:VEVENT
+END:VCALENDAR

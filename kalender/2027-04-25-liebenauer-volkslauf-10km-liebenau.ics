@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-liebenauer-volkslauf-10km-liebenau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Liebenauer Volkslauf
+LOCATION:Liebenau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.mtv-liebe
+ nau.de/lauftreff/ausschreibung-vl-2027/
+TRANSP:TRANSPARENT
+URL:https://www.mtv-liebenau.de/lauftreff/ausschreibung-vl-2027/
+END:VEVENT
+END:VCALENDAR

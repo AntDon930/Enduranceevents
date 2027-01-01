@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-19-bad-waldsee-radmarathon-125km-bad-waldsee@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Bad Waldsee Radmarathon – Radmarathon Straße 125 km
+LOCATION:Bad Waldsee\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 125 km\nhttps://www.badwald
+ see-radmarathon.de/
+TRANSP:TRANSPARENT
+URL:https://www.badwaldsee-radmarathon.de/
+END:VEVENT
+END:VCALENDAR

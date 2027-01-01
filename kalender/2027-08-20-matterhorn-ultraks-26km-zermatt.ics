@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-20-matterhorn-ultraks-26km-zermatt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Matterhorn Ultraks – Extreme 26 km (3066 hm)
+LOCATION:Zermatt\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 26 km\nhttps://www.matterhorn
+ -ultraks.ch/
+TRANSP:TRANSPARENT
+URL:https://www.matterhorn-ultraks.ch/
+END:VEVENT
+END:VCALENDAR

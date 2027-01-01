@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-29-wanderup-triathlon-x-wanderup@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Wanderup Triathlon
+LOCATION:Wanderup\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.wanderup-t
+ riathlon.de
+TRANSP:TRANSPARENT
+URL:https://www.wanderup-triathlon.de
+END:VEVENT
+END:VCALENDAR

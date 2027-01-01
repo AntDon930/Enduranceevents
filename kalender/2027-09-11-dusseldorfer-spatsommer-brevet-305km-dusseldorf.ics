@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-dusseldorfer-spatsommer-brevet-305km-dusseldorf@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Düsseldorfer Spätsommer-Brevet – Brevet 305 km
+LOCATION:Düsseldorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 305 km\nhttps://radsport-ra
+ th-ratingen.de
+TRANSP:TRANSPARENT
+URL:https://radsport-rath-ratingen.de
+END:VEVENT
+END:VCALENDAR

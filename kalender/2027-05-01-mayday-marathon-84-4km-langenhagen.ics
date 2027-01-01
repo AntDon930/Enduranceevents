@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-mayday-marathon-84-4km-langenhagen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Mayday Marathon – 84\,4 km Ultra
+LOCATION:Langenhagen\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 84.4 km\nhttps://my.raceresu
+ lt.com/441326/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/441326/
+END:VEVENT
+END:VCALENDAR

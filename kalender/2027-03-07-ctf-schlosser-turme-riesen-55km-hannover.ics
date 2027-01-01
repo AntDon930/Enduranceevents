@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-ctf-schlosser-turme-riesen-55km-hannover@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:CTF 'Schlösser\, Türme & Riesen' – CTF 55 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 55 km\nhttps://www.hr
+ c1912.de/termin/ctf-schloesser-tuerme-riesen/
+TRANSP:TRANSPARENT
+URL:https://www.hrc1912.de/termin/ctf-schloesser-tuerme-riesen/
+END:VEVENT
+END:VCALENDAR

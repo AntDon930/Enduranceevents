@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-cross-und-waldlaufserie-nordhastedt-8km-nordhastedt@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Cross- und Waldlaufserie - Nordhastedt
+LOCATION:Nordhastedt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 8 km\nhttps://ladv.de/ausschr
+ eibung/detail/50145/2.-Crosslauf-Cross-und-Waldlaufserie-2027-Nordhastedt
+ .htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50145/2.-Crosslauf-Cross-und-Wald
+ laufserie-2027-Nordhastedt.htm
+END:VEVENT
+END:VCALENDAR

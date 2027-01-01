@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-schlosslauf-marchegg-7km-marchegg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Schlosslauf Marchegg
+LOCATION:Marchegg\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 7 km\nhttps://grossenzersdor
+ f.sportunion.at/wp-content/uploads/Terminuebersicht-Laufserie-2027.docx
+TRANSP:TRANSPARENT
+URL:https://grossenzersdorf.sportunion.at/wp-content/uploads/Terminuebersi
+ cht-Laufserie-2027.docx
+END:VEVENT
+END:VCALENDAR

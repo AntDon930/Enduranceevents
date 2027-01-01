@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-cube-cup-trieb-1h-trieb@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Cube Cup - Trieb – Stundenrennen (Elite\, Masters I/II\, U19m)
+LOCATION:Trieb\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 1 h\nhttps://www.rvc-
+ trieb.de/cross-country-radrennen-cubecup.html
+TRANSP:TRANSPARENT
+URL:https://www.rvc-trieb.de/cross-country-radrennen-cubecup.html
+END:VEVENT
+END:VCALENDAR

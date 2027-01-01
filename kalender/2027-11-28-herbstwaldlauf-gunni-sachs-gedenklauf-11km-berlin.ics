@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-28-herbstwaldlauf-gunni-sachs-gedenklauf-11km-berlin@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Herbstwaldlauf / Gunni-Sachs-Gedenklauf – 11 km Hauptlauf
+LOCATION:Berlin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 11 km\nhttps://herbstwaldlau
+ f-berlin.de/
+TRANSP:TRANSPARENT
+URL:https://herbstwaldlauf-berlin.de/
+END:VEVENT
+END:VCALENDAR

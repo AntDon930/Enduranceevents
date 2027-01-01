@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-von-capelle-zur-steverquelle-27km-nordkirchen@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Von Capelle zur Steverquelle – RTF 27 km
+LOCATION:Nordkirchen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 27 km\nhttp://www.scc71.de/
+ index.php/radsport
+TRANSP:TRANSPARENT
+URL:http://www.scc71.de/index.php/radsport
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-14-cyclo-cross-bundesliga-2027-2028-stahnsdorf-tag-x-stahnsdor
+ f@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Cyclo-Cross Bundesliga 2027/2028 Stahnsdorf / Tag 2
+LOCATION:Stahnsdorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Cyclecross\nLänge: -\nhttps://www.dsergebn
+ is.de/
+TRANSP:TRANSPARENT
+URL:https://www.dsergebnis.de/
+END:VEVENT
+END:VCALENDAR

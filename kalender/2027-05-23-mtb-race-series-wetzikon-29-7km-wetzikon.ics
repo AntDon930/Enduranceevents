@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-mtb-race-series-wetzikon-29-7km-wetzikon@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:MTB Race Series Wetzikon – Cross-Country 29.7 km
+LOCATION:Wetzikon\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 29.7 km\nhttps://mtbr
+ aceseries.ch/wetzikon/
+TRANSP:TRANSPARENT
+URL:https://mtbraceseries.ch/wetzikon/
+END:VEVENT
+END:VCALENDAR

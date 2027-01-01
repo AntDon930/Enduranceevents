@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-17-lo-ha-marathon-marathon-serie-der-lg-lotte-ha-42-2km-lot
+ te@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:17. Lo/Ha Marathon / Marathon-Serie der LG Lotte/Halen
+LOCATION:Lotte\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://lg-lottehal
+ en.jimdofree.com/lo-ha-ma-30-01
+TRANSP:TRANSPARENT
+URL:https://lg-lottehalen.jimdofree.com/lo-ha-ma-30-01
+END:VEVENT
+END:VCALENDAR

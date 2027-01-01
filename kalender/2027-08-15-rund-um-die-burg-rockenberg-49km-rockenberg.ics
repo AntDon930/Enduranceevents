@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-rund-um-die-burg-rockenberg-49km-rockenberg@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Rund um die Burg Rockenberg – RTF 49 km
+LOCATION:Rockenberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 49 km\nhttps://www.rvg-rock
+ enberg.de
+TRANSP:TRANSPARENT
+URL:https://www.rvg-rockenberg.de
+END:VEVENT
+END:VCALENDAR

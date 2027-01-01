@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-durch-die-sohlener-berge-66km-beyendorf-sohlen@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Durch die Sohlener Berge – CTF 66 km
+LOCATION:Beyendorf-Sohlen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 66 km\nhttps://www.rs
+ v-osterweddingen.de/
+TRANSP:TRANSPARENT
+URL:https://www.rsv-osterweddingen.de/
+END:VEVENT
+END:VCALENDAR

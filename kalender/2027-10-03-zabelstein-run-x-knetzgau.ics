@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-zabelstein-run-x-knetzgau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Zabelstein-Run
+LOCATION:Knetzgau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.zabelstein-ru
+ nners.de/2026/11/zabelstein-run-2027-termin/
+TRANSP:TRANSPARENT
+URL:https://www.zabelstein-runners.de/2026/11/zabelstein-run-2027-termin/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-jurarun-5km-courroux@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:JuraRun
+LOCATION:Courroux\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://defichrono.ch/
+ pages/informations.php?IdRace=170
+TRANSP:TRANSPARENT
+URL:https://defichrono.ch/pages/informations.php?IdRace=170
+END:VEVENT
+END:VCALENDAR

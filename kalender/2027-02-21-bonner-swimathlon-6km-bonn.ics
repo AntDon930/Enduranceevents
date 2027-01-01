@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-bonner-swimathlon-6km-bonn@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Bonner Swimathlon – Classic-Distanz 6 km (1 km Schwimmen / 5 km La
+ ufen)
+LOCATION:Bonn\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Aquathlon\nLänge: 6 km\nhttps://swimathl
+ on.de/
+TRANSP:TRANSPARENT
+URL:https://swimathlon.de/
+END:VEVENT
+END:VCALENDAR

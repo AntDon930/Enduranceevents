@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-la-favorite-98km-yverdon-les-bains@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:La Favorite – RTF 98 km
+LOCATION:Yverdon-les-Bains\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 98 km\nhttps://www.cyclo-la
+ favorite.ch/index.php/la-favorite-deutsch/
+TRANSP:TRANSPARENT
+URL:https://www.cyclo-lafavorite.ch/index.php/la-favorite-deutsch/
+END:VEVENT
+END:VCALENDAR

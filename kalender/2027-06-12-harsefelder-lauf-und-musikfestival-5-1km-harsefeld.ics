@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-harsefelder-lauf-und-musikfestival-5-1km-harsefeld@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Harsefelder Lauf- Und Musikfestival – 5\,1 km Kurzstrecke
+LOCATION:Harsefeld\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.1 km\nhttps://volkslauf-ha
+ rsefeld.de/ausschreibung/
+TRANSP:TRANSPARENT
+URL:https://volkslauf-harsefeld.de/ausschreibung/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-04-trails-du-besso-55-8km-anniviers@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Trails du Besso – Trail du Besso
+LOCATION:Anniviers\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 55.8 km\nhttps://en.traildube
+ sso.com/
+TRANSP:TRANSPARENT
+URL:https://en.traildubesso.com/
+END:VEVENT
+END:VCALENDAR

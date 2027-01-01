@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-20-urschweizer-trails-uri-9-4km-fluelen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Urschweizer Trails - Uri
+LOCATION:Flüelen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 9.4 km\nhttps://www.urschweiz
+ er-abendtrails.ch/uri
+TRANSP:TRANSPARENT
+URL:https://www.urschweizer-abendtrails.ch/uri
+END:VEVENT
+END:VCALENDAR

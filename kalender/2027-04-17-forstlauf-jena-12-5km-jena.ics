@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-17-forstlauf-jena-12-5km-jena@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Forstlauf Jena – Hauptlauf 12\,5 km
+LOCATION:Jena\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12.5 km\nhttps://my.raceresu
+ lt.com/439344/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/439344/
+END:VEVENT
+END:VCALENDAR

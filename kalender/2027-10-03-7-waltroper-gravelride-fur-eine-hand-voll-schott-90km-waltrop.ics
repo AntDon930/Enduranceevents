@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-7-waltroper-gravelride-fur-eine-hand-voll-schott-90km-waltr
+ op@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:7. Waltroper Gravelride 'Für eine Hand voll Schotter' – Gravel Rid
+ e 90 km
+LOCATION:Waltrop\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 90 km\nhttps://www.sprinter
+ -waltrop.de
+TRANSP:TRANSPARENT
+URL:https://www.sprinter-waltrop.de
+END:VEVENT
+END:VCALENDAR

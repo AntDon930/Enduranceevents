@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-wunstorfer-steinhuder-meer-rtf-70km-wunstorf@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Wunstorfer Steinhuder Meer- RTF – RTF 70 km
+LOCATION:Wunstorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 70 km\nhttp://www.rscwunsto
+ rf.de/
+TRANSP:TRANSPARENT
+URL:http://www.rscwunstorf.de/
+END:VEVENT
+END:VCALENDAR

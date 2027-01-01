@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-schlossinsellauf-lubben-21-1km-lubben-spreewald@antdon930.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Schlossinsellauf Lübben – Halbmarathon
+LOCATION:Lübben (Spreewald)\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 21.1 km\nhttps://schlossi
+ nsellauf.de
+TRANSP:TRANSPARENT
+URL:https://schlossinsellauf.de
+END:VEVENT
+END:VCALENDAR

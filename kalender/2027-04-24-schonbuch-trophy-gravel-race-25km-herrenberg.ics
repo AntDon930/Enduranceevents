@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-schonbuch-trophy-gravel-race-25km-herrenberg@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Schönbuch Trophy - Gravel Race – Schönbuch Gravel Race 25 km
+LOCATION:Herrenberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 25 km\nhttps://my.raceresult
+ .com/429919/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/429919/
+END:VEVENT
+END:VCALENDAR

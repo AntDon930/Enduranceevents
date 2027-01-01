@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-badische-eroffnungsfahrt-76km-rheinstetten-forchheim@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Badische Eröffnungsfahrt – RTF 76 km
+LOCATION:Rheinstetten/Forchheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 76 km\nhttp://rsv-forchheim
+ .de/
+TRANSP:TRANSPARENT
+URL:http://rsv-forchheim.de/
+END:VEVENT
+END:VCALENDAR

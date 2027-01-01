@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-fit4bike-porphyr-king-205km-rochlitz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:fit4bike Porphyr-King – Jedermannrennen 205 km
+LOCATION:Rochlitz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 205 km\nhttps://fit4bike.de
+ /porphyr-king
+TRANSP:TRANSPARENT
+URL:https://fit4bike.de/porphyr-king
+END:VEVENT
+END:VCALENDAR

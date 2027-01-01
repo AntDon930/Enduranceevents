@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-28-inferno-dolomites-slovenia-696km-bruneck@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271004
+SUMMARY:Inferno Dolomites & Slovenia
+LOCATION:Bruneck\, Italien (Südtirol)
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 696 km\nhttps://www.inferno
+ series.com/dolomitesslovenia
+TRANSP:TRANSPARENT
+URL:https://www.infernoseries.com/dolomitesslovenia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-02-egge-ctf-41km-schloss-neuhaus@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Egge CTF – CTF 41 km
+LOCATION:Schloss-Neuhaus\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 41 km\nhttps://www.rm
+ c-schloss-neuhaus.de/egge-ctf/
+TRANSP:TRANSPARENT
+URL:https://www.rmc-schloss-neuhaus.de/egge-ctf/
+END:VEVENT
+END:VCALENDAR

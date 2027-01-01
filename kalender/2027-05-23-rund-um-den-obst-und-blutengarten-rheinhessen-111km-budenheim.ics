@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-rund-um-den-obst-und-blutengarten-rheinhessen-111km-budenhe
+ im@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Rund um den Obst- und Blütengarten Rheinhessen – RTF 111 km
+LOCATION:Budenheim\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 111 km\nhttps://www.rve-bud
+ enheim.de
+TRANSP:TRANSPARENT
+URL:https://www.rve-budenheim.de
+END:VEVENT
+END:VCALENDAR

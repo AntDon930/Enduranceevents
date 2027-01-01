@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-22-kelheimer-inklusions-triathlon-5-4km-kelheim@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Kelheimer Inklusions-Triathlon – Sprintdistanz 5.4 km
+LOCATION:Kelheim\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 5.4 km\nhttps://inklusive
+ r-triathlon.donau-gymnasium.de/
+TRANSP:TRANSPARENT
+URL:https://inklusiver-triathlon.donau-gymnasium.de/
+END:VEVENT
+END:VCALENDAR

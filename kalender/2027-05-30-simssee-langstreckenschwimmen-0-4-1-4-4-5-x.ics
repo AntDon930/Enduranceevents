@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-30-simssee-langstreckenschwimmen-0-4-1-4-4-5-x@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Simssee Langstreckenschwimmen (0 4\;1 4\;4 5))
+LOCATION:)\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: -\nhttps://simssee-la
+ ngstreckenschwimmen.de/
+TRANSP:TRANSPARENT
+URL:https://simssee-langstreckenschwimmen.de/
+END:VEVENT
+END:VCALENDAR

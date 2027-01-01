@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-rielingshauser-steinbruch-lauf-2h-marbach-am-neckar@antdon9
+ 30.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Rielingshäuser Steinbruch-Lauf – Main-Run 2 h (Runden à ca. 2\,5 k
+ m)
+LOCATION:Marbach am Neckar\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 2 h\nhttps://my.raceresult.co
+ m/421388/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/421388/
+END:VEVENT
+END:VCALENDAR

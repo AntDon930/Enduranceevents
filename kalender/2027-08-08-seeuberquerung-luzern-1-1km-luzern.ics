@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-08-seeuberquerung-luzern-1-1km-luzern@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Seeüberquerung Luzern
+LOCATION:Luzern\, Schweiz
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 1.1 km\nhttps://www.s
+ eeueberquerung-luzern.ch/
+TRANSP:TRANSPARENT
+URL:https://www.seeueberquerung-luzern.ch/
+END:VEVENT
+END:VCALENDAR

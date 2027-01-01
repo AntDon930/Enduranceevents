@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-emder-matjeslauf-5km-emden@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Emder Matjeslauf
+LOCATION:Emden\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://emder-lg.de/la
+ ufen/matjeslauf/informationen
+TRANSP:TRANSPARENT
+URL:https://emder-lg.de/laufen/matjeslauf/informationen
+END:VEVENT
+END:VCALENDAR

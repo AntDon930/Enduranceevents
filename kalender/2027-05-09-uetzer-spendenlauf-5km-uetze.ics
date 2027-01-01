@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-uetzer-spendenlauf-5km-uetze@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Uetzer Spendenlauf
+LOCATION:Uetze\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße · Charity\nLänge: 5 km\nhttps://my.r
+ aceresult.com/431364/
+TRANSP:TRANSPARENT
+URL:https://my.raceresult.com/431364/
+END:VEVENT
+END:VCALENDAR

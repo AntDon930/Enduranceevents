@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-obwaldner-schuler-und-volkscross-6km-sarnen@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Obwaldner Schüler- und Volkscross – Männer 6 km
+LOCATION:Sarnen\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://www.obwaldner-c
+ ross.ch
+TRANSP:TRANSPARENT
+URL:https://www.obwaldner-cross.ch
+END:VEVENT
+END:VCALENDAR

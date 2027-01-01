@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-12-04-gossauer-weihnachtslauf-5km-gossau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Gossauer Weihnachtslauf
+LOCATION:Gossau\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.weihnachts
+ lauf.ch/
+TRANSP:TRANSPARENT
+URL:https://www.weihnachtslauf.ch/
+END:VEVENT
+END:VCALENDAR

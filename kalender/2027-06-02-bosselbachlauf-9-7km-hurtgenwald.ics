@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-02-bosselbachlauf-9-7km-hurtgenwald@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Bosselbachlauf – 9\,7 km Hauptlauf
+LOCATION:Hürtgenwald\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9.7 km\nhttps://www.fc-germa
+ nia-vossenack.de/bosselbachlauf
+TRANSP:TRANSPARENT
+URL:https://www.fc-germania-vossenack.de/bosselbachlauf
+END:VEVENT
+END:VCALENDAR

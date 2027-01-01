@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-grosser-preis-von-mehlingen-52-5km-mehlingen@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Großer Preis von Mehlingen – Jedermannrennen 52.5 km (Termin vorlä
+ ufig)
+LOCATION:Mehlingen\, Deutschland
+DESCRIPTION:Termin noch zu bestätigen (to be confirmed) – Datum geschätzt 
+ aus dem Vorjahr\, bitte beim Veranstalter prüfen.\nSportart: Fahrrad / St
+ raße\nLänge: 52.5 km\nhttps://rv-mehlingen.de
+TRANSP:TRANSPARENT
+URL:https://rv-mehlingen.de
+END:VEVENT
+END:VCALENDAR

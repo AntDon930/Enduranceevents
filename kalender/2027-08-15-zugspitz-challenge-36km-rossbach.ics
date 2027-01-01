@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-zugspitz-challenge-36km-rossbach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Zugspitz Challenge – RTF 36 km
+LOCATION:Roßbach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 36 km\nhttp://www.rsc-buchh
+ olz.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsc-buchholz.de/
+END:VEVENT
+END:VCALENDAR

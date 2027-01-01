@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-rhein-eifel-mtb-cup-friedewald-0-8h-friedewald@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Rhein-Eifel-MTB-Cup Friedewald – Cross-Country 45 min
+LOCATION:Friedewald\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 45 min\nhttps://www.r
+ hein-eifel-mtb-cup.de
+TRANSP:TRANSPARENT
+URL:https://www.rhein-eifel-mtb-cup.de
+END:VEVENT
+END:VCALENDAR

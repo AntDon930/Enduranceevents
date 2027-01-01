@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-02-mz3athlon-25-7km-steinheim-an-der-murr@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:mz3athlon – Sprintdistanz 25\,7 km (0\,55 km Schwimmen / 20 km Rad
+  / 5\,1 km Laufen)
+LOCATION:Steinheim an der Murr\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 25.7 km\nhttps://sillahop
+ p.events/mz3athlon
+TRANSP:TRANSPARENT
+URL:https://sillahopp.events/mz3athlon
+END:VEVENT
+END:VCALENDAR

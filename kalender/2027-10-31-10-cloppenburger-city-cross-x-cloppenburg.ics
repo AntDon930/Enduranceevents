@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-31-10-cloppenburger-city-cross-x-cloppenburg@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:10. Cloppenburger City Cross
+LOCATION:Cloppenburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Cyclecross\nLänge: -\nhttps://www.cloppenb
+ urg.de/portal/seiten/9-cloppenburger-citycross-rennen-900000088-31040.htm
+ l
+TRANSP:TRANSPARENT
+URL:https://www.cloppenburg.de/portal/seiten/9-cloppenburger-citycross-ren
+ nen-900000088-31040.html
+END:VEVENT
+END:VCALENDAR

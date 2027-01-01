@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-321-zur-nordsee-321km-duisburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:321 Zur Nordsee – Radmarathon 321 km
+LOCATION:Duisburg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 321 km\nhttps://www.speiche
+ nsport.de
+TRANSP:TRANSPARENT
+URL:https://www.speichensport.de
+END:VEVENT
+END:VCALENDAR

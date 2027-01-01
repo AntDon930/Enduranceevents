@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-la-belvedere-leggendaria-13km-mendrisio@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:La Belvedere Leggendaria – Vintage-Tour 13 km
+LOCATION:Mendrisio\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 13 km\nhttps://labelvedere.
+ org/
+TRANSP:TRANSPARENT
+URL:https://labelvedere.org/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-20-bora-bike-day-163km-herford@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Bora bike day – Radmarathon 163 km
+LOCATION:Herford\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 163 km\nhttp://www.endspurt
+ -herford.de/
+TRANSP:TRANSPARENT
+URL:http://www.endspurt-herford.de/
+END:VEVENT
+END:VCALENDAR

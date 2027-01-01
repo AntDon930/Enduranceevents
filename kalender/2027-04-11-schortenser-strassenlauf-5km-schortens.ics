@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-11-schortenser-strassenlauf-5km-schortens@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Schortenser Straßenlauf – 5 km Straßenlauf
+LOCATION:Schortens\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ladv.de/aussch
+ reibung/detail/50044/47.-Schortenser-Stra%C3%9Fenlauf-Schortens.htm
+TRANSP:TRANSPARENT
+URL:https://ladv.de/ausschreibung/detail/50044/47.-Schortenser-Stra%C3%9Fe
+ nlauf-Schortens.htm
+END:VEVENT
+END:VCALENDAR

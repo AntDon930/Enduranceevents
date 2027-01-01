@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-12-runde-um-den-frankfurter-flughafen-70km-frankfurt@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:12. Runde um den Frankfurter Flughafen – CTF 70 km
+LOCATION:Frankfurt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 70 km\nhttps://rsc-ed
+ elweiss.de/
+TRANSP:TRANSPARENT
+URL:https://rsc-edelweiss.de/
+END:VEVENT
+END:VCALENDAR

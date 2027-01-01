@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-buchholzer-heidetour-rtf-56-6km-buchholz@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Buchholzer Heidetour RTF – RTF 56.6 km
+LOCATION:Buchholz\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 56.6 km\nhttp://www.radspor
+ t-buchholz.de/rtf-heidetour/
+TRANSP:TRANSPARENT
+URL:http://www.radsport-buchholz.de/rtf-heidetour/
+END:VEVENT
+END:VCALENDAR

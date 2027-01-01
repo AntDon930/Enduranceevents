@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-winterlaufserie-ahnatal-5km-ahnatal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Winterlaufserie Ahnatal
+LOCATION:Ahnatal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://sportverein-we
+ imar.de/winterlauf-2026-2027/
+TRANSP:TRANSPARENT
+URL:https://sportverein-weimar.de/winterlauf-2026-2027/
+END:VEVENT
+END:VCALENDAR

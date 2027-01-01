@@ -1,0 +1,203 @@
+{
+ "thema": "Was kosten Höhenmeter wirklich?",
+ "seed": 27,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/12183501/",
+  "https://doi.org/10.1080/02640410600874906",
+  "https://itra.run/FAQ/ItraScore"
+ ],
+ "_quellen": {
+  "minetti": "Minetti AE et al. (2002), J Appl Physiol 93:1039–1046: 10 Läufer auf dem Laufband, Steigungen −45 % bis +45 %; flach 3,40 J/kg/m, Minimum 1,73 J/kg/m bei −20 %, bei −45 % wieder 3,92. Ausgleichskurve Cr(i) = 155,4i^5 − 30,4i^4 − 43,3i^3 + 46,3i^2 + 19,5i + 3,6 → bei +10 % 5,97 J/kg/m = +66 % gegenüber flach (3,6) → aus 5:00/km werden bei gleicher Leistung ca. 8:18.",
+  "scarf": "Scarf P (2007), J Sports Sci 25:719–726: Berglauf-Rekorde stützen Naismiths Regel – 1 m Anstieg ≈ 8 m Strecke (Männer), ≈ 10 m (Frauen).",
+  "itra": "ITRA: km-effort = Kilometer + Höhenmeter/100."
+ },
+ "cover": {
+  "titel": [
+   "WAS KOSTEN",
+   "HÖHENMETER",
+   "WIRKLICH?"
+  ],
+  "hervor": 1,
+  "farbe": "navy",
+  "figur": "laeufer",
+  "mund": "angestrengt"
+ },
+ "caption": [
+  "Was kosten dich Höhenmeter wirklich? ⛰️",
+  "Wie viele Höhenmeter hatte dein härtestes Rennen? 👇",
+  "#höhenmeter #trailrunning #berglauf #laufen #lauftraining"
+ ],
+ "szenen": [
+  {
+   "bild": "berg",
+   "titel": "WAS KOSTEN HÖHENMETER?",
+   "titel_g": 92,
+   "schild": "10 %",
+   "text": "Wie viel kosten dich Höhenmeter wirklich?",
+   "zeile": "",
+   "g": 96,
+   "teile": [
+    [
+     0,
+     2.34,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "10 % BERGAUF",
+   "oben_g": 104,
+   "balken": [
+    [
+     "FLACH",
+     100,
+     "100 %",
+     "blau"
+    ],
+    [
+     "10 % STEIGUNG",
+     166,
+     "+66 %",
+     "coral"
+    ]
+   ],
+   "zeile": "ENERGIE PRO KILOMETER · Minetti et al. 2002",
+   "g": 46,
+   "text": "Zehn Prozent bergauf heißt: zwei Drittel mehr Energie.",
+   "teile": [
+    [
+     2.55,
+     4.2,
+     4
+    ],
+    [
+     4.32,
+     6.11,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "berg",
+   "titel": "GLEICHE ANSTRENGUNG",
+   "titel_g": 100,
+   "schild": "10 %",
+   "pace_von": 300,
+   "pace_bis": 500,
+   "zeile": "AUS 5:00 WIRD 8:20",
+   "text": "Aus deinem Fünfer-Schnitt wird bei gleicher Anstrengung acht zwanzig.",
+   "pace_bei": 0.8,
+   "teile": [
+    [
+     6.35,
+     9.51,
+     9
+    ]
+   ]
+  },
+  {
+   "bild": "kurve",
+   "titel": "ENERGIE PRO KILOMETER",
+   "zeile": "ZU STEIL BERGAB KOSTET WIEDER KRAFT",
+   "g": 60,
+   "klein": "nach Minetti et al. 2002",
+   "text": "Und bergab? Holst du nur einen Teil zurück. Ab etwa zwanzig Prozent Gefälle musst du sogar bremsen. Und das kostet wieder Kraft.",
+   "bergab_bei": 0.5,
+   "minimum_bei": 4.2,
+   "steil_bei": 6.0,
+   "teile": [
+    [
+     9.61,
+     10.99,
+     2
+    ],
+    [
+     11.19,
+     12.63,
+     6
+    ],
+    [
+     12.85,
+     16.03,
+     9
+    ],
+    [
+     16.29,
+     17.94,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "zahl",
+   "zahl": 100,
+   "nach": " HM",
+   "oben": "SO RECHNEN TRAILLÄUFER",
+   "einheit": "= 1 KILOMETER EXTRA",
+   "zeile": "KM-EFFORT DES TRAIL-VERBANDS ITRA",
+   "g": 64,
+   "text": "Deshalb rechnen Trailläufer so: Hundert Höhenmeter zählen wie ein Kilometer extra.",
+   "teile": [
+    [
+     18.11,
+     19.79,
+     4
+    ],
+    [
+     20.02,
+     22.97,
+     7
+    ]
+   ],
+   "zaehlen": 0.7
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN HÄRTESTES RENNEN?",
+   "g": 96,
+   "blase": "WIE VIELE HÖHENMETER?",
+   "blase_g": 72,
+   "text": "Wie viele Höhenmeter hatte dein härtestes Rennen? Ab in die Kommentare!",
+   "teile": [
+    [
+     23.23,
+     25.66,
+     7
+    ],
+    [
+     25.87,
+     26.94,
+     4
+    ]
+   ]
+  }
+ ],
+ "stimme": "Dennis (Runway, voiceId bGkjVHUyQ9rRhorWJufM, Tempo 1,2, Pausen 0,22 s, atempo 0,89) – hoehenmeter.mp3 neben dieser Datei",
+ "zeiten": [
+  [
+   0,
+   2.46
+  ],
+  [
+   2.46,
+   6.23
+  ],
+  [
+   6.23,
+   9.56
+  ],
+  [
+   9.56,
+   18.02
+  ],
+  [
+   18.02,
+   23.1
+  ],
+  [
+   23.1,
+   27.64
+  ]
+ ]
+}

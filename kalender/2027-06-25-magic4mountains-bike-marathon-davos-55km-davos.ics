@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-25-magic4mountains-bike-marathon-davos-55km-davos@antdon930.gi
+ thub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:MAGIC4MOUNTAINS – Bike Marathon Davos – MTB-Marathon 55 km
+LOCATION:Davos\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 55 km\nhttps://www.da
+ vos.ch/erleben/events/magic4mountains-bike-marathon-davos
+TRANSP:TRANSPARENT
+URL:https://www.davos.ch/erleben/events/magic4mountains-bike-marathon-davo
+ s
+END:VEVENT
+END:VCALENDAR

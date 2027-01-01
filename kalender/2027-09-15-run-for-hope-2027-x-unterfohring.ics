@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-15-run-for-hope-2027-x-unterfohring@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:RUN for HOPE 2027
+LOCATION:Unterföhring\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://runforhope.de/
+TRANSP:TRANSPARENT
+URL:https://runforhope.de/
+END:VEVENT
+END:VCALENDAR

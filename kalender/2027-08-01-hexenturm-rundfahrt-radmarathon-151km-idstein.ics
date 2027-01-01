@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-01-hexenturm-rundfahrt-radmarathon-151km-idstein@antdon930.git
+ hub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Hexenturm - Rundfahrt & Radmarathon – Radmarathon 151 km
+LOCATION:Idstein\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 151 km\nhttps://rsv-idstein
+ .org
+TRANSP:TRANSPARENT
+URL:https://rsv-idstein.org
+END:VEVENT
+END:VCALENDAR

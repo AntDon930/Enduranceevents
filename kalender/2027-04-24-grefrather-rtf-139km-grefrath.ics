@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-grefrather-rtf-139km-grefrath@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Grefrather RTF – RTF 139 km
+LOCATION:Grefrath\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 139 km\nhttp://www.rsv-gref
+ rath.de/
+TRANSP:TRANSPARENT
+URL:http://www.rsv-grefrath.de/
+END:VEVENT
+END:VCALENDAR

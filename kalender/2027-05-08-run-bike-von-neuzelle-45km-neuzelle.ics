@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-run-bike-von-neuzelle-45km-neuzelle@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Run & Bike von Neuzelle – 45 km für Teams ab Jahrgang 2009 und ält
+ er
+LOCATION:Neuzelle\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Duathlon\nLänge: 45 km\nhttps://www.run-
+ and-bike.com/
+TRANSP:TRANSPARENT
+URL:https://www.run-and-bike.com/
+END:VEVENT
+END:VCALENDAR

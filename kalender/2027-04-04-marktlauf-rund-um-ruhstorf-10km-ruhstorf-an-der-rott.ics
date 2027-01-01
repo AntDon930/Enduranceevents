@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-04-marktlauf-rund-um-ruhstorf-10km-ruhstorf-an-der-rott@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Marktlauf Rund um Ruhstorf – 10 km Frauen und Männer
+LOCATION:Ruhstorf an der Rott\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://laruhstorf.de
+ /veranstaltungen/#Marktlauf
+TRANSP:TRANSPARENT
+URL:https://laruhstorf.de/veranstaltungen/#Marktlauf
+END:VEVENT
+END:VCALENDAR

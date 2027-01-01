@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-muritz-triathlon-x-waren@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Müritz Triathlon – Triathlon
+LOCATION:Waren\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://mueritzsportcl
+ ub.de/mueritz-triathlon/
+TRANSP:TRANSPARENT
+URL:https://mueritzsportclub.de/mueritz-triathlon/
+END:VEVENT
+END:VCALENDAR

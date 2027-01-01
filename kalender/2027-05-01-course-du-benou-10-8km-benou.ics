@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-course-du-benou-10-8km-benou@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Course du Bénou
+LOCATION:Bénou\, Schweiz
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.8 km\nhttps://www.trail-n
+ oble-contree.ch/
+TRANSP:TRANSPARENT
+URL:https://www.trail-noble-contree.ch/
+END:VEVENT
+END:VCALENDAR

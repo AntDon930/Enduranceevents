@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-grune-holle-freisen-60km-freisen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Grüne-Hölle-Freisen – CTF 60 km
+LOCATION:Freisen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 60 km\nhttps://www.g-
+ h-f.org
+TRANSP:TRANSPARENT
+URL:https://www.g-h-f.org
+END:VEVENT
+END:VCALENDAR

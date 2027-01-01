@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-rebberg-race-lohningen-x-lohningen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Rebberg Race Löhningen – Cross-Country
+LOCATION:Löhningen\, Schweiz
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: -\nhttps://www.rebber
+ g-race.ch
+TRANSP:TRANSPARENT
+URL:https://www.rebberg-race.ch
+END:VEVENT
+END:VCALENDAR

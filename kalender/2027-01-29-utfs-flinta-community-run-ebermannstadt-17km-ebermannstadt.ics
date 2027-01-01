@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-utfs-flinta-community-run-ebermannstadt-17km-ebermannstadt@
+ antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:UTFS FLINTA Community Run Ebermannstadt
+LOCATION:Ebermannstadt\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 17 km\nhttps://www.ultratrai
+ l-fraenkische-schweiz.de/community-run/3-utfs-flinta-community-run/
+TRANSP:TRANSPARENT
+URL:https://www.ultratrail-fraenkische-schweiz.de/community-run/3-utfs-fli
+ nta-community-run/
+END:VEVENT
+END:VCALENDAR

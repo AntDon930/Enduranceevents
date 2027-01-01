@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-dachauer-bergkriterium-9-8km-dachau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Dachauer Bergkriterium – Hobbyrennen Hobbyrennen 9.8 km
+LOCATION:Dachau\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 9.8 km\nhttps://www.soli-da
+ chau.de/cms/index.php
+TRANSP:TRANSPARENT
+URL:https://www.soli-dachau.de/cms/index.php
+END:VEVENT
+END:VCALENDAR

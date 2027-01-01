@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-road-meets-gravel-ctf-56km-coesfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Road meets Gravel - CTF – CTF 56 km
+LOCATION:Coesfeld\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 56 km\nhttps://www.ra
+ dsportverein-coesfeld.de/
+TRANSP:TRANSPARENT
+URL:https://www.radsportverein-coesfeld.de/
+END:VEVENT
+END:VCALENDAR

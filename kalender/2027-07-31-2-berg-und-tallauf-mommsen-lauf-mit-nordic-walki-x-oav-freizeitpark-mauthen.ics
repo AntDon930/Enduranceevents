@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-31-2-berg-und-tallauf-mommsen-lauf-mit-nordic-walki-x-oav-frei
+ zeitpark-mauthen@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:2. Berg- und Tallauf "Mommsen Lauf" mit Nordic Walking
+LOCATION:ÖAV-Freizeitpark Mauthen\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttp://WWW.oeav-obergailt
+ al.at
+TRANSP:TRANSPARENT
+URL:http://WWW.oeav-obergailtal.at
+END:VEVENT
+END:VCALENDAR

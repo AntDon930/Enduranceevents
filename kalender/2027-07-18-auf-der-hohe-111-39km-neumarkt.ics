@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-18-auf-der-hohe-111-39km-neumarkt@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Auf der Höhe 111 – RTF 39 km
+LOCATION:Neumarkt\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 39 km\nhttps://rtf-neumarkt
+ .de
+TRANSP:TRANSPARENT
+URL:https://rtf-neumarkt.de
+END:VEVENT
+END:VCALENDAR

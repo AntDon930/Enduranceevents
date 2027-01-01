@@ -1,0 +1,169 @@
+{
+ "thema": "Bekommst du bergab die Zeit zurück?",
+ "ohne_sprecher": true,
+ "seed": 31,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/20010117/",
+  "https://pubmed.ncbi.nlm.nih.gov/12183501/"
+ ],
+ "_quellen": {
+  "townshend": "Townshend AD, Worringham CJ, Stewart IB (2010), Med Sci Sports Exerc 42(1):160–169 (Abstract geprüft): 8 erfahrene Läufer, frei gewähltes Tempo auf hügeligem Kurs – bergauf 23 % langsamer, bergab 13,8 % schneller als im Flachen; nach einem Anstieg war das Tempo im Flachen noch 78,4 s lang verändert; Fazit der Autoren: Im Flachen nach dem Hügel liegt das größte Zeitpotenzial.",
+  "minetti": "Minetti et al. (2002), J Appl Physiol 93:1039–1046: Laufen kostet flach 3,40 J/kg/m, bei −20 % nur 1,73 J/kg/m (rund die Hälfte); die rechnerisch möglichen Bergab-Tempi liegen weit über dem, was in Rennen gelaufen wird.",
+  "beispiel": "Rechenbeispiel aus Townshend: 5:00/km ÷ 0,77 = 6:30/km bergauf; 5:00 ÷ 1,138 = 4:24/km bergab → 90 s verloren, 36 s zurück = 40 %. Eigene Umrechnung der Durchschnittswerte, keine Zahl der Studie. Mittlere Steigung des Kurses rund 8 %.",
+  "tipp": "„Oben gleich wieder Tempo aufnehmen“ folgt dem Fazit der Studie, ist aber eine Empfehlung."
+ },
+ "cover": {
+  "titel": [
+   "BERGAB:",
+   "ZEIT",
+   "ZURÜCK?"
+  ],
+  "hervor": 1,
+  "farbe": "coral",
+  "figur": "laeufer",
+  "mund": "laecheln"
+ },
+ "caption": [
+  "Bekommst du bergab die Zeit zurück? ⛰️",
+  "Wo verlierst du mehr Zeit: bergauf oder bergab? 👇",
+  "#trailrunning #höhenmeter #laufen #lauftraining #laufwissen"
+ ],
+ "szenen": [
+  {
+   "bild": "huegel",
+   "titel": "BERGAB: ZEIT ZURÜCK?",
+   "titel_g": 104,
+   "lauf": [
+    90,
+    560
+   ],
+   "pille": "BERGAUF VERLOREN = BERGAB ZURÜCK?",
+   "pille_g": 56,
+   "pille_bei": 0.6,
+   "text": "Bekommst du bergab die Zeit zurück, die du bergauf verlierst?"
+  },
+  {
+   "bild": "huegel",
+   "titel": "NEIN.",
+   "titel_g": 150,
+   "lauf": [
+    200,
+    900
+   ],
+   "marken": [
+    [
+     355,
+     "−23 %",
+     "coral",
+     1.3
+    ],
+    [
+     725,
+     "+14 %",
+     "gruen",
+     5.2
+    ]
+   ],
+   "pille": "8 LÄUFER · HÜGELIGER KURS",
+   "pille_g": 56,
+   "pille_bei": 1.0,
+   "pille_farbe": "creme",
+   "text": "Nein. Im Versuch liefen erfahrene Läufer bergauf dreiundzwanzig Prozent langsamer. Bergab aber nur vierzehn Prozent schneller."
+  },
+  {
+   "bild": "huegel",
+   "titel": "AUS 5:00 PRO KILOMETER",
+   "titel_g": 92,
+   "lauf": [
+    200,
+    900
+   ],
+   "marken": [
+    [
+     355,
+     "6:30",
+     "coral",
+     2.0
+    ],
+    [
+     725,
+     "4:24",
+     "gruen",
+     4.3
+    ]
+   ],
+   "pille": "90 s VERLOREN · 36 s ZURÜCK",
+   "pille_g": 64,
+   "pille_bei": 4.9,
+   "text": "Aus fünf Minuten pro Kilometer werden bergauf sechs dreißig. Bergab nur vier vierundzwanzig."
+  },
+  {
+   "bild": "balken",
+   "oben": "ENERGIE PRO METER",
+   "oben_g": 96,
+   "ab": [
+    0.3,
+    1.2
+   ],
+   "balken": [
+    [
+     "FLACH",
+     100,
+     "100 %",
+     "blau"
+    ],
+    [
+     "20 % BERGAB",
+     51,
+     "DIE HÄLFTE",
+     "gruen"
+    ]
+   ],
+   "zeile": "ABER: DEINE BEINE BREMSEN",
+   "g": 72,
+   "text": "Dabei kostet bergab jeder Meter bis zur Hälfte weniger Energie. Aber deine Beine müssen bremsen."
+  },
+  {
+   "bild": "zahl",
+   "zahl": 40,
+   "nach": " %",
+   "oben": "BERGAB HOLST DU ZURÜCK",
+   "einheit": "DER VERLORENEN ZEIT",
+   "zeile": "NICHT MAL DIE HÄLFTE",
+   "g": 84,
+   "text": "Merk dir: Bergab holst du nur rund vierzig Prozent der verlorenen Zeit zurück."
+  },
+  {
+   "bild": "huegel",
+   "titel": "DER TRICK",
+   "titel_g": 120,
+   "lauf": [
+    500,
+    1010
+   ],
+   "marken": [
+    [
+     560,
+     "NICHT AUSRUHEN",
+     "gelb",
+     0.9,
+     330,
+     60
+    ]
+   ],
+   "pille": "OBEN GLEICH WIEDER TEMPO",
+   "pille_g": 64,
+   "pille_bei": 2.4,
+   "pille_farbe": "gruen",
+   "text": "Der Trick: Oben nicht ausruhen. Gleich wieder Tempo aufnehmen."
+  },
+  {
+   "bild": "schluss",
+   "frage": "BERGAUF ODER BERGAB?",
+   "g": 96,
+   "blase": "WO VERLIERST DU MEHR?",
+   "blase_g": 68,
+   "text": "Wo verlierst du mehr Zeit: bergauf oder bergab?"
+  }
+ ]
+}

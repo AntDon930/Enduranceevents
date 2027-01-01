@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-vollmond-community-run-walk-marktheidenfeld-10km-marktheide
+ nfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Vollmond Community Run & Walk - Marktheidenfeld – 10 km - zweite S
+ trecke der Veranstaltung
+LOCATION:Marktheidenfeld\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://rickyssporttr
+ eff.de/wpa-events/vollmond-community-run-walk-22-01-2027/
+TRANSP:TRANSPARENT
+URL:https://rickyssporttreff.de/wpa-events/vollmond-community-run-walk-22-
+ 01-2027/
+END:VEVENT
+END:VCALENDAR

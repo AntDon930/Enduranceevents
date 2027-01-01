@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-gristeder-mailauf-5km-wiefelstede@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Gristeder Mailauf – 5 km Lauf
+LOCATION:Wiefelstede\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ssv-gristede.d
+ e/images/ssv/vlauf/Ausschreibung_2027.pdf
+TRANSP:TRANSPARENT
+URL:https://ssv-gristede.de/images/ssv/vlauf/Ausschreibung_2027.pdf
+END:VEVENT
+END:VCALENDAR

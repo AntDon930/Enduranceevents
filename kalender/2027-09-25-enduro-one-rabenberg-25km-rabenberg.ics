@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-25-enduro-one-rabenberg-25km-rabenberg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:Enduro One Rabenberg – Enduro 25 km
+LOCATION:Rabenberg\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 25 km\nhttps://www.en
+ duro-one.com/tourstopp-4-rabenberg/
+TRANSP:TRANSPARENT
+URL:https://www.enduro-one.com/tourstopp-4-rabenberg/
+END:VEVENT
+END:VCALENDAR

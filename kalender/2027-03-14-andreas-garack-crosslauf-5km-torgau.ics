@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-andreas-garack-crosslauf-5km-torgau@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Andreas-Garack-Crosslauf
+LOCATION:Torgau\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://ssv1952-torgau.
+ de/aktuelles/638-agc-2027
+TRANSP:TRANSPARENT
+URL:https://ssv1952-torgau.de/aktuelles/638-agc-2027
+END:VEVENT
+END:VCALENDAR

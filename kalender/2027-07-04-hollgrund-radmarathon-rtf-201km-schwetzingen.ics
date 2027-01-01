@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-04-hollgrund-radmarathon-rtf-201km-schwetzingen@antdon930.gith
+ ub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Höllgrund Radmarathon & RTF – Radmarathon 201 km
+LOCATION:Schwetzingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 201 km\nhttps://www.rsvkurp
+ falz.de
+TRANSP:TRANSPARENT
+URL:https://www.rsvkurpfalz.de
+END:VEVENT
+END:VCALENDAR

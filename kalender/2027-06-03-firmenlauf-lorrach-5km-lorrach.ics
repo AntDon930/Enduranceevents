@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-03-firmenlauf-lorrach-5km-lorrach@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Firmenlauf Lörrach
+LOCATION:Lörrach\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.dhbf.de/be
+ tter-move/firmenlauf/
+TRANSP:TRANSPARENT
+URL:https://www.dhbf.de/better-move/firmenlauf/
+END:VEVENT
+END:VCALENDAR

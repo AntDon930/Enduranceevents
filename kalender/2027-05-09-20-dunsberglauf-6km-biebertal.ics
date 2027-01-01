@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-20-dunsberglauf-6km-biebertal@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:20. Dünsberglauf
+LOCATION:Biebertal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 6 km\nhttps://www.lauftreff-b
+ iebertal.de/dunsberglauf/
+TRANSP:TRANSPARENT
+URL:https://www.lauftreff-biebertal.de/dunsberglauf/
+END:VEVENT
+END:VCALENDAR

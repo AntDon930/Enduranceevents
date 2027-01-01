@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-warmbronner-waldmeisterlauf-21-1km-leonberg@antdon930.githu
+ b.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Warmbronner Waldmeisterlauf
+LOCATION:Leonberg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.waldmei
+ sterlauf.de/
+TRANSP:TRANSPARENT
+URL:https://www.waldmeisterlauf.de/
+END:VEVENT
+END:VCALENDAR

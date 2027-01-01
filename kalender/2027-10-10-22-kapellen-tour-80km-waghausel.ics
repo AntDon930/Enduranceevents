@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-10-22-kapellen-tour-80km-waghausel@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:22. Kapellen Tour – CTF 80 km
+LOCATION:Waghäusel\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 80 km\nhttps://www.rv
+ -kirrlach.com
+TRANSP:TRANSPARENT
+URL:https://www.rv-kirrlach.com
+END:VEVENT
+END:VCALENDAR

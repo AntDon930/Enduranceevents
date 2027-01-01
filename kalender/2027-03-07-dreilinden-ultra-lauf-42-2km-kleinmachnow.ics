@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-dreilinden-ultra-lauf-42-2km-kleinmachnow@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Dreilinden Ultra-Lauf – Halb-Marathon
+LOCATION:Kleinmachnow\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://myracepartn
+ er.com/veranstaltung/?event-id=637699
+TRANSP:TRANSPARENT
+URL:https://myracepartner.com/veranstaltung/?event-id=637699
+END:VEVENT
+END:VCALENDAR

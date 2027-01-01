@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-quedlinburger-waldlauf-12km-quedlinburg@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Quedlinburger Waldlauf – König-Heinrich-Lauf 12 km
+LOCATION:Quedlinburg\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 km\nhttps://www.leichtath
+ letik-quedlinburg.de/quedlinburger-waldlauf/
+TRANSP:TRANSPARENT
+URL:https://www.leichtathletik-quedlinburg.de/quedlinburger-waldlauf/
+END:VEVENT
+END:VCALENDAR

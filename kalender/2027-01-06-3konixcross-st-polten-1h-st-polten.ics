@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-3konixcross-st-polten-1h-st-polten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:3KöniXcrosS St.Pölten – Cyclocross 60 min (Elite\, Amateure\, Mast
+ ers)
+LOCATION:St. Pölten\, Österreich
+DESCRIPTION:Sportart: Fahrrad / Cyclecross\nLänge: 1 h\nhttps://www.3koeni
+ xcross.at
+TRANSP:TRANSPARENT
+URL:https://www.3koenixcross.at
+END:VEVENT
+END:VCALENDAR

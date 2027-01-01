@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-03-maschder-drehwurm-6-12-24-stundenlauf-12h-grossmaischeid@an
+ tdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Mäschder Drehwurm 6\, 12\, 24 Stundenlauf – 12 hr
+LOCATION:Großmaischeid\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 12 h\nhttps://katjas-laufzeit
+ .de/maeschder-drehwurm-2026-ultralauf-westerwald-de-2/
+TRANSP:TRANSPARENT
+URL:https://katjas-laufzeit.de/maeschder-drehwurm-2026-ultralauf-westerwal
+ d-de-2/
+END:VEVENT
+END:VCALENDAR

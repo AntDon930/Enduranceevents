@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-06-hexepaddl-lauf-hinterweidenthal-5km-hinterweidenthal@antdon
+ 930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Hexepäddl-Lauf Hinterweidenthal
+LOCATION:Hinterweidenthal\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.wasgaucup.
+ de/laeufe-und-infos-2027/
+TRANSP:TRANSPARENT
+URL:https://www.wasgaucup.de/laeufe-und-infos-2027/
+END:VEVENT
+END:VCALENDAR

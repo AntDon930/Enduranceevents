@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-britzer-garten-lauf-5-5km-berlin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Britzer Garten-Lauf – ca. 5\,5 km für Jahrgänge 1952 und älter
+LOCATION:Berlin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.5 km\nhttps://www.nsf-la.d
+ e/britzer-garten-lauf/
+TRANSP:TRANSPARENT
+URL:https://www.nsf-la.de/britzer-garten-lauf/
+END:VEVENT
+END:VCALENDAR

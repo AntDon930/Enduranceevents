@@ -1,0 +1,315 @@
+{
+ "thema": "Die perfekte Temperatur für deinen Marathon",
+ "seed": 34,
+ "quellen": [
+  "https://pubmed.ncbi.nlm.nih.gov/22649525/",
+  "https://pubmed.ncbi.nlm.nih.gov/17473775/"
+ ],
+ "_quellen": {
+  "elhelou": "El Helou N et al. (2012), PLoS One 7(5):e37407: 1.791.972 Zielzeiten aus Paris, London, Berlin, Boston, Chicago, New York 2001–2010; Tempo und Lufttemperatur hängen quadratisch zusammen; Optimum je nach Leistungsniveau 3,8 bis 9,9 °C; darüber sinkt das Tempo und mehr Läufer steigen aus; deutlich unter dem Optimum sinkt die Leistung ebenfalls.",
+  "ely": "Ely MR et al. (2007), Med Sci Sports Exerc 39(3):487-93: sieben Marathons; die drei schnellsten Männer lagen bei WBGT 5,1–10 °C 1,7 %, bei 20,1–25 °C 4,5 % hinter dem Streckenrekord (Differenz 2,8 Prozentpunkte); langsamere Läufer werden mit steigender WBGT stärker gebremst. WBGT ist ein Hitzeindex (Temperatur, Feuchte, Strahlung), nicht die reine Lufttemperatur. Im Balkenbild steht die Differenz zum kühlsten Bereich (Q1): Q2 +0,8, Q3 +1,6, Q4 +2,8 Prozentpunkte – selbst gerechnet aus 1,7 / 2,5 / 3,3 / 4,5 %.",
+  "faustregel": "„Am Start leicht frieren“ ist eine Merkhilfe für den Bereich 4–10 °C in Laufkleidung, keine Aussage der Studien.",
+  "bestzeit": "Schlusssatz „Es ist kühl und du fühlst dich gut? Dann greif deine Bestzeit an“ ist ein Rat (Wunsch des Nutzers, 03.12.2026), keine Aussage der Studien; die Uhr im Bild (3:58:52) ist ein Beispiel."
+ },
+ "cover": {
+  "titel": [
+   "DIE PERFEKTE",
+   "TEMPERATUR",
+   "FÜR BESTZEITEN"
+  ],
+  "hervor": 1,
+  "farbe": "blau",
+  "figur": "laeufer",
+  "mund": "laecheln",
+  "deko": "schnee"
+ },
+ "caption": [
+  "Was ist die perfekte Temperatur für Bestzeiten? 🌡️",
+  "Was war dein kältestes Rennen? 👇",
+  "#marathon #laufen #lauftraining #wetter #bestzeit"
+ ],
+ "szenen": [
+  {
+   "bild": "temp",
+   "gross": true,
+   "titel": "TEMPERATUR FÜR BESTZEITEN",
+   "titel_g": 88,
+   "marke_von": 30,
+   "marke_bis": 2,
+   "marke_bei": 0.1,
+   "marke_dauer": 2.2,
+   "text": "Was ist die perfekte Temperatur für Bestzeiten?",
+   "teile": [
+    [
+     0,
+     2.72,
+     7
+    ]
+   ],
+   "frage": false
+  },
+  {
+   "bild": "zahl",
+   "zahl": 10,
+   "vor": "4–",
+   "nach": " °C",
+   "oben": "1,8 MIO. ZIELZEITEN",
+   "einheit": "AM SCHNELLSTEN",
+   "zeile": "KÄLTER, ALS DU DENKST",
+   "g": 80,
+   "klein": "6 große Marathons · El Helou et al. 2012",
+   "zaehlen": 0.5,
+   "text": "Fast zwei Millionen Zielzeiten sagen: kälter, als du denkst. Zwischen vier und zehn Grad.",
+   "teile": [
+    [
+     2.93,
+     5.09,
+     5
+    ],
+    [
+     5.29,
+     6.45,
+     4
+    ],
+    [
+     6.5,
+     8.18,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "temp",
+   "titel": "TEMPO NACH TEMPERATUR",
+   "titel_g": 88,
+   "band": [
+    4,
+    10
+   ],
+   "band_bei": 0.2,
+   "kurve_bei": 0.2,
+   "kurve_dauer": 1.4,
+   "marke_von": 7,
+   "marke_bis": 26,
+   "marke_bei": 1.2,
+   "marke_dauer": 2.6,
+   "zeile": "JE WÄRMER, DESTO LANGSAMER",
+   "g": 76,
+   "klein": "Modell nach El Helou et al. 2012",
+   "text": "Darüber wird jeder langsamer. Mit jedem Grad ein bisschen mehr.",
+   "teile": [
+    [
+     8.35,
+     10.0,
+     4
+    ],
+    [
+     10.21,
+     11.86,
+     6
+    ]
+   ]
+  },
+  {
+   "bild": "balken",
+   "oben": "PROFISPORTLER",
+   "oben_g": 88,
+   "balken": [
+    [
+     "5–10 °C",
+     0.12,
+     "±0",
+     "blau"
+    ],
+    [
+     "10–15 °C",
+     0.8,
+     "+0,8 %",
+     "gelb"
+    ],
+    [
+     "15–20 °C",
+     1.6,
+     "+1,6 %",
+     "coral"
+    ],
+    [
+     "20–25 °C",
+     2.8,
+     "+2,8 %",
+     "coral"
+    ]
+   ],
+   "zeile": "LANGSAMER ALS BEI 5–10 °C · nach Ely et al. 2007 (WBGT)",
+   "g": 40,
+   "text": "Sogar Profisportler verlieren bei über fünfzehn Grad ungefähr 1,6 Prozent. Bei über zwanzig Grad fast drei. Hobbyläufer verlieren noch mehr.",
+   "teile": [
+    [
+     12.07,
+     12.81,
+     2
+    ],
+    [
+     12.89,
+     15.49,
+     6
+    ],
+    [
+     15.57,
+     16.84,
+     2
+    ],
+    [
+     17.01,
+     18.95,
+     6
+    ],
+    [
+     19.16,
+     20.72,
+     4
+    ]
+   ]
+  },
+  {
+   "bild": "temp",
+   "titel": "UND BEI KÄLTE?",
+   "titel_g": 100,
+   "band": [
+    4,
+    10
+   ],
+   "band_bei": 0,
+   "kurve_bei": -5,
+   "marke_von": 7,
+   "marke_bis": -4,
+   "marke_bei": 0.2,
+   "marke_dauer": 1.4,
+   "zeile": "ZU KALT BREMST AUCH",
+   "g": 84,
+   "zeile_bei": 0.8,
+   "text": "Zu kalt bremst übrigens auch.",
+   "teile": [
+    [
+     20.94,
+     21.43,
+     2
+    ],
+    [
+     21.55,
+     22.59,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "figur",
+   "pose": "daumen",
+   "titel": "FAUSTREGEL",
+   "blasen": [
+    "Am Start leicht frieren?"
+   ],
+   "zeile": "= PERFEKT",
+   "g": 120,
+   "text": "Faustregel: Wenn du am Start leicht frierst, ist es perfekt.",
+   "teile": [
+    [
+     22.77,
+     23.41,
+     1
+    ],
+    [
+     23.62,
+     25.29,
+     6
+    ],
+    [
+     25.37,
+     25.99,
+     3
+    ]
+   ]
+  },
+  {
+   "bild": "ziel",
+   "titel": "KÜHL + GUTES GEFÜHL",
+   "grad": "7 °C",
+   "ziel_bei": 0.72,
+   "zeile": "DANN GREIF DEINE BESTZEIT AN",
+   "g": 80,
+   "text": "Also: Es ist kühl, und du fühlst dich gut? Dann greif deine Bestzeit an!",
+   "teile": [
+    [
+     26.1,
+     26.56,
+     1
+    ],
+    [
+     26.75,
+     28.45,
+     8
+    ],
+    [
+     28.64,
+     30.21,
+     5
+    ]
+   ]
+  },
+  {
+   "bild": "schluss",
+   "frage": "DEIN KÄLTESTES RENNEN?",
+   "g": 96,
+   "blase": "WIE VIELE GRAD?",
+   "blase_g": 80,
+   "text": "Was war dein kältestes Rennen? Ab in die Kommentare!",
+   "teile": [
+    [
+     30.42,
+     31.82,
+     5
+    ],
+    [
+     32.03,
+     33.1,
+     4
+    ]
+   ]
+  }
+ ],
+ "zeiten": [
+  [
+   0,
+   2.83
+  ],
+  [
+   2.83,
+   8.27
+  ],
+  [
+   8.27,
+   11.97
+  ],
+  [
+   11.97,
+   20.83
+  ],
+  [
+   20.83,
+   22.68
+  ],
+  [
+   22.68,
+   26.05
+  ],
+  [
+   26.05,
+   30.32
+  ],
+  [
+   30.32,
+   33.36
+  ]
+ ],
+ "_sprecher": "Aaron (voiceId C8ZGTRs8koIlo6hG4dtq, eleven_v4, speed 1.2, atempo 0.97) – auf Wunsch des Nutzers vom 03.12.2026 als Abwechslung zu Dennis"
+}

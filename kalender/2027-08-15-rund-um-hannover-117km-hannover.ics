@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-15-rund-um-hannover-117km-hannover@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Rund um Hannover – RTF 117 km
+LOCATION:Hannover\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 117 km\nhttps://rv-concordi
+ a-hannover.de/
+TRANSP:TRANSPARENT
+URL:https://rv-concordia-hannover.de/
+END:VEVENT
+END:VCALENDAR

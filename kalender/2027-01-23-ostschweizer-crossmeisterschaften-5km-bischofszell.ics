@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-ostschweizer-crossmeisterschaften-5km-bischofszell@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Ostschweizer Crossmeisterschaften – Männer / U20 Männer 5 km (5 gr
+ osse Runden)
+LOCATION:Bischofszell\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 5 km\nhttps://www.ostschweiz-
+ athletics.ch/crossmeisterschaften
+TRANSP:TRANSPARENT
+URL:https://www.ostschweiz-athletics.ch/crossmeisterschaften
+END:VEVENT
+END:VCALENDAR

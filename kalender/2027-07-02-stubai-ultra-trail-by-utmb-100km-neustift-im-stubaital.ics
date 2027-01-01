@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-02-stubai-ultra-trail-by-utmb-100km-neustift-im-stubaital@antd
+ on930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Stubai Ultra Trail by UTMB
+LOCATION:Neustift im Stubaital\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 100 km\nhttps://stubai.utmb.w
+ orld/de
+TRANSP:TRANSPARENT
+URL:https://stubai.utmb.world/de
+END:VEVENT
+END:VCALENDAR

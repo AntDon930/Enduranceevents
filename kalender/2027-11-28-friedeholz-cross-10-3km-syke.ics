@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-28-friedeholz-cross-10-3km-syke@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Friedeholz Cross – 10\,3 km Langstrecke für U20 bis M95 und W95
+LOCATION:Syke\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 10.3 km\nhttps://sv-weyhe.de/
+ sportangebote/leichtathletik-ausdauer/syke-weyher-crosslauf
+TRANSP:TRANSPARENT
+URL:https://sv-weyhe.de/sportangebote/leichtathletik-ausdauer/syke-weyher-
+ crosslauf
+END:VEVENT
+END:VCALENDAR

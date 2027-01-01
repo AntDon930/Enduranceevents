@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-10-elbe-schwimmen-rathen-wehlen-3-5km-rathen-wehlen@antdon930.
+ github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Elbe Schwimmen: Rathen-Wehlen
+LOCATION:Rathen-Wehlen\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 3.5 km\nhttps://pirna
+ .dlrg.de/
+TRANSP:TRANSPARENT
+URL:https://pirna.dlrg.de/
+END:VEVENT
+END:VCALENDAR

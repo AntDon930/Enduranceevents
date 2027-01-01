@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-geschriebenstein-hillclimb-ioblc-buckltour-12km-rattersdorf
+ -sportplatz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Geschriebenstein Hillclimb (IÖBLC\, Buckltour)
+LOCATION:Rattersdorf Sportplatz\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 km\nhttps://buckltour.at/
+ events/geschriebenstein
+TRANSP:TRANSPARENT
+URL:https://buckltour.at/events/geschriebenstein
+END:VEVENT
+END:VCALENDAR

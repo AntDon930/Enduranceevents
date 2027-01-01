@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-4-gtf-schotter-und-walder-33km-lohmar@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:4. GTF 'Schotter und Wälder' – Gravel Ride 33 km
+LOCATION:Lohmar\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 33 km\nhttps://rtvlohmar.de
+ /unsere-gtf-schotter-und-waelder/
+TRANSP:TRANSPARENT
+URL:https://rtvlohmar.de/unsere-gtf-schotter-und-waelder/
+END:VEVENT
+END:VCALENDAR

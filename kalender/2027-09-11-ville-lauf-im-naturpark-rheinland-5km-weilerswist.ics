@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-ville-lauf-im-naturpark-rheinland-5km-weilerswist@antdon930
+ .github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Ville-Lauf im Naturpark Rheinland – 5 km Familienlauf
+LOCATION:Weilerswist\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.lc-weilers
+ wist.de/seite/728740/villelauf.html
+TRANSP:TRANSPARENT
+URL:https://www.lc-weilerswist.de/seite/728740/villelauf.html
+END:VEVENT
+END:VCALENDAR

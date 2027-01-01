@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-16-schiwy-ctf-44km-burgdorf@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Schiwy CTF – CTF 44 km
+LOCATION:Burgdorf\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 44 km\nhttps://www.rc
+ 85.de
+TRANSP:TRANSPARENT
+URL:https://www.rc85.de
+END:VEVENT
+END:VCALENDAR

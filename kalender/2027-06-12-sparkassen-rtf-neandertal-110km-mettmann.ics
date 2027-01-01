@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-12-sparkassen-rtf-neandertal-110km-mettmann@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Sparkassen RTF Neandertal – RTF 110 km
+LOCATION:Mettmann\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 110 km\nhttps://www.rve06.d
+ e/RVE/
+TRANSP:TRANSPARENT
+URL:https://www.rve06.de/RVE/
+END:VEVENT
+END:VCALENDAR

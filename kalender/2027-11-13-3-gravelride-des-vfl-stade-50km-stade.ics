@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-11-13-3-gravelride-des-vfl-stade-50km-stade@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:3. Gravelride des VFL Stade – Gravel Ride kleiner Gravelride (vorl
+ äufig!) 50 km
+LOCATION:Stade\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 50 km\nhttps://radsport.unt
+ erelbe.net/
+TRANSP:TRANSPARENT
+URL:https://radsport.unterelbe.net/
+END:VEVENT
+END:VCALENDAR

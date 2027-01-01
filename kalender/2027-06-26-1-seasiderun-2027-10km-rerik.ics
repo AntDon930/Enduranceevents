@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-1-seasiderun-2027-10km-rerik@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:1. Seasiderun 2027
+LOCATION:Rerik\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://seasideride.d
+ e/laufen
+TRANSP:TRANSPARENT
+URL:https://seasideride.de/laufen
+END:VEVENT
+END:VCALENDAR

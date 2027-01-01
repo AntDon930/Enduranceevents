@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-5-ctf-vfl-stade-60km-stade@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:5. CTF VfL Stade – CTF 60 km
+LOCATION:Stade\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 60 km\nhttps://radspo
+ rt.unterelbe.net/termine/ctf-2027/
+TRANSP:TRANSPARENT
+URL:https://radsport.unterelbe.net/termine/ctf-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-kaisersaulenmarsch-17km-thaur@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Kaisersäulenmarsch
+LOCATION:Thaur\, Österreich
+DESCRIPTION:Sportart: Laufen / Marsch\nLänge: 17 km\nhttps://www.wsv-thaur
+ .at/kaisers%C3%A4ulenmarsch-2027/
+TRANSP:TRANSPARENT
+URL:https://www.wsv-thaur.at/kaisers%C3%A4ulenmarsch-2027/
+END:VEVENT
+END:VCALENDAR

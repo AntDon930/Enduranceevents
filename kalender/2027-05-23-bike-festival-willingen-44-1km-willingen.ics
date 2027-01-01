@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-23-bike-festival-willingen-44-1km-willingen@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Bike Festival Willingen – Gravel Ride 44.1 km
+LOCATION:Willingen\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 44.1 km\nhttps://www.bike-f
+ estival.de
+TRANSP:TRANSPARENT
+URL:https://www.bike-festival.de
+END:VEVENT
+END:VCALENDAR

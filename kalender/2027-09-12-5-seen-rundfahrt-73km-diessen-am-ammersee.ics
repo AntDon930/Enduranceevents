@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-12-5-seen-rundfahrt-73km-diessen-am-ammersee@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:5 Seen Rundfahrt – RTF 73 km
+LOCATION:Dießen am Ammersee\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Straße\nLänge: 73 km\nhttps://www.ascyclin
+ gteam.com/5-seen-rtf-2026/
+TRANSP:TRANSPARENT
+URL:https://www.ascyclingteam.com/5-seen-rtf-2026/
+END:VEVENT
+END:VCALENDAR

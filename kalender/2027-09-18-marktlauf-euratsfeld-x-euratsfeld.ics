@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-18-marktlauf-euratsfeld-x-euratsfeld@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Marktlauf Euratsfeld
+LOCATION:Euratsfeld\, Österreich
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://lcu-euratsfeld.at
+TRANSP:TRANSPARENT
+URL:https://lcu-euratsfeld.at
+END:VEVENT
+END:VCALENDAR

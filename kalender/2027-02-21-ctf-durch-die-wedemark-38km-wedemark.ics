@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-ctf-durch-die-wedemark-38km-wedemark@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:CTF durch die Wedemark – CTF 38 km
+LOCATION:Wedemark\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Mountainbike\nLänge: 38 km\nhttps://equipe
+ -wedemark.de/ctf
+TRANSP:TRANSPARENT
+URL:https://equipe-wedemark.de/ctf
+END:VEVENT
+END:VCALENDAR

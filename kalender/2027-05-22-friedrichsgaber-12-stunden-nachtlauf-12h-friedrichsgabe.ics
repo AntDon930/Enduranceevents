@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-friedrichsgaber-12-stunden-nachtlauf-12h-friedrichsgabe@ant
+ don930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:Friedrichsgaber 12-Stunden-Nachtlauf
+LOCATION:Friedrichsgabe\, Deutschland
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 12 h\nhttps://svfriedrichsga
+ be.de/ultralaeufe/backyard-lauf/?id=6aead06a437ce#masultra-cup-2027
+TRANSP:TRANSPARENT
+URL:https://svfriedrichsgabe.de/ultralaeufe/backyard-lauf/?id=6aead06a437c
+ e#masultra-cup-2027
+END:VEVENT
+END:VCALENDAR

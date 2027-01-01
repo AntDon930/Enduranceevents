@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-06-5-swim-and-run-tv1848-coburg-0-5km-coburg@antdon930.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:5. Swim and Run TV1848 Coburg
+LOCATION:Coburg\, Deutschland
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 0.5 km\nhttps://triathlo
+ n.tv1848coburg.de/homepage/swim-and-run-25/
+TRANSP:TRANSPARENT
+URL:https://triathlon.tv1848coburg.de/homepage/swim-and-run-25/
+END:VEVENT
+END:VCALENDAR

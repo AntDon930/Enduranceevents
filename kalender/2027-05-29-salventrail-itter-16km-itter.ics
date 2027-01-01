@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-salventrail-itter-16km-itter@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Salventrail Itter – 16 km beim KraftAlm Trail
+LOCATION:Itter\, Österreich
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 16 km\nhttps://www.salven-tra
+ il.at
+TRANSP:TRANSPARENT
+URL:https://www.salven-trail.at
+END:VEVENT
+END:VCALENDAR

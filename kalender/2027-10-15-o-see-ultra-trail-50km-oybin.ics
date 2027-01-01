@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-15-o-see-ultra-trail-50km-oybin@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:O-SEE Ultra Trail – 50 km Trail Marathon
+LOCATION:Oybin\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 50 km\nhttps://www.xterraplan
+ et.com/event/xterra-o-see-ultra-trail
+TRANSP:TRANSPARENT
+URL:https://www.xterraplanet.com/event/xterra-o-see-ultra-trail
+END:VEVENT
+END:VCALENDAR

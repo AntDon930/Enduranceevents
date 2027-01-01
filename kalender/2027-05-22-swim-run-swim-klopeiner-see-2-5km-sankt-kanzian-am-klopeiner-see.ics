@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-22-swim-run-swim-klopeiner-see-2-5km-sankt-kanzian-am-klopeine
+ r-see@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Swim Run Swim Klopeiner See
+LOCATION:Sankt Kanzian am Klopeiner See\, Österreich
+DESCRIPTION:Sportart: Triathlon / Swimrun\nLänge: 2.5 km\nhttps://www.alpe
+ nadriaswimcup.at/klopeiner-see
+TRANSP:TRANSPARENT
+URL:https://www.alpenadriaswimcup.at/klopeiner-see
+END:VEVENT
+END:VCALENDAR

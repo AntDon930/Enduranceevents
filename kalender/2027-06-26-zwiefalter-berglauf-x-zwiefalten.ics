@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-26-zwiefalter-berglauf-x-zwiefalten@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Zwiefalter Berglauf
+LOCATION:Zwiefalten\, Deutschland
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.tsg-zwiefalten
+ .de/seite/899993/21.-zwiefalter-berglauf-2027
+TRANSP:TRANSPARENT
+URL:https://www.tsg-zwiefalten.de/seite/899993/21.-zwiefalter-berglauf-202
+ 7
+END:VEVENT
+END:VCALENDAR

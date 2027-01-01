@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-01-trail-blonay-saint-legier-31km-blonay-saint-legier@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Trail Blonay - Saint-Légier – 31 km La Follychonne\, Strecke für T
+ railbegeisterte
+LOCATION:Blonay - Saint-Légier\, Schweiz
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 31 km\nhttps://www.mso.swiss/
+ events/2612-trail-blonay-saint-legier
+TRANSP:TRANSPARENT
+URL:https://www.mso.swiss/events/2612-trail-blonay-saint-legier
+END:VEVENT
+END:VCALENDAR

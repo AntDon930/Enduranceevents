@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-27-taunus-gravel-ride-in-neu-anspach-93km-neu-anspach@antdon93
+ 0.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Taunus-Gravel-Ride in Neu-Anspach – Gravel Ride 93 km
+LOCATION:Neu-Anspach\, Deutschland
+DESCRIPTION:Sportart: Fahrrad / Gravel\nLänge: 93 km\nhttps://www.rv-anspa
+ ch.de
+TRANSP:TRANSPARENT
+URL:https://www.rv-anspach.de
+END:VEVENT
+END:VCALENDAR
