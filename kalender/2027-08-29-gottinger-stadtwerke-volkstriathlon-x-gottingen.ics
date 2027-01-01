@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Göttinger Stadtwerke Volkstriathlon
 LOCATION:Göttingen\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://my.raceresult.
- com/432728/
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.triathlon-
+ goettingen.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/432728/
+URL:https://www.triathlon-goettingen.de/
 END:VEVENT
 END:VCALENDAR

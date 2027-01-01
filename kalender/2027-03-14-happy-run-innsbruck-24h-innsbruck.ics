@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Happy Run - Innsbruck
 LOCATION:Innsbruck\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 24 h\nhttps://my.raceresult.
- com/393300/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 24 h\nhttps://www.happyrun.a
+ t
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/393300/
+URL:https://www.happyrun.at
 END:VEVENT
 END:VCALENDAR

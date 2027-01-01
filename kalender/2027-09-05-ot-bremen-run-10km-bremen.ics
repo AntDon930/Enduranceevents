@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:OT Bremen Run – 10 km Lauf
 LOCATION:Bremen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/435371/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://ot-bremen-run
+ .bremenracing.online/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/435371/
+URL:https://ot-bremen-run.bremenracing.online/
 END:VEVENT
 END:VCALENDAR

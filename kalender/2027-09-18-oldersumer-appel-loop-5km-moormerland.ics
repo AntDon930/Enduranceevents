@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Oldersumer Appel-Loop
 LOCATION:Moormerland\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/428145/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://fc-oldersum.de
+ /appel-loop/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/428145/
+URL:https://fc-oldersum.de/appel-loop/
 END:VEVENT
 END:VCALENDAR

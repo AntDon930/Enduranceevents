@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Pfänderlauf Bregenz
 LOCATION:Bregenz\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /437485/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://www.pfaenderlauf.
+ at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/437485/
+URL:https://www.pfaenderlauf.at
 END:VEVENT
 END:VCALENDAR

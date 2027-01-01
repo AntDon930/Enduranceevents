@@ -10,9 +10,8 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:RunLE
 LOCATION:Langenzersdorf\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9 km\nhttps://www.time-now-s
- ports.at/runle-2027/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 9 km\nhttps://www.runle.at
 TRANSP:TRANSPARENT
-URL:https://www.time-now-sports.at/runle-2027/
+URL:https://www.runle.at
 END:VEVENT
 END:VCALENDAR

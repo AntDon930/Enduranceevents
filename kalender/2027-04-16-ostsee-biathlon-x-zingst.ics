@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:Ostsee Biathlon
 LOCATION:Zingst\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://my.raceresult.com/
- 437833/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: -\nhttps://www.zingst.de/osts
+ ee-biathlon
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/437833/
+URL:https://www.zingst.de/ostsee-biathlon
 END:VEVENT
 END:VCALENDAR

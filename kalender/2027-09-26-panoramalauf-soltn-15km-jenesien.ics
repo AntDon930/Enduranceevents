@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-26-panoramalauf-soltn-15km-jenesien@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Panoramalauf Soltn
+LOCATION:Jenesien\, Italien (Südtirol)
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 15 km\nhttps://www.soltnflit
+ zer.it/panoramalauf-2027
+TRANSP:TRANSPARENT
+URL:https://www.soltnflitzer.it/panoramalauf-2027
+END:VEVENT
+END:VCALENDAR

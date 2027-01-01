@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:St. Veiter Straßenlauf
 LOCATION:Sankt Veit an der Gölsen\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttp://ulc-st-veit.spo
- rtunion.at
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://ulc-st-veit.sp
+ ortunion.at
 TRANSP:TRANSPARENT
-URL:http://ulc-st-veit.sportunion.at
+URL:https://ulc-st-veit.sportunion.at
 END:VEVENT
 END:VCALENDAR

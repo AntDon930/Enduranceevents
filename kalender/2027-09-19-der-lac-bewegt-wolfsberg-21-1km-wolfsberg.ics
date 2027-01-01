@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Der LAC bewegt Wolfsberg – 21\,1 km Halbmarathon
 LOCATION:Wolfsberg\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttp://www.lac-wolf
- sberg.at
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 21.1 km\nhttps://www.lac-wol
+ fsberg.at
 TRANSP:TRANSPARENT
-URL:http://www.lac-wolfsberg.at
+URL:https://www.lac-wolfsberg.at
 END:VEVENT
 END:VCALENDAR

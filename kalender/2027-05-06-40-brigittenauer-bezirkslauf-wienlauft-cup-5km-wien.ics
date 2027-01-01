@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:40. Brigittenauer Bezirkslauf ("Wienläuft" Cup)
 LOCATION:Wien\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttp://www.brigittenau
- erbezirkslauf.at
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.brigittena
+ uerbezirkslauf.at
 TRANSP:TRANSPARENT
-URL:http://www.brigittenauerbezirkslauf.at
+URL:https://www.brigittenauerbezirkslauf.at
 END:VEVENT
 END:VCALENDAR

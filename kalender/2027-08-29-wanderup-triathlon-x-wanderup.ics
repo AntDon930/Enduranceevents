@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Wanderup Triathlon
 LOCATION:Wanderup\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://my.raceresult.
- com/438161/
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: -\nhttps://www.wanderup-t
+ riathlon.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/438161/
+URL:https://www.wanderup-triathlon.de
 END:VEVENT
 END:VCALENDAR

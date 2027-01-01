@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Waldreiterlauf
 LOCATION:Großhansdorf\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://my.raceresult.
- com/419664/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://www.sv-grossha
+ nsdorf.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/419664/
+URL:https://www.sv-grosshansdorf.de
 END:VEVENT
 END:VCALENDAR

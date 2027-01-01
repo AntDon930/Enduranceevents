@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:Wixhäuser Kerblauf
 LOCATION:Darmstadt\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttps://my.raceresult.
- com/430825/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 6 km\nhttp://www.kerblauf-wi
+ xhausen.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/430825/
+URL:http://www.kerblauf-wixhausen.de
 END:VEVENT
 END:VCALENDAR

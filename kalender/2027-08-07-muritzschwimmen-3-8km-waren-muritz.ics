@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-07-muritzschwimmen-3-8km-waren-muritz@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Müritzschwimmen – Müritzman 3\,8 km (doppelte Müritzquerung)
+LOCATION:Waren (Müritz)\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 3.8 km\nhttps://www.m
+ ueritzschwimmen.de/
+TRANSP:TRANSPARENT
+URL:https://www.mueritzschwimmen.de/
+END:VEVENT
+END:VCALENDAR

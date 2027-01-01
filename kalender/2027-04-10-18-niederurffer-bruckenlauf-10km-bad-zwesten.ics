@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:18. Niederurffer Brückenlauf
 LOCATION:Bad zwesten\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://tsvurfftal08.d
- e.to
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://tsvurfftal08.
+ hpage.com/
 TRANSP:TRANSPARENT
-URL:http://tsvurfftal08.de.to
+URL:https://tsvurfftal08.hpage.com/
 END:VEVENT
 END:VCALENDAR

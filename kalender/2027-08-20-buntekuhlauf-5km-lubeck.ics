@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Buntekuhlauf – 5 km Buntekuh-Funlauf
 LOCATION:Lübeck\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/434638/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.buntekuhla
+ uf.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434638/
+URL:https://www.buntekuhlauf.de
 END:VEVENT
 END:VCALENDAR

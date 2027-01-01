@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Maria Hilf-Lauf
 LOCATION:Mönchengladbach\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/406635/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.mariahilf
+ .de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/406635/
+URL:https://www.mariahilf.de
 END:VEVENT
 END:VCALENDAR

@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Althofner Stadtlauf
 LOCATION:Althofen\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/433443/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.laufclub-a
+ lthofen.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433443/
+URL:https://www.laufclub-althofen.at
 END:VEVENT
 END:VCALENDAR

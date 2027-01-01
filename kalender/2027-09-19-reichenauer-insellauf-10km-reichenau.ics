@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Reichenauer Insellauf – 10 km Hauptlauf\, 1 Runde
 LOCATION:Reichenau\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/434044/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.svreichen
+ au.de/leichtathletik/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434044/
+URL:https://www.svreichenau.de/leichtathletik/
 END:VEVENT
 END:VCALENDAR

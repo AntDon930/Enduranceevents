@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:Lauf & Walkingerlebnis Dellach im Gailtal – Raiffeisen Römerlauf
 LOCATION:Dellach\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.5 km\nhttps://my.raceresu
- lt.com/437358/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10.5 km\nhttps://laufevent.d
+ ellach.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/437358/
+URL:https://laufevent.dellach.at
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-14-nordic-open-water-seebruckenschwimmen-sussau-dah-5-5km-suss
+ au@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Nordic Open Water Seebrückenschwimmen Süssau–Dahme
+LOCATION:Süssau\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 5.5 km\nhttps://swim-
+ now.de/
+TRANSP:TRANSPARENT
+URL:https://swim-now.de/
+END:VEVENT
+END:VCALENDAR

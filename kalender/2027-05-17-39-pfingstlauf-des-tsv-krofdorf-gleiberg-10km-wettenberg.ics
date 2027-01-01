@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:39. Pfingstlauf des TSV Krofdorf-Gleiberg
 LOCATION:Wettenberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://tsv-krofdorf-
- gleiberg.de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttp://www.tsv-krofdo
+ rf-gleiberg.de
 TRANSP:TRANSPARENT
-URL:https://tsv-krofdorf-gleiberg.de/
+URL:http://www.tsv-krofdorf-gleiberg.de
 END:VEVENT
 END:VCALENDAR

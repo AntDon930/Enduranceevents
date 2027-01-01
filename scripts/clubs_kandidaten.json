@@ -350,6 +350,28 @@
   "hinweis": "grouprides.cc, 01.12.2026"
  },
  {
+  "schluessel": "strava:100793",
+  "name": "STRAVA Augsburg – RRTA Club Rides",
+  "stadt": "Augsburg",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/Augsburg",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin „RRTA Club Rides Sonntag, Dienstag, Donnerstag & Feiertags“, sonntags 10:00 Uhr ab Leibnizstraße 32, Stadtbergen. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/augsburg (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:125929",
+  "name": "Team Pfälzer Land e.V.",
+  "stadt": "Bad Dürkheim",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/teampfaelzerland",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermine: dienstags 18:00 Uhr in drei Gruppen (Bad Dürkheim, Weinstraße Nord / St.-Michaels-Allee; Lambsheim), donnerstags 18:00 Uhr Gravelrunde ab Lorbeerweg 2; Vereinstraining, Gästeregel nicht gelesen. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/mannheim (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "web:loipersdorf-lauftreff-thermenresort",
   "name": "Lauftreff Thermenresort Loipersdorf",
   "stadt": "Bad Loipersdorf",
@@ -1552,6 +1574,83 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "strava:1157204",
+  "name": "Mad Monday Racing",
+  "stadt": "Berlin",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/madmonday",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin „immer montags, wenn das Wetter passt“, 18:00 Uhr ab Scholzplatz (Tiroler Stuben), rennorientiert, Webseite madmonday.berlin. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/berlin (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "web:berlin-ice-dippers",
+  "name": "Ice Dippers Berlin",
+  "stadt": "Berlin",
+  "art": "Schwimmen",
+  "webseite": "https://www.berlin.de/special/sport-und-fitness/wassersport/7289159-5433666-eisbaden.html",
+  "letzter_beleg": "2026-12-07",
+  "grund": "Laut berlin.de (aktualisiert 07.12.2026) schwimmen die Ice Dippers regelmäßig in Kleingruppen im Plötzensee, Weißen See, Schlachtensee und am Regattaufer Alt-Stralau, verabredet über Facebook und Telegram, mit Spenden für die Kältehilfe; Wochentag, Uhrzeit und fester Treffpunkt nicht genannt.",
+  "hinweis": "berlin.de, Übersicht Eisbaden, 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "web:berlin-friedrichshagener-eisfritzen",
+  "name": "Friedrichshagener Eisfritzen (Seebad Friedrichshagen)",
+  "stadt": "Berlin",
+  "art": "Schwimmen",
+  "webseite": "https://www.berlin.de/special/sport-und-fitness/wassersport/7289159-5433666-eisbaden.html",
+  "letzter_beleg": "2026-12-07",
+  "grund": "Laut berlin.de (aktualisiert 07.12.2026) gehen die Eisfritzen regelmäßig sonntags im Seebad Friedrichshagen eisbaden, mit einem festen Termin am dritten Sonntag im Januar; Uhrzeit, Eintritt und Gästeregel nicht genannt.",
+  "hinweis": "berlin.de, Übersicht Eisbaden, 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:berlinbraves",
+  "name": "Berlin Braves",
+  "stadt": "Berlin",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/berlinbraves",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis 2012 gegründeter Laufverein (Bahntraining, Marathonvorbereitung); Trainingstage, Treffpunkt und Gästeregel nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:berlin-track-club",
+  "name": "Berlin Track Club",
+  "stadt": "Berlin",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/berlin-track-club",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis leistungsorientierter Verein mit Tempogruppen (gegründet 2019); Trainingstage, Treffpunkt und Gästeregel nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:baerlari-berlin",
+  "name": "Bärlari (Berlin Indonesian Running)",
+  "stadt": "Berlin",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/baerlari-berlin",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis sonntagmorgens Treff am Berliner Hauptbahnhof (vor Pret A Manger), rund 75 Mitglieder; Uhrzeit nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1594885",
+  "name": "Move & Meet",
+  "stadt": "Berlin",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1594885",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis im Juni 2025 gegründete Community mit Social Runs für langsamere Läuferinnen und Läufer; Tag, Uhrzeit und Treffpunkt nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "ig:saneclub",
   "name": "Community Club in Bern, Biel, (Basel), Thun & Zurich",
   "stadt": "Bern",
@@ -1990,6 +2089,17 @@
   "hinweis": "grouprides.cc, 01.12.2026"
  },
  {
+  "schluessel": "strava:164993",
+  "name": "Bochumer Trainingstreff – Offenes Training des RSV Wattenscheid",
+  "stadt": "Bochum",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/trainingstreffBO",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin mittwochs 18:30 Uhr ab Wattenscheider Hellweg 82 (2RadNapieralla), laut Text „zur Sommerzeit“, anspruchsvolles Tempo, es wird gewartet – Saisontreff, im Frühjahr 2027 neu prüfen.",
+  "hinweis": "rundedrehen.de/grouprides/dortmund (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:110387",
   "name": "Bonn-Rhein-Sieg Runner",
   "stadt": "Bonn",
@@ -1999,6 +2109,17 @@
   "grund": "Strava beigetreten 05.12.2026: keine Termine im Club.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
   "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "strava:807421",
+  "name": "INLAWS",
+  "stadt": "Bonn",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/INLAWS",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermine „Sonntagsgrävel“ (So 11:00) und „Rennwoch“ (Mi 18:00) in Bonn, Treffpunkt nur als Koordinate (50.7342, 7.1042). Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/bonn (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "ig:bz_trailrunclub",
@@ -2391,6 +2512,28 @@
   "strava": "https://www.strava.com/clubs/447862"
  },
  {
+  "schluessel": "ig:socialrunningclubcoburg",
+  "name": "SocialRunningClubCoburg",
+  "stadt": "Coburg",
+  "art": "Laufen",
+  "instagram": "https://www.instagram.com/socialrunningclubcoburg/",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis seit Juni 2024 wöchentlicher Social Run in Coburg; Tag, Uhrzeit und Treffpunkt nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:128544",
+  "name": "Velociped Club 1899 Darmstadt",
+  "stadt": "Darmstadt",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/VC1899Darmstadt",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermine des Vereins: Sonntagstraining (So 11:00, Heidelberger Straße 150B, Rennrad/Gravel/MTB) und Dienstags-Intervalle (Di 18:00, im Winter auf der Radrennbahn); ob Gäste mitfahren dürfen, nicht gelesen.",
+  "hinweis": "rundedrehen.de/grouprides/darmstadt (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "ig:dortmundrunclub",
   "name": "Dortmund Run Club (DRC)",
   "stadt": "Dortmund",
@@ -2627,14 +2770,36 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "strava:1156762",
+  "name": "D. Velo",
+  "stadt": "Düsseldorf",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1156762",
+  "letzter_beleg": "2027-01-01",
+  "grund": "Sonntagsrunde am 03.01.2027, 09:30 Uhr ab Fleher Deich Richtung Meinweg (NL) angekündigt; spontane Einzeltermine, kein fester Rhythmus.",
+  "hinweis": "rundedrehen.de/grouprides/duesseldorf (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "club:duesseldorf-schicke-muetze-winterschmuddelparade",
+  "name": "Schicke Mütze – Winterschmuddelparade (Gravel)",
+  "stadt": "Düsseldorf",
+  "art": "Fahrrad",
+  "letzter_beleg": "2027-01-01",
+  "geprueft": "2027-01-01",
+  "grund": "Ausfahrt nur mit Spendenticket (3 oder 5 Euro, begrenzte Plätze) – bezahlte Tickets werden nicht als Club geführt. Wieder ansehen, falls es einen offenen, kostenlosen Treff gibt.",
+  "hinweis": "Monatssuche Januar 2027",
+  "webseite": "https://www.schickemuetze.de/products/winterschmuddelparade-der-wochentliche-mutzen-gravel-ride"
+ },
+ {
   "schluessel": "web:parkrun-elsenzufer",
   "name": "Elsenzufer parkrun",
   "stadt": "Eppingen",
   "art": "Laufen",
   "webseite": "https://www.parkrun.com.de/elsenzufer/",
   "letzter_beleg": null,
-  "geprueft": "2026-12-01",
-  "grund": "Neu in der offiziellen parkrun-Liste (Koordinaten 49.139229, 8.918972 – an der Elsenz, vermutlich Eppingen; Stadt nicht belegt), Standortseite nicht abrufbar (HTTP 405), kein Starttermin gefunden.",
+  "geprueft": "2027-01-01",
+  "grund": "Neu in der offiziellen parkrun-Liste (Koordinaten 49.139229, 8.918972 – an der Elsenz, vermutlich Eppingen; Stadt nicht belegt), Standortseite nicht abrufbar (HTTP 405), kein Starttermin gefunden. Nachgesehen am 01.01.2027: weiter in der parkrun-Liste, Standortseite nicht abrufbar (HTTP 403), per Websuche weiterhin kein Starttermin.",
   "hinweis": "parkrun events.json, 01.12.2026"
  },
  {
@@ -2685,8 +2850,8 @@
   "art": "Laufen",
   "webseite": "https://www.parkrun.com.de/mondscheinwiese/",
   "letzter_beleg": null,
-  "geprueft": "2026-12-01",
-  "grund": "Neu in der offiziellen parkrun-Liste (images.parkrun.com/events.json, Koordinaten 51.417712, 7.016968 – Essen-Stadtwald), aber Standortseite nicht abrufbar (HTTP 405) und per Websuche kein Starttermin zu finden; Uhrzeit (bei parkrun üblich Sa 09:00) und erster Lauf nicht gelesen.",
+  "geprueft": "2027-01-01",
+  "grund": "Neu in der offiziellen parkrun-Liste (images.parkrun.com/events.json, Koordinaten 51.417712, 7.016968 – Essen-Stadtwald), aber Standortseite nicht abrufbar (HTTP 405) und per Websuche kein Starttermin zu finden; Uhrzeit (bei parkrun üblich Sa 09:00) und erster Lauf nicht gelesen. Nachgesehen am 01.01.2027: weiter in der parkrun-Liste, Standortseite nicht abrufbar (HTTP 403), per Websuche weiterhin kein Starttermin.",
   "hinweis": "parkrun events.json, 01.12.2026"
  },
  {
@@ -2883,6 +3048,17 @@
   "geprueft": "2026-12-24",
   "grund": "Collective Run Freiburg #12 am 22.12.2026 (Kanonenplatz) war der letzte Termin. Der Lauf findet am letzten Dienstag im Monat statt (Startort wechselt) – wieder anlegen, sobald der nächste angekündigt ist.",
   "hinweis": "aus clubs.json übernommen am 24.12.2026"
+ },
+ {
+  "schluessel": "strava:79534",
+  "name": "Rennrad für Studenten Freiburg",
+  "stadt": "Freiburg im Breisgau",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/StudentenFreiburg",
+  "letzter_beleg": null,
+  "grund": "Sehr alter Strava-Serientermin „Samstag Ausfahrt“, 10:00 Uhr bei der Gaskugel an der Dreisam. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/freiburg-im-breisgau (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "web:genf-hash-house-harriers",
@@ -3357,6 +3533,28 @@
   "instagram": "https://www.instagram.com/cozysports.cc/"
  },
  {
+  "schluessel": "strava:155416",
+  "name": "Rennrad Truppe Hamburg",
+  "stadt": "Hamburg",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/RennradTruppeHamburg",
+  "letzter_beleg": "2027-01-01",
+  "grund": "„Jahreseröffnung“ am So 03.01.2027, 10:00 Uhr ab Fuhlsbüttler Straße 405 / Quartier 21 angekündigt (ab 5 Zusagen, bei trockenem Wetter, mit Einweisung ins Gruppenfahren); Einzeltermin, kein fester Rhythmus gelesen.",
+  "hinweis": "rundedrehen.de/grouprides/hamburg (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "ig:fatboyztrackclub",
+  "name": "Fat Boyz Track Club",
+  "stadt": "Hamburg",
+  "art": "Laufen",
+  "instagram": "https://www.instagram.com/fatboyztrackclub",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis seit 2021 Crew von rund 25 Läufern mit Treffpunkt am Heiligengeistfeld; Tag und Uhrzeit nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "ig:lecirqle",
   "name": "cirqle",
   "stadt": "Hannover",
@@ -3405,6 +3603,17 @@
   "letzter_beleg": null,
   "grund": "nur Instagram-Profil als Hinweis, noch nicht geprüft",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "strava:1484014",
+  "name": "Keha Sport – Sozialride",
+  "stadt": "Hannover",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/KehaRide",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin „Sozialride Keha 2026“ dienstags 18:45 Uhr in Hannover, ohne Beschreibung und ohne Adresse; Treffpunkt und Winterbetrieb offen.",
+  "hinweis": "rundedrehen.de/grouprides/hannover (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "strava:491074",
@@ -3521,6 +3730,17 @@
   "geprueft": "2026-12-05"
  },
  {
+  "schluessel": "strava:1066007",
+  "name": "gruppetto karlsruhe",
+  "stadt": "Karlsruhe",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1066007",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermine: Social Monday (Mo 17:00, RaumFabrik), Wellness (Mi 17:00, RaumFabrik), Bergfest und Bergfest light (Do 17:00/17:15, Weiherfeldbrücke). Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/karlsruhe (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:218867",
   "name": "Lauftreff Kassel",
   "stadt": "Kassel",
@@ -3542,6 +3762,28 @@
   "hinweis": "aus clubs.json übernommen am 09.11.2026",
   "instagram": "https://www.instagram.com/oats.runclub/",
   "strava": "https://www.strava.com/clubs/1259010"
+ },
+ {
+  "schluessel": "strava:1863940",
+  "name": "Let's Fetz Run Club (ÖH AAU Run Club)",
+  "stadt": "Klagenfurt",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1863940",
+  "letzter_beleg": null,
+  "grund": "Laut mymindisracing.com (undatiert, Angaben von runningcrews.com) sonntags 10:00 Uhr ab ÖH Wohnzimmer der Universität Klagenfurt, dazu dienstags lockere Läufe und donnerstags Intervalle, kostenlos; kein datierter Beleg aus den letzten Monaten, runningcrews.com nicht abrufbar (HTTP 429).",
+  "hinweis": "mymindisracing.com (Verzeichnis), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1807505",
+  "name": "kr.runningclub",
+  "stadt": "Krefeld",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1807505",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis offener Run Club am Krefelder Stadtwald, gegründet im November 2024, rund 150 Regelmäßige; Tag und Uhrzeit nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "strava:laufgemeinschaft-kuchl-116149",
@@ -3815,6 +4057,28 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "strava:34092",
+  "name": "Scuderia Südstadt – ScuDi Feierabend-Runden",
+  "stadt": "Köln",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/scuderia-suedstadt",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin jeden Dienstag 18:00 Uhr ab Chlodwigplatz/Severinstorburg in mehreren Tempos, auch für Nichtmitglieder; dazu ein Nightride ab Universitätsstraße 33. Gefahren wird nur, was im MeetUpPlanner ausfahrten.scuderia-suedstadt.de steht – der war am 01.01.2027 nicht erreichbar.",
+  "hinweis": "rundedrehen.de/grouprides/koeln (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1701002",
+  "name": "MOVE. Cologne",
+  "stadt": "Köln",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1701002",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis am ersten Mittwoch im Monat 19:00 Uhr ab Café Fleur, gegründet im Januar 2026 (Umfeld der Firma 1KOMMA5°). Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:1438055",
   "name": "gruppetto südpfalz",
   "stadt": "Landau in der Pfalz",
@@ -3846,6 +4110,17 @@
   "geprueft": "2026-12-01",
   "grund": "Monatlicher 5-km-Social-Run durch die Stadt mit Abschluss in der Bar Le Comptoir (runningcrews.com); Seite nicht abrufbar (HTTP 429), Tag und Uhrzeit nicht gelesen.",
   "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "strava:887173",
+  "name": "Vélo club Lausanne – Sortie du mercredi",
+  "stadt": "Lausanne",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/veloclublausanne",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin mittwochs 16:15 Uhr ab Le Mont-sur-Lausanne; Vereinsausfahrt, Gästeregel nicht gelesen. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/lausanne (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "ig:thirdplacerunningclub",
@@ -4122,6 +4397,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:1037275",
+  "name": "2 Seen Runde",
+  "stadt": "Leipzig",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1037275",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin montags 17:30 Uhr, Treffpunkt Standuhr am Forsthaus Raschwitz (Intervalltraining). Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/leipzig (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "web:leoben-lauftreff-fuer-alle",
   "name": "Vital Pass – Lauftreff für alle (Leoben)",
   "stadt": "Leoben",
@@ -4299,6 +4585,17 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:746954",
+  "name": "Lucerne Gravel Network – Friday Lunch Gravel Ride",
+  "stadt": "Luzern",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/lucernegn",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin freitags 12:00 Uhr ab Grabenweg 5. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/luzern (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:130696",
   "name": "Magdeburg Running",
   "stadt": "Magdeburg",
@@ -4352,6 +4649,17 @@
   "letzter_beleg": null,
   "grund": "Webseite nennt 'Weekly rides' (MTB, Gravel, Rennrad), aber ohne Wochentag, Uhrzeit, Treffpunkt oder Datum; Strava 403",
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
+ },
+ {
+  "schluessel": "web:runningcrews-running-ruhr-muelheim",
+  "name": "Running Ruhr – Dein Social Club in Mülheim",
+  "stadt": "Mülheim an der Ruhr",
+  "art": "Laufen",
+  "webseite": "https://runningcrews.com/crews/running-ruhr-dein-social-club-in-mulheim-mulheim-an-der-ruhr",
+  "letzter_beleg": null,
+  "grund": "Nur als Verzeichniseintrag gefunden (mymindisracing.com mit Verweis auf runningcrews.com, Ort Kohlenkamp, Mülheim); runningcrews.com nicht abrufbar (HTTP 429), Websuche ohne Treffer – Treff, Tag und Uhrzeit nicht belegt.",
+  "hinweis": "mymindisracing.com (Verzeichnis), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "strava:accmunich",
@@ -4976,6 +5284,72 @@
   "hinweis": "runningclubnearme.org (Meta-Suche), 26.10.2026"
  },
  {
+  "schluessel": "strava:32864",
+  "name": "Schleudergang Nürnberg",
+  "stadt": "Nürnberg",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/schleudergang",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin „Schleudergang Biervergleich“ mittwochs 18:00 Uhr ab Westbad. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/nuernberg (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1037772",
+  "name": "Fuzzy’s Cycling Club – Hausrunde",
+  "stadt": "Nürnberg",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1037772",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin lockere Rennradrunde sonntags (Sommer 09:00, Herbst/Winter 10:00 Uhr) ab „El Café“ mit Einkehr; genaue Adresse nicht gelesen (Koordinate 49.43109, 10.97026, westlich von Nürnberg) – Ort bitte prüfen.",
+  "hinweis": "rundedrehen.de/grouprides/nuernberg (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:2299485",
+  "name": "TEN:13 Riders Club",
+  "stadt": "Oberdorf NW",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/2299485",
+  "letzter_beleg": null,
+  "grund": "Strava-Termin „F:13 // Weekend Warm-up“ am Fr 01.01.2027, 12:00 Uhr ab Wilmatt, Oberdorf NW; der Text nennt dagegen „jeden zweiten Mittwoch, 90 Minuten, Social Pace“ – Rhythmus widersprüchlich.",
+  "hinweis": "rundedrehen.de/grouprides/luzern (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1096797",
+  "name": "Oldenburg Run Club",
+  "stadt": "Oldenburg",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/1096797",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis jeden Mittwoch 30–40 Läuferinnen und Läufer, gegründet im Oktober 2022; Uhrzeit und Treffpunkt nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:720843",
+  "name": "PELOTON OSNABRÜCK – Mittwochskracher",
+  "stadt": "Osnabrück",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/720843",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin mittwochs, Treffen 17:30, Abfahrt 17:40 Uhr an „Bo’s Tanke“, Karlstraße 49, ca. 60 km bei 27–32 km/h; der Text stammt vom Saisonstart („Winterschlaf beendet“) – Winterbetrieb offen.",
+  "hinweis": "rundedrehen.de/grouprides/osnabrueck (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:47508",
+  "name": "RSG-Hellern Osnabrück & Friends",
+  "stadt": "Osnabrück",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/rsghellern",
+  "letzter_beleg": null,
+  "grund": "Dienstags- und Freitagsrunden 18:00 Uhr ab Vereinsheim, Klaus-Stürmer-Straße 2, mehrere Tempogruppen, es wird gewartet; laut Text „in der Sommerzeit“ – Saisontreff, im Frühjahr 2027 neu prüfen.",
+  "hinweis": "rundedrehen.de/grouprides/osnabrueck (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:2233073",
   "name": "8821 runners",
   "stadt": "Ravensburg",
@@ -4985,6 +5359,28 @@
   "grund": "Strava beigetreten 05.12.2026: nur ein Einzeltermin (Nikolaus Run & Rave, Sonntag 06.12.2026, 17:00, Sport Reischmann Ravensburg, 6 km in 7:30 min/km); regelmäßiger Treff nicht belegt.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers, 05.12.2026",
   "geprueft": "2026-12-05"
+ },
+ {
+  "schluessel": "ig:westpace_runners",
+  "name": "Westpace Running",
+  "stadt": "Recklinghausen",
+  "art": "Laufen",
+  "instagram": "https://www.instagram.com/westpace_runners",
+  "letzter_beleg": null,
+  "grund": "Laut mymindisracing.com (undatiert, Angaben von runningcrews.com) dienstagabends am Stadion Hohenhorst und sonntagmorgens an der Halde Hoheward, ohne Tempovorgabe; Uhrzeiten nicht gelesen, kein datierter Beleg, Websuche ohne Treffer.",
+  "hinweis": "mymindisracing.com (Verzeichnis), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1132621",
+  "name": "Wednesday Night Riders – Wednesday Social Ride",
+  "stadt": "Rodgau",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/WednesdayNightRiders",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin mittwochs 18:00 Uhr ab Weiskircher Straße 105, Rodgau. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/offenbach (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "club:rostock-unirunclub",
@@ -5021,6 +5417,17 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "strava:2152578",
+  "name": "Dropbar-Café Mixed Social Ride",
+  "stadt": "Rudolstadt",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/2152578",
+  "letzter_beleg": "2027-01-01",
+  "grund": "2. Mixed Socialride am Sa 09.01.2027, 09:30 Uhr ab Dropbar-Café, Freiligrathstraße 3–5, 07407 Rudolstadt (40 km Straße, ca. 21 km/h, Kaffee davor und danach) bei grouprides.cc angekündigt; bisher Einzeltermine, weitere Ausfahrten laut Ankündigung im Strava-Club.",
+  "hinweis": "grouprides.cc (Sitemap der kommenden Termine), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:1927940",
   "name": "COWO Run Club",
   "stadt": "Saarbrücken",
@@ -5030,6 +5437,50 @@
   "grund": "War bis 07.12.2026 Club mit Einzelterminen (Treffpunkt Mainzer Straße 96); nach dem letzten Termin kein kommender Termin im Strava-Club. Wieder aufnehmen, sobald ein neuer Termin steht.",
   "hinweis": "Strava-Mitgliedschaft des Betreibers",
   "geprueft": "2026-12-07"
+ },
+ {
+  "schluessel": "strava:1873354",
+  "name": "Tri-Shop-Saar Friday Riders",
+  "stadt": "Saarbrücken",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/trishopsaar",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin „immer wieder freitags“ 08:30 Uhr ab Trishop Saar, Tempo, Distanz und Untergrund variabel. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/saarbruecken (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1240407",
+  "name": "Montags-Uni-Tour",
+  "stadt": "Saarbrücken",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/mutsb",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin montags 18:30 Uhr ab Hermann-Neuberger-Straße 1 (Sportcampus), ohne Beschreibung. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/saarbruecken (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:138034",
+  "name": "Saarbrooklyn Wheelers – Kaffeefahrt",
+  "stadt": "Saarbrücken",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/sbwheelers",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin samstags 13:00 Uhr ab Mainzer Straße 80. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/saarbruecken (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1160133",
+  "name": "rad-salon. – Tuesday Ride",
+  "stadt": "Saarbrücken",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/rad-salon",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin dienstags 18:30 Uhr ab Mainzer Straße 80, 66121 Saarbrücken. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/saarbruecken (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "ig:bloom.running.club",
@@ -5145,6 +5596,17 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "strava:39712",
+  "name": "RSV Osthelden – Feierabend-Express",
+  "stadt": "Siegen",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/rsvosthelden",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin seit 01.04.2026 jeden Mittwoch 17:25/17:30 Uhr ab Bismarckplatz Siegen-Weidenau, Route nach Absprache und Sonnenuntergang – vermutlich Sommerrunde, Winterbetrieb und Gästeregel offen.",
+  "hinweis": "rundedrehen.de/grouprides/siegen (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:579604",
   "name": "Radsportfreunde Spiez RSF",
   "stadt": "Spiez",
@@ -5176,6 +5638,17 @@
   "geprueft": "2026-12-01",
   "grund": "Laut salzburgerland.com jeden Sonntag von November bis März ab ca. 08:30, Treffpunkt Brunnwind, Mondseestraße 12, 5340 St. Gilgen (47.76898, 13.36803), kostenlos gegen freiwillige Spende; der Artikel ist undatiert (Bildpfad Oktober 2021) – kein aktueller Beleg für den Winter 2026/27.",
   "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "strava:1544292",
+  "name": "STP Dawn Patrol",
+  "stadt": "St. Pölten",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/1544292",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin freitags 06:00 Uhr ab Kulturbezirk 1, St. Pölten, ohne Beschreibung; Tempo, Strecke und aktuelle Aktivität nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/sankt-poelten (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "web:staufenberg-cycle-cafe-team-groupride",
@@ -5331,6 +5804,61 @@
   "strava": "https://www.strava.com/clubs/1464058"
  },
  {
+  "schluessel": "strava:1416760",
+  "name": "ADFC Stuttgart – Gravel & Social",
+  "stadt": "Stuttgart",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/ADFC-Stuttgart",
+  "letzter_beleg": "2027-01-01",
+  "grund": "Neujahrsrunde am So 03.01.2027, 11:00 Uhr ab Bahnhof Vaihingen (ca. 20 km, 250 Höhenmeter, „Social statt Race“) als Strava-Termin angekündigt; Rhythmus der Reihe „Gravel & Social“ nicht gelesen.",
+  "hinweis": "rundedrehen.de/grouprides/stuttgart (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:1052644",
+  "name": "Feierabend Radler 0711 – Sunday Fun Day",
+  "stadt": "Stuttgart",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/Feierabend-0711",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin sonntags Social Ride ab Eiscafé Fragola/Bismarckplatz, Start „8:00 oder 9:00 Uhr“, Rückkehr gegen 13/14 Uhr – Uhrzeit uneindeutig. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/stuttgart (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:911685",
+  "name": "Ortsschildbande 0711 Stuttgart – Saturday Spin",
+  "stadt": "Stuttgart",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/0711s",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin samstags 10:30 Uhr, Treffpunkt „tbd“. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/stuttgart (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "strava:54runningclub",
+  "name": "54runningclub",
+  "stadt": "Trier",
+  "art": "Laufen",
+  "strava": "https://www.strava.com/clubs/54runningclub",
+  "letzter_beleg": null,
+  "grund": "Laut Verzeichnis wöchentlicher Treff an THE.BOXX in Trier mit Tempogruppen entlang der Mosel; Tag und Uhrzeit nicht gelesen. Undatierter Verzeichniseintrag, kein Beleg aus den letzten Monaten.",
+  "hinweis": "mymindisracing.com (Verzeichnis, Angaben von runningcrews.com, undatiert), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
+  "schluessel": "web:nordkurier-ueckermuender-eisbader",
+  "name": "Ueckermünder Eisbader (Sonntagsbaden an der Wasch)",
+  "stadt": "Ueckermünde",
+  "art": "Schwimmen",
+  "webseite": "https://www.nordkurier.de/regional/ueckermuende/endlich-richtiger-winter-eisbader-trotzen-wind-und-echter-eisdecke-4252219",
+  "letzter_beleg": "2026-01-14",
+  "grund": "Laut Nordkurier vom 14.01.2026 sonntags 14:00 Uhr an der Wasch am Alten Bollwerk, Saison vom ersten Sonntag im November bis zum ersten Sonntag im März, „weitere Mitstreiter gern gesehen“; der Beleg stammt aus der vorigen Saison – für den Winter 2026/27 kein Beleg gefunden.",
+  "hinweis": "Websuche Winterschwimmen, 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "strava:204309",
   "name": "Ulmer Läufer",
   "stadt": "Ulm",
@@ -5342,6 +5870,17 @@
   "geprueft": "2026-12-07"
  },
  {
+  "schluessel": "strava:125715",
+  "name": "STC Rennveloträff Uster",
+  "stadt": "Uster",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/stdistribution",
+  "letzter_beleg": null,
+  "grund": "Strava-Serientermin donnerstags 18:00 Uhr, ohne Adresse. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/zuerich (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
+ },
+ {
   "schluessel": "web:wachenheim-palz-pacers",
   "name": "Palz Pacers",
   "stadt": "Wachenheim an der Weinstraße",
@@ -5351,6 +5890,17 @@
   "geprueft": "2026-12-01",
   "grund": "Ausfahrt #4 („Twin Valleys Cruise“) am 05.12.2026 bei grouprides.cc; nummerierte Einzeltermine, Rhythmus und Treffpunkt nicht gelesen.",
   "hinweis": "grouprides.cc, 01.12.2026"
+ },
+ {
+  "schluessel": "web:parkrun-ilmpark",
+  "name": "Ilmpark parkrun",
+  "stadt": "Weimar",
+  "art": "Laufen",
+  "webseite": "https://www.parkrun.com.de/ilmpark/",
+  "letzter_beleg": null,
+  "grund": "Neu in der offiziellen parkrun-Liste (images.parkrun.com/events.json, Koordinaten 50.966885, 11.341816 – Park an der Ilm, Weimar); Standortseiten von parkrun nicht abrufbar (HTTP 403), per Websuche kein Starttermin zu finden.",
+  "hinweis": "parkrun events.json, 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "strava:2078868",
@@ -5624,9 +6174,20 @@
   "art": "Laufen",
   "webseite": "https://www.parkrun.co.at/auerwelsbachpark/",
   "letzter_beleg": null,
-  "geprueft": "2026-12-01",
-  "grund": "Neu in der offiziellen parkrun-Liste (Koordinaten 48.189546, 16.319424 – Auer-Welsbach-Park, Wien), Standortseite nicht abrufbar (HTTP 405), kein Starttermin gefunden.",
+  "geprueft": "2027-01-01",
+  "grund": "Neu in der offiziellen parkrun-Liste (Koordinaten 48.189546, 16.319424 – Auer-Welsbach-Park, Wien), Standortseite nicht abrufbar (HTTP 405), kein Starttermin gefunden. Nachgesehen am 01.01.2027: weiter in der parkrun-Liste, Standortseite nicht abrufbar (HTTP 403), per Websuche weiterhin kein Starttermin.",
   "hinweis": "parkrun events.json, 01.12.2026"
+ },
+ {
+  "schluessel": "strava:1229620",
+  "name": "Bike-Loft – Rides",
+  "stadt": "Wiesbaden",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/bikeloft",
+  "letzter_beleg": "2027-01-01",
+  "grund": "„Neujahrs-Ride“ am Fr 01.01.2027, 13:00 Uhr ab Bike-Loft Wiesbaden als Strava-Termin, ohne Beschreibung; regelmäßige Ausfahrten nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/mainz (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "web:winterthur-cozy-pacers",
@@ -5638,6 +6199,17 @@
   "geprueft": "2026-12-01",
   "grund": "Laufcommunity in Winterthur, 2025 mit Vorbereitungsläufen zum Grand Prix Winterthur erwähnt (iamexpat.ch); kein aktueller Treff mit Tag, Uhrzeit und Ort gefunden.",
   "hinweis": "Websuche 01.12.2026"
+ },
+ {
+  "schluessel": "strava:1157217",
+  "name": "BB-CYCLING – Sonntagstour Gravel/Rennrad",
+  "stadt": "Woltersdorf",
+  "art": "Fahrrad",
+  "strava": "https://www.strava.com/clubs/bb-cycling",
+  "letzter_beleg": null,
+  "grund": "Laut Strava-Termin jeden Sonntag 08:00 Uhr ab Berliner Straße 139, Woltersdorf, 60–120 km Gravel bei 22–25 km/h. Älterer Strava-Serientermin – ob die Runde im Winter 2026/27 tatsächlich fährt, ist nicht belegt.",
+  "hinweis": "rundedrehen.de/grouprides/berlin (kommende Strava-Gruppenausfahrten), 01.01.2027",
+  "geprueft": "2027-01-01"
  },
  {
   "schluessel": "club:wuerzburg-casual-miles",

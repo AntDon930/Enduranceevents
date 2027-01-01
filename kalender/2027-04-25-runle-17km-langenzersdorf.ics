@@ -10,9 +10,8 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:RunLE
 LOCATION:Langenzersdorf\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 17 km\nhttps://my.raceresult
- .com/440511/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 17 km\nhttps://www.runle.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/440511/
+URL:https://www.runle.at
 END:VEVENT
 END:VCALENDAR

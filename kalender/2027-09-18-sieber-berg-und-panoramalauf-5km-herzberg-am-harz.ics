@@ -11,9 +11,8 @@ DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Sieber Berg- und Panoramalauf
 LOCATION:Herzberg am Harz\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/440342/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://www.sbup.run
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/440342/
+URL:https://www.sbup.run
 END:VEVENT
 END:VCALENDAR

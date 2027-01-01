@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:Lauf & Walkingerlebnis Dellach im Gailtal – Dellacher Genussrunde
 LOCATION:Dellach\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.3 km\nhttps://my.raceresul
- t.com/437358/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5.3 km\nhttps://laufevent.de
+ llach.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/437358/
+URL:https://laufevent.dellach.at
 END:VEVENT
 END:VCALENDAR

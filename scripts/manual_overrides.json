@@ -5014,7 +5014,8 @@
   },
   "Ahnataler Abendvolkslauf|2027-05-14": {
     "datum_vorlaeufig": true,
-    "_note": "Termin ist eine Kalenderprognose (Einzelprüfung 21.09.2026: Seite zeigt den 45. Lauf am 22.05.2026 (5 / 10 / 18,4 km); 2027 nicht ausgeschrieben, Zeile ohne Distanz bleibt). Anzeige „Monat Jahr*“ mit Fußnote (Nutzer 21.09.2026: kein konkretes Datum, wenn kein Tag veröffentlicht ist). Entfällt von selbst, sobald der Datenlauf einen anderen Tag bringt; meldet seitenabgleich.py BESTAETIGT, diesen Eintrag löschen."
+    "_note": "Termin ist eine Kalenderprognose (Einzelprüfung 21.09.2026: Seite zeigt den 45. Lauf am 22.05.2026 (5 / 10 / 18,4 km); 2027 nicht ausgeschrieben, Zeile ohne Distanz bleibt). Anzeige „Monat Jahr*“ mit Fußnote (Nutzer 21.09.2026: kein konkretes Datum, wenn kein Tag veröffentlicht ist). Entfällt von selbst, sobald der Datenlauf einen anderen Tag bringt; meldet seitenabgleich.py BESTAETIGT, diesen Eintrag löschen. | Veranstalterseite statt my.raceresult.com: https://www.ftsv-heckershausen.de/abendvolkslauf - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (abendvolkslauf). Linkprüfung 2027-01-01.",
+    "veranstalter_url": "https://www.ftsv-heckershausen.de/abendvolkslauf"
   },
   "Giants Run|2027-06-05": {
     "datum_vorlaeufig": true,
@@ -9321,15 +9322,18 @@
   },
   "Lengericher UltraTrail|2027-07-25": {
     "inoffiziell": true,
-    "_note": "Nicht offizieller Marathon (25.11.2026, Datenregel 26): raceresult 433158, Uwe Laig: Kofferraumverpflegung, Spende, Handzeitnahme."
+    "_note": "Nicht offizieller Marathon (25.11.2026, Datenregel 26): raceresult 433158, Uwe Laig: Kofferraumverpflegung, Spende, Handzeitnahme. | Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (ultratrail). Linkprüfung 2027-01-01.",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de"
   },
   "Ahornweg Ultra|2027-08-14": {
     "inoffiziell": true,
-    "_note": "Nicht offizieller Marathon (25.11.2026, Datenregel 26): raceresult 431125, Uwe Laig: 100 Marathon Club, Handzeitnahme."
+    "_note": "Nicht offizieller Marathon (25.11.2026, Datenregel 26): raceresult 431125, Uwe Laig: 100 Marathon Club, Handzeitnahme. | Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (ahornweg). Linkprüfung 2027-01-01.",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de"
   },
   "Ahornweg Ultra|2027-08-28": {
     "inoffiziell": true,
-    "_note": "Nicht offizieller Marathon (25.11.2026, Datenregel 26): raceresult 431125, Uwe Laig: 100 Marathon Club, Handzeitnahme."
+    "_note": "Nicht offizieller Marathon (25.11.2026, Datenregel 26): raceresult 431125, Uwe Laig: 100 Marathon Club, Handzeitnahme. | Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (ahornweg). Linkprüfung 2027-01-01.",
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de"
   },
   "Freeden Ultramarathon|2027-03-28": {
     "inoffiziell": true,
@@ -10982,7 +10986,8 @@
   "Ellwanger Lauf in den Frühling|2027-03-14": {
     "wettbewerb": "Hauptlauf 10 km",
     "laenge_km": 10.0,
-    "_note": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 14.03.2027, Hauptlauf 10 km und Hobbylauf 5 km laut raceresult-Seite (keine eigene Veranstalterseite gefunden). Quelle: https://my.raceresult.com/439855/"
+    "_note": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 14.03.2027, Hauptlauf 10 km und Hobbylauf 5 km laut raceresult-Seite (keine eigene Veranstalterseite gefunden). Quelle: https://my.raceresult.com/439855/ | Veranstalterseite statt my.raceresult.com: https://leichtathletik-ellwangen.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (ellwanger). Linkprüfung 2027-01-01.",
+    "veranstalter_url": "https://leichtathletik-ellwangen.de/"
   },
   "Friedrichsgaber 6-Stunden-Lauf|2027-03-14": {
     "veranstalter_url": "https://svfriedrichsgabe.de/ultralaeufe/backyard-lauf/?id=6aead06a437ce",
@@ -11635,7 +11640,8 @@
   "Sulzbacher Finsterklingenlauf|2027-04-18": {
     "wettbewerb": "10 km Finsterklingenlauf",
     "laenge_km": 10.0,
-    "_note": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 18.04.2027 und Strecken 10 km und 5 km Volkslauf laut Anmeldung auf raceresult; die Vereinsseite tsv-sulzbach.com hat keine eigene Seite für 2027, Link bleibt. Quelle: https://my.raceresult.com/434274/registration"
+    "_note": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Termin 18.04.2027 und Strecken 10 km und 5 km Volkslauf laut Anmeldung auf raceresult; die Vereinsseite tsv-sulzbach.com hat keine eigene Seite für 2027, Link bleibt. Quelle: https://my.raceresult.com/434274/registration | Veranstalterseite statt my.raceresult.com: http://www.tsv-sulzbach.com/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (sulzbacher). Linkprüfung 2027-01-01.",
+    "veranstalter_url": "http://www.tsv-sulzbach.com/"
   },
   "Wallisellen Triathlon|2027-04-18": {
     "wettbewerb": "Short Triathlon 19,5 km (0,5 km Schwimmen / 15 km Rad / 4 km Laufen)",
@@ -13928,5 +13934,257 @@
     "exclude": true,
     "geloescht": true,
     "_note": "Korrekturliste des Nutzers: Claude (Websuche 28.12.2026): Es gibt nur eine Strecke (7,4 km) – Zeile 1758 bleibt mit 7,4 km. Quelle: https://www.wvv.de/energie-b2c/firmenlauf/"
+  },
+  "Silvesterlauf TuS Wasserstraße|2026-12-31": {
+    "veranstalter_url": "http://tus-wasserstrasse.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: http://tus-wasserstrasse.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:wasserstrasse). Linkprüfung 2027-01-01."
+  },
+  "Silvesterlauf des VfL Wingst|2026-12-31": {
+    "veranstalter_url": "https://vflwingst.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://vflwingst.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:wingst). Linkprüfung 2027-01-01."
+  },
+  "Waldböckelheimer Silvesterlauf|2026-12-31": {
+    "veranstalter_url": "https://www.tus-waldboeckelheim.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.tus-waldboeckelheim.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (datum). Linkprüfung 2027-01-01."
+  },
+  "Hufeisen#Aktiv - Jena|2027-01-16": {
+    "veranstalter_url": "https://www.laufservice-jena.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.laufservice-jena.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (aktiv). Linkprüfung 2027-01-01."
+  },
+  "Pfäffikersee Community Ultra Run|2027-01-23": {
+    "veranstalter_url": "https://laufsportal.ch",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://laufsportal.ch - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (pfaffikersee). Linkprüfung 2027-01-01."
+  },
+  "Deister Arschgeweih Marathon|2027-02-07": {
+    "veranstalter_url": "https://shinsplinters-langenhagen.webnode.com/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://shinsplinters-langenhagen.webnode.com/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (deister). Linkprüfung 2027-01-01."
+  },
+  "Schnadegang Rund um Plettenberg|2027-02-28": {
+    "veranstalter_url": "https://laufenamwengeberg.com/die-schnadeweg-herausforderung/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://laufenamwengeberg.com/die-schnadeweg-herausforderung/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (schnadegang, datum). Linkprüfung 2027-01-01."
+  },
+  "Frühjahrslauf Groß-Gerau|2027-03-13": {
+    "veranstalter_url": "https://tvgg.de/langstreckenlauf/#fruehjahrslauf",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://tvgg.de/langstreckenlauf/#fruehjahrslauf - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (fruhjahrslauf). Linkprüfung 2027-01-01."
+  },
+  "Nordhessische Meisterschaften Straßenlauf - Eschwege|2027-03-13": {
+    "veranstalter_url": "https://www.ski-club-meissner.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.ski-club-meissner.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (nordhessische). Linkprüfung 2027-01-01."
+  },
+  "Happy Run - Innsbruck|2027-03-14": {
+    "veranstalter_url": "https://www.happyrun.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.happyrun.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:happy). Linkprüfung 2027-01-01."
+  },
+  "Teuto Run and Fun Baukastenlauf|2027-03-14": {
+    "veranstalter_url": "https://www.teuto-run-and-fun.de/TRF-2019/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.teuto-run-and-fun.de/TRF-2019/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:teuto). Linkprüfung 2027-01-01."
+  },
+  "St. Veiter Straßenlauf|2027-04-03": {
+    "veranstalter_url": "https://ulc-st-veit.sportunion.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://ulc-st-veit.sportunion.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (veiter). Linkprüfung 2027-01-01."
+  },
+  "18. Niederurffer Brückenlauf|2027-04-10": {
+    "veranstalter_url": "https://tsvurfftal08.hpage.com/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://tsvurfftal08.hpage.com/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (niederurffer). Linkprüfung 2027-01-01."
+  },
+  "Junkernhof-Lauf|2027-04-11": {
+    "veranstalter_url": "https://www.junkernhof-lauf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.junkernhof-lauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:junkernhof). Linkprüfung 2027-01-01."
+  },
+  "Rheinauenlauf|2027-04-11": {
+    "veranstalter_url": "https://tv-rheinweiler.com",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://tv-rheinweiler.com - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (rheinauenlauf). Linkprüfung 2027-01-01."
+  },
+  "Ostsee Biathlon|2027-04-16": {
+    "veranstalter_url": "https://www.zingst.de/ostsee-biathlon",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.zingst.de/ostsee-biathlon - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (ostsee). Linkprüfung 2027-01-01."
+  },
+  "Mensch gegen Maschine - Steinbach|2027-04-17": {
+    "veranstalter_url": "https://www.pressnitztalbahn.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.pressnitztalbahn.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (mensch). Linkprüfung 2027-01-01."
+  },
+  "Lauf \"Aktiv gegen Brustkrebs - Bochum läuft\"|2027-04-18": {
+    "veranstalter_url": "https://aktivgegenbrustkrebs.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://aktivgegenbrustkrebs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:aktiv). Linkprüfung 2027-01-01."
+  },
+  "Maria Hilf-Lauf|2027-04-24": {
+    "veranstalter_url": "https://www.mariahilf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.mariahilf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:maria). Linkprüfung 2027-01-01."
+  },
+  "RunLE|2027-04-25": {
+    "veranstalter_url": "https://www.runle.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.runle.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:runle). Linkprüfung 2027-01-01."
+  },
+  "43. Reisberglauf des LAC Wolfsberg|2027-05-01": {
+    "veranstalter_url": "https://www.lac-wolfsberg.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.lac-wolfsberg.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:wolfsberg). Linkprüfung 2027-01-01."
+  },
+  "Waldreiterlauf|2027-05-02": {
+    "veranstalter_url": "https://www.sv-grosshansdorf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.sv-grosshansdorf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (waldreiterlauf). Linkprüfung 2027-01-01."
+  },
+  "40. Brigittenauer Bezirkslauf (\"Wienläuft\" Cup)|2027-05-06": {
+    "veranstalter_url": "https://www.brigittenauerbezirkslauf.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.brigittenauerbezirkslauf.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:brigittenauer). Linkprüfung 2027-01-01."
+  },
+  "39. Pfingstlauf des TSV Krofdorf-Gleiberg|2027-05-17": {
+    "veranstalter_url": "http://www.tsv-krofdorf-gleiberg.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: http://www.tsv-krofdorf-gleiberg.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:krofdorf). Linkprüfung 2027-01-01."
+  },
+  "Kleinicher Pfingstkronenlauf|2027-05-17": {
+    "veranstalter_url": "https://www.tus-kleinich.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.tus-kleinich.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (pfingstkronenlauf). Linkprüfung 2027-01-01."
+  },
+  "Huxarium Gartenpark Lauf|2027-06-05": {
+    "veranstalter_url": "https://www.tus-ovenhausen.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.tus-ovenhausen.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (huxarium). Linkprüfung 2027-01-01."
+  },
+  "Niedensteiner Volkstriathlon|2027-06-13": {
+    "veranstalter_url": "https://sg1898chattengau.de/3-niedensteiner-volkstriathlon/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://sg1898chattengau.de/3-niedensteiner-volkstriathlon/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (volkstriathlon). Linkprüfung 2027-01-01."
+  },
+  "Taubertal Trail|2027-07-10": {
+    "veranstalter_url": "https://taubertal-trail.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://taubertal-trail.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:taubertal, datum). Linkprüfung 2027-01-01."
+  },
+  "Plankenfelser Waldlauf|2027-07-11": {
+    "veranstalter_url": "https://www.plankenfelser-waldlauf.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.plankenfelser-waldlauf.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:plankenfelser). Linkprüfung 2027-01-01."
+  },
+  "Altdorfer Wallenstein Halbmarathon|2027-07-25": {
+    "veranstalter_url": "https://tv1881altdorf.de/abteilung/lauftreff",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://tv1881altdorf.de/abteilung/lauftreff - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (wallenstein, datum). Linkprüfung 2027-01-01."
+  },
+  "Backyard Ultra Cologne|2027-08-07": {
+    "veranstalter_url": "https://bdyd-sports.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://bdyd-sports.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (cologne). Linkprüfung 2027-01-01."
+  },
+  "SV02 Kerwelauf|2027-08-15": {
+    "veranstalter_url": "https://www.svaltneudorf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.svaltneudorf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (kerwelauf). Linkprüfung 2027-01-01."
+  },
+  "Buntekuhlauf|2027-08-20": {
+    "veranstalter_url": "https://www.buntekuhlauf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.buntekuhlauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:buntekuhlauf). Linkprüfung 2027-01-01."
+  },
+  "Neustadtler Nightrun|2027-08-20": {
+    "veranstalter_url": "https://lcu-neustadtl.at/index.html",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://lcu-neustadtl.at/index.html - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (nightrun). Linkprüfung 2027-01-01."
+  },
+  "Althofner Stadtlauf|2027-08-22": {
+    "veranstalter_url": "https://www.laufclub-althofen.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.laufclub-althofen.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (althofner). Linkprüfung 2027-01-01."
+  },
+  "Bienwald Backyard Ultra|2027-08-27": {
+    "veranstalter_url": "https://www.bienwald-backyard-ultra.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.bienwald-backyard-ultra.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:bienwald, datum). Linkprüfung 2027-01-01."
+  },
+  "Internationaler Jever-Fun-Lauf|2027-08-28": {
+    "veranstalter_url": "https://www.jever-fun-lauf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.jever-fun-lauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:jever, datum). Linkprüfung 2027-01-01."
+  },
+  "Menden Cross-Triathlon|2027-08-28": {
+    "veranstalter_url": "https://www.menden-crosstriathlon.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.menden-crosstriathlon.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:menden). Linkprüfung 2027-01-01."
+  },
+  "Wixhäuser Kerblauf|2027-08-28": {
+    "veranstalter_url": "http://www.kerblauf-wixhausen.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: http://www.kerblauf-wixhausen.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:kerblauf). Linkprüfung 2027-01-01."
+  },
+  "Burgwald - Märchen - Marathon|2027-08-29": {
+    "veranstalter_url": "https://www.bmm-rauschenberg.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.bmm-rauschenberg.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (burgwald). Linkprüfung 2027-01-01."
+  },
+  "Göttinger Stadtwerke Volkstriathlon|2027-08-29": {
+    "veranstalter_url": "https://www.triathlon-goettingen.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.triathlon-goettingen.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (gottinger). Linkprüfung 2027-01-01."
+  },
+  "Wanderup Triathlon|2027-08-29": {
+    "veranstalter_url": "https://www.wanderup-triathlon.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.wanderup-triathlon.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:wanderup). Linkprüfung 2027-01-01."
+  },
+  "Firmenlauf Hamm|2027-09-02": {
+    "veranstalter_url": "https://aok-firmenlauf-hamm.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://aok-firmenlauf-hamm.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (datum). Linkprüfung 2027-01-01."
+  },
+  "12+1 Ultrarun Munderfing|2027-09-04": {
+    "veranstalter_url": "https://www.ultrarun121.at/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.ultrarun121.at/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:ultrarun, datum). Linkprüfung 2027-01-01."
+  },
+  "Themenweglauf Hausmening|2027-09-04": {
+    "veranstalter_url": "https://laufclub-neufurth.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://laufclub-neufurth.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (themenweglauf). Linkprüfung 2027-01-01."
+  },
+  "Aquarius-(Wo)Man|2027-09-05": {
+    "veranstalter_url": "https://www.triathlon-loehne.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.triathlon-loehne.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (aquarius). Linkprüfung 2027-01-01."
+  },
+  "OT Bremen Run|2027-09-05": {
+    "veranstalter_url": "https://ot-bremen-run.bremenracing.online/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://ot-bremen-run.bremenracing.online/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:bremen). Linkprüfung 2027-01-01."
+  },
+  "Pfänderlauf Bregenz|2027-09-05": {
+    "veranstalter_url": "https://www.pfaenderlauf.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.pfaenderlauf.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:pfaenderlauf). Linkprüfung 2027-01-01."
+  },
+  "Bädlestriathlon|2027-09-11": {
+    "veranstalter_url": "https://www.baedlestriathlon.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.baedlestriathlon.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:baedlestriathlon). Linkprüfung 2027-01-01."
+  },
+  "Trail'NGravel - WurmbergChallenger|2027-09-12": {
+    "veranstalter_url": "https://www.trailngravel.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.trailngravel.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:ngravel). Linkprüfung 2027-01-01."
+  },
+  "25h Lauffestival Göttingen|2027-09-18": {
+    "veranstalter_url": "https://www.25h-lauffestival.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.25h-lauffestival.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:lauffestival, datum). Linkprüfung 2027-01-01."
+  },
+  "KXL - Eichsfelder Kessel Benefiz Crosslauf|2027-09-18": {
+    "veranstalter_url": "https://kessel-x-lauf.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://kessel-x-lauf.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:kessel). Linkprüfung 2027-01-01."
+  },
+  "Marktlauf Euratsfeld|2027-09-18": {
+    "veranstalter_url": "https://lcu-euratsfeld.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://lcu-euratsfeld.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:euratsfeld). Linkprüfung 2027-01-01."
+  },
+  "Oldersumer Appel-Loop|2027-09-18": {
+    "veranstalter_url": "https://fc-oldersum.de/appel-loop/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://fc-oldersum.de/appel-loop/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (oldersumer). Linkprüfung 2027-01-01."
+  },
+  "Sieber Berg- und Panoramalauf|2027-09-18": {
+    "veranstalter_url": "https://www.sbup.run",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.sbup.run - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (sieber, datum). Linkprüfung 2027-01-01."
+  },
+  "Ziegeleilauf|2027-09-18": {
+    "veranstalter_url": "http://ziegelei-twistringen.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: http://ziegelei-twistringen.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (datum). Linkprüfung 2027-01-01."
+  },
+  "Der LAC bewegt Wolfsberg|2027-09-19": {
+    "veranstalter_url": "https://www.lac-wolfsberg.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.lac-wolfsberg.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:wolfsberg). Linkprüfung 2027-01-01."
+  },
+  "Reichenauer Insellauf|2027-09-19": {
+    "veranstalter_url": "https://www.svreichenau.de/leichtathletik/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.svreichenau.de/leichtathletik/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (insellauf). Linkprüfung 2027-01-01."
+  },
+  "Brockenheroes|2027-09-25": {
+    "veranstalter_url": "https://brockenheroes.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://brockenheroes.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:brockenheroes). Linkprüfung 2027-01-01."
+  },
+  "Burgenpatt Ultramarathon|2027-10-03": {
+    "veranstalter_url": "https://ultra-uwe-unterwegs.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://ultra-uwe-unterwegs.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (burgenpatt). Linkprüfung 2027-01-01."
+  },
+  "Lauf & Walkingerlebnis Dellach im Gailtal|2027-10-10": {
+    "veranstalter_url": "https://laufevent.dellach.at",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://laufevent.dellach.at - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:dellach). Linkprüfung 2027-01-01."
+  },
+  "TEAG - Legend of Cross - Mühlberg|2027-10-30": {
+    "veranstalter_url": "https://www.legendofcross.de/",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.legendofcross.de/ - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (host:legend). Linkprüfung 2027-01-01."
+  },
+  "Süderelbe Halbmarathon durch das Alte Land|2027-11-07": {
+    "veranstalter_url": "https://www.hntonline.de",
+    "_note": "Veranstalterseite statt my.raceresult.com: https://www.hntonline.de - von der raceresult-Kontaktseite (Organizer-URL), Zielseite nennt den Lauf (suderelbe). Linkprüfung 2027-01-01."
   }
 }

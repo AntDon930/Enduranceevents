@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-19-nordic-open-water-seebruckenschwimmen-pelzerhake-3-1km-pelz
+ erhaken@antdon930.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Nordic Open Water Seebrückenschwimmen Pelzerhaken–Neustadt in Hols
+ tein
+LOCATION:Pelzerhaken\, Deutschland
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 3.1 km\nhttps://swim-
+ now.de/
+TRANSP:TRANSPARENT
+URL:https://swim-now.de/
+END:VEVENT
+END:VCALENDAR

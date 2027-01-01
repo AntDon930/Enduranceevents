@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:Süderelbe Halbmarathon durch das Alte Land
 LOCATION:Hamburg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/429948/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://www.hntonline
+ .de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/429948/
+URL:https://www.hntonline.de
 END:VEVENT
 END:VCALENDAR

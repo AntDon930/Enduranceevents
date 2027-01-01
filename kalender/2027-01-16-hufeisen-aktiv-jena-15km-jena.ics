@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Hufeisen#Aktiv - Jena
 LOCATION:Jena\, Deutschland
-DESCRIPTION:Sportart: Laufen / Trail\nLänge: 15 km\nhttps://my.raceresult.
- com/433493/
+DESCRIPTION:Sportart: Laufen / Trail\nLänge: 15 km\nhttps://www.laufservic
+ e-jena.de/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433493/
+URL:https://www.laufservice-jena.de/
 END:VEVENT
 END:VCALENDAR

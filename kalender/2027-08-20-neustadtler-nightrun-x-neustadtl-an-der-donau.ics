@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Neustadtler Nightrun
 LOCATION:Neustadtl an der Donau\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /433810/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://lcu-neustadtl.at/
+ index.html
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433810/
+URL:https://lcu-neustadtl.at/index.html
 END:VEVENT
 END:VCALENDAR

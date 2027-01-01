@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Junkernhof-Lauf
 LOCATION:Thomasburg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 17 km\nhttps://my.raceresult
- .com/441513/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 17 km\nhttps://www.junkernho
+ f-lauf.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/441513/
+URL:https://www.junkernhof-lauf.de
 END:VEVENT
 END:VCALENDAR

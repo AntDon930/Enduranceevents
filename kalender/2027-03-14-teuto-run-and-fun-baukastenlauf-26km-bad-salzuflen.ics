@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Teuto Run and Fun Baukastenlauf
 LOCATION:Bad Salzuflen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 26 km\nhttps://my.raceresult
- .com/428657/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 26 km\nhttps://www.teuto-run
+ -and-fun.de/TRF-2019/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/428657/
+URL:https://www.teuto-run-and-fun.de/TRF-2019/
 END:VEVENT
 END:VCALENDAR

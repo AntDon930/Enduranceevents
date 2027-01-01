@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Burgwald - Märchen - Marathon – Marathon
 LOCATION:Rauschenberg\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://bmm-rausche
- nberg.de/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 42.2 km\nhttps://www.bmm-rau
+ schenberg.de
 TRANSP:TRANSPARENT
-URL:https://bmm-rauschenberg.de/
+URL:https://www.bmm-rauschenberg.de
 END:VEVENT
 END:VCALENDAR

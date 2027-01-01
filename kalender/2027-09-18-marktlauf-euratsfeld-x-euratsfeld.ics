@@ -10,9 +10,8 @@ DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Marktlauf Euratsfeld
 LOCATION:Euratsfeld\, Österreich
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /433815/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://lcu-euratsfeld.at
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433815/
+URL:https://lcu-euratsfeld.at
 END:VEVENT
 END:VCALENDAR

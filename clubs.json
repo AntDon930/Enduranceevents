@@ -2328,6 +2328,64 @@
   "zuletzt_aktiv": "2026-11-23"
  },
  {
+  "id": "potsdam-bikebash-144",
+  "name": "BikeBash 144",
+  "art": "Fahrrad",
+  "stadt": "Potsdam",
+  "land": "Deutschland",
+  "treffpunkt": "blu Sport- und Freizeitbad, Brauhausberg 1",
+  "lat": 52.38995,
+  "lon": 13.06344,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-03",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Neues Jahr, neuer Montag am Sonntag: 55 km, 270 Höhenmeter, bei genug Leuten in Tempogruppen"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 1,
+    "uhrzeit": "17:30",
+    "bezeichnung": "Gravel Montag"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "18:00",
+    "bezeichnung": "Gruppetto Donnerstag: 45 km, 26–29 km/h, für Einsteiger ins Gruppenfahren – Start am Lidl, Großbeerenstraße 265"
+   }
+  ],
+  "rad_typ": "gemischt",
+  "distanz_km": [
+   45,
+   55
+  ],
+  "merkmale": [
+   "mehrere_gruppen",
+   "anfaengerfreundlich"
+  ],
+  "strava": "https://www.strava.com/clubs/BB144",
+  "pruefung_offen": true,
+  "pruefung_grund": "Montags- und Donnerstagsrunde sind ältere Strava-Serientermine (Donnerstag startet am Lidl, Großbeerenstraße 265); ob beide im Winter fahren, bitte im Strava-Club prüfen. Aktuell belegt ist die Sonderrunde am 03.01.2027.",
+  "beschreibung_de": "Ausfahrten der Potsdamer Rad-Community BikeBash 144: montags die Gravelrunde ab dem Schwimmbad blu, donnerstags das Gruppetto für Einsteigerinnen und Einsteiger ins Gruppenfahren, dazu Sonderrunden wie am 03.01.2027 über 55 km.",
+  "beschreibung_en": "Rides by the Potsdam cycling community BikeBash 144: the Monday gravel ride from the blu swimming pool, the Thursday 'Gruppetto' for riders new to group riding, plus specials such as the 55 km ride on 3 January 2027.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/potsdam",
+   "https://www.strava.com/clubs/947897/group_events/3573744797027532264",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.strava.com/clubs/947897/group_events/1355355",
+   "https://www.strava.com/clubs/947897/group_events/3523287562631598344"
+  ]
+ },
+ {
   "id": "magdeburg-apex-running-club",
   "name": "APEX Running Club",
   "art": "Laufen",
@@ -7562,6 +7620,58 @@
    "https://images.parkrun.com/events.json"
   ],
   "geprueft": "2026-10-19"
+ },
+ {
+  "id": "neumarkt-juratrails-community-rides",
+  "name": "JuraTrails Community Rides",
+  "art": "Fahrrad",
+  "stadt": "Neumarkt in der Oberpfalz",
+  "land": "Deutschland",
+  "treffpunkt": "DAV-Zentrum Neumarkt, Dreichlingerstraße 40",
+  "lat": 49.26576,
+  "lon": 11.45764,
+  "termine": [
+   {
+    "rhythmus": "einmalig",
+    "datum": "2027-01-02",
+    "uhrzeit": "10:00",
+    "bezeichnung": "Neujahrs Ride, ca. 20 km, danach Tee oder Kaffee im DAV-Zentrum"
+   },
+   {
+    "rhythmus": "zweiwoechentlich",
+    "wochentag": 3,
+    "uhrzeit": "18:00",
+    "ab": "2027-04-14",
+    "bezeichnung": "MTB-Feierabendrunde auf den Jura Trails, ca. 20 km, S2-Trails"
+   }
+  ],
+  "rad_typ": "MTB",
+  "distanz_km": [
+   20,
+   20
+  ],
+  "merkmale": [
+   "no_drop"
+  ],
+  "anmeldung": "empfohlen",
+  "anmeldung_ueber": "grouprides.cc",
+  "pruefung_offen": true,
+  "pruefung_grund": "Reiner Mountainbike-Treff (S2-Trails) – passt er in die Liste (Rennrad/Gravel)? Kosten nicht genannt.",
+  "webseite": "https://www.grouprides.cc/event/juratrails-community-rides-2027-04-14",
+  "beschreibung_de": "Gemeinsame Mountainbike-Runden auf den Jura Trails ab dem DAV-Zentrum Neumarkt: Neujahrs-Ride am 02.01.2027, ab dem 14.04.2027 alle zwei Wochen mittwochs um 18 Uhr. Trailerfahrung (S2) und Helm sind Pflicht, E-MTB willkommen, das Tempo richtet sich nach den Rädern ohne Motor.",
+  "beschreibung_en": "Group mountain bike rides on the Jura Trails from the DAV centre in Neumarkt: a New Year ride on 2 January 2027, then every other Wednesday at 6 pm from 14 April 2027. Trail experience (S2) and a helmet are required, e-MTBs welcome, pace set by the non-assisted bikes.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://www.grouprides.cc/event/juratrails-community-rides-2027-01-02",
+   "https://www.grouprides.cc/event/juratrails-community-rides-2027-04-14",
+   "Termine bei grouprides.cc (18 angekündigte Termine bis 24.11.2027), abgerufen am 01.01.2027"
+  ]
  },
  {
   "id": "aschaffenburg-parkrun-schoenbusch",
@@ -15123,6 +15233,52 @@
   "anmeldung": "nein"
  },
  {
+  "id": "mainz-vorwaerts-orient-samstagsausfahrt",
+  "name": "Vorwärts Orient Mainz – Samstagsausfahrt",
+  "art": "Fahrrad",
+  "stadt": "Mainz",
+  "land": "Deutschland",
+  "treffpunkt": "Juxplatz, Mainz-Gonsenheim",
+  "lat": 50.00111,
+  "lon": 8.20463,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "11:00"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "11:00",
+    "bezeichnung": "Dienstagsausfahrt ab Kapellenstraße 7: moderate Gruppe auf dem MTB, schnellere Gruppe 26–28 km/h"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   80,
+   120
+  ],
+  "merkmale": [
+   "no_drop"
+  ],
+  "strava": "https://www.strava.com/clubs/vorwaertsorientmainz",
+  "beschreibung_de": "Rennradausfahrt des Vereins Vorwärts Orient Mainz jeden Samstag um 11 Uhr ab dem Juxplatz in Gonsenheim, in der Regel 80–120 km durch Rheinhessen, Nahetal oder Hunsrück. Gäste sind ausdrücklich willkommen, die Gruppe startet und kommt gemeinsam an.",
+  "beschreibung_en": "Road ride by the club Vorwärts Orient Mainz every Saturday at 11 am from Juxplatz in Gonsenheim, usually 80–120 km through Rheinhessen, the Nahe valley or the Hunsrück. Guests are explicitly welcome; the group starts and finishes together.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/mainz",
+   "https://www.strava.com/clubs/104970/group_events/3509126144184377836",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
+ },
+ {
   "id": "wiesbaden-lc-olympia-lauftreff",
   "name": "LC Olympia Wiesbaden Lauftreff",
   "stadt": "Wiesbaden",
@@ -15219,6 +15375,43 @@
    "de"
   ],
   "strava": "https://www.strava.com/clubs/RunUnityClub"
+ },
+ {
+  "id": "wiesbaden-gravel-gruppetto-rheinhessen",
+  "name": "Gravel Gruppetto Rheinhessen – After Work Ride",
+  "art": "Fahrrad",
+  "stadt": "Wiesbaden",
+  "land": "Deutschland",
+  "treffpunkt": "Rheinufer, Mainz-Kastel",
+  "lat": 50.00649,
+  "lon": 8.28146,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "18:00"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   45,
+   55
+  ],
+  "strava": "https://www.strava.com/clubs/RheinHessen-Gravel-Grupetto",
+  "beschreibung_de": "Gravel-Feierabendrunde jeden Dienstag um 18 Uhr ab dem Rheinufer in Mainz-Kastel, rund 45–55 km mit 100–300 Höhenmetern – wenn das Wetter es zulässt. Route und Absagen laufen über die WhatsApp-Gruppe des Clubs.",
+  "beschreibung_en": "After-work gravel ride every Tuesday at 6 pm from the Rhine bank in Mainz-Kastel, about 45–55 km with 100–300 m of climbing – weather permitting. Routes and cancellations are shared in the club's WhatsApp group.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/mainz",
+   "https://www.strava.com/clubs/1117646/group_events/3547153036301497842",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
  },
  {
   "id": "fulda-runners-club",
@@ -15456,6 +15649,70 @@
    "de"
   ],
   "strava": "https://www.strava.com/clubs/marburgrunners"
+ },
+ {
+  "id": "marburg-rsv-dynamo-bortshausen",
+  "name": "RSV DYNamo Bortshausen – Radsport in Marburg",
+  "art": "Fahrrad",
+  "stadt": "Marburg",
+  "land": "Deutschland",
+  "treffpunkt": "Frankfurter Straße 21",
+  "lat": 50.80191,
+  "lon": 8.76576,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "14:00",
+    "bezeichnung": "Samstagsausfahrt zum Reinschnuppern und Wiedereinsteigen, 40–60 km, lockeres Tempo"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "10:30",
+    "bezeichnung": "DynamoSonntag: längere Rennradausfahrt, 70–120 km"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "18:00",
+    "bezeichnung": "Mittwochstraining (Nightride mit Licht), für Erfahrene, ca. 29–35 km/h"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "17:30",
+    "bezeichnung": "DynamoDonnerstag: lockeres Tempo, Grundlagentraining"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   40,
+   120
+  ],
+  "merkmale": [
+   "anfaengerfreundlich"
+  ],
+  "strava": "https://www.strava.com/clubs/dynamo-bortshausen",
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava-Serientermine eines Vereins: Welche der vier Runden im Winter fahren und ob Gäste überall mitfahren dürfen (ausdrücklich nur samstags „zum Reinschnuppern“), bitte prüfen.",
+  "beschreibung_de": "Vier wöchentliche Ausfahrten des RSV DYNamo Bortshausen ab der Frankfurter Straße in Marburg – von der lockeren Samstagsrunde zum Reinschnuppern (40–60 km) bis zum schnellen Mittwochstraining mit Licht.",
+  "beschreibung_en": "Four weekly rides by RSV DYNamo Bortshausen from Frankfurter Straße in Marburg – from the easy Saturday ride for newcomers (40–60 km) to the fast Wednesday training with lights.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/marburg",
+   "https://www.strava.com/clubs/309333/group_events/3477753020276182402",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.strava.com/clubs/309333/group_events/3477754306244416562",
+   "https://www.strava.com/clubs/309333/group_events/3477756997890521138",
+   "https://www.strava.com/clubs/309333/group_events/3474775200760290058"
+  ]
  },
  {
   "id": "kassel-laufteam-kassel",
@@ -15867,6 +16124,45 @@
    "von": "5:45",
    "bis": "6:30"
   }
+ },
+ {
+  "id": "saarbruecken-saarental-athletic-owl",
+  "name": "SaaRental – Athletic Owl Social Training Ride",
+  "art": "Fahrrad",
+  "stadt": "Saarbrücken",
+  "land": "Deutschland",
+  "treffpunkt": "SaaRental, Saargemünder Straße 139",
+  "lat": 49.22773,
+  "lon": 7.01604,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "17:30",
+    "bezeichnung": "Kaffee ab 17:00 Uhr, Abfahrt 17:30 Uhr"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "merkmale": [
+   "kaffee"
+  ],
+  "strava": "https://www.strava.com/clubs/saarental-deinbikeverleih",
+  "pruefung_offen": true,
+  "pruefung_grund": "Älterer Strava-Serientermin mit Winterhinweis („Im Winter starten wir ab sofort immer mittwochs 17:30“) – ob er für den Winter 2026/27 gilt, bitte prüfen.",
+  "beschreibung_de": "Lockere Winter-Ausfahrt des Bikeverleihs SaaRental immer mittwochs: Kaffee ab 17 Uhr, Abfahrt um 17:30 Uhr, rund 1:15 Stunden nur auf der Straße, mit Licht.",
+  "beschreibung_en": "Easy winter ride by the bike rental SaaRental every Wednesday: coffee from 5 pm, roll out at 5:30 pm, about 1 hour 15 minutes on roads only, with lights.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/saarbruecken",
+   "https://www.strava.com/clubs/1142426/group_events/3390414792977398286",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
  },
  {
   "id": "neustadt-thunderheart-running-club",
@@ -16993,6 +17289,52 @@
    "https://www.strava.com/clubs/1835287"
   ],
   "geprueft": "2026-10-20"
+ },
+ {
+  "id": "bonn-radius-radsportclub-uni-bonn",
+  "name": "RADius – Radsportclub Uni Bonn",
+  "art": "Fahrrad",
+  "stadt": "Bonn",
+  "land": "Deutschland",
+  "treffpunkt": "Meckenheimer Allee 169",
+  "lat": 50.72535,
+  "lon": 7.09248,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "16:00",
+    "bezeichnung": "Donnerstagsausfahrt in drei Gruppen: leicht 21–24 km/h, mittel 24–27 km/h, schwer über 27 km/h"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "pace": {
+   "von": 21,
+   "bis": 28
+  },
+  "merkmale": [
+   "mehrere_gruppen",
+   "no_drop",
+   "anfaengerfreundlich"
+  ],
+  "strava": "https://www.strava.com/clubs/radius_radsport",
+  "pruefung_offen": true,
+  "pruefung_grund": "Zwei Strava-Serientermine am Donnerstag: Ausfahrt 16:00 Uhr (Meckenheimer Allee 169) und „Radtreff“ 18:00 Uhr (Poppelsdorfer Schloss) – welcher im Wintersemester gilt und ob auch Nicht-Studierende mitfahren dürfen, bitte prüfen.",
+  "beschreibung_de": "Donnerstagsausfahrt des studentischen Radsportclubs RADius in drei Tempogruppen von 21 bis über 27 km/h; nach Steigungen wird auf alle gewartet. Neue Mitfahrende, besonders FLINTA*, sind ausdrücklich eingeladen; die Routen stehen bis Mittwoch bei Komoot.",
+  "beschreibung_en": "Thursday ride by the student cycling club RADius in three pace groups from 21 to over 27 km/h; everyone is waited for after climbs. New riders, especially FLINTA*, are explicitly invited; routes are posted on Komoot by Wednesday.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/bonn",
+   "https://www.strava.com/clubs/928956/group_events/3477823671404710050",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.strava.com/clubs/928956/group_events/3529985802978744798"
+  ]
  },
  {
   "id": "dortmund-bunert-speed-club",
@@ -20269,6 +20611,50 @@
   "zuletzt_aktiv": "2026-11-19"
  },
  {
+  "id": "bremen-radclub-bremen-gravel-sunday",
+  "name": "Radclub Bremen – Gravel Sunday",
+  "art": "Fahrrad",
+  "stadt": "Bremen",
+  "land": "Deutschland",
+  "treffpunkt": "wechselnd – am 03.01.2027 Montagstreff Borgfeld, Katrepeler Landstraße 2",
+  "lat": 53.12641,
+  "lon": 8.90679,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "10:00"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   50,
+   60
+  ],
+  "merkmale": [
+   "mehrere_gruppen",
+   "no_drop"
+  ],
+  "strava": "https://www.strava.com/clubs/myRCB",
+  "pruefung_offen": true,
+  "pruefung_grund": "Der Treffpunkt wechselt (03.01.2027 Borgfeld, Katrepeler Landstraße 2; 10.01.2027 Habenhauser Deich) – bitte den Strava-Termin der Woche prüfen; Ende der Gravel-Saison nicht genannt.",
+  "beschreibung_de": "Sonntags-Gravelrunde des Radclub Bremen in der Gravel-Saison: rund 50–60 km, etwa 2,5 Stunden, bei genug Leuten in zwei Tempogruppen, es wird auf alle gewartet. Alle sind willkommen, eine Vereinsmitgliedschaft ist nicht nötig; alle drei Wochen geht es gemeinsam mit dem ZGB ab dem Habenhauser Deich in den Bremer Süden.",
+  "beschreibung_en": "Sunday gravel ride by Radclub Bremen during the gravel season: about 50–60 km, roughly 2.5 hours, two pace groups if enough riders turn up, everyone is waited for. Open to all, no club membership needed; every three weeks the ride starts at Habenhauser Deich together with ZGB.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/bremen",
+   "https://www.strava.com/clubs/80923/group_events/3548433346245730690",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.strava.com/clubs/80923/group_events/3557012476346905694"
+  ]
+ },
+ {
   "id": "heidelberg-velociraptors-feierabendrunde",
   "name": "VELOciraptors Heidelberg – Social Ride Feierabendrunde",
   "art": "Fahrrad",
@@ -23151,6 +23537,57 @@
   "geprueft": "2026-10-20",
   "pruefung_offen": true,
   "pruefung_grund": "Websuche 20.10.2026: rausgegangen-Eintrag mit Foto von strive nennt jeden Sonntag 9:30 vor dem delulu coffee, 6–7 km in Tempogruppen – deckt sich mit socialrunclubs.de; Seite selbst per Bot-Schutz nicht lesbar, gezeigte Termine aus August (Jahr nicht sichtbar) – auf Instagram bestätigen, dass der Lauf im Herbst/Winter weiterläuft"
+ },
+ {
+  "id": "essen-rennradtreff-essen",
+  "name": "Rennradtreff ESSEN",
+  "art": "Fahrrad",
+  "stadt": "Essen",
+  "land": "Deutschland",
+  "treffpunkt": "Parkplatz P2 der Messe Essen (blauer Container)",
+  "lat": 51.43098,
+  "lon": 7.00264,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 1,
+    "uhrzeit": "17:00",
+    "bezeichnung": "MoMo – die moderate Montagsrunde, für Anfänger geeignet, Schnitt 23–24 km/h",
+    "pace": {
+     "von": 23,
+     "bis": 24
+    }
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "17:00",
+    "bezeichnung": "RTE Mittwochsrunde, zügiger (über 30 km/h) – Start Freiherr-vom-Stein-Straße 194–202"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "merkmale": [
+   "anfaengerfreundlich",
+   "mehrere_gruppen"
+  ],
+  "strava": "https://www.strava.com/clubs/rennradtreff-essen",
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava-Serientermine, vermutlich vom Frühjahr 2026 (17:00 Uhr); ob die Runden im Winter fahren, bitte im Strava-Club prüfen. Mittwochs anderer Startpunkt.",
+  "beschreibung_de": "Offener Rennradtreff in Essen mit mehreren Wochenrunden: montags die moderate „MoMo“ für Anfänger (23–24 km/h) ab dem Parkplatz P2 der Messe, mittwochs eine zügigere Runde ab der Freiherr-vom-Stein-Straße; gemeinsam starten, gemeinsam ankommen.",
+  "beschreibung_en": "Open road cycling meet in Essen with several weekly rides: the moderate Monday 'MoMo' for beginners (23–24 km/h) from car park P2 at Messe Essen, and a faster Wednesday ride from Freiherr-vom-Stein-Straße; start together, finish together.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/essen",
+   "https://www.strava.com/clubs/128049/group_events/3481017314545487048",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.strava.com/clubs/128049/group_events/3494393646397882120"
+  ]
  },
  {
   "id": "dresden-laufgruppe-dresden-lauftreff",
@@ -28398,6 +28835,43 @@
   "pruefung_grund": "'1x im Monat' belegt, aber nur ein Termin (Fr 23.10.2026) – welcher Freitag im Monat ist unklar (4. Freitag angenommen); Runde 4 (20.10.2026): nicht erneut geprüft"
  },
  {
+  "id": "erfurt-faehling-ciao-amici-sunday-ride",
+  "name": "FAEHLING CC – Ciao Amici Sunday Ride",
+  "art": "Fahrrad",
+  "stadt": "Erfurt",
+  "land": "Deutschland",
+  "treffpunkt": "Domplatz 1",
+  "lat": 50.97826,
+  "lon": 11.02448,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "09:45"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   60,
+   60
+  ],
+  "strava": "https://www.strava.com/clubs/faehlingcc",
+  "beschreibung_de": "Sonntags-Rennradrunde des FAEHLING CC in der dunklen Jahreszeit: rund 60 km aus dem Erfurter Westen heraus, Start am Domplatz. Helm, Klickpedale und Rennrad sind Pflicht.",
+  "beschreibung_en": "Sunday road ride by FAEHLING CC during the darker months: about 60 km heading out of the west of Erfurt, starting at Domplatz. Helmet, clipless pedals and a road bike are required.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/erfurt",
+   "https://www.strava.com/clubs/210156/group_events/3526977343688434704",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
+ },
+ {
   "id": "freiburg-ft-community-run",
   "name": "FT-Lauftreff | Community Run",
   "art": "Laufen",
@@ -28577,6 +29051,45 @@
    "https://www.eventbrite.de/o/the-female-run-club-105976471551"
   ],
   "geprueft": "2026-10-20"
+ },
+ {
+  "id": "muenster-ackermann-winter-akkes",
+  "name": "Ackermann Münster – Winter Akkes",
+  "art": "Fahrrad",
+  "stadt": "Münster",
+  "land": "Deutschland",
+  "treffpunkt": "Restaurant Ackermann, Roxeler Straße 522, Münster-Roxel",
+  "lat": 51.95288,
+  "lon": 7.55341,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 3,
+    "uhrzeit": "14:00"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   65,
+   65
+  ],
+  "strava": "https://www.strava.com/clubs/akkes",
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava-Serientermin „Winter Akkes“ (jeden Mittwoch 14:00 Uhr), vermutlich vom Winter 2025/26; ob er in diesem Winter fährt, bitte im Strava-Club prüfen.",
+  "beschreibung_de": "Mittwochsrunde „Münsters Mooiste“ ab dem Restaurant Ackermann in Roxel: knapp 65 km, zügig und gemeinsam, an der Côte de Schapdetten darf attackiert werden. Danach Ausklang an der Tankstelle in Roxel.",
+  "beschreibung_en": "Wednesday ride 'Münsters Mooiste' from Restaurant Ackermann in Roxel: just under 65 km, brisk and together, with attacks allowed on the Côte de Schapdetten. Drinks afterwards at the petrol station in Roxel.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/muenster",
+   "https://www.strava.com/clubs/662043/group_events/3453726862283261928",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
  },
  {
   "id": "zuerich-cold-training-limmat",
@@ -29969,6 +30482,48 @@
   "pruefung_grund": "Kalender ohne Datum, gilt laut Seite 'solange das Wetter hält' – Winterpause wahrscheinlich; jüngster Beleg nur Rennbericht vom 13.07.2026; Studio-Adresse nicht genannt (Koordinaten vom Eintrag Sweet Run Club)."
  },
  {
+  "id": "braunschweig-velobunch-first-saturday",
+  "name": "Velobunch First Saturday",
+  "art": "Fahrrad",
+  "stadt": "Braunschweig",
+  "land": "Deutschland",
+  "treffpunkt": "Velobunch, Kurt-Schumacher-Straße 12",
+  "lat": 52.25483,
+  "lon": 10.5356,
+  "termine": [
+   {
+    "rhythmus": "monatlich",
+    "wochentag": 6,
+    "uhrzeit": "10:00",
+    "nter": 1,
+    "bezeichnung": "Kaffee ab 09:30 Uhr im Laden"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   65,
+   65
+  ],
+  "merkmale": [
+   "kaffee"
+  ],
+  "strava": "https://www.strava.com/clubs/velobunch",
+  "beschreibung_de": "Monatliche Samstagsausfahrt des Radladens Velobunch: am ersten Samstag im Monat um 10 Uhr, Kaffee ab 9:30 Uhr; im Januar 2027 eine lockere Runde von 65 km für alle. Findet nur bei passendem Wetter statt.",
+  "beschreibung_en": "Monthly Saturday ride by the Velobunch bike shop: first Saturday of the month at 10 am, coffee from 9:30 am; in January 2027 one easy 65 km loop for everyone. Weather permitting.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/braunschweig",
+   "https://www.strava.com/clubs/1388040/group_events/3570387433888108410",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
+ },
+ {
   "id": "bochum-windkante-mittwochsrunde",
   "name": "Windkante Rottstraße – Mittwochsrunde",
   "art": "Fahrrad",
@@ -30420,6 +30975,39 @@
   "zuletzt_aktiv": "2026-10-26",
   "pruefung_offen": true,
   "pruefung_grund": "Treffpunkt wechselt je Hash; neben Donnerstagabend auch Samstags-Hashes (z. B. 07.11. und 14.11.2026, 14:00) – Rhythmus genauer prüfen"
+ },
+ {
+  "id": "zuerich-zurigatti-tuneup-tuesday",
+  "name": "Zurigatti RS – Tuneup Tuesday",
+  "art": "Fahrrad",
+  "stadt": "Zürich",
+  "land": "Schweiz",
+  "treffpunkt": "Theaterstrasse 9",
+  "lat": 47.35698,
+  "lon": 8.52002,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "18:00"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "strava": "https://www.strava.com/clubs/1744379",
+  "beschreibung_de": "Dienstags-Trainingsausfahrt von Zurigatti RS, im Winter als „Nightcall“: rund zwei Stunden, auf den Hügeln wird aufeinander gewartet. Die Route steht vorab im Strava-Termin.",
+  "beschreibung_en": "Tuesday training ride by Zurigatti RS, run as the 'Nightcall' in winter: about two hours, regrouping on the hills. The route is posted in the Strava event beforehand.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/zuerich",
+   "https://www.strava.com/clubs/1744379/group_events/3519612772020693630",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
  },
  {
   "id": "duesseldorf-run-club-petit-punch",
@@ -31002,6 +31590,146 @@
   ],
   "geprueft": "2026-11-19",
   "zuletzt_aktiv": "2026-11-19"
+ },
+ {
+  "id": "koeln-ryzon-cycling-unit",
+  "name": "RYZON Cycling Unit Köln",
+  "art": "Fahrrad",
+  "stadt": "Köln",
+  "land": "Deutschland",
+  "treffpunkt": "RYZON Flagship Store, Maastrichter Straße 45",
+  "lat": 50.93798,
+  "lon": 6.93578,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "09:30"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   75,
+   75
+  ],
+  "pace": {
+   "von": 27,
+   "bis": 27
+  },
+  "merkmale": [
+   "kaffee"
+  ],
+  "anmeldung": "pflicht",
+  "anmeldung_ueber": "grouprides.cc",
+  "webseite": "https://ryzon.net/pages/ryzon-community",
+  "pruefung_offen": true,
+  "pruefung_grund": "Bei grouprides.cc steht nur der Termin am Samstag, 02.01.2027, 09:30 Uhr; der Wochenrhythmus ist von den anderen RYZON Cycling Units abgeleitet und nicht belegt – bitte prüfen.",
+  "beschreibung_de": "Rennradausfahrt der RYZON Cycling Unit ab dem Flagship Store im Belgischen Viertel, am 02.01.2027 über 75 km bei rund 27 km/h; nach Anstiegen wird gewartet, Ziel ist wieder der Store mit Kaffee. Plätze begrenzt, Anmeldung über grouprides.cc, Helm ist Pflicht.",
+  "beschreibung_en": "Road ride by the RYZON Cycling Unit from the flagship store in the Belgian Quarter, 75 km at about 27 km/h on 2 January 2027; the group waits after climbs and finishes at the store for coffee. Limited places, sign-up via grouprides.cc, helmet required.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://www.grouprides.cc/event/koln-i-ryzon-cycling-unit-2027-01-02",
+   "Termin bei grouprides.cc (Veranstalter RYZON), abgerufen am 01.01.2027"
+  ]
+ },
+ {
+  "id": "koeln-ryzon-flinta-cycling-unit",
+  "name": "RYZON FLINTA* Cycling Unit Köln",
+  "art": "Fahrrad",
+  "stadt": "Köln",
+  "land": "Deutschland",
+  "treffpunkt": "RYZON Flagship Store, Maastrichter Straße 45",
+  "lat": 50.93798,
+  "lon": 6.93578,
+  "termine": [
+   {
+    "rhythmus": "monatlich",
+    "wochentag": 7,
+    "uhrzeit": "10:00",
+    "nter": 1
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   67,
+   67
+  ],
+  "pace": {
+   "von": 25,
+   "bis": 25
+  },
+  "merkmale": [
+   "frauen",
+   "anfaengerfreundlich",
+   "kaffee"
+  ],
+  "anmeldung": "pflicht",
+  "anmeldung_ueber": "grouprides.cc",
+  "webseite": "https://ryzon.net/pages/ryzon-community",
+  "pruefung_offen": true,
+  "pruefung_grund": "Die Ankündigung sagt nur „diesen Sonntag im Monat“ (Termin 03.01.2027 = erster Sonntag); dass es immer der erste Sonntag ist, ist nicht belegt – bitte prüfen.",
+  "beschreibung_de": "Rennradausfahrt nur für FLINTA* ab dem RYZON Store im Belgischen Viertel, einmal im Monat sonntags um 10 Uhr; am 03.01.2027 über 67 km bei rund 25 km/h, rücksichtsvolles Tempo, Ziel am Brüsseler Platz mit Kaffee. Anmeldung über grouprides.cc.",
+  "beschreibung_en": "Road ride for FLINTA* only from the RYZON store in the Belgian Quarter, once a month on a Sunday at 10 am; 67 km at about 25 km/h on 3 January 2027, considerate pace, finishing at Brüsseler Platz for coffee. Sign-up via grouprides.cc.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://www.grouprides.cc/event/koln-i-ryzon-flinta*-cycling-unit-2027-01-03",
+   "Termin bei grouprides.cc (Veranstalter RYZON), abgerufen am 01.01.2027"
+  ]
+ },
+ {
+  "id": "koeln-rsv-viktoria-loevenich-sonntagsausfahrt",
+  "name": "RSV Viktoria Lövenich – Sonntags-Ausfahrt",
+  "art": "Fahrrad",
+  "stadt": "Köln",
+  "land": "Deutschland",
+  "treffpunkt": "Kölner Straße 1, Köln-Lövenich",
+  "lat": 50.9458,
+  "lon": 6.83076,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "10:00"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   50,
+   100
+  ],
+  "merkmale": [
+   "anfaengerfreundlich",
+   "mehrere_gruppen"
+  ],
+  "strava": "https://www.strava.com/clubs/RSVOFFEN",
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava-Serientermin, vermutlich vom Frühjahr 2026; ob die Sonntagsrunde auch im Winter um 10 Uhr fährt, bitte prüfen.",
+  "beschreibung_de": "Sonntagsausfahrt des RSV Viktoria Lövenich, bei der auch Gäste mitfahren können: gemäßigtes Tempo, auch für Neulinge, bei genug Leuten eine zweite, schnellere Gruppe; je nach Wetter 50–100 km.",
+  "beschreibung_en": "Sunday ride by RSV Viktoria Lövenich, open to guests: moderate pace, suitable for newcomers, with a second, faster group if enough riders turn up; 50–100 km depending on the weather.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/koeln",
+   "https://www.strava.com/clubs/509350/group_events/3470330322104866866",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
  },
  {
   "id": "nuernberg-suedstadt-runners",
@@ -31634,6 +32362,52 @@
   "instagram": "https://www.instagram.com/ukrainianrunningclub_frankfurt/"
  },
  {
+  "id": "frankfurt-tng-thursday-night-gravel",
+  "name": "TNG – Thursday Night Gravel",
+  "art": "Fahrrad",
+  "stadt": "Frankfurt am Main",
+  "land": "Deutschland",
+  "treffpunkt": "Goetheturm, Sachsenhausen",
+  "lat": 50.08899,
+  "lon": 8.71111,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "18:30"
+   }
+  ],
+  "rad_typ": "Gravel",
+  "distanz_km": [
+   40,
+   60
+  ],
+  "merkmale": [
+   "no_drop",
+   "anfaengerfreundlich",
+   "mehrere_gruppen"
+  ],
+  "webseite": "https://www.tng.bike/",
+  "strava": "https://www.strava.com/clubs/TNGFFM",
+  "instagram": "https://www.instagram.com/tng.ffm",
+  "beschreibung_de": "Gravel-Feierabendrunde der offenen Community TNG donnerstags um 18:30 Uhr ab dem Goetheturm in den Frankfurter Süden, meist 40–60 km, flach bis wellig. Kostenlos, alle Levels, niemand bleibt zurück; Licht und Helm mitbringen. Dienstags fährt TNG ab dem Praunheimer Brücken Café.",
+  "beschreibung_en": "After-work gravel ride by the open TNG community on Thursdays at 6:30 pm from the Goetheturm into the south of Frankfurt, usually 40–60 km, flat to rolling. Free, all levels, no-drop; bring lights and a helmet. On Tuesdays TNG starts at the Praunheimer Brücken Café.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/frankfurt-am-main",
+   "https://www.strava.com/clubs/1063642/group_events/3520181807815142770",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.tng.bike/",
+   "Webseite von TNG (dienstags 18:15 Praunheimer Brücken Café, donnerstags 18:30 Goetheturm, kostenlos, No Drop; nächster Ride 05.01.2027), abgerufen am 01.01.2027"
+  ]
+ },
+ {
   "id": "heppenheim-bike-innovations-sonntagsrunde",
   "name": "bike-innovations Sonntagsrunde (Gravel)",
   "art": "Fahrrad",
@@ -31987,6 +32761,89 @@
   "zuletzt_aktiv": "2026-12-10"
  },
  {
+  "id": "berlin-maap-lab-maappaccino",
+  "name": "MAAP LaB Berlin – MAAPACCINO",
+  "art": "Fahrrad",
+  "stadt": "Berlin",
+  "land": "Deutschland",
+  "treffpunkt": "MAAP LaB Berlin, Alte Schönhauser Straße 7",
+  "lat": 52.5274,
+  "lon": 13.40814,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "09:30",
+    "bezeichnung": "Treffen 09:30 Uhr mit Kaffee, Briefing 09:50 Uhr, Abfahrt 10:00 Uhr"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "pace": {
+   "von": 28,
+   "bis": 28
+  },
+  "merkmale": [
+   "no_drop",
+   "kaffee",
+   "anfaengerfreundlich"
+  ],
+  "anmeldung": "pflicht",
+  "anmeldung_ueber": "Strava",
+  "strava": "https://www.strava.com/clubs/maap",
+  "instagram": "https://www.instagram.com/maap.lab.berlin/",
+  "beschreibung_de": "Samstags-Rennradrunde des MAAP LaB Berlin: Treffen um 9:30 Uhr auf einen Kaffee, Abfahrt um 10 Uhr, rund 28 km/h, niemand bleibt zurück. Plätze begrenzt; Anmeldung über den Strava-Termin und ein ausgefüllter Waiver sind nötig, Helm und zwei Bremsen Pflicht.",
+  "beschreibung_en": "Saturday road ride by MAAP LaB Berlin: meet at 9:30 am for coffee, roll out at 10 am, around 28 km/h, no-drop. Limited places; sign-up via the Strava event and a completed waiver are required, as are a helmet and two brakes.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/berlin",
+   "https://www.strava.com/clubs/293623/group_events/3563099198863361958",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
+ },
+ {
+  "id": "berlin-eisbaden-strandbad-tegelsee",
+  "name": "Eisbaden im Strandbad Tegelsee",
+  "art": "Schwimmen",
+  "stadt": "Berlin",
+  "land": "Deutschland",
+  "treffpunkt": "Strandbad Tegelsee, Schwarzer Weg 95",
+  "lat": 52.5779,
+  "lon": 13.24489,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "13:00"
+   }
+  ],
+  "schwimm_ort": "Freiwasser",
+  "merkmale": [
+   "kaffee"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Quelle ist nur die Übersicht auf berlin.de; die Seite des Strandbads war nicht erreichbar – Eintritt in der Nebensaison, genaues Saisonende („bis Mitte Februar“) und Veranstalter bitte prüfen.",
+  "webseite": "https://www.berlin.de/special/sport-und-fitness/wassersport/7289159-5433666-eisbaden.html",
+  "beschreibung_de": "Gemeinsames Eisbaden mit Lagerfeuer im Strandbad Tegelsee: laut berlin.de immer sonntags um 13 Uhr bis Mitte Februar; das Bad ist in der Nebensaison von 11 bis 16 Uhr geöffnet, am Kiosk gibt es Kaffee und Waffeln.",
+  "beschreibung_en": "Group ice bathing with a campfire at Strandbad Tegelsee: according to berlin.de every Sunday at 1 pm until mid-February; the lido is open from 11 am to 4 pm in the off-season, with coffee and waffles at the kiosk.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2026-12-07",
+  "quelle": [
+   "https://www.berlin.de/special/sport-und-fitness/wassersport/7289159-5433666-eisbaden.html",
+   "Übersicht „Eisbaden“ auf berlin.de (aktualisiert am 07.12.2026), abgerufen am 01.01.2027"
+  ]
+ },
+ {
   "id": "leinefelde-gravel-eichsfeld-sunday-ride",
   "name": "GRAVEL.Eichsfeld Sunday Ride",
   "art": "Fahrrad",
@@ -32334,6 +33191,65 @@
   "pruefung_grund": "Strava (07.12.2026): „Ein Proberun mit unserem Team ist immer möglich“ nach Nachricht/Anruf – das klingt nach festem Team mit Mitgliedschaft; Kosten und genaue Adresse des Treffpunkts prüfen"
  },
  {
+  "id": "nuernberg-sala-cycling-collective",
+  "name": "SALA Cycling Collective",
+  "art": "Fahrrad",
+  "stadt": "Nürnberg",
+  "land": "Deutschland",
+  "treffpunkt": "SALA, Georg-Strobel-Straße 48",
+  "lat": 49.45625,
+  "lon": 11.09721,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 6,
+    "uhrzeit": "11:00",
+    "bezeichnung": "Social Ride, ca. 50 km Straße, 24–27 km/h, Treffen 10:45 Uhr",
+    "pace": {
+     "von": 24,
+     "bis": 27
+    }
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "17:30",
+    "bezeichnung": "Women's weekly Ride, ca. 45 km, niemand bleibt zurück, Treffen 17:15 Uhr"
+   },
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 5,
+    "uhrzeit": "17:30",
+    "bezeichnung": "Tempo Session, ca. 50 km, zügig, Treffen 17:15 Uhr"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "distanz_km": [
+   45,
+   50
+  ],
+  "merkmale": [
+   "no_drop"
+  ],
+  "strava": "https://www.strava.com/clubs/SALA",
+  "beschreibung_de": "Ausfahrten des SALA Cycling Collective ab dem Laden in der Georg-Strobel-Straße: samstags der Social Ride mit 24–27 km/h, donnerstags eine von Frauen geführte Runde, freitags die Tempo Session. Die Teilnahme kostet nichts (Spenden willkommen), Helm ist Pflicht.",
+  "beschreibung_en": "Rides by the SALA Cycling Collective from the shop on Georg-Strobel-Straße: the Saturday social ride at 24–27 km/h, a women-led ride on Thursdays and a tempo session on Fridays. Joining is free (donations welcome), helmet required.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/nuernberg",
+   "https://www.strava.com/clubs/1215148/group_events/3477654526245227988",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027",
+   "https://www.strava.com/clubs/1215148/group_events/3526668441222832330",
+   "https://www.strava.com/clubs/1215148/group_events/3480695865152194400"
+  ]
+ },
+ {
   "id": "leipzig-the-syn-gravel-ride",
   "name": "The SYN Leipzig – Gravel Ride",
   "art": "Fahrrad",
@@ -32418,6 +33334,134 @@
   "quelle": [
    "https://www.strava.com/clubs/447862",
    "Strava-Club-Termine, abgerufen am 21.12.2026 über das Strava-Konto des Betreibers"
+  ]
+ },
+ {
+  "id": "gottmadingen-pace-collective",
+  "name": "pace_collective – Weekly Group Ride",
+  "art": "Fahrrad",
+  "stadt": "Gottmadingen",
+  "land": "Deutschland",
+  "treffpunkt": "Rielasinger Straße 28",
+  "lat": 47.73152,
+  "lon": 8.78414,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 4,
+    "uhrzeit": "18:15"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "pace": {
+   "von": 27,
+   "bis": 30
+  },
+  "merkmale": [
+   "mehrere_gruppen"
+  ],
+  "strava": "https://www.strava.com/clubs/1362661",
+  "beschreibung_de": "Wöchentliche Gruppenausfahrt immer donnerstags in sportlichem Tempo (27–30 km/h); nach längeren Anstiegen wird an festen Punkten auf alle gewartet, bei Bedarf gibt es zwei Gruppen.",
+  "beschreibung_en": "Weekly group ride every Thursday at a sporty pace (27–30 km/h); the group waits at fixed points after longer climbs, with two groups if needed.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/schaffhausen",
+   "https://www.strava.com/clubs/1362661/group_events/3570715787569040362",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
+ },
+ {
+  "id": "leonberg-la-squadra-rosa",
+  "name": "LA SQUADRA ROSA – Social Ride Coffee & Watts",
+  "art": "Fahrrad",
+  "stadt": "Leonberg",
+  "land": "Deutschland",
+  "treffpunkt": "Marktplatz Leonberg",
+  "lat": 48.8012,
+  "lon": 9.01528,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 7,
+    "uhrzeit": "09:45",
+    "bezeichnung": "Treffen 09:45 Uhr, Abfahrt 10:00 Uhr"
+   }
+  ],
+  "rad_typ": "Rennrad",
+  "pace": {
+   "von": 25,
+   "bis": 27
+  },
+  "merkmale": [
+   "no_drop",
+   "mehrere_gruppen",
+   "kaffee"
+  ],
+  "strava": "https://www.strava.com/clubs/LSQR",
+  "pruefung_offen": true,
+  "pruefung_grund": "Strava-Serientermin, vermutlich vom Frühjahr 2026; der Termin steht auf 09:30 Uhr, der Text nennt Treffen 09:45 und Abfahrt 10:00 Uhr – Uhrzeit und Winterbetrieb bitte prüfen.",
+  "beschreibung_de": "Wöchentlicher Sonntags-Social-Ride ab dem Marktplatz Leonberg: niemand bleibt zurück, 25–27 km/h, je nach Gruppe in den zwei Leistungsgruppen Espresso und Cappuccino; danach gern noch ein Kaffee.",
+  "beschreibung_en": "Weekly Sunday social ride from the market square in Leonberg: no-drop, 25–27 km/h, split into the two groups Espresso and Cappuccino depending on who turns up; coffee afterwards.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2027-01-01",
+  "quelle": [
+   "https://rundedrehen.de/grouprides/stuttgart",
+   "https://www.strava.com/clubs/1051773/group_events/3469349256328143388",
+   "Strava-Termin des Clubs, gelesen über rundedrehen.de (Übersicht der kommenden Strava-Gruppenausfahrten), abgerufen am 01.01.2027"
+  ]
+ },
+ {
+  "id": "ludwigshafen-sandbox-warriors",
+  "name": "Sandbox Warriors Laufgruppe",
+  "art": "Laufen",
+  "stadt": "Ludwigshafen am Rhein",
+  "land": "Deutschland",
+  "treffpunkt": "Pegeluhr auf der Parkinsel (Winterzeit); April bis Oktober Bruchfestparkplatz, Riedstraße, Maudach",
+  "lat": 49.46403,
+  "lon": 8.44824,
+  "termine": [
+   {
+    "rhythmus": "woechentlich",
+    "wochentag": 2,
+    "uhrzeit": "18:30"
+   }
+  ],
+  "distanz_km": [
+   8,
+   12
+  ],
+  "merkmale": [
+   "mehrere_gruppen",
+   "anfaengerfreundlich"
+  ],
+  "pruefung_offen": true,
+  "pruefung_grund": "Der Bericht nennt für den Winter nur „18:30 Uhr an der Pegeluhr“; der Dienstag ist vom Sommertermin übernommen – Wochentag im Winter bitte prüfen.",
+  "webseite": "https://sandboxwarriors.de/",
+  "beschreibung_de": "Lauftreff des Vereins Sandbox Warriors aus Maudach: dienstags um 18:30 Uhr, von April bis Oktober am Bruchfestparkplatz in der Riedstraße, nach der Umstellung auf Winterzeit an der Pegeluhr auf der Parkinsel. Mehrere Lauf- und zwei Walkinggruppen über 8–12 km; mitlaufen kann man auch ohne Mitgliedschaft.",
+  "beschreibung_en": "Running meet of the Maudach club Sandbox Warriors: Tuesdays at 6:30 pm, from April to October at the Bruchfest car park on Riedstraße, and at the Pegeluhr on the Parkinsel once the clocks go back. Several running and two walking groups covering 8–12 km; non-members are welcome.",
+  "kosten": {
+   "gratis": true,
+   "betrag_eur": null,
+   "text": null
+  },
+  "geprueft": "2027-01-01",
+  "zuletzt_aktiv": "2026-09-09",
+  "quelle": [
+   "https://www.wochenblatt-reporter.de/ludwigshafen/c-community/sandbox-warriors-bei-den-community-runs-2026_a875724",
+   "Bericht im Wochenblatt vom 09.09.2026 (Treffzeiten, Winter-Treffpunkt, Mitlaufen ohne Mitgliedschaft), abgerufen am 01.01.2027",
+   "https://sandboxwarriors.de/",
+   "Webseite des Vereins (Stand der Startseite 2022, verweist für Termine auf Facebook), abgerufen am 01.01.2027"
   ]
  }
 ]

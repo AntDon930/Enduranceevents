@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Frühjahrslauf Groß-Gerau
 LOCATION:Groß-Gerau\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://my.raceresult
- .com/440705/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 10 km\nhttps://tvgg.de/langs
+ treckenlauf/#fruehjahrslauf
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/440705/
+URL:https://tvgg.de/langstreckenlauf/#fruehjahrslauf
 END:VEVENT
 END:VCALENDAR

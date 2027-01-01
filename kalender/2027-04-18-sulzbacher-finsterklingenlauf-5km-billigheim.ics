@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Sulzbacher Finsterklingenlauf
 LOCATION:Billigheim\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttps://my.raceresult.
- com/434274/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 5 km\nhttp://www.tsv-sulzbac
+ h.com/
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/434274/
+URL:http://www.tsv-sulzbach.com/
 END:VEVENT
 END:VCALENDAR

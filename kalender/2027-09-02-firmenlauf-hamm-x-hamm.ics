@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Firmenlauf Hamm
 LOCATION:Hamm\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://my.raceresult.com
- /433865/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: -\nhttps://aok-firmenlauf-ha
+ mm.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/433865/
+URL:https://aok-firmenlauf-hamm.de
 END:VEVENT
 END:VCALENDAR

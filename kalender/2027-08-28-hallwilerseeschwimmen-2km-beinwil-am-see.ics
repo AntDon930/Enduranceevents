@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ausdauersport-Events//kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-08-28-hallwilerseeschwimmen-2km-beinwil-am-see@antdon930.github.i
+ o
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Hallwilerseeschwimmen
+LOCATION:Beinwil am See\, Schweiz
+DESCRIPTION:Sportart: Schwimmen / Freiwasser\nLänge: 2 km\nhttps://slrghal
+ lwilersee.ch/hallwilerseeschwimmen/
+TRANSP:TRANSPARENT
+URL:https://slrghallwilersee.ch/hallwilerseeschwimmen/
+END:VEVENT
+END:VCALENDAR

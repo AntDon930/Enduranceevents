@@ -10,9 +10,9 @@ DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Bädlestriathlon – Classic
 LOCATION:Stuttgart\, Deutschland
-DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 27.2 km\nhttps://my.racer
- esult.com/429372/
+DESCRIPTION:Sportart: Triathlon / Straße\nLänge: 27.2 km\nhttps://www.baed
+ lestriathlon.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/429372/
+URL:https://www.baedlestriathlon.de
 END:VEVENT
 END:VCALENDAR

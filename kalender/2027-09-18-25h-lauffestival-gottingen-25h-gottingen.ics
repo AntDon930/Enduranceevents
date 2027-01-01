@@ -11,9 +11,9 @@ DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270920
 SUMMARY:25h Lauffestival Göttingen
 LOCATION:Göttingen\, Deutschland
-DESCRIPTION:Sportart: Laufen / Straße\nLänge: 25 h\nhttps://my.raceresult.
- com/432725/
+DESCRIPTION:Sportart: Laufen / Straße\nLänge: 25 h\nhttps://www.25h-lauffe
+ stival.de
 TRANSP:TRANSPARENT
-URL:https://my.raceresult.com/432725/
+URL:https://www.25h-lauffestival.de
 END:VEVENT
 END:VCALENDAR
